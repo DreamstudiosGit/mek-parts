@@ -1,0 +1,217 @@
+{
+  "slug": "drivetrain",
+  "name": "Drivetrain & Transmission",
+  "groups": [
+    {
+      "name": "Transmissions",
+      "items": [
+        "Planetary powershift transmissions",
+        "Countershaft powershift transmissions",
+        "Clutch packs & friction discs",
+        "Planetary gear sets",
+        "Transmission control valves & solenoids",
+        "Transmission pumps",
+        "Transmission oil coolers"
+      ]
+    },
+    {
+      "name": "Torque converters & torque dividers",
+      "items": [
+        "Torque converter assemblies",
+        "Lock-up clutches",
+        "Impeller clutch components",
+        "Torque dividers",
+        "Converter housings & seals"
+      ]
+    },
+    {
+      "name": "Final drives",
+      "items": [
+        "Final drive assemblies",
+        "Planetary carriers & planet gears",
+        "Sun gears & ring gears",
+        "Final drive bearings",
+        "Floating face seals",
+        "Sprocket hubs"
+      ]
+    },
+    {
+      "name": "Differentials & axles",
+      "items": [
+        "Differential assemblies",
+        "Bevel gear & pinion sets",
+        "Differential lock clutches",
+        "Axle shafts",
+        "Axle housings",
+        "Wheel bearings & spindles"
+      ]
+    },
+    {
+      "name": "Drive shafts & transfer gears",
+      "items": [
+        "Drive shafts",
+        "Universal joints & yokes",
+        "Output transfer gears",
+        "Transfer gear cases",
+        "Couplings"
+      ]
+    },
+    {
+      "name": "Steering drive (track-type tractors)",
+      "items": [
+        "Differential steering components",
+        "Steering clutches & brakes",
+        "Bevel gear sets",
+        "Steering motor parts"
+      ]
+    },
+    {
+      "name": "Oil-cooled brakes & retarding",
+      "items": [
+        "Wet multi-disc brake packs",
+        "Friction & separator discs",
+        "Brake pistons & seals",
+        "Parking brake components",
+        "Retarder control parts"
+      ]
+    },
+    {
+      "name": "Power train rebuild items",
+      "items": [
+        "Power train seal kits",
+        "Bearings & bushings",
+        "Thrust washers",
+        "Gaskets & O-rings",
+        "Power train oil filters"
+      ]
+    }
+  ],
+  "machineTypes": [
+    "dozers",
+    "wheel-loaders",
+    "off-highway-trucks",
+    "articulated-trucks",
+    "motor-graders",
+    "wheel-tractor-scrapers",
+    "underground-mining-equipment",
+    "pipelayers",
+    "excavators"
+  ],
+  "engines": [],
+  "industries": ["mining", "underground-mining", "construction", "quarry-and-aggregates"],
+  "rfqTips": [
+    "Cat part number of the transmission, torque converter, final drive or individual part, if known, plus the quantity required.",
+    "Machine model and full serial number or serial number prefix, because power train designs change between generations of the same model.",
+    "Serial number and part or arrangement number from the identification plate on the transmission, torque converter or final drive, if fitted.",
+    "Whether a complete assembly, a sub-assembly or individual parts such as gears, clutch discs, seals or bearings are needed.",
+    "Photos of the identification plate and the worn or failed parts, plus oil analysis results or failure notes if available.",
+    "Delivery destination and preferred shipping mode, so freight and Incoterm can be confirmed in the quote."
+  ],
+  "summary": "MEK Parts supplies genuine Cat® drivetrain and transmission parts for Caterpillar dozers, wheel loaders, motor graders, articulated trucks and off-highway trucks: powershift transmission parts, torque converters, final drive gears and seals, differentials, axles and oil-cooled brake components. MEK Parts is an independent supplier and is not affiliated with Caterpillar Inc. A request with the part number and machine serial number allows the most precise quote, and price, availability, lead time and shipping mode are confirmed per quote.",
+  "intro": "Drivetrain parts carry engine power to the wheels or tracks of Cat® machines, and their design differs by machine family. Caterpillar's specification sheet for the 785 mining truck lists a six-speed automatic power shift transmission with a lock-up torque converter and double reduction planetary final drives with full floating axles, while the 777 off-highway truck uses a 7-speed automatic powershift transmission. The D9T dozer combines a planetary powershift transmission with differential steering and three-planet, double-reduction planetary final drives. The 992 wheel loader uses a planetary powershift transmission with an Impeller Clutch Torque Converter, the 745 articulated truck uses the nine-speed CX38 transmission, and the 140, 150 and 160 motor graders use a power shift countershaft transmission with oil-bathed brakes at each tandem wheel. Because power train designs change between models and generations, the serial number prefix decides which parts fit. Typical wear items are clutch discs, bearings, seals, gears and brake discs, and contaminated or overheated oil accelerates their wear. MEK Parts supplies genuine Cat drivetrain parts and components, sourced through an international network at a discount to dealer list prices; requests can cover individual seals and bearings as well as complete assemblies. Requests are made via the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "Caterpillar's 785 mining truck specification sheet (AEXQ3668-03, 05-2025) lists a six-speed automatic power shift transmission with Electronic Clutch Pressure Control and a lock-up torque converter. Its final drives are double reduction planetary with full floating axles and a total reduction ratio of 22.75:1.",
+      "source": {
+        "title": "Cat 785 Mining Truck Technical Specifications (AEXQ3668-03, 05-2025)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240611-1bb85-05fe3",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 777 off-highway truck specification sheet (AEXQ3420-04, 12-2025) lists a 7-speed automatic powershift transmission with Electronic Clutch Pressure Control, oil-cooled multiple-disc brakes front and rear, and an Automatic Retarder Control that uses these oil-cooled brakes.",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications (AEXQ3420-04, 12-2025)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's D9T specification sheet describes a planetary powershift transmission with three forward and three reverse speeds, in which forced oil flow lubricates and cools the clutch packs. The modular transmission and bevel gear slide into the rear case, and major power train components are modular, so a pre-tested component can be removed and installed quickly.",
+      "source": {
+        "title": "D9T Dozer specifications (AEHQ7164-01, 12-2015)",
+        "publisher": "Caterpillar (PDF hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-31176.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The D9T uses three-planet, double-reduction planetary final drives. According to Caterpillar, its main case elevates the final drives above the ground-level work area to protect them from impact loads, abrasion and contaminants, and the elevated sprocket design transfers implement shock loads to the mainframe.",
+      "source": {
+        "title": "D9T Dozer specifications (AEHQ7164-01, 12-2015)",
+        "publisher": "Caterpillar (PDF hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-31176.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In its 2023 key-features sheet for the 992 wheel loader, Caterpillar lists a 20% increase in the planned component replacement interval of drivetrain components, a larger axle housing with the brakes integrated into it, and increased hardness on the output transfer gears. The loader uses a 3F/3R planetary powershift transmission with an Impeller Clutch Torque Converter.",
+      "source": {
+        "title": "Cat 992 Wheel Loader key features (AEXQ3550, 07-2023)",
+        "publisher": "Caterpillar (PDF hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/WLLG/992/992-12A_AEXQ3550-00_Key_Fiatures_07-2023.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's 2017 specification sheet for the 24 motor grader lists a 533 mm (21 in) planetary powershift transmission with six forward and three reverse gears, gives a power train rebuild life target of 16,000 hours, and states that the transmission and cooling package can be removed up to 70 percent faster than on the 24M.",
+      "source": {
+        "title": "Cat 24 Motor Grader specifications (AEHQ8102-01, 12-2017)",
+        "publisher": "Caterpillar (document hosted by California Public Utilities Commission)",
+        "url": "https://ia.cpuc.ca.gov/Environment/info/dudek/Egbert/Egbert-CPUC-DR4_Attachment3_MotorGrader-Specs.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 745 articulated truck specification (AEXQ3096-03, 06-2025) lists a CX38 auto-shift transmission with nine forward and two reverse speeds, three-axle six-wheel drive, automatic clutched inter- and cross-axle differential locks, and dual-circuit oil-immersed enclosed brakes on all wheels.",
+      "source": {
+        "title": "745 Articulated Truck Technical Specifications (AEXQ3096-03, 06-2025)",
+        "publisher": "Caterpillar (PDF hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/Articulated_Trucks/745/745-04A_AEXQ3096-03_Tech_Spec_06-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In its 2022 brochure for the 140, 150 and 160 motor graders, Caterpillar describes a power shift countershaft transmission with automatic differential lock/unlock, a bolt-on modular rear axle with easy access to differential components, and oil-bathed brakes at each tandem wheel that eliminate braking loads on the power train.",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply complete Cat transmissions or final drives, or only individual parts?",
+      "a": "MEK Parts supplies genuine Cat parts, engines and components, so requests can cover individual items such as clutch discs, seals and bearings as well as complete assemblies. Availability depends on the part number. Price, availability, lead time and shipping mode are confirmed in the quote."
+    },
+    {
+      "q": "How do I identify the correct transmission or final drive parts for my machine?",
+      "a": "Start with the machine serial number or serial number prefix and, if possible, the Cat part number or the arrangement number on the component plate. The same model name can cover several power train designs across generations, so the serial number is needed to match parts. Photos of the identification plate help when a part number is missing."
+    },
+    {
+      "q": "Which Cat machines use planetary final drives?",
+      "a": "Caterpillar's specification sheets list double reduction planetary final drives with full floating axles for the 785 mining truck and three-planet, double-reduction planetary final drives for the D9T dozer. Designs and ratios differ between models (the 785 sheet gives a total reduction ratio of 22.75:1), so final drive parts must be matched to the specific machine and serial number."
+    },
+    {
+      "q": "What usually shortens transmission and final drive life?",
+      "a": "Common causes are contaminated or overheated oil, failed seals that let water or dirt into a compartment, overloading and harsh shifting or operation. Regular oil sampling helps detect wear before a component fails, and clean oil and filters slow it down. When a failure happens, replacing seals, bearings and related wear parts together reduces the risk of a repeat failure."
+    },
+    {
+      "q": "Is MEK Parts part of the Caterpillar dealer network?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It sources genuine Cat parts through an international sourcing network at a discount to dealer list prices. MEK Parts is part of MEK Global LLC, whose team has experience in the heavy-machinery field, gained with a Caterpillar dealer."
+    },
+    {
+      "q": "Can drivetrain parts be shipped to the UAE and other export destinations?",
+      "a": "Yes. MEK Parts supplies customers worldwide, and MEK Global runs regular weekly air-freight shipments from Europe to the UAE. MEK Parts is based in Madeira, Portugal (European Union), delivers in compliance with EU sanctions and export-control law and does not supply countries or end users subject to EU export bans, such as Russia and Belarus. For every order, the shipping mode, Incoterm and lead time are confirmed in the quote, which matters especially for heavy assemblies such as transmissions or final drives."
+    }
+  ],
+  "seo": {
+    "title": "Cat Drivetrain & Transmission Parts | MEK Parts",
+    "description": "Genuine Cat transmission, torque converter, final drive, differential and axle parts for dozers, loaders, graders and trucks. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

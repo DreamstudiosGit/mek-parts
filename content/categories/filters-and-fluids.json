@@ -1,0 +1,196 @@
+{
+  "slug": "filters-and-fluids",
+  "name": "Filters & Fluids",
+  "groups": [
+    {
+      "name": "Engine oil filters",
+      "items": ["Full-flow lube oil filters", "Spin-on oil filters", "Oil filter elements", "Bypass oil filters"]
+    },
+    {
+      "name": "Fuel filters & water separators",
+      "items": ["Primary fuel filters", "Secondary fuel filters", "Tertiary fuel filters", "Fuel-water separators", "Fuel filter bases & bowls"]
+    },
+    {
+      "name": "Air filtration",
+      "items": ["Primary air filter elements", "Secondary (safety) air filter elements", "Pre-cleaners", "Cab air filters"]
+    },
+    {
+      "name": "Hydraulic filters",
+      "items": ["Hydraulic return filters", "Pilot & case drain filters", "Kidney-loop filters", "Hydraulic tank breathers"]
+    },
+    {
+      "name": "Powertrain filters",
+      "items": ["Transmission filters", "Torque converter filters", "Axle & final drive filters"]
+    },
+    {
+      "name": "Aftertreatment & crankcase filters",
+      "items": ["Diesel particulate filters (DPF)", "DEF filters", "Crankcase ventilation (OCV) filters"]
+    },
+    {
+      "name": "Oils & lubricants",
+      "items": ["Cat DEO-ULS engine oil", "Hydraulic oils", "Transmission & drive train oils", "Final drive & axle oils", "Greases"]
+    },
+    {
+      "name": "Coolants & DEF",
+      "items": ["Extended life coolant", "Coolant extenders", "Supplemental coolant additives (SCA)", "Diesel exhaust fluid (ISO 22241)"]
+    }
+  ],
+  "machineTypes": [
+    "excavators",
+    "wheel-loaders",
+    "dozers",
+    "off-highway-trucks",
+    "articulated-trucks",
+    "motor-graders",
+    "hydraulic-mining-shovels",
+    "underground-mining-equipment",
+    "wheel-tractor-scrapers",
+    "compactors",
+    "backhoe-loaders"
+  ],
+  "engines": [
+    "c4-4",
+    "c7",
+    "c7-1",
+    "c9",
+    "c9-3",
+    "c11",
+    "c13",
+    "c15",
+    "c18",
+    "c27",
+    "c32",
+    "c175",
+    "3306",
+    "3406",
+    "3408",
+    "3412",
+    "3508",
+    "3512",
+    "3516",
+    "g3500",
+    "g3600"
+  ],
+  "industries": [
+    "mining",
+    "underground-mining",
+    "construction",
+    "quarry-and-aggregates",
+    "oil-and-gas",
+    "power-generation",
+    "marine",
+    "paving-and-road-construction",
+    "waste-and-recycling"
+  ],
+  "rfqTips": [
+    "Send the Cat part number from the old filter, its packaging or the parts manual for every filter position needed.",
+    "Include the machine model and full serial number, or the engine serial number, so filters can be matched to the arrangement.",
+    "List each position separately (engine oil, primary and secondary fuel, air, hydraulic return, transmission) with the quantity per service.",
+    "For fluids, state the product, viscosity grade, container size and total volume required.",
+    "Mention the service interval being planned (for example 500, 1,000 or 3,000 hours) so all filters for that service are quoted together.",
+    "State the destination and preferred Incoterm; the shipping mode for filters and for liquids is confirmed in the quote."
+  ],
+  "summary": "MEK Parts supplies genuine Cat® filters and fluids for Cat machines, engines and generator sets: engine oil, fuel, air, hydraulic and transmission filters, engine oil, coolant and diesel exhaust fluid. Parts are sourced at a discount to dealer list prices through an international sourcing network. MEK Parts is based in Madeira, Portugal, and delivers in compliance with EU sanctions and export-control law. Price, availability, lead time and shipping mode are confirmed per quote.",
+  "intro": "Filters and fluids are routine service items on every Cat® machine and engine, and Cat product information sets their change intervals model by model. On the Cat 336 excavator, fuel and engine oil filters are synchronised to a 1,000-hour change and the hydraulic oil filter has a 3,000-hour replacement interval. The 797F mining truck lists 1,000-hour hydraulic filters, while the C13B industrial engine carries primary, secondary and tertiary fuel filters and a minimum 5,000-hour service interval for its DPF/PETU filters. Fluid requirements are just as specific: the D9 dozer specification calls for Cat DEO-ULS or oils meeting Cat ECF-3, API CJ-4 and ACEA E9, ultra-low sulfur diesel for Tier 4 Final engines and DEF to ISO 22241 for the SCR system. Caterpillar's S·O·S fluid analysis checks wear, contamination and fluid condition in engine, hydraulic and drive train oils, coolant and fuel. MEK Parts supplies genuine Cat filters, filter elements, engine, hydraulic and drive train oils, extended life coolant and DEF, sourced at a discount to dealer list prices through an international sourcing network. Filter part numbers vary with serial number prefix and arrangement, so requests should include the part number or the machine or engine serial number. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "On the Cat 336 hydraulic excavator, fuel and engine oil filters are synchronised to be changed at 1,000 hours, and the hydraulic oil filter, which has anti-drain valves, has a 3,000-hour extended replacement interval. The product information states that genuine Cat oil and filters with regular S·O·S monitoring will extend the current service interval.",
+      "source": {
+        "title": "Cat 336 hydraulic excavator – features and specifications",
+        "publisher": "Borusan Cat (Cat dealer, Türkiye)",
+        "url": "https://www.borusancat.com/en/equipment/new/464/excavators/127105/336",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 797F mining truck specification lists 1,000-hour hydraulic filters as standard equipment and states that the life of the majority of filters was increased, in many cases doubling to 2,000 hours and extending replacement intervals to four months.",
+      "source": {
+        "title": "Cat 797F mining truck – product information and specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=18093014",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat C13B industrial engine spec sheet lists a primary fuel filter plus secondary and tertiary fuel filters, standard service intervals of 500 hours under normal operating conditions and a minimum 5,000-hour service interval for DPF/PETU filters.",
+      "source": {
+        "title": "Cat C13B Diesel Engine – Industrial spec sheet LEHH0599-00",
+        "publisher": "Caterpillar Inc. (PDF hosted by Ziegler CAT, Cat dealer)",
+        "url": "https://www.zieglercat.com/assets/files/C13-Product-Details.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The standard fuel system equipment of the Cat C11 industrial engine includes a secondary fuel filter rated at 2 microns.",
+      "source": {
+        "title": "Cat C11 industrial engine – specifications",
+        "publisher": "Borusan Cat (Cat dealer, Türkiye)",
+        "url": "https://www.borusancat.com/en/power-system/new/18255914/Industrial/18396528/C11",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 980 wheel loader uses a fuel-water separator and a secondary fuel filter, and a full-flow hydraulic filtration system with additional kidney-loop filtration.",
+      "source": {
+        "title": "Cat 980 wheel loader – product information and specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=325&pid=130318",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat D9 dozer specification states that Cat DEO-ULS or oils meeting the Cat ECF-3, API CJ-4 and ACEA E9 specifications are required, together with ultra-low sulfur diesel containing 15 ppm sulfur or less for Tier 4 Final engines and DEF meeting ISO 22241 for the SCR system.",
+      "source": {
+        "title": "Cat D9 dozer – product information and specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=322&pid=104260",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's S·O·S Services guide states that oil analysis performs four types of tests on engine, hydraulic and drive train oils: component wear rate, oil condition, oil contamination and oil identification.",
+      "source": {
+        "title": "Cat S·O·S Services: Understanding Your Results (PEGJ0046-02, 2012)",
+        "publisher": "Caterpillar Inc. (PDF hosted by Warren CAT, Cat dealer)",
+        "url": "https://www.warrencat.com/wp-content/uploads/2025/08/Cat-SOS-Services-Understanding-Your-Results.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to Caterpillar's S·O·S Services guide, fuel analysis includes cold filter plugging point, particle count, water content and microbial growth tests, and fuel that does not meet the applicable Cat fluids recommendations can lead to problems such as filter plugging, hard starting, deposits, wear and low power.",
+      "source": {
+        "title": "Cat S·O·S Services: Understanding Your Results (PEGJ0046-02, 2012)",
+        "publisher": "Caterpillar Inc. (PDF hosted by Warren CAT, Cat dealer)",
+        "url": "https://www.warrencat.com/wp-content/uploads/2025/08/Cat-SOS-Services-Understanding-Your-Results.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat filters and fluids?",
+      "a": "Yes. MEK Parts supplies genuine Cat filters, filter elements, engine oils, hydraulic and drive train oils, extended life coolant and DEF for Cat machines, engines and generator sets. Parts are sourced through an international sourcing network at a discount to dealer list prices. MEK Parts is based in Madeira, Portugal (EU) and delivers in compliance with EU sanctions and export-control law, so it does not supply countries or end users subject to EU export bans. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote."
+    },
+    {
+      "q": "How often do Cat filters need to be changed?",
+      "a": "It depends on the machine or engine. Cat product information lists 1,000-hour fuel and engine oil filter changes and a 3,000-hour hydraulic oil filter interval for the 336 excavator, 1,000-hour hydraulic filters for the 797F truck and 500-hour standard service intervals for the C13B engine. The operation and maintenance manual for the specific serial number remains the binding reference."
+    },
+    {
+      "q": "Which engine oil, fuel and DEF specifications apply to Cat machines?",
+      "a": "Requirements differ by model and emission level. The Cat D9 dozer specification, for example, requires Cat DEO-ULS or oils that meet the Cat ECF-3, API CJ-4 and ACEA E9 specifications, ultra-low sulfur diesel with 15 ppm sulfur or less for its Tier 4 Final engine and DEF that meets ISO 22241 for the SCR system. The operation and maintenance manual of the specific machine remains the reference."
+    },
+    {
+      "q": "What does Cat S·O·S fluid analysis check?",
+      "a": "Caterpillar's S·O·S Services guide describes four oil tests (component wear rate, oil condition, oil contamination and oil identification) and four coolant analyses (coolant type, boil and freeze protection, coolant condition and coolant contamination). Fuel analysis covers properties such as cold filter plugging point, particle count and water content. The guide also notes that scale and deposits from hard water can reduce cooling system heat transfer by 40%."
+    },
+    {
+      "q": "What information is needed to quote Cat filters?",
+      "a": "The Cat part number of each filter is the fastest route. Without it, send the machine model and full serial number or the engine serial number, the filter positions needed and the quantity per service. Photos of the old filters and their labels help to confirm the right parts."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Filters & Fluids | MEK Parts",
+    "description": "Genuine Cat oil, fuel, air and hydraulic filters, engine oil, coolant and DEF at a discount to dealer list prices. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

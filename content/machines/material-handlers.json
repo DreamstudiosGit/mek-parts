@@ -1,0 +1,285 @@
+{
+  "slug": "material-handlers",
+  "name": "Material Handlers",
+  "models": [
+    {
+      "model": "MH3022",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight", "value": "54,000 lb" },
+      "status": "current",
+      "source": {
+        "title": "MH3022 Wheel Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/wheel-material-handlers/mh3022-wheel-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "MH3024",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight", "value": "59,100 lb" },
+      "status": "current",
+      "source": {
+        "title": "MH3024 Wheel Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/wheel-material-handlers/mh3024-wheel-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "MH3026",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Operating weight", "value": "64,370 lb" },
+      "status": "current",
+      "source": {
+        "title": "MH3026 Wheel Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/wheel-material-handlers/mh3026-wheel-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "MH3040",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Operating weight", "value": "85,310 lb" },
+      "status": "current",
+      "source": {
+        "title": "MH3040 Wheel Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/wheel-material-handlers/mh3040-wheel-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "MH3050",
+      "engine": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Operating weight", "value": "110,250 lb" },
+      "status": "current",
+      "source": {
+        "title": "MH3050 Wheel Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/wheel-material-handlers/mh3050-wheel-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "MH3250",
+      "engine": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Operating weight", "value": "107,700 lb" },
+      "status": "current",
+      "source": {
+        "title": "MH3250 Track Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/track-material-handlers/mh3250-track-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "MH3260",
+      "engine": "Cat C13",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Operating weight", "value": "133,200 lb" },
+      "status": "current",
+      "source": {
+        "title": "MH3260 Track Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/track-material-handlers/mh3260-track-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "MH3022 (Stage IV build)",
+      "engine": "Cat C7.1 ACERT",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Net power (SAE J1349/ISO 9249)", "value": "126 kW / 169 hp" },
+      "status": "legacy",
+      "source": {
+        "title": "Excavatoare manipulare materiale pe roți, MH3022 (2017), Cat C7.1 ACERT",
+        "publisher": "Bergerat Monnoyeur (Cat dealer, Romania)",
+        "url": "https://bm-cat.com/ro/product/mh3022-2017/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "MH3024 (Stage IV build)",
+      "engine": "Cat C7.1 ACERT",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Operating weight", "value": "22,330–27,000 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Excavatoare manipulare materiale pe roți, MH3024, Cat C7.1 ACERT",
+        "publisher": "Bergerat Monnoyeur (Cat dealer, Romania)",
+        "url": "https://bm-cat.com/ro/product/mh3024/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "MH3026 (Stage IV build)",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Operating weight", "value": "25,220–26,150 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Excavatoare manipulare materiale pe roți, MH3026, Cat C7.1",
+        "publisher": "Bergerat Monnoyeur (Cat dealer, Romania)",
+        "url": "https://bm-cat.com/ro/product/mh3026/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "hydraulics",
+    "hoses-and-couplings",
+    "filters-and-fluids",
+    "undercarriage",
+    "drivetrain",
+    "electrical-and-electronics",
+    "cab-and-operator-station",
+    "seals-gaskets-and-hardware",
+    "overhaul-kits",
+    "attachments",
+    "structures-and-components"
+  ],
+  "wearPoints": [
+    {
+      "title": "Grapple and work tool connection",
+      "text": "Grapple pins, bushings, rotator components and the hydraulic connections at the stick end work at the point of contact with scrap and bulk material. Impact loads and constant rotation wear pivot points and seals, and exposed hoses at the stick end are prone to abrasion and cuts."
+    },
+    {
+      "title": "Boom, stick and cylinder pins",
+      "text": "Long material handling booms and sticks increase the loads on boom foot, stick and cylinder pins and bushings. High cycle counts in loading and sorting work increase clearance when lubrication is missed, which shows up as play at the work tool."
+    },
+    {
+      "title": "Swing bearing and swing drive",
+      "text": "Loading ships, trucks and sorting piles involves almost continuous slewing. The swing bearing, swing drive gearbox, swing motor and their seals carry this load and are routinely checked for play, noise and lubricant contamination."
+    },
+    {
+      "title": "Hydraulic pumps, cylinders and hoses",
+      "text": "Pumps, control valves, cylinders and hose assemblies operate under repeated pressure peaks. Rod seals, wiper seals and hoses wear fastest, particularly where sharp scrap edges, dust or contaminated hydraulic oil are present."
+    },
+    {
+      "title": "Undercarriage, axles and travel components",
+      "text": "Tracked units wear track chains, shoes, rollers, idlers and sprockets on abrasive scrap yard surfaces. Wheeled units rely on oscillating axles, axle locks, brakes, travel motors and tyres, which wear with frequent repositioning around yards and quays."
+    },
+    {
+      "title": "Cooling, air intake and aftertreatment",
+      "text": "Paper, plastic film, wood fibre and dust from recycling and bulk handling collect on radiator and cooler cores and load air filters, which raises operating temperatures. On Tier 4 Final and Stage V machines, aftertreatment components and sensors are additional service items."
+    }
+  ],
+  "industries": ["waste-and-recycling", "ports-and-material-handling", "construction"],
+  "summary": "MEK Parts supplies genuine Cat® material handler parts for the wheeled MH3022, MH3024, MH3026, MH3040 and MH3050, the tracked MH3250 and MH3260, and EU Stage IV builds of the MH3022, MH3024 and MH3026. Published specification data pairs these machines with Cat C4.4, C7.1, C9.3B and C13 engines. MEK Parts sources engine, hydraulic, swing, undercarriage and cab parts at a discount to dealer list prices; price, availability, lead time and Incoterm are confirmed per quote.",
+  "intro": "Cat® material handlers combine an excavator-type upper structure with long material handling booms and sticks and a wheeled or tracked undercarriage. According to current dealer specification pages, the wheeled MH3022 and MH3024 use the Cat C4.4 engine, the MH3026 and MH3040 use the C7.1 and the MH3050 uses the C9.3B. The tracked MH3250 uses the C9.3B and the tracked MH3260 uses the C13. All seven are listed as meeting U.S. EPA Tier 4 Final and EU Stage V standards. Builds of the MH3022 and MH3024 certified to EU Stage IV were specified with the Cat C7.1 ACERT engine, so the same model name can carry a different engine and the machine serial number prefix should accompany every parts request. Typical part groups are engine and fuel system parts, filters, hydraulic pumps, cylinders, hoses and couplings, swing drive components, boom and stick pins and bushings, cab riser components, axle parts on wheeled units and undercarriage parts on tracked units. MEK Parts, part of MEK Global LLC, is based in Madeira, Portugal (EU), deals only in genuine Cat parts and delivers in compliance with EU sanctions and export-control law; it does not supply countries or end users subject to EU export bans. Requests can be sent through the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "The current MH3024 specification page lists a Cat C4.4 engine with 171 hp net power (ISO 9249) and a maximum reach of 39.4 ft with a 7.45 m MH boom and 5.0 m drop nose stick, and states that the C4.4 engine can run on biodiesel up to B20.",
+      "source": {
+        "title": "MH3024 Wheel Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/wheel-material-handlers/mh3024-wheel-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "A Tier 4 Final/Stage IV build of the MH3022, listed as MH3022 (2017), was specified with a six-cylinder in-line Cat C7.1 ACERT engine of 7.01 l displacement and 126 kW maximum net power (SAE J1349/ISO 9249).",
+      "source": {
+        "title": "Excavatoare manipulare materiale pe roți, MH3022 (2017), Cat C7.1 ACERT",
+        "publisher": "Bergerat Monnoyeur (Cat dealer, Romania)",
+        "url": "https://bm-cat.com/ro/product/mh3022-2017/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The MH3040 is listed with a Cat C7.1 engine rated at 202 hp net power and a maximum reach of 50.8 ft with a 9.3 m MH boom and 7.1 m industrial stick. Its cab height is 12 ft lowered and 20.5 ft raised.",
+      "source": {
+        "title": "MH3040 Wheel Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/wheel-material-handlers/mh3040-wheel-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The MH3050 is listed with a Cat C9.3B engine rated at 346 hp net power (ISO 9249), an operating weight of 110,250 lb, a maximum reach of 59.3 ft and an optional 25 kW (34 hp) generator for magnet operation.",
+      "source": {
+        "title": "MH3050 Wheel Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/wheel-material-handlers/mh3050-wheel-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The tracked MH3250 is listed with a Cat C9.3B engine rated at 311 hp net power (ISO 9249). Its 107,700 lb operating weight is quoted with a 9.2 m boom, 7.6 m industrial stick, 6.8 t counterweight, 600 mm triple grouser shoes and a 3,000 kg grapple.",
+      "source": {
+        "title": "MH3250 Track Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/track-material-handlers/mh3250-track-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The tracked MH3260 is listed with a Cat C13 engine rated at 424 hp net power (ISO 9249), a 12,000 kg counterweight and a variable gauge undercarriage that retracts for transport and expands to help increase stability and lifting capacity.",
+      "source": {
+        "title": "MH3260 Track Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/track-material-handlers/mh3260-track-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The attachments section of the MH3260 specification page names ports, recycling and heavy civil projects as settings for clamshell grapples, and scrap yards and transfer stations for orange peel grapples.",
+      "source": {
+        "title": "MH3260 Track Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/track-material-handlers/mh3260-track-material-handler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The specification pages for all seven current Cat material handler models, including the MH3026 with its Cat C7.1 engine, state a 3,000-hour replacement interval for the hydraulic oil filter.",
+      "source": {
+        "title": "MH3026 Wheel Material Handler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/material-handlers/wheel-material-handlers/mh3026-wheel-material-handler/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is in my Cat material handler?",
+      "a": "It depends on the model and the build. Current specification pages list the Cat C4.4 for the MH3022 and MH3024, the C7.1 for the MH3026 and MH3040, the C9.3B for the MH3050 and the tracked MH3250, and the C13 for the tracked MH3260. Earlier builds can differ, so the serial number prefix is the reliable reference."
+    },
+    {
+      "q": "Why does my MH3022 or MH3024 have a C7.1 engine instead of a C4.4?",
+      "a": "Builds of the MH3022 and MH3024 certified to EU Stage IV were specified with the Cat C7.1 ACERT engine, while current specification pages list the C4.4 with Tier 4 Final and Stage V compliance. The two are different engine models, so engine parts should not be assumed to be interchangeable. Include the machine serial number prefix and the engine serial number with each request."
+    },
+    {
+      "q": "Can MEK Parts quote parts for tracked material handlers such as the MH3250 and MH3260?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts for tracked material handlers on request, including engine parts for the C9.3B and C13 engines, hydraulic components and undercarriage parts. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote."
+    },
+    {
+      "q": "What should a material handler parts request include?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the required quantity and, where the part number is unclear, photos of the part and its position on the machine. For work tool and hydraulic parts, the type of grapple or attachment and its own serial number help to identify the correct parts."
+    },
+    {
+      "q": "How often is the hydraulic oil filter changed on current Cat material handlers?",
+      "a": "Specification pages for current Cat material handlers state a 3,000-hour replacement interval for the hydraulic oil filter. The service intervals that apply to a specific machine are set out in its Operation and Maintenance Manual and depend on operating conditions."
+    },
+    {
+      "q": "Does MEK Parts supply non-genuine or will-fit material handler parts?",
+      "a": "No. MEK Parts is an independent supplier that deals only in genuine Cat parts, engines and components. It is not a Caterpillar dealer and is not affiliated with Caterpillar Inc.; it sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Cat Material Handler Parts, MH3022 to MH3260 | MEK Parts",
+    "description": "Genuine Cat material handler parts for MH3022 to MH3260: engine, hydraulics, swing, undercarriage and cab. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

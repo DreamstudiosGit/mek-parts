@@ -1,0 +1,388 @@
+{
+  "slug": "underground-mining-equipment",
+  "name": "Underground Mining Equipment",
+  "models": [
+    {
+      "model": "R1300G",
+      "engine": "Cat 3306B DITA",
+      "engineSlug": "3306",
+      "keySpec": { "label": "Nominal payload capacity", "value": "6,800 kg / 14,991 lb" },
+      "status": "current",
+      "source": {
+        "title": "Cat R1300G Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=18192466",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "R1600H",
+      "engine": "Cat C11",
+      "engineSlug": "c11",
+      "keySpec": { "label": "Nominal payload capacity", "value": "10,200 kg / 22,487 lb" },
+      "status": "current",
+      "source": {
+        "title": "Cat R1600H Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=18509152",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "R1700",
+      "engine": "Cat C13",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Nominal payload capacity", "value": "15,000 kg / 33,069 lb" },
+      "status": "current",
+      "source": {
+        "title": "Cat R1700 Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=730743084457382",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "R1700 XE",
+      "engine": "None (battery-electric drive)",
+      "engineSlug": null,
+      "keySpec": { "label": "Nominal payload capacity", "value": "15,000 kg / 33,069 lb" },
+      "status": "current",
+      "source": {
+        "title": "Cat R1700 XE (Battery-Electric) Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=112700",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "R2900 XE",
+      "engine": "Cat C15 (diesel-electric drive)",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Nominal payload capacity", "value": "18,500 kg / 40,785 lb" },
+      "status": "current",
+      "source": {
+        "title": "Cat R2900 XE (Diesel-Electric) Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=112580",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AD30",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Nominal payload capacity", "value": "30,000 kg / 66,139 lb" },
+      "status": "current",
+      "source": {
+        "title": "Cat AD30 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=17796875",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AD45",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Nominal payload capacity", "value": "45,000 kg / 99,208 lb" },
+      "status": "current",
+      "source": {
+        "title": "Cat AD45 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=104983",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AD63",
+      "engine": "Cat C27",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Nominal payload capacity", "value": "63,000 kg / 138,891 lb" },
+      "status": "current",
+      "source": {
+        "title": "Cat AD63 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=108020",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "R1700G",
+      "engine": "Cat C11",
+      "engineSlug": "c11",
+      "keySpec": { "label": "Nominal payload capacity", "value": "12,500 kg / 27,558 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat R1700G Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=18233686&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "R2900G",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Nominal payload capacity", "value": "17,200 kg / 37,920 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat R2900G Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=18234906&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "R2900",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Nominal payload capacity", "value": "17,200 kg / 37,920 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat R2900 Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=15970086&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "R3000H",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Nominal payload capacity", "value": "20,000 kg / 44,092 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat R3000H Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=18348371&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AD22",
+      "engine": "Cat C11",
+      "engineSlug": "c11",
+      "keySpec": { "label": "Nominal payload capacity", "value": "22,000 kg / 48,501 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AD22 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=730743084454423&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AD30 (earlier series)",
+      "engine": "Cat 3406E EUI ATAAC",
+      "engineSlug": "3406",
+      "keySpec": { "label": "Nominal payload capacity", "value": "30,000 kg / 66,140 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AD30 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=13894240&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AD45 (earlier series)",
+      "engine": "Cat 3408E HEUI",
+      "engineSlug": "3408",
+      "keySpec": { "label": "Nominal payload capacity", "value": "45,000 kg / 99,208 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AD45 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=13866083&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AD45B",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Nominal payload capacity", "value": "45,000 kg / 99,208 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AD45B Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=18178846&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AD55B",
+      "engine": "Cat C27 ACERT",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Nominal payload capacity", "value": "55,000 kg / 121,254 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AD55B Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=18192446&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AD60",
+      "engine": "Cat C27",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Nominal payload capacity", "value": "60,000 kg / 132,277 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AD60 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=18349061&nc=1",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "drivetrain",
+    "hydraulics",
+    "ground-engaging-tools",
+    "filters-and-fluids",
+    "electrical-and-electronics",
+    "cab-and-operator-station",
+    "structures-and-components",
+    "seals-gaskets-and-hardware",
+    "hoses-and-couplings",
+    "overhaul-kits"
+  ],
+  "wearPoints": [
+    {
+      "title": "Buckets and ground engaging tools",
+      "text": "LHD buckets dig into blasted rock at the draw point, so cutting edges, teeth, adapters and wear plates wear quickly in abrasive ore. Caterpillar offers dump and ejector buckets for its loaders, and lists three types of ground engaging tools for the R1700."
+    },
+    {
+      "title": "Lift arms, hitch and truck bodies",
+      "text": "Loader lift arms, tilt linkage and the articulated centre hitch on loaders and trucks carry high loads in tight headings. Truck dump and ejector bodies take repeated impact from LHD buckets, so pins, bushings, liners and cylinder seals are common replacement items."
+    },
+    {
+      "title": "Torque converter, transmission and axles",
+      "text": "Torque converters, planetary power shift transmissions, differentials and final drives work hard on steep ramps and short loading cycles. Clean oil, correct filters and regular fluid analysis help detect clutch, gear and bearing wear early."
+    },
+    {
+      "title": "Brakes and retarding",
+      "text": "Models such as the R1700 and AD45 use SAFR enclosed, oil-cooled wet multiple-disc brakes. Friction discs, seals and brake cooling components wear more quickly when loaded machines descend long ramps, so brake inspection belongs in every planned service."
+    },
+    {
+      "title": "Engine, air intake and aftertreatment",
+      "text": "Engines work in hot, dusty and confined headings, so air filters, turbochargers, fuel injectors, cooling cores and diesel particulate filters need close attention. Stage V, Tier 3 and VR engine configurations can differ in rating and engine hardware, so the arrangement must be confirmed before ordering."
+    },
+    {
+      "title": "Electric drive and battery systems",
+      "text": "The R2900 XE uses a switched reluctance electric generator and electric drive; the R1700 XE uses switched reluctance motors and a liquid-cooled lithium-ion battery pack. Cables, connectors, sensors and cooling components on these systems are regular inspection and replacement items."
+    }
+  ],
+  "industries": ["underground-mining"],
+  "summary": "MEK Parts, an independent supplier based in Madeira, Portugal, supplies genuine Cat® parts for Caterpillar underground mining equipment: R-series load haul dump (LHD) loaders such as the R1300G and the diesel-electric R2900 XE, and AD-series underground trucks up to the AD63. Legacy models such as the R1700G, R2900G, AD55B and AD60 are also covered. MEK Parts is not affiliated with Caterpillar Inc.; price, availability, lead time and shipping mode are confirmed per quote.",
+  "intro": "This page covers two groups of Cat® underground mining machines: load haul dump (LHD) loaders and underground mining trucks. Current loaders on Caterpillar's product pages include the R1300G, R1600H, R1700, the battery-electric R1700 XE and the diesel-electric R2900 XE, with nominal payloads from 6,800 kg (R1300G) to 18,500 kg (R2900 XE). Current trucks include the AD30, AD45 and AD63, rated for nominal payloads of 30,000 kg, 45,000 kg and 63,000 kg. Engines range from the Cat 3306B DITA in the R1300G through the C11, C13 and C15 in the loaders to the C18 and C27 in the larger trucks, while the R1700 XE has no diesel engine. A model name does not always identify the engine: Caterpillar lists the earlier AD30 with a 3406E and the earlier AD45 with a 3408E, while the current versions use a C15 and a C18. Several models are also offered with different engine configurations, such as Stage V, Tier 3 or Ventilation Reduction (VR), so the serial number prefix is needed to identify which parts fit. MEK Parts supplies genuine Cat parts for current and legacy underground machines, sourced through an international network at a discount to dealer list prices. MEK Parts is based in Madeira, Portugal (EU) and delivers in compliance with EU sanctions and export-control law. Requests are made via the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "The Cat R1700 underground loader lists a Cat C13 engine with Stage V, Tier 3 and Ventilation Reduction (VR) ratings and a nominal payload capacity of 15,000 kg (33,069 lb). Caterpillar states that it can be equipped with Cat MineStar Command for underground.",
+      "source": {
+        "title": "Cat R1700 Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=730743084457382",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat R1700 XE is a battery-electric LHD loader with a lithium-ion battery pack of 213 kWh total energy at 715 V nominal. Caterpillar lists a 0 to 100% charge time of less than 20 minutes with two MEC500 chargers in parallel and a nominal payload capacity of 15,000 kg.",
+      "source": {
+        "title": "Cat R1700 XE (Battery-Electric) Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=112700",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat R2900 XE combines a Cat C15 engine with a Cat switched reluctance electric drive that replaces the traditional transmission and torque converter. Compared with the R2900G, Caterpillar states a 20% increase in productivity and greater than 31% increased fuel efficiency.",
+      "source": {
+        "title": "Cat R2900 XE (Diesel-Electric) Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=112580",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat AD63 underground truck has a nominal payload capacity of 63,000 kg and a Cat C27 engine rated at 795 hp (593 kW) under ISO 14396. Caterpillar states that the engine meets EU Stage V and U.S. EPA Tier 4 Final standards and does not require diesel exhaust fluid.",
+      "source": {
+        "title": "Cat AD63 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=108020",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The current Cat AD45 pairs a Cat C18 engine with a planetary power shift transmission with seven forward speeds and has a nominal payload capacity of 45,000 kg. Its standard SAFR brakes are full hydraulic enclosed, wet, multiple-disc and oil cooled.",
+      "source": {
+        "title": "Cat AD45 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=104983",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the earlier, non-current AD45 underground truck with a Cat 3408E HEUI engine and a nominal payload capacity of 45,000 kg (99,208 lb).",
+      "source": {
+        "title": "Cat AD45 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=13866083&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For the Cat R1600H, Caterpillar offers an optional Ventilation Reduction (VR) package that uses selective engine hardware and software to reduce diesel particulate matter in the engine exhaust. Its Cat C11 engine is rated at 271 hp (202 kW) under ISO 14396.",
+      "source": {
+        "title": "Cat R1600H Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=18509152",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat R1300G uses a Cat 3306B DITA engine rated at 157 hp (117 kW) under ISO 14396 and has a nominal payload capacity of 6,800 kg. An optional flow-through diesel particulate filter is listed with a greater than 50% reduction of diesel particulate matter in the exhaust.",
+      "source": {
+        "title": "Cat R1300G Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=18192466",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is fitted to my Cat underground loader or truck?",
+      "a": "It depends on the model and its generation. Caterpillar lists the current AD45 with a Cat C18 and the earlier AD45 with a 3408E HEUI, and the current AD30 with a C15 and the earlier AD30 with a 3406E. Some models are also offered with Stage V, Tier 3 or VR engine configurations, so the machine serial number prefix should be included with every request to identify the correct genuine Cat part numbers."
+    },
+    {
+      "q": "Can MEK Parts supply parts for older machines such as the R1700G, R2900G or AD55B?",
+      "a": "MEK Parts supplies genuine Cat parts for current and legacy Cat underground loaders and trucks, including models that are no longer in Caterpillar's new-equipment range. Price, availability, lead time and shipping mode for individual part numbers are confirmed in each quote."
+    },
+    {
+      "q": "Does MEK Parts handle parts for the R1700 XE and R2900 XE?",
+      "a": "The R1700 XE is a battery-electric loader, and the R2900 XE combines a Cat C15 engine with a switched reluctance electric drive. MEK Parts deals only in genuine Cat parts, and requests for these machines are quoted per part number. Availability and lead time are confirmed in each quote."
+    },
+    {
+      "q": "What should I send to get an accurate quote for underground equipment parts?",
+      "a": "Send the Cat part number if known, the machine serial number or serial number prefix, the engine serial number and emission configuration for engine parts, the quantity and the delivery destination. Photos of the part and its identification plate help when a part number is missing. Requests can be made via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Is MEK Parts part of the Caterpillar dealer network?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, based in Madeira, Portugal, and is not affiliated with Caterpillar Inc. It sources genuine Cat parts through an international sourcing network at a discount to dealer list prices. MEK Parts is part of MEK Global LLC, whose team has experience in the heavy-machinery field, gained with a Caterpillar dealer."
+    },
+    {
+      "q": "Can parts be shipped to mine sites outside the UAE?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts to customers worldwide. MEK Global runs regular weekly air-freight shipments from Europe to the UAE; for every order, the shipping mode, Incoterm and lead time are confirmed in the quote, including for destinations outside the UAE. Deliveries comply with EU sanctions and export-control law, so countries and end users under EU export bans, such as Russia and Belarus, are not supplied."
+    }
+  ],
+  "seo": {
+    "title": "Cat Underground Loader & Truck Parts | MEK Parts",
+    "description": "Genuine Cat parts for R1300G to R3000H underground loaders and AD22 to AD63 mining trucks, at a discount to dealer list prices. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

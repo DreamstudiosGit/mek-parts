@@ -1,0 +1,146 @@
+{
+  "slug": "marine",
+  "name": "Marine",
+  "fleet": [
+    {
+      "machineType": "excavators",
+      "note": "Excavators working at the waterside, for example on banks and harbour basins, expose seals, pins, bushings and hydraulic hoses to water and abrasive silt."
+    },
+    {
+      "machineType": "material-handlers",
+      "note": "Caterpillar describes clamshell grapples for its material handlers as suited to bulk material handling, dredging and ports, and lists a 9.9 m barge boom as an option for the MH3040."
+    }
+  ],
+  "engines": ["c4-4", "c7-1", "c9-3", "c12", "c18", "c32", "3406", "3512", "3516"],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "filters-and-fluids",
+    "overhaul-kits",
+    "seals-gaskets-and-hardware",
+    "electrical-and-electronics",
+    "hoses-and-couplings",
+    "hydraulics"
+  ],
+  "challenges": [
+    {
+      "title": "Seawater and corrosion",
+      "text": "Raw seawater passes through sea water pumps, heat exchangers and, on some ratings, aftercoolers. Caterpillar uses separate circuit aftercooling on the C18 and on the A to C ratings of the C32 so that no seawater reaches the aftercooler, but pump impellers, heat exchanger parts, seals and corrosion-protection parts still need regular inspection and replacement."
+    },
+    {
+      "title": "Long continuous duty cycles",
+      "text": "Vessels on continuous duty can run their engines at high load for thousands of hours a year. On the 3512C spec sheet, Caterpillar gives typical operation of 5,000 to 8,000 hours a year for the A rating, which brings filters, fluids, injectors, turbochargers and top-end overhaul parts due much sooner than on intermittently used equipment."
+    },
+    {
+      "title": "Many variants of one engine model",
+      "text": "A single Cat marine engine model can be offered in several emissions versions, for example IMO II, U.S. EPA Tier 3, EU and China certifications, with heat exchanger or keel cooling and several ratings. Parts can differ between these versions, so the engine serial number and arrangement number decide what fits."
+    },
+    {
+      "title": "Port-call windows",
+      "text": "Vessels can usually only take on parts and carry out larger repairs during planned port calls. A single missing gasket set or seal kit can push an overhaul to the next call, so complete part lists and early quotes reduce the risk of delays."
+    }
+  ],
+  "summary": "MEK Parts supplies genuine Cat® parts for marine propulsion engines, auxiliary engines and marine generator sets, from the C4.4 and C7.1 to the C32, 3512 and 3516, sourced at a discount to dealer list prices. Relevant parts include fuel injectors, turbochargers, sea water pump parts, gasket sets, filters and overhaul kits for tugs, workboats and other commercial vessels. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "The Cat® marine range is grouped by Caterpillar into commercial propulsion engines, high-performance propulsion engines, marine generator sets, auxiliary engines and controls, for vessels from tugs and container vessels to yachts and sport fishers. The commercial propulsion engines in the catalogue run from the C7.1 to the 3512E, 3516E and C280, and the spec sheets for models such as the C18, C32 and 3512C list several ratings, emissions versions and cooling arrangements. On the 3512C sheet, the A rating covers vessels running at rated load and speed up to 100% of the time, typically 5,000 to 8,000 hours a year, so filters, fluids, injectors and other wear parts come due quickly. The marine spec sheets also list installation-specific components such as sea water pumps, heat exchangers or keel cooling, and water-cooled exhaust manifolds and turbochargers, which makes the engine serial number and arrangement number the reliable way to identify a part. Ashore, Caterpillar lists a 9.9 m barge boom for the MH3040 material handler and describes clamshell grapples for bulk handling, dredging and ports. MEK Parts, based in Madeira, Portugal (EU), is an independent supplier of genuine Cat parts only. It sources them through an international network at a discount to dealer list prices, delivers in compliance with EU sanctions and export-control law and confirms price, availability, lead time, shipping mode and Incoterm in every quote.",
+  "facts": [
+    {
+      "statement": "Caterpillar's marine power systems catalogue groups the Cat range into auxiliary engines, commercial propulsion engines, controls, high-performance propulsion engines and marine generator sets for vessels from tugs and container vessels to yachts and sport fishers. Its commercial propulsion engines include the C7.1, C9.3, C12, C18, C32, C32B, 3406C, 3512C, 3512E, 3516C, 3516E and C280, at speeds from 2,300–2,700 rpm (C7.1) down to 900–1,000 rpm (C280-6, C280-8, C280-16).",
+      "source": {
+        "title": "Marine Power Systems – Cat product catalogue",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=family&it=group&cid=402&lid=en&sc=US&gid=18255916",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The same catalogue lists Cat marine generator sets from the C1.5 at 10–12 ekW to the C280-16 at 4,700–4,840 ekW, and auxiliary engines from the C4.4 (Electronic) at 71–129 bkW to the C280 at 1,730–5,420 bkW.",
+      "source": {
+        "title": "Marine Power Systems – Cat product catalogue",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=family&it=group&cid=402&lid=en&sc=US&gid=18255916",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's 3512C commercial propulsion spec sheet (LEHM22783-01, 08-2026) lists ratings from 955 to 1,903 bkW at 1,200, 1,600 or 1,800 rpm with heat exchanger or keel cooling. It defines the A rating for vessels at rated load and speed up to 100% of the time, typically 5,000 to 8,000 hours a year, and the D rating for up to 16%, typically 1,000 to 3,000 hours.",
+      "source": {
+        "title": "Cat 3512C Marine Propulsion Engine, Commercial Applications (LEHM22783-01)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260826-00a54-65ca1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's C32 ACERT marine propulsion spec sheet rates the engine at 559–1,342 bkW (750–1,800 bhp) and states that separate circuit aftercooling on A to C ratings keeps seawater out of the aftercooling system to prevent corrosion, while D and E ratings use seawater aftercooling.",
+      "source": {
+        "title": "Cat C32 ACERT Marine Propulsion Engine (EPA Tier 3), MSS-MAR-18499457-009",
+        "publisher": "Caterpillar",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-MAR-18499457-009.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's C18 ACERT marine propulsion spec sheet lists heat exchanger and keel-cooled options for all ratings, a gear-driven sea water pump with bronze impeller and a water-cooled exhaust manifold and turbocharger, and notes that the engine does not ship with zinc components.",
+      "source": {
+        "title": "Cat C18 ACERT Propulsion Engine (IMO II), MSS-MAR-18493417-008",
+        "publisher": "Caterpillar",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-MAR-18493417-008.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "UNCTAD reports that on 1 January 2025 the world fleet counted 112,500 commercial vessels with 2.44 billion deadweight tons, and that as of May 2025 8 per cent of the active fleet by gross tonnage was designed to run on alternative fuels.",
+      "source": {
+        "title": "Review of Maritime Transport 2025: Overview",
+        "publisher": "UNCTAD",
+        "url": "https://unctad.org/system/files/official-document/rmt2025overview_en.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Optional booms listed for the Cat MH3040 wheel material handler include a 9.9 m barge boom alongside 10.4 m and 9.3 m material handler booms.",
+      "source": {
+        "title": "Cat MH3040 Wheel Material Handler – product page",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=302&pid=126823",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "On the Cat MH3022 material handler page, Caterpillar describes clamshell grapples for bulk material handling, dredging and excavation of loose or semi-compacted material and calls them ideal for ports, recycling and heavy civil projects.",
+      "source": {
+        "title": "Cat MH3022 Wheel Material Handler – product page",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=302&pid=126801",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does MEK Parts supply genuine Cat parts for marine engines?",
+      "a": "Yes. MEK Parts deals only in genuine Cat parts, engines and components and quotes parts for Cat propulsion engines, auxiliary engines and marine generator sets, sourced at a discount to dealer list prices. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote."
+    },
+    {
+      "q": "What information is needed to quote parts for a Cat marine engine?",
+      "a": "Send the engine serial number, the arrangement number, the rating if known, whether the engine is heat exchanger or keel cooled, the Cat part numbers if available, quantities and photos of the engine nameplate. Caterpillar's marine spec sheets list several ratings, emissions versions and cooling arrangements per model, so these details decide which part fits."
+    },
+    {
+      "q": "Are marine engine parts the same as industrial parts for the same engine model?",
+      "a": "Not always. Caterpillar's marine spec sheets list marine-specific components such as sea water pumps, heat exchangers or keel cooling, and water-cooled exhaust manifolds and turbochargers. Shared base engines do not guarantee that every part interchanges, so MEK Parts identifies parts by serial number and arrangement number before quoting."
+    },
+    {
+      "q": "Can MEK Parts quote parts for older Cat marine engines?",
+      "a": "Yes, requests for older Cat marine engines are quoted individually. Caterpillar's marine catalogue still lists the 3406C as a non-certified commercial propulsion engine alongside C-series, 3500-series and C280 engines. Availability of parts for older engines varies and is confirmed in the quote, so the engine serial number should be sent with every request."
+    },
+    {
+      "q": "How can marine parts be requested and shipped?",
+      "a": "Requests can be made through the quote form, WhatsApp or e-mail. MEK Parts is part of MEK Global LLC, which runs regular weekly air-freight shipments from Europe to the UAE; the shipping mode and Incoterm for each order are confirmed in the quote. MEK Parts is based in Madeira, Portugal, and delivers in compliance with EU sanctions and export-control law; it does not supply countries or end users subject to EU export bans."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Marine Engine Parts | MEK Parts",
+    "description": "Genuine Cat parts for marine propulsion engines, auxiliary engines and generator sets, below dealer list prices. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

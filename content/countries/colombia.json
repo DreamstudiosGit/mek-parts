@@ -1,0 +1,211 @@
+{
+  "slug": "colombia",
+  "name": "Colombia",
+  "industries": [
+    {
+      "industry": "mining",
+      "headline": "Coal from La Guajira and Cesar, plus ferronickel in Córdoba",
+      "text": "Coal was the largest export through Colombian ports by tonnage in 2025: 48.2 million tonnes were shipped, and the Ciénaga and La Guajira port zones handled 55.7% and 35.9% of all bulk coal. Cerrejón works six active pits in central La Guajira with more than 450 specialised units, including trucks, shovels and tankers. Drummond's La Loma and El Descanso projects in Cesar produced 7.8 and 21.4 million tonnes in 2020, and its El Corozo project started in 2021. Cerro Matoso in southern Córdoba describes itself as the country's only ferronickel operation. Haul roads and abrasive overburden wear undercarriage, ground engaging tools, filters and engine components on load-and-haul fleets.",
+      "regions": ["La Guajira", "Cesar", "Ciénaga (Magdalena)", "Córdoba"],
+      "commodities": ["Coal", "Ferronickel"]
+    },
+    {
+      "industry": "underground-mining",
+      "headline": "Underground gold mining at Buriticá, Segovia and Marmato",
+      "text": "Zijin Mining describes Buriticá as Colombia's first modern underground mine; in 2025 it produced 8.8 tonnes of gold on a 100% basis, together with silver and copper. Aris Mining's underground Segovia operation in Antioquia produced 228,000 oz of gold in 2025, and a second mill commissioned in June 2025 raised processing capacity to 3,000 t per day. Its underground Marmato mine in Caldas produced 29,000 oz in 2025 while a new 5,000 t per day processing plant was under construction. Confined headings and long duty cycles load hoses, filters, cooling systems and drivetrains on underground loaders and trucks.",
+      "regions": ["Buriticá", "Segovia (Antioquia)", "Marmato (Caldas)"],
+      "commodities": ["Gold", "Silver", "Copper"]
+    },
+    {
+      "industry": "oil-and-gas",
+      "headline": "Crude oil from the Llanos Orientales Basin and refining at Barrancabermeja and Cartagena",
+      "text": "The US Energy Information Administration names the Llanos Orientales Basin east of Bogotá as the main source of Colombian oil; petroleum and other liquids production averaged 760,000 b/d in 2021. It lists Rubiales, Castilla, La Cira and Chichimene as maturing Ecopetrol fields, and Barrancabermeja and Cartagena as the country's two large refineries, both operated by Ecopetrol. The Ecopetrol group states that it is responsible for more than 60% of national hydrocarbon production. In 2025 Colombian ports exported 14.3 million tonnes of crude oil, and the Golfo de Morrosquillo port zone handled 47.5% of liquid bulk cargo.",
+      "regions": ["Llanos Orientales Basin", "Barrancabermeja (Santander)", "Cartagena", "Golfo de Morrosquillo"],
+      "commodities": ["Crude oil", "Refined products"]
+    },
+    {
+      "industry": "construction",
+      "headline": "4G and 5G road concessions with tunnels, bridges and viaducts",
+      "text": "According to the Agencia Nacional de Infraestructura (ANI), Colombia has run five generations of road concession projects since 1993. The 4G programme, started in 2013 with the first award in 2014, comprises 30 concessioned projects to rehabilitate and build about 5,200 km of roads, 66 tunnels and 1,689 bridges and viaducts. In September 2023 the ANI listed six 5G road projects in pre-construction, including two Troncal del Magdalena corridors, and concessioned roads total 7,844 km across 24 departments. Earthmoving, compaction and paving fleets on these corridors need wear parts, filters and hydraulic components.",
+      "regions": [
+        "Bogotá–Girardot (4G)",
+        "Mulaló–Loboguerrero (4G)",
+        "Santana–Mocoa–Neiva (4G)",
+        "Villavicencio–Yopal (4G)",
+        "Puerto Salgar–Barrancabermeja (5G)",
+        "Buga–Loboguerrero–Buenaventura (5G)"
+      ],
+      "commodities": []
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Cartagena (Contecar and Sociedad Portuaria Regional de Cartagena)",
+      "Buenaventura (Pacific coast)",
+      "Barranquilla",
+      "Santa Marta",
+      "Puerto Drummond, Ciénaga (coal)",
+      "Puerto Bolívar, La Guajira (coal)"
+    ],
+    "airports": [
+      "El Dorado International Airport, Bogotá",
+      "José María Córdova Airport, Rionegro"
+    ],
+    "note": "In 2025 Colombian port zones moved 174.2 million tonnes, 85.5% of it in the Caribbean region. Cartagena handled 65.0% of container traffic and Buenaventura 27.3%. Coal leaves through Ciénaga and Puerto Bolívar, which a 150 km railway links to Cerrejón's mine. From January to September 2026, air cargo and mail totalled 750,265 t, 645,503 t of it international, according to Aerocivil, which names El Dorado and José María Córdova among the airports that contributed to growth in air operations. Shipping mode, Incoterm and lead time are confirmed per quote.",
+    "sources": [
+      {
+        "title": "Boletín Estadístico Tráfico Portuario en Colombia, Enero a Diciembre 2025",
+        "publisher": "Superintendencia de Transporte",
+        "url": "https://www.supertransporte.gov.co/documentos/2026/Febrero/Puertos_25/BOLETIN_TRAFICO_ANUAL_Rev_DELEG_250226_ok.pdf",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Tren",
+        "publisher": "Cerrejón",
+        "url": "https://www.cerrejon.com/es/que-hacemos/tren",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Puerto Bolívar",
+        "publisher": "Cerrejón",
+        "url": "https://www.cerrejon.com/es/que-hacemos/puerto-bolivar",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Puerto Drummond",
+        "publisher": "Drummond Ltd. Colombia",
+        "url": "https://drummondltd.com/nuestras-operaciones/el-puerto/puerto-drummond/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "44,1 millones de pasajeros se movilizaron por los aeropuertos de Colombia entre enero y septiembre de 2026, mientras el transporte de carga incrementó 5,8%",
+        "publisher": "Aeronáutica Civil de Colombia",
+        "url": "https://www.aerocivil.gov.co/publicaciones/4643/441-millones-de-pasajeros-se-movilizaron-por-los-aeropuertos-de-colombia-entre-enero-y-septiembre-de-2026-mientras-el-transporte-de-carga-incremento-58/",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": ["peru", "brazil", "ecuador", "panama"],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to buyers in Colombia, quoted per request. The sectors covered here are coal mining in La Guajira and Cesar, underground gold mining in Antioquia and Caldas, oil production centred on the Llanos Orientales Basin and the 4G road concession programme. In 2025, coal was the largest export through Colombian ports by tonnage, at 48.2 million tonnes. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote.",
+  "intro": "In 2025, Colombian ports shipped 48.2 million tonnes of coal, 53.3% of all exported port cargo by tonnage, according to the Superintendencia de Transporte. Cerrejón's operation in central La Guajira works six active pits with more than 450 specialised units, including trucks, shovels and tankers, and Drummond lists the La Loma, El Descanso and El Corozo coal projects in Cesar. Underground gold mines include Zijin Mining's Buriticá and Aris Mining's Segovia (Antioquia) and Marmato (Caldas). According to the US Energy Information Administration, the Llanos Orientales Basin east of Bogotá is the main source of oil production, and the Ecopetrol group states that it is responsible for more than 60% of national hydrocarbon output. The 4G road programme of the Agencia Nacional de Infraestructura covers about 5,200 km of roads, 66 tunnels and 1,689 bridges and viaducts. MEK Parts supplies genuine Cat® parts for Cat machines and engines working in these sectors, sourced through an international network at a discount to dealer list prices. MEK Parts is part of MEK Global LLC and is not affiliated with Caterpillar Inc. It is based in Madeira, Portugal (European Union), and deliveries comply with EU sanctions and export-control law. Requests are made via the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "Coal was the largest export through Colombian ports by tonnage in 2025: 48.2 million tonnes, 53.3% of exported port cargo and 16.4% less than in 2024. Of all bulk coal handled in ports, the Ciénaga zone moved 55.7% (27.6 million tonnes) and La Guajira 35.9% (17.8 million tonnes).",
+      "source": {
+        "title": "Boletín Estadístico Tráfico Portuario en Colombia, Enero a Diciembre 2025",
+        "publisher": "Superintendencia de Transporte",
+        "url": "https://www.supertransporte.gov.co/documentos/2026/Febrero/Puertos_25/BOLETIN_TRAFICO_ANUAL_Rev_DELEG_250226_ok.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Cerrejón's coal mining operation in central La Guajira works six active pits and uses more than 450 specialised units, including trucks, shovels, tankers and auxiliary equipment. Cerrejón states that it has rehabilitated more than 5,200 hectares of mined land.",
+      "source": {
+        "title": "Mina",
+        "publisher": "Cerrejón",
+        "url": "https://www.cerrejon.com/es/que-hacemos/mina",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Drummond's La Loma coal project (operating since 1995) and El Descanso project (since 2009), located in the Cesar municipalities of El Paso, La Jagua de Ibirico, Chiriguaná, Becerril and Agustín Codazzi, produced 7.8 and 21.4 million tonnes respectively in 2020. A third project, El Corozo, started operations in 2021.",
+      "source": {
+        "title": "Proyectos mineros",
+        "publisher": "Drummond Ltd. Colombia",
+        "url": "https://drummondltd.com/nuestras-operaciones/proyectos-mineros/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Cerro Matoso, which operates in the San Jorge region of southern Córdoba, describes itself as the only ferronickel operation in Colombia. At the end of 2025 its workforce was more than 2,300 people, including direct employees and contractors, and it is part of Corex Holding.",
+      "source": {
+        "title": "Nosotros",
+        "publisher": "Cerro Matoso S.A.",
+        "url": "https://cerromatoso.com.co/nosotros/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Zijin Mining describes Buriticá as Colombia's first modern underground mine. In 2025 it produced 8.8 tonnes of gold, 25.17 tonnes of silver and 1,126 tonnes of copper on a 100% basis; Zijin holds a 58.96% interest.",
+      "source": {
+        "title": "Buriticá Gold Mine",
+        "publisher": "Zijin Mining Group",
+        "url": "https://www.zijinmining.com/global/program-detail-71741.htm",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Aris Mining's Segovia operation in Antioquia is an underground mine that produced 228,000 oz of gold in 2025. A second mill commissioned in June 2025 raised processing capacity to 3,000 tonnes per day.",
+      "source": {
+        "title": "Segovia",
+        "publisher": "Aris Mining",
+        "url": "https://www.aris-mining.com/operations-and-projects/segovia",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Aris Mining's underground Marmato mine in Caldas produced 29,000 oz of gold in 2025. A new 5,000 tonnes-per-day carbon-in-pulp processing plant is under construction, with first gold expected in the fourth quarter of 2026.",
+      "source": {
+        "title": "Marmato",
+        "publisher": "Aris Mining",
+        "url": "https://www.aris-mining.com/operations-and-projects/marmato",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to the US Energy Information Administration, Colombia's petroleum and other liquids production averaged 760,000 b/d in 2021, down from 808,000 b/d in 2020. The Llanos Orientales Basin east of Bogotá is the main source of production.",
+      "source": {
+        "title": "Country Analysis Brief: Colombia",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/international/analysis/country/COL",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Ecopetrol states that its group is responsible for more than 60% of Colombia's hydrocarbon production. Ecopetrol S.A. operates around 160 actively producing oil fields in four regions: Central, Orinoquía, Andina Oriente and Piedemonte.",
+      "source": {
+        "title": "Producción",
+        "publisher": "Ecopetrol S.A.",
+        "url": "https://www.ecopetrol.com.co/wps/portal/Home/es/NuestraEmpresa/QueHacemos/Producci%C3%B3n",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 4G road concession programme of the Agencia Nacional de Infraestructura, begun in 2013, comprises 30 projects to rehabilitate and build about 5,200 km of roads, 66 tunnels and 1,689 bridges and viaducts. Concessioned roads total 7,844 km in 24 departments.",
+      "source": {
+        "title": "Proyectos ANI – Modo carretero",
+        "publisher": "Agencia Nacional de Infraestructura",
+        "url": "https://www.ani.gov.co/proyectos-ani-modo-carretero",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to Colombia?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts, engines and components to customers in Colombia, and every request is quoted individually. Price, availability, delivery mode, Incoterm and lead time are confirmed in the quote."
+    },
+    {
+      "q": "Which Colombian ports handle most container cargo?",
+      "a": "In 2025 the Cartagena port zone handled 4.0 million TEU, 65.0% of Colombia's container traffic, and Buenaventura on the Pacific coast 1.7 million TEU, or 27.3%, according to the Superintendencia de Transporte. Barranquilla and Santa Marta also handle containers. The delivery point and Incoterm for each order are agreed in the quote."
+    },
+    {
+      "q": "Where are Colombia's main coal mines and coal export ports?",
+      "a": "Cerrejón's mine is in central La Guajira and is linked by a 150 km railway to Puerto Bolívar in the Alta Guajira. Drummond's projects lie in the Cesar municipalities of El Paso, La Jagua de Ibirico, Chiriguaná, Becerril and Agustín Codazzi, and Puerto Drummond is in Ciénaga, Magdalena. In 2025 the Ciénaga and La Guajira port zones handled 55.7% and 35.9% of Colombia's bulk coal."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer in Colombia?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It is part of MEK Global LLC, is based in Madeira, Portugal (European Union), and sources genuine Cat parts through an international network at a discount to dealer list prices. Deliveries comply with EU sanctions and export-control law."
+    },
+    {
+      "q": "What should a buyer in Colombia send with a parts request?",
+      "a": "Send the Cat part number if known, the machine or engine model and serial number prefix, the quantity and the delivery destination, for example a mine site, Cartagena, Buenaventura or Bogotá. Photos of the part and its nameplate help when the part number is missing. Requests can be made via the quote form, WhatsApp or e-mail."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts in Colombia | MEK Parts",
+    "description": "Genuine Cat parts for Colombia's coal, gold, oil and road construction fleets, sourced below dealer list prices. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

@@ -1,0 +1,245 @@
+{
+  "country": "namibia",
+  "industry": "mining",
+  "h1": "Genuine Cat Parts for Mining in Namibia",
+  "operations": [
+    {
+      "name": "Husab uranium mine",
+      "operator": "Swakop Uranium (90% Taurus Minerals, 10% Epangelo Mining)",
+      "location": "About 45 km northeast of Walvis Bay",
+      "focus": "Uranium (two open pits)",
+      "source": {
+        "title": "Uranium in Namibia (country profile, updated 27 October 2026)",
+        "publisher": "World Nuclear Association",
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/namibia",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Rössing uranium mine",
+      "operator": "Rössing Uranium (majority stake acquired by CNNC in 2019; subsidiary of CNUC Namibia)",
+      "location": "Arandis",
+      "focus": "Uranium (open pit, commissioned 1976)",
+      "source": {
+        "title": "Rössing Uranium – History",
+        "publisher": "Rössing Uranium Limited",
+        "url": "https://www.rossing.com/history.htm",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Langer Heinrich uranium mine",
+      "operator": "Paladin Energy (75%)",
+      "location": "About 80 km east of Swakopmund",
+      "focus": "Uranium (conventional open pit)",
+      "source": {
+        "title": "Langer Heinrich Mine | Namibia Uranium",
+        "publisher": "Paladin Energy",
+        "url": "https://paladinenergy.com/?p=569",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Etango uranium project",
+      "operator": "Bannerman Energy (joint venture)",
+      "location": "About 35 km east of Swakopmund",
+      "focus": "Uranium (open pit envisaged; FID October 2026)",
+      "source": {
+        "title": "Uranium in Namibia (country profile, updated 27 October 2026)",
+        "publisher": "World Nuclear Association",
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/namibia",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Otjikoto gold mine",
+      "operator": "B2Gold (90%), EVI (10%)",
+      "location": "About 300 km north of Windhoek",
+      "focus": "Gold (open pit ended Q3 2025; Wolfshag underground)",
+      "source": {
+        "title": "Otjikoto Mine, Namibia",
+        "publisher": "B2Gold Corp.",
+        "url": "https://www.b2gold.com/operations-projects/producing/otjikoto-mine-namibia/default.aspx",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Navachab gold mine",
+      "operator": "QKR Namibia",
+      "location": "About 150 km northwest of Windhoek, Erongo Region",
+      "focus": "Gold (underground expansion)",
+      "source": {
+        "title": "Navachab, Namibia – project profile",
+        "publisher": "Byrnecut",
+        "url": "https://www.byrnecut.com/projects/africa/navachab/page/2/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Namdeb land-based diamond mines",
+      "operator": "Namdeb Diamond Corporation (50% Government of Namibia, 50% De Beers)",
+      "location": "Oranjemund and the Orange River, //Karas Region",
+      "focus": "Diamonds (land-based alluvial mining)",
+      "source": {
+        "title": "About Us",
+        "publisher": "Namdeb Diamond Corporation",
+        "url": "https://www.namdeb.com:443/about-us/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Uis tin mine",
+      "operator": "Andrada Mining",
+      "location": "Uis",
+      "focus": "Tin (Uis Mining Licence); lithium resource (petalite)",
+      "source": {
+        "title": "Uis – asset overview",
+        "publisher": "Andrada Mining",
+        "url": "https://andradamining.com/assets/uis/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Rosh Pinah zinc mine",
+      "operator": "Appian Capital Advisory (Namibia), as listed by Versamet Royalties",
+      "location": "Rosh Pinah",
+      "focus": "Zinc, lead and silver (underground; expansion expected to complete H2 2026)",
+      "source": {
+        "title": "Versamet Royalties Corp – Form 20-F registration statement (amendment), 2026",
+        "publisher": "Versamet Royalties Corp (U.S. SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2080073/000106299326001260/form20fr12ba.htm",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "equipment": [
+    {
+      "machineType": "off-highway-trucks",
+      "note": "The World Nuclear Association reports that about 140 million tonnes of overburden had been moved at Husab by late 2016. In the Cat range, the 793 mining truck carries a 240 t nominal payload and uses a Cat C175-16 engine."
+    },
+    {
+      "machineType": "hydraulic-mining-shovels",
+      "note": "Hydraulic mining shovels load haul trucks at the face in open pits. Caterpillar lists the 6060 with two Cat 3512E engines and a bucket payload of 61 t."
+    },
+    {
+      "machineType": "wheel-loaders",
+      "note": "Large wheel loaders load haul trucks, feed crushers and maintain stockpiles and run-of-mine pads in open pit mining."
+    },
+    {
+      "machineType": "dozers",
+      "note": "Track-type dozers strip overburden, push material to loading units, build waste dumps and haul roads, and shape mining areas, which drives undercarriage and ground engaging tool wear."
+    },
+    {
+      "machineType": "motor-graders",
+      "note": "Motor graders maintain the haul roads that mining trucks run on. Road condition affects tyre, drivetrain and suspension wear across the truck fleet."
+    },
+    {
+      "machineType": "underground-mining-equipment",
+      "note": "The Wolfshag mine at Otjikoto, the Navachab underground expansion and Rosh Pinah are underground operations. Underground loaders and trucks in such mines need engine, drivetrain, brake, hydraulic and filtration parts."
+    }
+  ],
+  "engines": ["c175", "3512", "3516", "c32", "c27", "c18", "c15", "c13"],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components for mining fleets in Namibia, from the uranium open pits inland from Walvis Bay and Swakopmund to the Otjikoto and Navachab gold mines and land-based diamond mining around Oranjemund. The USGS reports that Namibia produced 7,333 t of uranium in 2024. MEK Parts, based in Madeira, Portugal, sources genuine Cat parts at a discount to dealer list prices; price, availability, delivery mode, Incoterm and lead time are confirmed per quote.",
+  "intro": "The mining operations listed on this page are spread from the Namib Desert to the Orange River. Inland from Walvis Bay and Swakopmund, Husab is mined from two open pits, Rössing at Arandis has operated as an open pit since 1976, and Paladin restarted the conventional open pit at Langer Heinrich in 2024. The Etango uranium project east of Swakopmund reached a final investment decision in October 2026. B2Gold ended open pit mining at Otjikoto in 2025 and now mines the Wolfshag underground deposit, while QKR Namibia is taking the Navachab gold mine in the Erongo Region underground. In the south, Namdeb mines alluvial diamonds on land around Oranjemund and along the Orange River, and Rosh Pinah is an underground zinc, lead and silver mine. Operations of this kind use machine types found in the Cat® range, including mining trucks, hydraulic mining shovels, large wheel loaders, dozers, motor graders and underground loaders and trucks. MEK Parts quotes genuine Cat parts for these machine types and for engines from the Cat C13 to the C32, 3512, 3516 and C175. MEK Parts is part of MEK Global LLC, is based in Madeira, Portugal, and is not affiliated with Caterpillar Inc. Requests can be sent through the quote form, WhatsApp or e-mail, ideally with the serial number prefix of each machine or engine.",
+  "facts": [
+    {
+      "statement": "Namibia produced 7,333 t of uranium in 2024, up from 6,988 t in 2023. The USGS attributes the increase to the restart of the Langer Heinrich mine, which returned to commercial production in March 2024.",
+      "source": {
+        "title": "Namibia – mineral industry country profile (2024 data)",
+        "publisher": "U.S. Geological Survey, National Minerals Information Center",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/namibia",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The World Nuclear Association lists 2024 uranium production of 4,437 tU at Husab, 2,205 tU at Rössing and 691 tU at Langer Heinrich, a national total of 7,333 tU.",
+      "source": {
+        "title": "Uranium in Namibia (country profile, updated 27 October 2026)",
+        "publisher": "World Nuclear Association",
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/namibia",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The World Nuclear Association reports that in October 2026 the Etango joint venture took a final investment decision on a mine of 1,350 tU per year over 15 years, with open pit mining and heap leaching envisaged and production targeted for 2028.",
+      "source": {
+        "title": "Uranium in Namibia (country profile, updated 27 October 2026)",
+        "publisher": "World Nuclear Association",
+        "url": "https://world-nuclear.org/information-library/country-profiles/countries-g-n/namibia",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In 2024, Namibia was the world's fifth-ranked producer of gem-quality natural diamond, and Namdeb Holdings produced about 2.2 million carats, about 96 percent of national diamond production, according to the USGS.",
+      "source": {
+        "title": "Namibia – mineral industry country profile (2024 data)",
+        "publisher": "U.S. Geological Survey, National Minerals Information Center",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/namibia",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "B2Gold's Otjikoto mine produced 199,139 ounces of gold in 2025. Open pit mining concluded in the third quarter of 2025, Wolfshag underground mining is expected to continue into 2027, and the Antelope underground deposit was approved for development in September 2025.",
+      "source": {
+        "title": "Otjikoto Mine, Namibia",
+        "publisher": "B2Gold Corp.",
+        "url": "https://www.b2gold.com/operations-projects/producing/otjikoto-mine-namibia/default.aspx",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Namibian reported in September 2025 that Navachab is investing N$4 billion over four years to go underground, citing reserves of 2.43 million ounces, a total resource of 5.16 million ounces and plant throughput of 550 tonnes per hour.",
+      "source": {
+        "title": "Navachab's N$4 billion expansion to create 150 jobs (3 September 2025)",
+        "publisher": "The Namibian",
+        "url": "https://www.namibian.com.na/navachabs-n4-billion-expansion-to-create-150-jobs",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the Cat C175-16 engine for the 793 mining truck, with 2,650 hp (1,976 kW) gross power and a nominal rated payload of 240 t.",
+      "source": {
+        "title": "Cat 793 Mining Truck – product page",
+        "publisher": "Caterpillar (Cat product content, h-cpc.cat.com)",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=116620",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the 6060 hydraulic mining shovel with two Cat 3512E engines, an operating weight of 599 t and a bucket payload of 61 t.",
+      "source": {
+        "title": "Cat 6060 Hydraulic Mining Shovel – product page",
+        "publisher": "Caterpillar (Cat product content, h-cpc.cat.com)",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=104540",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which Cat mining machines can MEK Parts supply parts for in Namibia?",
+      "a": "MEK Parts quotes genuine Cat parts for mining trucks, hydraulic mining shovels, large wheel loaders, dozers, motor graders and underground loaders and trucks, and for their engines. Price, availability and lead time are confirmed in each quote."
+    },
+    {
+      "q": "Are the mines named on this page MEK Parts customers?",
+      "a": "No such claim is made. The operations are listed to describe Namibia's mining sector, based on operator, government and industry sources. This page does not state which equipment brands those operations use."
+    },
+    {
+      "q": "How can parts reach mine sites near Swakopmund, Arandis or Oranjemund?",
+      "a": "The delivery mode, route, Incoterm and lead time are agreed in each quote. State the exact delivery point in the request, for example a mine site, a forwarder in Walvis Bay or Windhoek, or a port of entry. As a company based in Madeira, Portugal, MEK Parts makes all deliveries in compliance with EU sanctions and export-control law."
+    },
+    {
+      "q": "What information helps MEK Parts quote mining parts accurately?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the engine serial number and arrangement for engine parts, the quantity and the delivery point. For ground engaging tools and undercarriage, photos and the part numbers currently fitted help to confirm fit."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Cat Mining Parts for Namibia | MEK Parts",
+    "description": "Genuine Cat parts for mining trucks, shovels, loaders, dozers and underground machines in Namibia's uranium, gold and diamond mining. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

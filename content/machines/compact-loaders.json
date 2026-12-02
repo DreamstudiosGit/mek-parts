@@ -1,0 +1,445 @@
+{
+  "slug": "compact-loaders",
+  "name": "Skid Steer & Compact Track Loaders",
+  "models": [
+    {
+      "model": "226D3",
+      "engine": "Cat C2.2 CRDI",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity", "value": "1,550 lb" },
+      "status": "current",
+      "source": {
+        "title": "226D3 Skid Steer Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/226d3-skid-steer-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "232D3",
+      "engine": "Cat C2.2 CRDI",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity", "value": "1,900 lb" },
+      "status": "current",
+      "source": {
+        "title": "232D3 Skid Steer Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/232d3-skid-steer-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "236D3",
+      "engine": "Cat C3.3B DIT (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity", "value": "820 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat 236D3 – specifications",
+        "publisher": "Bergerat-Monnoyeur Romania",
+        "url": "https://bm-cat.com/ro/product/236d3/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "250",
+      "engine": "Cat C2.8T (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity", "value": "2,689 lb" },
+      "status": "current",
+      "source": {
+        "title": "250 Skid Steer Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/250-skid-steer-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "260",
+      "engine": "Cat C2.8T (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity", "value": "3,160 lb" },
+      "status": "current",
+      "source": {
+        "title": "260 Skid Steer Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/260-skid-steer-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "270",
+      "engine": "Cat C3.6TA (turbocharged, aftercooled)",
+      "engineSlug": null,
+      "keySpec": { "label": "Gross power (SAE J1995:2014)", "value": "100 hp" },
+      "status": "current",
+      "source": {
+        "title": "270 Skid Steer Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/270-skid-steer-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "270 XE",
+      "engine": "Cat C3.6TA (turbocharged, aftercooled)",
+      "engineSlug": null,
+      "keySpec": { "label": "Gross power (SAE J1995:2014)", "value": "121 hp" },
+      "status": "current",
+      "source": {
+        "title": "270 XE Skid Steer Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/270-xe-skid-steer-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "239D3",
+      "engine": "Cat C2.2 CRDI",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity (35% tipping)", "value": "1,530 lb" },
+      "status": "current",
+      "source": {
+        "title": "239D3 Compact Track Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/compact-track-loaders/239d3-compact-track-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "249D3",
+      "engine": "Cat C2.2 CRDI",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity (35% tipping)", "value": "1,740 lb" },
+      "status": "current",
+      "source": {
+        "title": "249D3 Compact Track Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/compact-track-loaders/249d3-compact-track-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "255",
+      "engine": "Cat C2.8T (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity (35% tipping)", "value": "2,499 lb" },
+      "status": "current",
+      "source": {
+        "title": "255 Compact Track Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/compact-track-loaders/255-compact-track-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "265",
+      "engine": "Cat C2.8TA (turbo after-cooled)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity (35% tipping)", "value": "2,823 lb" },
+      "status": "current",
+      "source": {
+        "title": "265 Compact Track Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/compact-track-loaders/265-compact-track-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "275",
+      "engine": "Cat C3.6TA (turbocharged after-cooled)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity (35% tipping)", "value": "4,156 lb" },
+      "status": "current",
+      "source": {
+        "title": "275 Compact Track Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/compact-track-loaders/275-compact-track-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "275 XE",
+      "engine": "Cat C3.6TA (turbocharged after-cooled)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity (35% tipping)", "value": "4,205 lb" },
+      "status": "current",
+      "source": {
+        "title": "275 XE Compact Track Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/compact-track-loaders/275-xe-compact-track-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "285",
+      "engine": "Cat C3.6TA (turbocharged after-cooled)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity (35% tipping)", "value": "4,461 lb" },
+      "status": "current",
+      "source": {
+        "title": "285 Compact Track Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/compact-track-loaders/285-compact-track-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "285 XE",
+      "engine": "Cat C3.6TA (turbocharged after-cooled)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity (35% tipping)", "value": "4,520 lb" },
+      "status": "current",
+      "source": {
+        "title": "285 XE Compact Track Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/compact-track-loaders/285-xe-compact-track-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "242D3",
+      "engine": "Cat C3.3B DIT (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity", "value": "1,000 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 242D3 – specifications",
+        "publisher": "Bergerat-Monnoyeur Romania",
+        "url": "https://bm-cat.com/ro/product/242d3/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "246D3",
+      "engine": "Cat C3.3B DIT (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity", "value": "1,000 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 246D3 – specifications",
+        "publisher": "Bergerat-Monnoyeur Romania",
+        "url": "https://bm-cat.com/ro/product/246d3/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "262D3",
+      "engine": "Cat C3.3B DIT (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity", "value": "1,225 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 262D3 – specifications",
+        "publisher": "Bergerat-Monnoyeur Romania",
+        "url": "https://bm-cat.com/ro/product/262d3/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "272D3",
+      "engine": "Cat C3.8 DIT (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity", "value": "1,570 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 272D3 – specifications",
+        "publisher": "Bergerat-Monnoyeur Romania",
+        "url": "https://bm-cat.com/ro/product/272d3/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "272D3 XE",
+      "engine": "Cat C3.8 DIT (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Gross power (SAE J1995)", "value": "82 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 272D3 XE – specifications",
+        "publisher": "Bergerat-Monnoyeur Romania",
+        "url": "https://bm-cat.com/ro/product/272d3-xe/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "259D3",
+      "engine": "Cat C3.3B DIT (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity (35% tipping)", "value": "915 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 259D3 – specifications",
+        "publisher": "Bergerat-Monnoyeur Romania",
+        "url": "https://bm-cat.com/ro/product/259d3/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "299D3",
+      "engine": "Cat C3.8 DIT (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated operating capacity (35% tipping)", "value": "1,580 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 299D3 – specifications",
+        "publisher": "Bergerat-Monnoyeur Romania",
+        "url": "https://bm-cat.com/ro/product/299d3/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "299D3 XE",
+      "engine": "Cat C3.8 DIT (turbo)",
+      "engineSlug": null,
+      "keySpec": { "label": "Gross power (SAE J1995)", "value": "82 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 299D3 XE – specifications",
+        "publisher": "Bergerat-Monnoyeur Romania",
+        "url": "https://bm-cat.com/ro/product/299d3-xe/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "undercarriage",
+    "hydraulics",
+    "drivetrain",
+    "filters-and-fluids",
+    "electrical-and-electronics",
+    "cab-and-operator-station",
+    "seals-gaskets-and-hardware",
+    "hoses-and-couplings",
+    "attachments",
+    "structures-and-components"
+  ],
+  "wearPoints": [
+    {
+      "title": "Rubber tracks and track undercarriage",
+      "text": "On compact track loaders, rubber tracks, sprockets, idlers, rollers and suspension components take continuous abrasion from soil, rock and demolition debris. Packed material, frequent turning on hard surfaces and incorrect track tension accelerate track and roller wear."
+    },
+    {
+      "title": "Tyres and skid-steer drive",
+      "text": "Skid steer loaders turn by skidding their wheels, which scrubs tyres on hard and abrasive surfaces. Drive motors, the drive train between motor and wheels, and their seals carry high torque in short, repetitive loading cycles."
+    },
+    {
+      "title": "Auxiliary hydraulics and couplers",
+      "text": "High-flow attachments such as cold planers, mulchers and trenchers run the auxiliary circuit at sustained flow and pressure. Quick couplers, hoses, seals and pumps wear faster when contamination enters at attachment changes or when the hydraulic oil runs hot."
+    },
+    {
+      "title": "Loader arm pins, bushings and coupler",
+      "text": "Lift arm, tilt cylinder and work tool coupler pins and bushings carry the full load on every cycle. Missed greasing and side loading increase clearance, which shows up as play at the bucket or attachment."
+    },
+    {
+      "title": "Engine air, cooling and aftertreatment",
+      "text": "Compact engine bays and dusty, debris-laden work load air filters and cooler cores quickly, which raises engine temperatures. On machines built to Tier 4 Final or Stage V emission standards, sensors and any aftertreatment components are additional service items."
+    }
+  ],
+  "industries": ["construction", "agriculture", "waste-and-recycling"],
+  "summary": "MEK Parts supplies genuine Cat® parts for skid steer loaders and compact track loaders, including models such as the 226D3, 250, 270, 255, 275 and 285 and D3-series machines such as the 262D3, 272D3 and 299D3. Cat dealer specification pages pair these machines with Cat C2.2, C2.8, C3.3B, C3.6 and C3.8 engines. MEK Parts sources engine, hydraulic, undercarriage and drive parts at a discount to dealer list prices; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "Cat® skid steer loaders run on tyres, while Cat compact track loaders run on rubber tracks; both carry a loader arm, a work tool coupler and auxiliary hydraulics for attachments. According to Cat dealer specification pages, the 226D3, 232D3, 239D3 and 249D3 use the Cat C2.2 CRDI engine, which is listed as meeting U.S. EPA Tier 4 Final and EU Stage V emission standards. The 250, 260 and 255 use the C2.8T, the 265 uses the C2.8TA, and the 270, 270 XE, 275, 275 XE, 285 and 285 XE use the C3.6TA. The 236D3, 242D3, 246D3, 259D3 and 262D3 are listed with the C3.3B DIT, and the 272D3, 272D3 XE, 299D3 and 299D3 XE with the C3.8 DIT. Engine model and emission configuration can differ by region and build, so the machine serial number prefix belongs in every parts request. MEK Parts, part of MEK Global LLC and based in Madeira, Portugal (EU), is an independent supplier that deals only in genuine Cat parts and delivers in compliance with EU sanctions and export-control law. Typical part groups are engine and fuel system parts, filters, hydraulics, rubber tracks and undercarriage, loader arm pins and bushings, and cab and electrical parts. Requests can be sent through the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "The Cat C2.2 engine in the 226D3 skid steer loader meets U.S. EPA Tier 4 Final and EU Stage V emission standards. The 226D3 is listed with 67.1 hp gross power (SAE J1995:2014) and a rated operating capacity of 1,550 lb.",
+      "source": {
+        "title": "226D3 Skid Steer Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/226d3-skid-steer-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 270 skid steer loader is listed with a Cat C3.6TA turbocharged, aftercooled engine rated at 100 hp gross power (SAE J1995:2014) that meets U.S. EPA Tier 4 Final and EU Stage V emission standards, and with a rated operating capacity of 3,557 lb.",
+      "source": {
+        "title": "270 Skid Steer Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/270-skid-steer-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The XE hydraulic system of the 270 XE is described as providing the highest flow and highest pressure in the Cat skid steer loader line-up. Its specification lists 23 gpm standard loader flow, up to 34 gpm with High Flow XPS and up to 40 gpm and 4,496 psi with the XE system.",
+      "source": {
+        "title": "270 XE Skid Steer Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/270-xe-skid-steer-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 260 skid steer loader is listed with a Cat C2.8T engine rated at 74 hp gross power (SAE J1995:2014). Its rated operating capacity is 3,160 lb, or 3,394 lb with the optional counterweight; published specifications are based on a 75 kg (165 lb) operator.",
+      "source": {
+        "title": "260 Skid Steer Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/260-skid-steer-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 285 compact track loader is listed with a standard equalizer bar (E-bar) undercarriage and two-speed travel, described as combining rigid-undercarriage benefits when lifting heavy loads with oscillating-undercarriage benefits on rough terrain. Its standard track is a 450 mm (17.7 in) steel-embedded rubber track in bar or block tread.",
+      "source": {
+        "title": "285 Compact Track Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/compact-track-loaders/285-compact-track-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 285 specification publishes rated operating capacity at two tipping-load ratios: 4,461 lb at 35% and 6,372 lb at 50% of tipping load, with an operating weight of 13,497 lb (stated for 400 mm tracks).",
+      "source": {
+        "title": "285 Compact Track Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/skid-steer-and-compact-track-loaders/compact-track-loaders/285-compact-track-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Three levels of auxiliary hydraulic performance are named for the 285: Standard Flow, High Flow and High Flow XPS. The specification gives 86 L/min and 24,130 kPa for Standard Flow and 129 L/min and 28,000 kPa for High Flow XPS.",
+      "source": {
+        "title": "Cat 285 – specifications",
+        "publisher": "Bergerat-Monnoyeur Romania",
+        "url": "https://bm-cat.com/ro/product/285/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 255 compact track loader has a standard torsion suspension undercarriage with four independent torsion axles and standard two-speed travel. An optional Speed Sensitive Ride Control system is listed to improve operation on rough terrain.",
+      "source": {
+        "title": "Cat 255 – specifications",
+        "publisher": "Bergerat-Monnoyeur Romania",
+        "url": "https://bm-cat.com/ro/product/255/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is in my Cat skid steer or compact track loader?",
+      "a": "It depends on the model, region and build. Cat dealer specification pages list the C2.2 CRDI for the 226D3, 232D3, 239D3 and 249D3, the C2.8T for the 250, 260 and 255, the C2.8TA for the 265, the C3.6TA for the 270, 275 and 285 and their XE versions, the C3.3B DIT for the 236D3, 242D3, 246D3, 259D3 and 262D3, and the C3.8 DIT for the 272D3 and 299D3 families. Because fitment can vary, the engine serial number or machine serial number prefix is the reliable reference."
+    },
+    {
+      "q": "Can MEK Parts quote parts for D3 series loaders such as the 262D3 or 299D3?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts for current and earlier compact loader models on request, including engine parts for the C3.3B DIT and C3.8 DIT engines listed for D3-series machines such as the 262D3, 272D3 and 299D3. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote."
+    },
+    {
+      "q": "Does the hydraulic configuration matter when ordering hydraulic parts?",
+      "a": "Yes. Cat compact loaders are offered with different auxiliary hydraulic systems, for example Standard Flow, High Flow and High Flow XPS on the 285 and the XE system on the 270 XE, which run at different flows and pressures. Pumps, valves, hoses and couplers can differ between these configurations, so the machine serial number prefix and the installed hydraulic option should be included in the request."
+    },
+    {
+      "q": "What should be included in a compact loader parts request?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the required quantity and, where the part number is unclear, photos of the part and its location on the machine. For rubber tracks, state the track width and tread pattern; for engine parts, the engine serial number and emission configuration help to identify the correct arrangement."
+    },
+    {
+      "q": "Does MEK Parts supply non-genuine or will-fit compact loader parts?",
+      "a": "No. MEK Parts, based in Madeira, Portugal (EU), is an independent supplier that deals only in genuine Cat parts, engines and components. It is not a Caterpillar dealer and is not affiliated with Caterpillar Inc.; it sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Cat Skid Steer & Compact Track Loader Parts | MEK Parts",
+    "description": "Genuine Cat parts for skid steer and compact track loaders, 226D3 to 299D3 XE and 250 to 285 XE: engine, hydraulics, tracks. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

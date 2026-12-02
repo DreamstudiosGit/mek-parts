@@ -1,0 +1,212 @@
+{
+  "slug": "new-zealand",
+  "name": "New Zealand",
+  "industries": [
+    {
+      "industry": "mining",
+      "headline": "Gold at Macraes and Waihi, export coal from the West Coast",
+      "text": "New Zealand Petroleum and Minerals reports gold production of 213,000 ounces in 2024, with OceanaGold's Macraes and Waihi mines contributing 84% of output. Macraes, about 60 km northwest of Dunedin in Otago, mines the Innes Mills, Coronation and Nunns open pits together with Golden Point Underground, and production at Waihi's Martha Underground began in 2021. Coal production was 2,509,426 tonnes in 2024. MBIE reports that most bituminous coal from the West Coast is exported for iron and steel production, while Waikato coalfields produce sub-bituminous coal. Open-pit and underground work of this kind wears undercarriage, ground engaging tools, engine and drivetrain components.",
+      "regions": ["Otago", "Waikato", "West Coast"],
+      "commodities": ["Gold", "Bituminous coal", "Sub-bituminous coal"]
+    },
+    {
+      "industry": "quarry-and-aggregates",
+      "headline": "31.47 million tonnes of aggregate for building and roading in 2024",
+      "text": "New Zealand Petroleum and Minerals reports that aggregate production dipped from 32.60 million tonnes in 2023 to 31.47 million tonnes in 2024. Material used for building rose 12%, while material used for roading fell 15.7%. Quarrying and aggregate handling rely on wheel loaders, excavators, dozers and haul trucks, and abrasive rock and gravel wear ground engaging tools, buckets, undercarriage and hydraulic components.",
+      "regions": [],
+      "commodities": ["Aggregate"]
+    },
+    {
+      "industry": "oil-and-gas",
+      "headline": "Taranaki oil and gas fields, with the Maari field the largest crude producer",
+      "text": "MBIE reports that New Zealand's oil and gas fields are concentrated in and off the coast of the Taranaki region. Crude oil production was 694.83 kt in 2024, down 14% on 2023, with the Maari field contributing 32%, and all crude produced is exported. Natural gas production fell 20.8% to 118 PJ in 2024 as fields declined, and Methanex, the largest gas user, uses gas to produce methanol. Port Taranaki operates the Newton King Tanker Terminal energy wharf. Gas compression, generator sets and field-support equipment draw on engine, filter and electrical parts.",
+      "regions": ["Taranaki"],
+      "commodities": ["Crude oil", "Natural gas", "Methanol"]
+    },
+    {
+      "industry": "construction",
+      "headline": "NZ$290 billion infrastructure pipeline, led by transport",
+      "text": "The New Zealand Infrastructure Commission, Te Waihanga, reports that its pipeline included almost 12,500 infrastructure initiatives worth NZ$290 billion at the end of June 2026, based on information from 135 organisations. Transport accounts for 46% of projected spend over the next 12 months, the largest share of any sector. Road, water and civil works of this kind use excavators, dozers, motor graders, compactors, articulated trucks and wheel loaders.",
+      "regions": [],
+      "commodities": []
+    },
+    {
+      "industry": "forestry",
+      "headline": "NZ$6.28 billion of forestry exports in 2025, led by logs and poles",
+      "text": "MPI reports that forestry exports from New Zealand were worth NZ$6.28 billion in the year ended 31 December 2025. Logs and poles earned NZ$3.4 billion, or 54% of export revenue, followed by sawn timber and sleepers at NZ$1.2 billion and wood pulp at NZ$0.69 billion, and China took 55% of total forestry exports. Port Taranaki reported increased log volumes early in its 2025-26 year. Harvesting, log yard handling and forest road building use excavators, wheel loaders, dozers and motor graders.",
+      "regions": [],
+      "commodities": ["Logs and poles", "Sawn timber", "Wood pulp"]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Port of Tauranga",
+      "Port Taranaki (New Plymouth)",
+      "Lyttelton Port (Canterbury)"
+    ],
+    "airports": [
+      "Auckland Airport",
+      "Christchurch Airport"
+    ],
+    "note": "Port of Tauranga describes itself as New Zealand's busiest port; in the year to 30 June 2025 its total trade rose 7% to 25.3 million tonnes and container volumes rose 5.3% to 1.2 million TEU. Port Taranaki handled 3.10 million tonnes in its 2024-25 year and operates the Newton King Tanker Terminal energy wharf. MBIE names Lyttelton Port as the end of the rail route for export coal from the Stockton mine. Auckland Airport reports that it handles 86% of New Zealand's international air cargo.",
+    "sources": [
+      {
+        "title": "POT Financial Results for the year to 30 June 2025",
+        "publisher": "Port of Tauranga Limited (NZX announcement)",
+        "url": "https://www.nzx.com/announcements/457750",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Portal – November 2025",
+        "publisher": "Port Taranaki Ltd",
+        "url": "https://www.porttaranaki.co.nz/assets/Portal/Portal-November-2025/Port-Taranaki-Portal-November-2025.pdf",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Energy in New Zealand 2025",
+        "publisher": "Ministry of Business, Innovation and Employment (MBIE)",
+        "url": "https://www.mbie.govt.nz/assets/energy_in_new_zealand_2025.pdf",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Fruit & Veg Takes Flight From AKL & New Cargo Precinct On The Horizon (2 May 2025)",
+        "publisher": "Auckland Airport, via ACI Asia-Pacific & Middle East",
+        "url": "https://www.aci-asiapac.aero/media-centre/news/fruit-and-veg-takes-flight-from-akl-and-new-cargo-precinct-on-the-horizon",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Christchurch Airport expands freight capabilities with major DHL investment (9 December 2024)",
+        "publisher": "Christchurch Airport",
+        "url": "https://www.christchurchairport.co.nz/about-us/who-we-are/media/2024/christchurch-airport-expands-freight-capabilities-with-major-dhl-investment/",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": ["australia", "new-caledonia", "papua-new-guinea"],
+  "summary": "MEK Parts is an independent supplier of genuine Cat® parts, engines and components for mining, quarrying, oil and gas, construction and forestry fleets in New Zealand. According to New Zealand Petroleum and Minerals, the country produced 213,000 ounces of gold, about 2.5 million tonnes of coal and 31.47 million tonnes of aggregate in 2024. MEK Parts sources genuine Cat parts at a discount to dealer list prices; price, availability, delivery mode, Incoterm and lead time are confirmed in each quote.",
+  "intro": "New Zealand Petroleum and Minerals reports that New Zealand produced 213,000 ounces of gold in 2024, with OceanaGold's Macraes and Waihi mines contributing 84% of output. Macraes, about 60 km northwest of Dunedin in Otago, combines open pits with the Golden Point underground mine. Coal production was 2,509,426 tonnes and aggregate production 31.47 million tonnes in 2024. MBIE reports that the country's oil and gas fields are concentrated in and off the coast of the Taranaki region, and the New Zealand Infrastructure Commission's pipeline listed almost 12,500 initiatives worth NZ$290 billion at the end of June 2026. MPI reports forestry exports of NZ$6.28 billion in 2025. For fleets of Cat® haul trucks, excavators, wheel loaders, dozers, motor graders, underground loaders and engines, MEK Parts quotes genuine Cat parts, engines and components sourced through an international network at a discount to dealer list prices. MEK Parts is part of MEK Global LLC, whose team has heavy-machinery experience gained with a Caterpillar dealer. MEK Parts is based in Madeira, Portugal, delivers in compliance with EU sanctions and export-control law, and is not affiliated with Caterpillar Inc. Requests can be sent through the quote form, WhatsApp or e-mail, ideally with the serial number prefix of each machine or engine.",
+  "facts": [
+    {
+      "statement": "New Zealand's gold production totalled 213,000 ounces in 2024, slightly down from 220,000 ounces in 2023. New Zealand Petroleum and Minerals reports that OceanaGold's Macraes and Waihi mines contributed 84% of total output.",
+      "source": {
+        "title": "Mining industry statistics for 2024",
+        "publisher": "New Zealand Petroleum and Minerals (MBIE)",
+        "url": "https://www.nzpam.govt.nz/about/news/mining-industry-statistics-for-2024",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "New Zealand's coal production decreased to 2,509,426 tonnes in 2024 from 2,600,084 tonnes in 2023. New Zealand Petroleum and Minerals links part of the decline to reduced output at the Stockton Mine after a partial rail tunnel collapse.",
+      "source": {
+        "title": "Mining industry statistics for 2024",
+        "publisher": "New Zealand Petroleum and Minerals (MBIE)",
+        "url": "https://www.nzpam.govt.nz/about/news/mining-industry-statistics-for-2024",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Aggregate production in New Zealand dipped from 32.60 million tonnes in 2023 to 31.47 million tonnes in 2024. Material used for building rose 12%, while material used for roading fell 15.7%.",
+      "source": {
+        "title": "Mining industry statistics for 2024",
+        "publisher": "New Zealand Petroleum and Minerals (MBIE)",
+        "url": "https://www.nzpam.govt.nz/about/news/mining-industry-statistics-for-2024",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "OceanaGold's Macraes operation lies about 60 km northwest of Dunedin in Otago and mines the Innes Mills, Coronation and Nunns open pits together with Golden Point Underground. In July 2026 it produced its 6 millionth ounce of gold, and a permit application seeks to extend mine life from 2032 to the late 2030s.",
+      "source": {
+        "title": "OceanaGold Submits Permit Application and Provides Technical and Exploration Update Supporting Mine Life Extension at Macraes (9 September 2026)",
+        "publisher": "OceanaGold Corporation",
+        "url": "https://oceanagold.com/news/oceanagold-submits-permit-application-and-provides-technical-and-exploration-update-supporting-mine-life-extension-at-macraes",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Production at Waihi's Martha Underground began in 2021. In the fourth quarter of 2024, OceanaGold released a Waihi District pre-feasibility study that outlined a plan to mine 1.6 million ounces over a 15-year mine life, including the Wharekirauponga underground mine.",
+      "source": {
+        "title": "Management's Discussion and Analysis – Fourth Quarter and Full Year 2024 Results (19 February 2025)",
+        "publisher": "OceanaGold Corporation",
+        "url": "https://assets.oceanagold.com/documents/Reports/Quarterly-Results/2024/Q4/OceanaGold_MDA_2024_Q4.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "MBIE reports that New Zealand's natural gas production fell 20.8% to 118 PJ in 2024 because of field depletion. The gas fields are concentrated around and off the coast of the Taranaki region, the country has no facilities to import or export natural gas, and Methanex is the largest gas user.",
+      "source": {
+        "title": "Energy in New Zealand 2025",
+        "publisher": "Ministry of Business, Innovation and Employment (MBIE)",
+        "url": "https://www.mbie.govt.nz/assets/energy_in_new_zealand_2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "New Zealand's crude oil production totalled 694.83 kt in 2024, down 14% on 2023, and the Maari field contributed 32% of it. All crude oil extracted in New Zealand is exported, and the Marsden Point refinery shut down on 31 March 2022 and became a fuel import terminal.",
+      "source": {
+        "title": "Energy in New Zealand 2025",
+        "publisher": "Ministry of Business, Innovation and Employment (MBIE)",
+        "url": "https://www.mbie.govt.nz/assets/energy_in_new_zealand_2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In 2024, 85.5% of New Zealand's electricity came from renewable sources, down from 88.1% in 2023 as hydro generation fell. MBIE describes Genesis' Huntly Power Station as the country's only coal-fired power plant.",
+      "source": {
+        "title": "Energy in New Zealand 2025",
+        "publisher": "Ministry of Business, Innovation and Employment (MBIE)",
+        "url": "https://www.mbie.govt.nz/assets/energy_in_new_zealand_2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Forestry exports from New Zealand were worth NZ$6.28 billion in the year ended 31 December 2025. Logs and poles earned NZ$3.4 billion, or 54% of export revenue, and China received 55% of total forestry exports.",
+      "source": {
+        "title": "Annual forestry exports",
+        "publisher": "Ministry for Primary Industries (MPI)",
+        "url": "https://www.canopy.govt.nz/forestry-data-research/annual-forestry-exports",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "At the end of June 2026, the New Zealand Infrastructure Commission's pipeline included almost 12,500 infrastructure initiatives worth NZ$290 billion from 135 organisations. Transport accounted for 46% of projected spend over the next 12 months, the largest share of any sector.",
+      "source": {
+        "title": "Pipeline snapshot (April–June 2026)",
+        "publisher": "New Zealand Infrastructure Commission (Te Waihanga)",
+        "url": "https://tewaihanga.govt.nz/the-pipeline/pipeline-snapshot",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to New Zealand?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for customers in New Zealand on request. Price, availability, delivery mode, Incoterm and lead time are confirmed in each quote, because they depend on the part, the quantity and the delivery point. MEK Parts is based in Madeira, Portugal, and all deliveries are subject to EU sanctions and export-control law."
+    },
+    {
+      "q": "Which seaports and airports handle cargo for New Zealand?",
+      "a": "Port of Tauranga, which describes itself as New Zealand's busiest port, handled 25.3 million tonnes of trade and 1.2 million TEU in the year to 30 June 2025. Port Taranaki handled 3.10 million tonnes in its 2024-25 year, and MBIE names Lyttelton Port as the end of the rail route for export coal from the Stockton mine. By air, Auckland Airport reports handling 86% of New Zealand's international air cargo, and Christchurch Airport describes itself as the region's largest freight hub."
+    },
+    {
+      "q": "Where are New Zealand's main gold mines?",
+      "a": "New Zealand Petroleum and Minerals reports that OceanaGold's Macraes and Waihi mines contributed 84% of the country's 213,000 ounces of gold output in 2024. Macraes, about 60 km northwest of Dunedin in Otago, mines several open pits and Golden Point Underground, and produced its 6 millionth ounce in July 2026. At Waihi, OceanaGold mines Martha Underground and has outlined a 15-year plan that includes the Wharekirauponga underground mine."
+    },
+    {
+      "q": "What is happening to oil and gas production in New Zealand?",
+      "a": "MBIE reports that natural gas production fell 20.8% to 118 PJ in 2024 because of faster-than-expected field decline, and crude oil production fell 14% to 694.83 kt. Both oil and gas fields are concentrated in and off the coast of the Taranaki region. Port Taranaki reports that Methanex idled methanol production for periods during winter 2024 and winter 2025 to sell gas for electricity production."
+    },
+    {
+      "q": "What should a buyer in New Zealand send for an accurate Cat parts quote?",
+      "a": "Send the Cat part number if known, the machine or engine model, the serial number prefix, the quantity and the delivery point, for example a mine site, a quarry, Tauranga or Christchurch. Photos of the part and nameplate help where the part number is unclear. Machines of the same model can differ by build year and arrangement, so the serial number is the reliable reference."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts for New Zealand | MEK Parts",
+    "description": "Genuine Cat parts and engines for mining, quarry, oil and gas, construction and forestry fleets in New Zealand. Incoterm per quote. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

@@ -1,0 +1,430 @@
+{
+  "slug": "shipping-heavy-equipment-parts-internationally",
+  "title": "Shipping heavy equipment parts internationally: modes, Incoterms, documents, HS codes",
+  "description": "How heavy equipment parts cross borders: air, sea or road, Incoterms® 2020, export documents, dangerous goods rules and HS codes for Cat® parts.",
+  "author": "MEK Parts Technical Team",
+  "datePublished": "2026-11-24",
+  "dateModified": "2026-11-24",
+  "readingMinutes": 14,
+  "keyTakeaways": [
+    "Choose the transport mode by urgency, size, weight and dangerous-goods content: air for urgent compact parts, sea for engines and heavy components, road for overland legs.",
+    "FAS, FOB, CFR and CIF are Incoterms® 2020 rules for sea and inland waterway transport only; air and road shipments need an any-mode rule such as FCA, CPT, CIP or DAP.",
+    "Under CIF, Institute Cargo Clauses (C) remain the default insurance cover; under CIP, the seller must provide the higher cover of Institute Cargo Clauses (A) or similar. DDP is the only rule under which the seller pays import tariffs.",
+    "Part descriptions, quantities and weights should match across commercial invoice, packing list, certificate of origin and transport document; the commercial invoice is one of the main documents customs uses to determine duties.",
+    "Batteries, fuels, aerosols and gas-charged components can be dangerous goods; under the IATA Dangerous Goods Regulations the shipper is responsible for correct classification.",
+    "Engine-specific parts usually fall under HS heading 84.09 and parts of earthmoving machinery under 84.31, but parts with a heading of their own, such as pumps, filters and bearings, are classified there."
+  ],
+  "sections": [
+    {
+      "heading": "Air, sea or road: choosing the transport mode for parts",
+      "body": "An international shipment of genuine Cat® parts often combines several modes: a truck to the airport or port, the main international leg by air or sea, and a truck to the site or workshop. The right choice depends on how urgently the part is needed, its size and weight, whether it contains dangerous goods, and where it has to go. MEK Parts confirms the shipping mode for each order in the quote, together with price, availability, lead time and Incoterm.\n\n- **Air freight** suits urgent, compact and high-value items such as sensors, fuel injectors, seal kits, filters and electronic modules for a machine that is down. Air freight is usually priced on chargeable weight, which takes the volume of a package into account as well as its actual weight, so bulky but light items can cost more than their weight suggests.\n- **Sea freight** suits heavy and bulky components such as complete engines, transmissions, final drives, undercarriage groups, buckets and blades, as well as planned stock replenishment. Parts travel in shared containers (LCL), full containers (FCL) or, when oversized, on flat racks or as breakbulk cargo. Packaging for sea freight needs protection against moisture and corrosion.\n- **Road freight** covers overland routes within a continent, deliveries to landlocked countries through neighbouring seaports, and the first and last leg of many air and sea shipments.\n\nDangerous goods can decide the mode on their own. Under the IATA rules, for example, lithium-ion batteries shipped on their own are forbidden as cargo on passenger aircraft, and fuel residues or gas-charged components can require special packing (see the dangerous goods section below).\n\nMEK Parts is part of MEK Global LLC, which runs regular weekly air-freight shipments from Europe to the UAE ([MEK Global](https://mek-global.com/about-us/)). For other routes, the mode is agreed per request.",
+      "table": null
+    },
+    {
+      "heading": "Incoterms® 2020: who delivers, who pays and who carries the risk",
+      "body": "Incoterms® rules are published by the International Chamber of Commerce (ICC). They are a set of eleven three-letter trade terms that clarify the tasks, costs and risks involved in delivering goods from sellers to buyers. Incoterms® 2020 entered into force on 1 January 2020 ([ICC, Incoterms® rules](https://iccwbo.org/business-solutions/incoterms-rules/)). Seven rules can be used for any mode of transport (EXW, FCA, CPT, CIP, DAP, DPU and DDP); four are for sea and inland waterway transport only (FAS, FOB, CFR and CIF) ([U.S. International Trade Administration](https://www.trade.gov/know-your-incoterms)).\n\nFor parts buyers, the practical consequences are:\n\n- **FOB and CIF are sea rules.** For air freight, courier or road shipments, an any-mode rule such as FCA, CPT, CIP or DAP fits the transport actually used.\n- **Name a precise place or port** after the rule, for example FCA followed by the named place of delivery, or CIF followed by the named port of destination, and state the version (Incoterms® 2020) in the contract and on the documents. The parties can agree to use another version, but they need to specify it clearly ([ITA](https://www.trade.gov/know-your-incoterms)).\n- **The named place matters.** Risk of loss or damage passes from seller to buyer by reference to the delivery provision of each rule, so the rule and the named place together decide when the buyer carries the risk ([ITA](https://www.trade.gov/know-your-incoterms)).\n- **DPU replaced DAT.** Under DPU the seller unloads the goods at destination; under DAP it does not ([ICC, Incoterms® 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)).\n- **FCA and on-board bills of lading.** For goods sold FCA and carried by sea, Incoterms® 2020 lets the parties agree that the buyer instructs the carrier to issue an on-board bill of lading to the seller once the goods are loaded; the seller then tenders the document to the buyer, often through the banks ([ICC](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)).\n\nThe table shows, for each rule, the transport mode, the place that has to be named after the three letters, and who handles export and import clearance and pays import tariffs according to ICC guidance ([ICC Guidance Note, April 2025](https://iccwbo.org/wp-content/uploads/sites/3/2025/04/2025.04_Using_Incoterms_to-Manage_Tariff_Risks.pdf)). It is a simplified overview; the binding rule text is in the ICC Incoterms® 2020 publication.",
+      "table": {
+        "caption": "Incoterms® 2020 by rule: transport mode, named place and customs clearance (simplified; the ICC publication contains the rule text)",
+        "columns": [
+          "Rule",
+          "Transport mode",
+          "Place named after the rule",
+          "Export clearance",
+          "Import clearance and tariffs",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "EXW – Ex Works",
+            "Any mode",
+            "Place of delivery",
+            "Buyer",
+            "Buyer",
+            "The buyer handles both export and import clearance"
+          ],
+          [
+            "FCA – Free Carrier",
+            "Any mode",
+            "Named place of delivery",
+            "Seller",
+            "Buyer",
+            "For carriage by sea, the parties can agree on an on-board bill of lading for the seller"
+          ],
+          [
+            "CPT – Carriage Paid To",
+            "Any mode",
+            "Place of destination",
+            "Seller",
+            "Buyer",
+            "–"
+          ],
+          [
+            "CIP – Carriage and Insurance Paid To",
+            "Any mode",
+            "Place of destination",
+            "Seller",
+            "Buyer",
+            "Seller's insurance must comply with Institute Cargo Clauses (A) or similar clauses"
+          ],
+          [
+            "DAP – Delivered at Place",
+            "Any mode",
+            "Named place of destination",
+            "Seller",
+            "Buyer",
+            "The seller does not unload the goods"
+          ],
+          [
+            "DPU – Delivered at Place Unloaded",
+            "Any mode",
+            "Place of destination",
+            "Seller",
+            "Buyer",
+            "The seller unloads the goods; DPU replaced DAT"
+          ],
+          [
+            "DDP – Delivered Duty Paid",
+            "Any mode",
+            "Place of destination",
+            "Seller",
+            "Seller",
+            "The only rule under which the seller pays import tariffs and handles import formalities"
+          ],
+          [
+            "FAS – Free Alongside Ship",
+            "Sea and inland waterway only",
+            "Named port of loading",
+            "Seller",
+            "Buyer",
+            "–"
+          ],
+          [
+            "FOB – Free on Board",
+            "Sea and inland waterway only",
+            "Named port of loading",
+            "Seller",
+            "Buyer",
+            "–"
+          ],
+          [
+            "CFR – Cost and Freight",
+            "Sea and inland waterway only",
+            "Named port of destination",
+            "Seller",
+            "Buyer",
+            "–"
+          ],
+          [
+            "CIF – Cost, Insurance and Freight",
+            "Sea and inland waterway only",
+            "Named port of destination",
+            "Seller",
+            "Buyer",
+            "Seller's insurance: Institute Cargo Clauses (C) by default; higher cover can be agreed"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Insurance, and what Incoterms do not cover",
+      "body": "Under CIF and CIP, the seller provides cargo insurance. For CIF, which is reserved for maritime trade, the Institute Cargo Clauses (C) remain the default level of cover, and the parties can agree on a higher level. CIP now requires a higher level of cover, compliant with the Institute Cargo Clauses (A) or similar clauses ([ICC, Incoterms® 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)). Under any other rule, a buyer who wants the goods insured in transit should agree this in the contract or arrange its own cover.\n\nIncoterms do not settle every question in a sale. According to the U.S. International Trade Administration, they do not identify the goods or the contract price, set the method or timing of payment, determine when title (ownership) passes, specify which documents the seller must provide to the buyer for customs clearance, or address liability for non-conforming goods, delayed delivery or dispute resolution ([ITA, Know your Incoterms](https://www.trade.gov/know-your-incoterms)). These points belong in the quote, the purchase order or the sales contract.\n\nIncoterms also do not affect tariff rates or customs procedures; they establish how responsibilities are allocated between buyers and sellers ([ICC, Incoterms® rules and tariff risk](https://iccwbo.org/news-publications/rules/using-the-incoterms-2020-rules-to-manage-tariff-risk-in-international-trade/)). According to ICC guidance, DDP is the only Incoterms® 2020 rule under which the seller pays the tariffs and is responsible for all duties, taxes and import formalities in the destination country; under all other rules, the buyer carries the import burden. Under EXW, the buyer also handles export customs clearance ([ICC Guidance Note, April 2025](https://iccwbo.org/wp-content/uploads/sites/3/2025/04/2025.04_Using_Incoterms_to-Manage_Tariff_Risks.pdf)).",
+      "table": null
+    },
+    {
+      "heading": "Export documents for a parts shipment",
+      "body": "Part descriptions, quantities, weights and values should be consistent across all shipping documents. The U.S. International Trade Administration notes that the commercial invoice is one of the main documents customs uses to determine duties, that customs officials may use the packing list to check the cargo, and that a packing list is not a substitute for the commercial invoice. Governments that use the commercial invoice to control imports often specify its form, content, number of copies and language ([ITA, Common export documents](https://www.trade.gov/common-export-documents)).\n\nUseful habits for parts orders:\n\n- Describe each line with the Cat part number, a plain-language description and the quantity, in the same way on the invoice and the packing list.\n- Give net and gross weight in kilograms and the package marks and dimensions on the packing list.\n- Check early whether the destination requires a certificate of origin and, if a trade agreement applies, whether a preferential certificate is needed. A certificate of origin confirms the nationality of a product, and local chambers of commerce usually issue or validate it; preferential certificates are used for goods subject to reduced tariffs or exemptions and are often associated with regional trade agreements ([ICC, Certificates of origin](https://iccwbo.org/business-solutions/certificates-of-origin/)).\n- For air freight, the air waybill constitutes the contract of carriage between shipper and airline, and it is not a negotiable document ([IATA, e-AWB](https://www.iata.org/en/programs/cargo/e/eawb/); [ITA](https://www.trade.gov/common-export-documents)). IATA Resolution 672, the multilateral e-AWB agreement, removes the requirement for a paper air waybill.\n- For sea freight, a negotiable bill of lading allows the goods to be bought, sold or traded while in transit, and the customer usually needs an original to take possession of the goods from the ocean carrier; a straight bill of lading is non-negotiable ([ITA](https://www.trade.gov/common-export-documents)).",
+      "table": {
+        "caption": "Typical documents for an international parts shipment",
+        "columns": [
+          "Document",
+          "What it is",
+          "Notes for parts buyers"
+        ],
+        "rows": [
+          [
+            "Commercial invoice",
+            "Legal document between exporter and buyer stating the goods sold and the amount the customer is to pay",
+            "One of the main documents customs uses to determine duties"
+          ],
+          [
+            "Packing list",
+            "Quantity, description and type of package, number of packages, total net and gross weight in kilograms, package marks and dimensions",
+            "Customs officials may use it to check the cargo; the commercial invoice should reflect the same information"
+          ],
+          [
+            "Certificate of origin",
+            "Signed statement as to the origin of the goods, usually validated by a local chamber of commerce",
+            "Preferential certificates cover goods subject to reduced tariffs or exemptions; non-preferential certificates cover other goods"
+          ],
+          [
+            "Air waybill (AWB)",
+            "Contract of carriage between shipper and airline",
+            "Not negotiable; can be issued electronically as an e-AWB"
+          ],
+          [
+            "Bill of lading (B/L)",
+            "Contract between the owner of the goods and the carrier",
+            "Straight B/L is non-negotiable; a negotiable B/L allows the goods to be traded in transit"
+          ],
+          [
+            "Shipper's Declaration for Dangerous Goods",
+            "Form certifying that the cargo has been packed, labelled and declared according to the IATA Dangerous Goods Regulations",
+            "Prepared by the consignor when shipping dangerous goods by air"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Dangerous goods: batteries, fluids and pressurised components",
+      "body": "A regulated item packed among ordinary parts still has to be declared. IATA lists aerosols, lithium batteries, gasoline powered engines and machinery, and paint among examples of dangerous goods, and names flammable liquids, dry ice and lithium batteries as the most commonly shipped types. Dangerous goods are assigned to nine UN classes; classes that can apply to machine parts include Class 2 (gases), Class 3 (flammable liquids), Class 8 (corrosives) and Class 9 (miscellaneous dangerous substances and articles) ([IATA Knowledge Hub, 2022](https://www.iata.org/en/publications/newsletters/iata-knowledge-hub/what-you-need-to-know-about-the-transport-of-dangerous-goods-by-air/)).\n\n### Which rules apply\n\nFor air transport, the IATA Dangerous Goods Regulations (DGR) are the global reference and a field-manual version of the ICAO Technical Instructions; airlines are free to impose requirements beyond the regulations. The regulations place the responsibility for correct classification of dangerous goods on the shipper ([IATA, Dangerous goods](https://www.iata.org/en/programs/cargo/dgr/)). IATA publishes a new DGR edition every year ([IATA, DGR](https://www.iata.org/en/publications/dgr/)); the 67th edition is the 2026 edition ([IATA Battery Guidance Document 2026](https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf)). To ship dangerous goods by air, the consignor prepares a Shipper's Declaration for Dangerous Goods ([IATA, DGD](https://www.iata.org/en/programs/cargo/dangerous-goods/shippers-declaration/)), and IATA states that dangerous goods training must be renewed every two years ([IATA Knowledge Hub, 2022](https://www.iata.org/en/publications/newsletters/iata-knowledge-hub/what-you-need-to-know-about-the-transport-of-dangerous-goods-by-air/)). By sea, the IMO's International Maritime Dangerous Goods (IMDG) Code applies; it was given mandatory status under the SOLAS Convention from 1 January 2004, although some parts remain recommendatory, and it is amended on a two-year cycle ([IMO, IMDG Code](https://www.imo.org/en/OurWork/Safety/Pages/DangerousGoods-default.aspx)).\n\n### Typical items in parts shipments\n\n- **Batteries.** Lithium-ion batteries shipped on their own (UN 3480) are forbidden as cargo on passenger aircraft and must be shipped at a state of charge not exceeding 30% of their rated capacity unless the authorities approve otherwise. Since 1 January 2026, lithium-ion batteries packed with equipment must also be offered at no more than 30% state of charge; for batteries shipped under Section II of Packing Instruction 966, this applies to those rated above 2.7 Wh. All lithium cell and battery types must have passed the tests in sub-section 38.3 of the UN Manual of Tests and Criteria ([IATA Battery Guidance Document 2026](https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf)). Wet lead-acid starter batteries contain sulphuric acid, a corrosive.\n- **Fuels and fluids.** Fuel, some solvents, paints, sealants and aerosols can be flammable. Engines and fuel-system components that contain or have contained fuel need to be checked before booking.\n- **Pressurised components.** Hydraulic accumulators, gas springs, gas cylinders and fire extinguishers hold a gas charge and can fall under Class 2.\n\nBefore booking, each such item has to be classified, and the shipper, together with the forwarder, decides whether it can travel by the chosen mode, how it must be packed, marked and labelled, and which documents are needed. The answer can change the transport mode and the cost, so batteries, fluids and gas-charged parts are best flagged in the request.",
+      "table": null
+    },
+    {
+      "heading": "HS codes for engines and machine parts",
+      "body": "The Harmonized System (HS), maintained by the World Customs Organization (WCO), comprises more than 5,000 commodity groups, each identified by a six-digit code. More than 200 countries and economies use it as the basis for their customs tariffs and for international trade statistics, and over 98% of the merchandise in international trade is classified in terms of the HS ([WCO, What is the Harmonized System](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx)). National tariffs build on the six-digit code, so the full tariff number can be longer and differ between countries.\n\nMany heavy-equipment parts fall in Section XVI (Chapters 84 and 85). Note 2 to Section XVI sets the order for classifying parts of machines ([WCO, HS 2022 Section XVI notes](https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1600_2022e.pdf?la=en)):\n\n1. Parts that are themselves goods of a heading in Chapter 84 or 85, such as pumps, filters, valves, bearings and starter motors, are in all cases classified in their own heading; the parts headings 84.09 and 84.31, among others, are excluded from this rule.\n2. Other parts suitable for use solely or principally with a particular kind of machine are classified with that machine or in the matching parts heading, for example 84.09 for engine parts or 84.31 for parts of earthmoving machinery.\n3. All other parts go to the parts headings listed in Note 2(c) or, failing that, to heading 84.87 or 85.48.\n\nNote 1 to Section XVI also excludes some goods that often appear in parts orders, including articles of vulcanised rubber other than hard rubber of heading 40.16 and articles of Section XVII, the section that includes Chapter 87 (vehicles). Heading 87.08 covers parts and accessories of the motor vehicles of headings 87.01 to 87.05, and subheading 8704.10 covers dumpers designed for off-highway use ([WCO, HS 2022 Chapter 87](https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1787_2022e.pdf?la=en)).\n\nThe final classification of each line is decided by the customs authority of the importing country. Duty rates differ by country and trade agreement and are not covered in this guide.",
+      "table": {
+        "caption": "Selected HS 2022 headings relevant to heavy-equipment parts (six-digit level; national tariffs add digits)",
+        "columns": [
+          "HS heading or subheading",
+          "Text in the HS 2022 nomenclature (WCO)",
+          "Relevance for parts shipments"
+        ],
+        "rows": [
+          [
+            "84.08",
+            "Compression-ignition internal combustion piston engines (diesel or semi-diesel engines)",
+            "Complete diesel engines; 8408.10 marine propulsion engines, 8408.20 engines for propulsion of Chapter 87 vehicles, 8408.90 other engines"
+          ],
+          [
+            "84.09 (8409.99)",
+            "Parts suitable for use solely or principally with the engines of heading 84.07 or 84.08",
+            "Engine-specific parts without a heading of their own; 8409.99 covers parts other than for aircraft or spark-ignition engines"
+          ],
+          [
+            "8413.30",
+            "Fuel, lubricating or cooling medium pumps for internal combustion piston engines",
+            "Fuel, oil and coolant pumps keep their own heading under Section XVI Note 2(a)"
+          ],
+          [
+            "8421.23 and 8421.31",
+            "Oil or petrol-filters for internal combustion engines; intake air filters for internal combustion engines",
+            "Engine oil filters and engine air filters"
+          ],
+          [
+            "84.29",
+            "Self-propelled bulldozers, angledozers, graders, levellers, scrapers, mechanical shovels, excavators, shovel loaders, tamping machines and road rollers",
+            "The machines themselves, e.g. 8429.11 track-laying bulldozers, 8429.20 graders, 8429.52 machinery with a 360° revolving superstructure"
+          ],
+          [
+            "84.31 (8431.41, 8431.42, 8431.49)",
+            "Parts suitable for use solely or principally with the machinery of headings 84.25 to 84.30",
+            "For machinery of headings 84.26, 84.29 or 84.30: buckets, shovels, grabs and grips (8431.41); bulldozer or angledozer blades (8431.42); other parts (8431.49)"
+          ],
+          [
+            "84.81, 84.82, 84.83, 84.84",
+            "Valves; ball or roller bearings; transmission shafts including cam and crank shafts, gears, gear boxes, torque converters and clutches; certain gaskets, gasket sets and mechanical seals",
+            "Classified in their own heading even when made for a specific machine (Section XVI Note 2(a))"
+          ],
+          [
+            "8507.10",
+            "Electric accumulators: lead-acid, of a kind used for starting piston engines",
+            "Starter batteries; lithium-ion accumulators are 8507.60"
+          ],
+          [
+            "8511.40",
+            "Starter motors and dual purpose starter-generators",
+            "Starters for diesel engines (heading 85.11 covers starting equipment for spark- and compression-ignition engines)"
+          ],
+          [
+            "8704.10 and 87.08",
+            "Dumpers designed for off-highway use; parts and accessories of the motor vehicles of headings 87.01 to 87.05",
+            "Off-highway dumpers and parts for them can fall in Chapter 87, which is outside Section XVI"
+          ],
+          [
+            "40.16",
+            "Articles of vulcanised rubber other than hard rubber, of a kind used in machinery",
+            "Excluded from Section XVI by Note 1(a), so rubber machine parts are classified by material"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What to include in a request so shipping terms can be quoted",
+      "body": "MEK Parts is an independent supplier of genuine Cat parts, engines and components for customers worldwide and deals only in Caterpillar products. It is not affiliated with Caterpillar Inc. Requests are made via the quote form, WhatsApp or e-mail, and price, availability, lead time, shipping mode and Incoterm are confirmed per quote.\n\nA request that contains the following details lets the shipping terms be settled in the same quote:\n\n- Cat part numbers and quantities; for engines and major components, the serial number prefix or arrangement number.\n- The delivery address, or the destination airport or seaport, and whether delivery goes to a site, a workshop or a freight forwarder.\n- The preferred Incoterm with its named place, or the details of the buyer's own forwarder if the buyer arranges the main carriage, for example under FCA.\n- The urgency: machine down, planned maintenance or stock replenishment. This usually decides between air and sea freight.\n- Any document requirements of the destination, such as a certificate of origin or specific wording on the commercial invoice.\n- Whether the order includes batteries, fluids, aerosols or gas-charged components, so dangerous goods can be classified before booking.",
+      "table": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which Incoterm is best when buying Cat parts from another country?",
+      "a": "There is no single best rule. FCA suits buyers who use their own forwarder, CPT or CIP suit buyers who want the seller to arrange the main carriage, and DAP or DDP move more of the task to the seller; only under DDP does the seller handle import clearance and pay import tariffs. FOB and CIF are intended for sea and inland waterway transport only, so they do not fit air or road shipments. MEK Parts confirms the Incoterm per quote."
+    },
+    {
+      "q": "Can a complete Cat engine be shipped by air?",
+      "a": "Sometimes, but size, weight and dangerous-goods rules can make sea freight the practical choice. IATA lists gasoline powered engines and machinery among examples of dangerous goods, and under the IATA rules the shipper is responsible for classifying each item correctly, so engines that contain or have contained fuel need to be checked before booking. MEK Parts confirms the shipping mode for each engine in the quote."
+    },
+    {
+      "q": "Which HS code applies to Cat spare parts?",
+      "a": "It depends on the part. Under Note 2 to Section XVI of the Harmonized System, a part that is itself a good of a Chapter 84 or 85 heading, such as a fuel pump or an oil filter, is classified in that heading. Other engine-specific parts generally go to heading 84.09 and parts of earthmoving machinery to 84.31. National tariffs add digits to the six-digit HS code, and the customs authority of the importing country decides."
+    },
+    {
+      "q": "Do Incoterms decide when ownership passes or how payment is made?",
+      "a": "No. Incoterms allocate tasks, costs and risks between seller and buyer, but they do not determine when title passes, identify the goods or the price, set the method or timing of payment, specify which documents the seller must provide for customs clearance, or settle liability for non-conforming goods and disputes. These points belong in the quote, the purchase order or the sales contract."
+    },
+    {
+      "q": "Are batteries in a parts order treated as dangerous goods?",
+      "a": "Many are. Under the IATA rules, lithium-ion batteries shipped on their own are forbidden as cargo on passenger aircraft and must be shipped at no more than 30% state of charge unless the authorities approve otherwise, and all lithium cells and batteries must have passed the UN 38.3 tests. Wet lead-acid starter batteries contain sulphuric acid, a corrosive. Batteries should be flagged in the request so the shipping mode and packaging can be planned."
+    },
+    {
+      "q": "Does MEK Parts ship genuine Cat parts internationally?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts, engines and components to customers worldwide, sourced through an international network at a discount to dealer list prices. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote. MEK Parts is part of MEK Global LLC, which runs regular weekly air-freight shipments from Europe to the UAE."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Incoterms® rules",
+      "publisher": "International Chamber of Commerce (ICC)",
+      "url": "https://iccwbo.org/business-solutions/incoterms-rules/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Incoterms® 2020",
+      "publisher": "International Chamber of Commerce (ICC)",
+      "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Using the Incoterms® 2020 rules to manage tariff risk in international trade",
+      "publisher": "International Chamber of Commerce (ICC)",
+      "url": "https://iccwbo.org/news-publications/rules/using-the-incoterms-2020-rules-to-manage-tariff-risk-in-international-trade/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Guidance Note: Using the Incoterms® 2020 Rules to Manage Tariff Risk in International Trade (April 2025)",
+      "publisher": "International Chamber of Commerce (ICC)",
+      "url": "https://iccwbo.org/wp-content/uploads/sites/3/2025/04/2025.04_Using_Incoterms_to-Manage_Tariff_Risks.pdf",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Know Your Incoterms",
+      "publisher": "International Trade Administration, U.S. Department of Commerce",
+      "url": "https://www.trade.gov/know-your-incoterms",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Common Export Documents",
+      "publisher": "International Trade Administration, U.S. Department of Commerce",
+      "url": "https://www.trade.gov/common-export-documents",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Certificates of Origin",
+      "publisher": "International Chamber of Commerce (ICC)",
+      "url": "https://iccwbo.org/business-solutions/certificates-of-origin/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "e-freight / e-AWB",
+      "publisher": "International Air Transport Association (IATA)",
+      "url": "https://www.iata.org/en/programs/cargo/e/eawb/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Dangerous Goods (HAZMAT)",
+      "publisher": "International Air Transport Association (IATA)",
+      "url": "https://www.iata.org/en/programs/cargo/dgr/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Dangerous Goods Regulations (DGR)",
+      "publisher": "International Air Transport Association (IATA)",
+      "url": "https://www.iata.org/en/publications/dgr/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "DG Shipper's Declaration (DGD) and e-DGD",
+      "publisher": "International Air Transport Association (IATA)",
+      "url": "https://www.iata.org/en/programs/cargo/dangerous-goods/shippers-declaration/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "What You Need To Know About The Transport Of Dangerous Goods By Air (20 September 2022)",
+      "publisher": "International Air Transport Association (IATA)",
+      "url": "https://www.iata.org/en/publications/newsletters/iata-knowledge-hub/what-you-need-to-know-about-the-transport-of-dangerous-goods-by-air/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Battery Guidance Document: Transport of Lithium Metal, Lithium Ion and Sodium Ion Batteries, revised for the 2026 Regulations",
+      "publisher": "International Air Transport Association (IATA)",
+      "url": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "The International Maritime Dangerous Goods (IMDG) Code",
+      "publisher": "International Maritime Organization (IMO)",
+      "url": "https://www.imo.org/en/OurWork/Safety/Pages/DangerousGoods-default.aspx",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "What is the Harmonized System (HS)?",
+      "publisher": "World Customs Organization (WCO)",
+      "url": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "HS Nomenclature 2022 Edition – Section XVI notes",
+      "publisher": "World Customs Organization (WCO)",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1600_2022e.pdf?la=en",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "HS Nomenclature 2022 Edition – Chapter 84",
+      "publisher": "World Customs Organization (WCO)",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1684_2022e.pdf?la=en",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "HS Nomenclature 2022 Edition – Chapter 85",
+      "publisher": "World Customs Organization (WCO)",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1685_2022e.pdf?la=en",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "HS Nomenclature 2022 Edition – Chapter 87",
+      "publisher": "World Customs Organization (WCO)",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1787_2022e.pdf?la=en",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "About us",
+      "publisher": "MEK Global LLC",
+      "url": "https://mek-global.com/about-us/",
+      "accessed": "2026-11"
+    }
+  ],
+  "related": {
+    "engines": [],
+    "partCategories": [
+      "engine-parts",
+      "filters-and-fluids",
+      "electrical-and-electronics",
+      "hydraulics",
+      "ground-engaging-tools",
+      "structures-and-components"
+    ],
+    "machineTypes": [
+      "excavators",
+      "dozers",
+      "wheel-loaders",
+      "off-highway-trucks"
+    ],
+    "industries": [
+      "mining",
+      "construction"
+    ]
+  },
+  "seo": {
+    "title": "Shipping Heavy Equipment Parts Internationally | MEK Parts",
+    "description": "Air, sea or road, Incoterms 2020, export documents, dangerous goods and HS codes for shipping Cat parts. Request a quote from MEK Parts."
+  }
+}

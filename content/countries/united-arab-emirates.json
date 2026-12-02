@@ -1,0 +1,215 @@
+{
+  "slug": "united-arab-emirates",
+  "name": "United Arab Emirates",
+  "industries": [
+    {
+      "industry": "oil-and-gas",
+      "headline": "Crude oil, condensate, gas and refining in Abu Dhabi, Dubai and Fujairah",
+      "text": "EIA ranks the UAE as the world's ninth-largest producer of total liquid fuels in 2025, when crude oil and condensate output reached 3.8 million b/d. OPEC data cited by EIA put proven reserves in 2025 at 120 billion barrels of crude oil and 297 trillion cubic feet of natural gas. Refining capacity of about 1.25 million b/d is led by ADNOC's Ruwais refinery and ENOC's Jebel Ali refinery, and the 1.8 million b/d Abu Dhabi Crude Oil Pipeline carries Murban crude to the port of Fujairah. Compressors, pumps, generator sets and support machines at such sites need engine, filtration and hydraulic parts.",
+      "regions": ["Abu Dhabi (Ruwais)", "Dubai (Jebel Ali)", "Fujairah"],
+      "commodities": ["Crude oil", "Condensate", "Natural gas", "Refined products"]
+    },
+    {
+      "industry": "power-generation",
+      "headline": "Gas-fired combined cycle, nuclear and utility-scale solar power",
+      "text": "According to EIA, natural gas generated 71% of the UAE's electricity in 2024 and nuclear power 23%; coal-fired generation ended in 2022 when the Hassyan plant was converted to natural gas. All four units of the Barakah plant in Abu Dhabi's Al Dhafra region were in commercial operation by September 2024. Gas-fired capacity includes the 3.6 GW Al Taweelah power and desalination complex near Abu Dhabi, whose Taweelah A1 plant uses ten gas turbines, and, according to EIA, the 2.4 GW Fujairah F3 combined-cycle plant, with commercial operation in July 2025. Solar capacity includes the 1.5 GW (AC) Al Dhafra Solar PV plant. Generator sets in this climate work their cooling systems and air filters hard.",
+      "regions": ["Al Dhafra (Abu Dhabi)", "Al Taweelah (Abu Dhabi)", "Dubai", "Fujairah"],
+      "commodities": ["Natural gas", "Electricity", "Desalinated water"]
+    },
+    {
+      "industry": "marine",
+      "headline": "Offshore support fleets, tankers and ship repair yards",
+      "text": "ADNOC Logistics & Services owns and operates a fleet of offshore support vessels and jack-up barges, manages all of Abu Dhabi's petroleum port operations and added 32 tankers through its 2025 acquisition of Navig8. AD Ports Group reports that SAFEEN Drydocks, a joint venture with Premier Marine Engineering Services, operates over 170,000 m² of shipyard facilities at Khalifa Port and Zayed Port in Abu Dhabi and has added a 230 m floating dock at Zayed Port. Propulsion engines, auxiliary engines and marine generator sets in such fleets regularly need injectors, turbochargers, filters, gasket sets and overhaul kits.",
+      "regions": ["Abu Dhabi (Mussafah, Zayed Port, Khalifa Port)", "Dubai", "Fujairah"],
+      "commodities": ["Crude oil", "Refined products", "Dry bulk"]
+    },
+    {
+      "industry": "ports-and-material-handling",
+      "headline": "Jebel Ali and Khalifa Port container hubs plus east-coast ports",
+      "text": "DP World lists more than 80 weekly services connecting over 150 ports at Jebel Ali Port in Dubai, along with specialised Ro-Ro facilities and out-of-gauge project cargo handling. Khalifa Port in Abu Dhabi handled 6.6 million TEU in 2025, up 21.6% on 2024, across three container terminals operated with MSC, COSCO and CMA CGM. On the east coast, the Port of Fujairah handles containers, general and project cargo and bulk cargo, and Gulftainer operates the Khorfakkan Commercial Terminal. Cargo-handling and yard machines are regular users of hydraulic, drivetrain and engine parts.",
+      "regions": ["Dubai (Jebel Ali)", "Abu Dhabi (Khalifa Port)", "Fujairah", "Sharjah (Khor Fakkan)"],
+      "commodities": ["Containers", "Ro-Ro cargo", "Project cargo", "Dry bulk", "Liquid bulk"]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Jebel Ali Port, Dubai",
+      "Khalifa Port, Abu Dhabi",
+      "Zayed Port, Abu Dhabi",
+      "Port of Fujairah (east coast)",
+      "Khor Fakkan, Sharjah (east coast)"
+    ],
+    "airports": [
+      "Dubai International Airport (DXB)",
+      "Dubai World Central – Al Maktoum International Airport (DWC)"
+    ],
+    "note": "Jebel Ali (Dubai) and Khalifa Port (Abu Dhabi) are container ports on the Gulf coast. Fujairah and Khor Fakkan lie on the Gulf of Oman outside the Strait of Hormuz; AD Ports Group's Q3 2026 results cite the rerouting of cargo operations and feeder services to Fujairah Terminals and Khor Fakkan Port. Dubai Airports lists a bonded road link between DWC and Jebel Ali Port for sea-air cargo. MEK Global runs regular weekly air-freight shipments from Europe to the UAE; shipping mode and Incoterm are confirmed per quote.",
+    "sources": [
+      {
+        "title": "Jebel Ali Port – ports and terminals",
+        "publisher": "DP World",
+        "url": "https://www.dpworld.com/en/uae/ports-and-terminals/jebel-ali-port",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Khalifa Port rises five positions to 34th in Lloyd's List Top 100 Container Ports ranking (27 October 2026)",
+        "publisher": "AD Ports Group",
+        "url": "https://www.adportsgroup.com/news-and-media/2026/10/27/khalifa-port-rises-five-positions-to-34th-in-lloyds-list-top-100-container-ports-ranking/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "AD Ports Group posts record net profit of nearly AED 1 billion in Q3 2026 (11 November 2026)",
+        "publisher": "AD Ports Group",
+        "url": "https://www.adportsgroup.com/news-and-media/2026/11/11/ad-ports-group-posts-record-net-profit-of-nearly-aed-1-billion-in-q3-2026-64-yoy/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "About Us",
+        "publisher": "Port of Fujairah",
+        "url": "https://www.fujairahport.ae/about-us/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Ports & Terminals",
+        "publisher": "Gulftainer",
+        "url": "https://www.gulftainer.com/solutions/ports-terminals/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Cargo – business opportunities",
+        "publisher": "Dubai Airports",
+        "url": "https://dubaiairports.ae/corporate/business-opportunities/cargo",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "About us",
+        "publisher": "MEK Global LLC",
+        "url": "https://mek-global.com/about-us/",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": ["saudi-arabia", "oman", "qatar", "bahrain"],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to buyers in the United Arab Emirates, sourced through an international network at a discount to dealer list prices. MEK Parts is based in Madeira, Portugal (EU), delivers in compliance with EU sanctions and export-control law, and is part of MEK Global LLC, which runs regular weekly air-freight shipments from Europe to the UAE. Relevant sectors include oil and gas, power generation, marine fleets and ports. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "EIA ranks the United Arab Emirates as the world's ninth-largest producer of total liquid fuels in 2025, with crude oil and condensate output of 3.8 million b/d. Refining is led by ADNOC's Ruwais refinery and ENOC's Jebel Ali refinery, and the Abu Dhabi Crude Oil Pipeline carries Murban crude to Fujairah. Natural gas generated 71% of the country's electricity in 2024 and nuclear power 23%, and all four units of the Barakah plant in Abu Dhabi's Al Dhafra region were in commercial operation by September 2024. Ports include Jebel Ali, Khalifa Port, Zayed Port and, on the east coast, Fujairah and Khor Fakkan, while ADNOC Logistics & Services operates offshore support vessels, jack-up barges and tankers. High ambient temperatures and fine dust load cooling systems, air filters and seals, so these are routine replacement items.\n\nMEK Parts supplies genuine Cat® parts, engines and components for engines, generator sets, vessels and machines in these sectors. It is an independent supplier based in Madeira, Portugal (EU), delivers in compliance with EU sanctions and export-control law, and is part of MEK Global LLC, whose team has heavy-machinery experience gained with a Caterpillar dealer and which runs regular weekly air-freight shipments from Europe to the UAE. Requests can be sent via the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "EIA ranks the UAE as the world's ninth-largest producer of total liquid fuels in 2025, when its crude oil and condensate production reached 3.8 million b/d. OPEC data cited by EIA put the UAE's proven reserves at 120 billion barrels of crude oil and 297 trillion cubic feet of natural gas in 2025.",
+      "source": {
+        "title": "Country Analysis Brief: United Arab Emirates (last updated 28 July 2026)",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/international/analysis/country/ARE",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "As of January 2026, the UAE had five operating refineries with about 1.25 million b/d of capacity, led by ADNOC's 817,000 b/d Ruwais refinery and ENOC's 210,000 b/d Jebel Ali refinery. The 1.8 million b/d Abu Dhabi Crude Oil Pipeline carries Murban crude from inside the Strait of Hormuz to the port of Fujairah, bypassing the strait.",
+      "source": {
+        "title": "Country Analysis Brief: United Arab Emirates (last updated 28 July 2026)",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/international/analysis/country/ARE",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In 2024, natural gas generated 71% of the UAE's electricity, nuclear power 23%, renewables and other sources 5% and oil 1%. Coal-fired generation was phased out in 2022, when the Hassyan plant's units were converted to run solely on natural gas.",
+      "source": {
+        "title": "Country Analysis Brief: United Arab Emirates (last updated 28 July 2026)",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/international/analysis/country/ARE",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Barakah Nuclear Energy Plant in the Al Dhafra region of Abu Dhabi has four APR1400 reactors. Unit 1 began commercial operation in April 2021 and Unit 4 in September 2024, and EWEC buys all electricity generated at the plant under a 60-year power purchase agreement signed in 2016.",
+      "source": {
+        "title": "Barakah Nuclear Energy Plant",
+        "publisher": "Emirates Water and Electricity Company (EWEC)",
+        "url": "https://ewec.ae/existing-plant/barakah-nuclear-energy-plant",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "EWEC lists the Al Taweelah Power and Desalination Complex, about 50 km north-east of Abu Dhabi, with 3.6 GW of power generation and 2,019,000 cubic metres of water per day; its Taweelah A1 plant uses ten gas turbines, ten heat recovery steam generators and three steam turbines.",
+      "source": {
+        "title": "Al Taweelah Power and Desalination Complex",
+        "publisher": "Emirates Water and Electricity Company (EWEC)",
+        "url": "https://ewec.ae/existing-plant/al-taweelah-power-and-desalination-complex",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Al Dhafra Solar PV, about 35 km from Abu Dhabi city, has a capacity of 1.5 GW (AC) from approximately 4 million solar panels. TAQA owns 40% of the project, with Masdar, EDF Renewables and JinkoPower holding 20% each.",
+      "source": {
+        "title": "Al Dhafra Solar PV",
+        "publisher": "Emirates Water and Electricity Company (EWEC)",
+        "url": "https://ewec.ae/existing-plant/al-dhafra-solar-pv",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "ADNOC Logistics & Services owns and operates a fleet of offshore support vessels and jack-up barges, manages all of Abu Dhabi's petroleum port operations and runs an integrated logistics base in Mussafah. Its acquisition of Navig8 in 2025 added 32 tankers, and its jack-up barge fleet is set to expand to 42.",
+      "source": {
+        "title": "Our Company",
+        "publisher": "ADNOC Logistics & Services",
+        "url": "https://adnocls.ae/en/about-us/our-company",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "DP World lists 1 million m² of open and covered yard space at Jebel Ali Port in Dubai, more than 80 weekly services connecting over 150 ports, specialised Ro-Ro facilities and out-of-gauge project cargo handling.",
+      "source": {
+        "title": "Jebel Ali Port – ports and terminals",
+        "publisher": "DP World",
+        "url": "https://www.dpworld.com/en/uae/ports-and-terminals/jebel-ali-port",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Khalifa Port in Abu Dhabi handled 6.6 million TEU in 2025, up 21.6% from 5.42 million TEU in 2024, and ranks 34th in the Lloyd's List Top 100 Container Ports 2026. Its three container terminals are operated with MSC, COSCO and CMA CGM.",
+      "source": {
+        "title": "Khalifa Port rises five positions to 34th in Lloyd's List Top 100 Container Ports ranking (27 October 2026)",
+        "publisher": "AD Ports Group",
+        "url": "https://www.adportsgroup.com/news-and-media/2026/10/27/khalifa-port-rises-five-positions-to-34th-in-lloyds-list-top-100-container-ports-ranking/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Port of Fujairah, operating since 1983, describes itself as the only multi-purpose maritime facility on the UAE's east coast, located about 70 nautical miles outside the Strait of Hormuz, and handles containers, general and project cargo, and dry and liquid bulk.",
+      "source": {
+        "title": "About Us",
+        "publisher": "Port of Fujairah",
+        "url": "https://www.fujairahport.ae/about-us/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to the United Arab Emirates?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts, engines and components to customers in the UAE, quoted per request. MEK Global LLC, of which MEK Parts is part, runs regular weekly air-freight shipments from Europe to the UAE. Price, availability, delivery mode, Incoterm and lead time are confirmed in each quote. MEK Parts is based in Madeira, Portugal (EU) and delivers in compliance with EU sanctions and export-control law."
+    },
+    {
+      "q": "Which UAE seaports and airports are relevant for parts shipments?",
+      "a": "On the Gulf coast, Jebel Ali Port in Dubai and Khalifa Port in Abu Dhabi handle container traffic; Khalifa Port handled 6.6 million TEU in 2025. Fujairah and Khor Fakkan serve the east coast. For air cargo, Dubai Airports lists a handling capacity of 2.8 million tonnes at DXB and 800,000 to 1.2 million tonnes a year at DWC."
+    },
+    {
+      "q": "Which UAE ports lie outside the Strait of Hormuz?",
+      "a": "The Port of Fujairah lies about 70 nautical miles outside the Strait of Hormuz, and Gulftainer describes its Khorfakkan Commercial Terminal as the only fully operational commercial terminal in the UAE outside the strait. AD Ports Group's Q3 2026 results, published in November 2026, cite the rerouting of cargo operations and feeder services to Fujairah Terminals and Khor Fakkan Port."
+    },
+    {
+      "q": "Which Cat parts need frequent replacement in hot, dusty UAE conditions?",
+      "a": "Fine dust and sand load air filters, radiator cores and seals, and high ambient temperatures add load on cooling systems and fluids. Typical service items include air, fuel and oil filters, water pumps, thermostats and seals. Exact part numbers depend on the machine or engine model and serial number, so these should be sent with each request."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer in the UAE?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It is part of MEK Global LLC, whose team has heavy-machinery experience gained with a Caterpillar dealer, and sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts for the UAE | MEK Parts",
+    "description": "Genuine Cat® parts and engines for UAE oil and gas, power, marine and port fleets, with weekly air freight from Europe. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

@@ -1,0 +1,264 @@
+{
+  "slug": "venezuela",
+  "name": "Venezuela",
+  "industries": [
+    {
+      "industry": "mining",
+      "headline": "Iron ore, bauxite and gold in Bolívar State, plus coal in Zulia",
+      "text": "USGS estimates Venezuela's 2024 output at 2.4 Mt of iron ore, 250,000 t of bauxite and 30,600 kg of gold, and describes the mineral industry as predominantly state-controlled. It lists five iron ore mines of C.V.G. Ferrominera Orinoco in Bolívar State (Altamira, Cerro Bolívar, Las Pallas, Los Barrancos and San Isidro), the Los Pijiguaos bauxite mine in Cedeño, and gold mines around El Callao. In October 2026 the port of Maracaibo handled heavy machinery for Zulia's coal sector. Excavators, loaders and haul trucks in pits wear undercarriage, ground engaging tools, hydraulic hoses and filters.",
+      "regions": [
+        "Bolívar State",
+        "El Callao",
+        "Los Pijiguaos (Cedeño)",
+        "Zulia"
+      ],
+      "commodities": [
+        "Iron ore",
+        "Bauxite",
+        "Gold",
+        "Coal"
+      ]
+    },
+    {
+      "industry": "oil-and-gas",
+      "headline": "Largest proven crude reserves in the world, mostly extra-heavy Orinoco Belt oil",
+      "text": "The U.S. EIA reports about 303 billion barrels of proven crude oil reserves in Venezuela in 2023, roughly 17% of global reserves, mostly extra-heavy crude from the Orinoco Belt. Production was 742,000 barrels per day in 2023, 70% below the 2013 level. PDVSA runs five refineries, including the Paraguaná Refining Center at Cardón and Amuay in Falcón, and most crude exports are routed through the Puerto José terminal off the Jose industrial complex in the northeast. Field power, pumping and site equipment need filters, fuel system parts and overhaul kits.",
+      "regions": [
+        "Orinoco Belt",
+        "Paraguaná Peninsula (Falcón)",
+        "Jose complex (northeast)"
+      ],
+      "commodities": [
+        "Crude oil",
+        "Extra-heavy crude",
+        "Natural gas"
+      ]
+    },
+    {
+      "industry": "power-generation",
+      "headline": "Hydropower from the Caroní River, led by the 10,200 MW Guri plant",
+      "text": "According to the U.S. EIA, hydropower supplied 64.4% of Venezuela's 94.75 TWh of electricity in 2021, natural gas 24.9% and petroleum 10.6%. Six hydroelectric plants total 16,010 MW, and the Guri plant in Bolívar State, started operating in 1986 and accounts for 10,200 MW. Generation peaked at 120 billion kWh in 2013. Civil works at dams and substations rely on earthmoving fleets, while standby and thermal plants run diesel and gas engines that need filters, fuel system parts and overhaul kits at regular intervals.",
+      "regions": [
+        "Guri (Bolívar State)",
+        "Caroní River"
+      ],
+      "commodities": [
+        "Hydropower",
+        "Natural gas",
+        "Fuel oil"
+      ]
+    },
+    {
+      "industry": "quarry-and-aggregates",
+      "headline": "State-controlled cement plants in Aragua, Anzoátegui and Falcón",
+      "text": "USGS estimates Venezuela's hydraulic cement output at 1.6 Mt in 2024, down from an estimated 2.6 Mt in 2022. The state-owned Corporación Socialista del Cemento controls the sector, and USGS lists plants at San Sebastián de los Reyes in Aragua State (2.71 Mt capacity), Pertigalete at Barranquín in Anzoátegui State (2.68 Mt) and Cumarebo in Falcón State (1.59 Mt). Loaders, excavators and haul trucks at cement quarries wear bucket teeth, cutting edges, undercarriage and hydraulic hoses.",
+      "regions": [
+        "Aragua State",
+        "Anzoátegui State",
+        "Falcón State"
+      ],
+      "commodities": [
+        "Cement",
+        "Clinker"
+      ]
+    },
+    {
+      "industry": "ports-and-material-handling",
+      "headline": "Bolipuertos ports: Puerto Cabello, La Guaira, Maracaibo and Guanta",
+      "text": "Bolipuertos, the state port operator, reports on operations at Puerto Cabello, La Guaira, Maracaibo and Guanta and calls Puerto Cabello the country's main maritime complex. In November 2026 it reported a Ro-Ro vessel unloading 104 pieces of heavy machinery, 1,123.37 t, at berth 4 in Guanta, and a Liebherr LHM 420 mobile crane starting commercial service there. Port cranes, material handlers and yard equipment wear hydraulics, drivetrain components and filters.",
+      "regions": [
+        "Puerto Cabello",
+        "La Guaira",
+        "Maracaibo",
+        "Guanta"
+      ],
+      "commodities": [
+        "Containers",
+        "General cargo",
+        "Heavy machinery"
+      ]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Puerto Cabello",
+      "La Guaira",
+      "Maracaibo (Zulia)",
+      "Guanta (Anzoátegui)",
+      "Puerto José (crude oil terminal, northeast)"
+    ],
+    "airports": [
+      "Simón Bolívar International Airport, Maiquetía (La Guaira)"
+    ],
+    "note": "Bolipuertos reports on operations at Puerto Cabello, La Guaira, Maracaibo and Guanta and calls Puerto Cabello the country's main maritime complex. In late 2026 it reported heavy machinery unloaded at Guanta and Maracaibo. The EIA reports that the Puerto José terminal handled about 90% of crude exports before the full 2019 sanctions. In September 2026 BAER reported Maiquetía airport at 50% of air operations after a seismic event on 24 June. Shipping mode, Incoterm and lead time are confirmed per quote.",
+    "sources": [
+      {
+        "title": "Puerto de Puerto Cabello moderniza su infraestructura logística con el sistema TOS de Atlasoft",
+        "publisher": "Bolivariana de Puertos (Bolipuertos)",
+        "url": "https://www.bolipuertos.gob.ve/?p=36148",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Puerto de La Guaira habilita registros y despachos en Muelle Norte a través del sistema Atlasoft",
+        "publisher": "Bolivariana de Puertos (Bolipuertos)",
+        "url": "https://www.bolipuertos.gob.ve/?p=36051",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Puerto de Maracaibo atiende cuatro buques en simultáneo",
+        "publisher": "Bolivariana de Puertos (Bolipuertos)",
+        "url": "https://www.bolipuertos.gob.ve/?p=36156",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Despacho estratégico de maquinaria impulsa el motor minero desde el puerto de Guanta",
+        "publisher": "Bolivariana de Puertos (Bolipuertos)",
+        "url": "https://www.bolipuertos.gob.ve/?p=36358",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "International – Analysis: Venezuela",
+        "publisher": "U.S. Energy Information Administration (EIA)",
+        "url": "https://www.eia.gov/international/analysis/country/VEN",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Aeropuerto Internacional de Maiquetía avanza con paso firme en su reactivación operativa y fortalece la conectividad aérea en el país",
+        "publisher": "Bolivariana de Aeropuertos (BAER)",
+        "url": "https://baer.gob.ve/aeropuerto-internacional-de-maiquetia-avanza-con-paso-firme-en-su-reactivacion-operativa-y-fortalece-la-conectividad-aerea-en-el-pais/",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": [
+    "colombia",
+    "brazil",
+    "guyana"
+  ],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to buyers in Venezuela, quoted per request and sourced through an international network at a discount to dealer list prices. Relevant sectors include iron ore, bauxite and gold mining in Bolívar State, oil and gas, hydropower and cement. The U.S. EIA reports about 303 billion barrels of proven crude reserves in 2023. Deliveries are subject to EU sanctions and export-control law and need end-user screening; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "The U.S. EIA reports about 303 billion barrels of proven crude oil reserves in Venezuela in 2023, mostly extra-heavy crude from the Orinoco Belt, and production of 742,000 barrels per day in 2023. Hydropower supplied 64.4% of electricity in 2021, led by the 10,200 MW Guri plant. USGS describes the mineral industry as predominantly state-controlled and lists iron ore mines, a bauxite mine and gold mines in Bolívar State, as well as cement plants in several states. Bolipuertos, the state port operator, reported heavy machinery unloaded at Guanta and Maracaibo in late 2026. Abrasive ore, long haul cycles and heavy duty cycles wear undercarriage, ground engaging tools, filters, hydraulics and engine components on Cat® machines, and each replacement part has to match the machine's serial number prefix. MEK Parts, part of MEK Global LLC and based in Madeira, Portugal, deals only in genuine Cat parts, engines and components and is not affiliated with Caterpillar Inc. Each request is checked against current EU sanctions and export-control law, and price, availability, lead time, shipping mode and Incoterm are confirmed in each quote.",
+  "facts": [
+    {
+      "statement": "USGS reports that Venezuela was not a globally significant mineral producer in 2024. Estimated 2024 output included 2.4 Mt of iron ore, 250,000 t of bauxite, 30,600 kg of gold and 1.6 Mt of hydraulic cement. The mineral industry remained predominantly state-controlled, with all subsoil resources under government ownership.",
+      "source": {
+        "title": "2024 Minerals Yearbook – Venezuela (Introduction; Production table)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-venezuela.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "USGS lists five iron ore mines of C.V.G. Ferrominera Orinoco in Bolívar State: Altamira, Cerro Bolívar, Las Pallas, Los Barrancos and San Isidro, with a shared capacity of 24 Mt. It also lists the Los Pijiguaos bauxite mine in Cedeño, Bolívar State, with 6 Mt capacity, and several gold mines and plants around El Callao.",
+      "source": {
+        "title": "2024 Minerals Yearbook – Venezuela (Facilities table)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-venezuela.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "USGS reports that Corporación Venezolana de Guayana (C.V.G.), a conglomerate of 21 companies based in Guayana, Bolívar State, was the most prominent state-owned operator, active in aluminum, iron and steel and mineral services. Gold came from artisanal or small-scale miners and state-owned companies. In November 2024 the Bauxilum alumina refinery stopped operating after a calciner breakdown.",
+      "source": {
+        "title": "2024 Minerals Yearbook – Venezuela (Structure of the Mineral Industry; Commodity Review)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-venezuela.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "USGS estimates Venezuela's hydraulic cement output at 1.6 Mt in 2024, down from an estimated 2.6 Mt in 2022. The state-owned Corporación Socialista del Cemento controls the sector. Listed plants include San Sebastián de los Reyes in Aragua State (2.71 Mt capacity), Pertigalete at Barranquín in Anzoátegui State (2.68 Mt) and Cumarebo in Falcón State (1.59 Mt).",
+      "source": {
+        "title": "2024 Minerals Yearbook – Venezuela (Production table; Facilities table)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-venezuela.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The U.S. EIA reports about 303 billion barrels of proven crude oil reserves in Venezuela in 2023, the largest in the world and roughly 17% of global reserves. Most are extra-heavy crude from the Orinoco Belt. Production was 742,000 barrels per day in 2023, 0.8% of global output and 70% below the 2013 level.",
+      "source": {
+        "title": "International – Analysis: Venezuela",
+        "publisher": "U.S. Energy Information Administration (EIA)",
+        "url": "https://www.eia.gov/international/analysis/country/VEN",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to the EIA, PDVSA operates five refineries with a nameplate crude distillation capacity of 1,458 thousand barrels per day (2022). The Paraguaná Refining Center at Cardón and Amuay in Falcón has 940 thousand b/d and ran at about 10% of capacity in October 2023. the Puerto José terminal handled about 90% of crude exports before the full 2019 sanctions.",
+      "source": {
+        "title": "International – Analysis: Venezuela",
+        "publisher": "U.S. Energy Information Administration (EIA)",
+        "url": "https://www.eia.gov/international/analysis/country/VEN",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The EIA reports that hydropower supplied 64.4% of Venezuela's 94.75 TWh of electricity in 2021, natural gas 24.9% and petroleum 10.6%. Six hydroelectric plants total 16,010 MW, including the Guri plant at 10,200 MW, which started operating in 1986. Generation peaked at about 120 billion kWh in 2013.",
+      "source": {
+        "title": "International – Analysis: Venezuela",
+        "publisher": "U.S. Energy Information Administration (EIA)",
+        "url": "https://www.eia.gov/international/analysis/country/VEN",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Bolipuertos reported that on 4 November 2026 the Ro-Ro vessel MV Incesante unloaded 104 pieces of heavy machinery and rolling cargo, 1,123.37 t, at berth 4 in Guanta, Anzoátegui. It listed front-end loaders, excavators, haul trucks and jumbo drills, a complementary lot within the State purchase of 41 machinery units intended for the state mining companies CVM and Minerven.",
+      "source": {
+        "title": "Despacho estratégico de maquinaria impulsa el motor minero desde el puerto de Guanta",
+        "publisher": "Bolivariana de Puertos (Bolipuertos)",
+        "url": "https://www.bolipuertos.gob.ve/?p=36358",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Bolipuertos reported in November 2026 that its Guanta terminal performed its first commercial general-cargo service with a Liebherr LHM 420 mobile crane, received in October 2026. The first job moved four Caterpillar 374 machines of about 50 t each.",
+      "source": {
+        "title": "Puerto de Guanta: inicia operaciones comerciales con grúa Liebherr LHM 420",
+        "publisher": "Bolivariana de Puertos (Bolipuertos)",
+        "url": "https://www.bolipuertos.gob.ve/?p=36408",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Bolipuertos reported on 28 October 2026 that four vessels were handled at the same time at berths 7, 8, 9 and 12 in Maracaibo. They included a general cargo ship with 2,597 t of heavy machinery and accessories for Zulia's coal sector and a bulk carrier with 18,450 t of soybeans.",
+      "source": {
+        "title": "Puerto de Maracaibo atiende cuatro buques en simultáneo",
+        "publisher": "Bolivariana de Puertos (Bolipuertos)",
+        "url": "https://www.bolipuertos.gob.ve/?p=36156",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to Venezuela?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for customers in Venezuela on request, and price, availability, delivery mode, Incoterm and lead time are confirmed in each quote. MEK Parts is based in Madeira, Portugal, in the European Union, and all deliveries are subject to EU sanctions and export-control law. Each request is screened against the current rules before a quote is confirmed."
+    },
+    {
+      "q": "Do EU sanctions affect supplying parts to Venezuela?",
+      "a": "MEK Parts is based in the European Union and delivers only in compliance with EU sanctions and export-control law. The EU sanctions rules can change, so each request, including the end user and the delivery route, is screened against the current measures before a quote is confirmed. MEK Parts does not supply end users or transactions that EU law prohibits. Buyers should expect questions about the end user and the intended use of the parts."
+    },
+    {
+      "q": "Which sectors shape demand for Cat parts in Venezuela?",
+      "a": "USGS lists iron ore mines, a bauxite mine and gold mines in Bolívar State, and cement plants in several states. The EIA reports about 303 billion barrels of proven crude reserves in 2023 and 10,200 MW of hydropower at the Guri plant. This describes the sectors only and does not indicate which equipment any operator uses or that it buys from MEK Parts."
+    },
+    {
+      "q": "How do Cat parts reach Venezuela?",
+      "a": "Bolipuertos, the state port operator, reports on operations at Puerto Cabello, La Guaira, Maracaibo and Guanta, and calls Puerto Cabello the country's main maritime complex. In late 2026 it reported heavy machinery unloaded at Guanta and shipped through Maracaibo for Zulia's coal sector. MEK Parts confirms the shipping mode and Incoterm in each quote."
+    },
+    {
+      "q": "What should I send to get a precise quote for Cat parts in Venezuela?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the quantity and the delivery location. If the part number is unclear, add photos of the part and the machine's nameplate. For engine parts, the engine serial number helps to identify the correct arrangement. Naming the end user helps, as deliveries are subject to EU sanctions and export-control rules."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts for Venezuela | MEK Parts",
+    "description": "Genuine Cat parts for mining, oil and gas, hydropower and cement in Venezuela, quoted per request after EU sanctions screening. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

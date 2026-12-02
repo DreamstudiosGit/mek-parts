@@ -1,0 +1,215 @@
+{
+  "slug": "united-states",
+  "name": "United States",
+  "industries": [
+    {
+      "industry": "mining",
+      "headline": "Copper in Arizona and Utah, gold in Nevada and surface coal in Wyoming",
+      "text": "USGS reports that Nevada was the leading mineral-producing state by value in 2025 for the second year in a row, while Arizona overtook Texas for second place on the higher value of its copper, molybdenum, gold and silver production. Freeport-McMoRan operates open-pit copper complexes at Morenci, Bagdad, Safford and Sierrita in Arizona and at Chino and Tyrone in New Mexico. Rio Tinto's Kennecott has mined Bingham Canyon near Salt Lake City since 1903. EIA names Black Thunder and North Antelope Rochelle in Wyoming as the two largest US coal mines, together producing 21% of US coal in 2022.",
+      "regions": ["Arizona", "Nevada", "Utah", "New Mexico", "Wyoming"],
+      "commodities": ["Copper", "Gold", "Molybdenum", "Silver", "Coal"]
+    },
+    {
+      "industry": "underground-mining",
+      "headline": "Underground gold mines in Nevada and molybdenum in Colorado",
+      "text": "Nevada Gold Mines, a joint venture of Barrick (61.5%) and Newmont (38.5%), lists five underground mines and three active open pits at its Carlin Complex, two underground mines at Cortez and two at Turquoise Ridge. Freeport-McMoRan runs Henderson, an underground molybdenum operation about 42 miles west of Denver with capacity to produce approximately 15 million pounds of molybdenum per year. Rio Tinto's Kennecott operation in Utah includes both surface and underground mines alongside a concentrator, smelter and refinery.",
+      "regions": ["Carlin Complex, Nevada", "Cortez Complex, Nevada", "Turquoise Ridge, Nevada", "Henderson, Colorado", "Bingham Canyon, Utah"],
+      "commodities": ["Gold", "Molybdenum", "Copper"]
+    },
+    {
+      "industry": "oil-and-gas",
+      "headline": "Crude oil production led by Texas, New Mexico and the federal offshore Gulf",
+      "text": "EIA data show that US crude oil field production averaged 13.66 million barrels per day in 2025, up from 13.27 million in 2024. Texas produced 5.76 million barrels per day, New Mexico about 2.2 million, federal offshore waters of the Gulf Coast region (PADD 3) 1.94 million and North Dakota 1.17 million. On EIA's broader measure of total petroleum and other liquids, the United States was the world's largest producer in 2023 with 21.91 million barrels per day, or 22% of world output.",
+      "regions": ["Texas", "New Mexico", "Federal offshore Gulf (PADD 3)", "North Dakota"],
+      "commodities": ["Crude oil"]
+    },
+    {
+      "industry": "construction",
+      "headline": "Private and public construction spending, including highway work",
+      "text": "The US Census Bureau estimated construction spending in September 2026 at a seasonally adjusted annual rate of $2,186.1 billion, of which $1,639.3 billion was private and $546.8 billion public. Public highway construction ran at an annual rate of $149.2 billion and educational construction at $113.1 billion. Spending in the first nine months of 2026 totalled $1,649.6 billion, 2.9% below the same period of 2025. USGS reports that the value of construction-related mineral production in Texas increased in 2025.",
+      "regions": [],
+      "commodities": []
+    },
+    {
+      "industry": "power-generation",
+      "headline": "Natural gas leads US utility-scale electricity generation",
+      "text": "EIA reports that US utility-scale electricity generation was about 4.43 trillion kilowatthours in 2025. Natural gas was the top source with about 41%, while renewables supplied about 24%, nuclear about 18% and coal about 17%. According to EIA's Annual Coal Report, the electric power sector consumed 415.4 million short tons of coal in 2025, or 92.2% of US coal consumption.",
+      "regions": [],
+      "commodities": ["Natural gas", "Coal"]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Port of Los Angeles, California",
+      "Port Houston, Texas",
+      "Port of Savannah, Georgia",
+      "Port of Baltimore, Maryland"
+    ],
+    "airports": [
+      "Ted Stevens Anchorage International Airport, Alaska",
+      "Memphis International Airport, Tennessee"
+    ],
+    "note": "The Port of Los Angeles handled 10.2 million TEUs in 2025 and has 25 cargo terminals, including seven container terminals. Port Houston owns and operates eight public facilities along the 52-mile Houston Ship Channel, including the area's largest breakbulk facility. The Maryland Port Administration lists roll-on/roll-off and project cargo among Baltimore's key commodities. Alaska DOT&PF states that carriers can transfer international cargo between flights at Anchorage, and Memphis International Airport is home to the FedEx World Hub.",
+    "sources": [
+      {
+        "title": "Facts and Figures",
+        "publisher": "Port of Los Angeles",
+        "url": "https://www.portoflosangeles.org/business/statistics/facts-and-figures",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Our Port",
+        "publisher": "Port Houston",
+        "url": "https://porthouston.com/about/our-port/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Port of Savannah",
+        "publisher": "Georgia Ports Authority",
+        "url": "https://gaports.com/facilities/port-of-savannah/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Cargo – Port of Baltimore",
+        "publisher": "Maryland Port Administration",
+        "url": "https://mpa.maryland.gov/Pages/cargo.aspx",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Cargo Transfer Information – Expanded Air Cargo Transfer Rights at ANC & FAI",
+        "publisher": "Alaska Department of Transportation & Public Facilities",
+        "url": "https://dot.alaska.gov/aias/cargo_transfer.shtml",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Cargo – Memphis International Airport",
+        "publisher": "Memphis-Shelby County Airport Authority",
+        "url": "https://www.flymemphis.com/cargo",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": ["canada", "mexico"],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to buyers in the United States. USGS reports that the value of US mineral production reached $112 billion in 2025, led by Nevada and Arizona, and EIA data put 2025 crude oil output at 13.66 million barrels per day. MEK Parts sources parts for mining, oil and gas, construction and power generation equipment at a discount to dealer list prices. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "This page covers four US sectors that run heavy equipment: mining, oil and gas, construction and power generation. USGS reports that the value of US mineral production rose 5.6% to $112 billion in 2025, with Nevada and Arizona the two leading states by value. Arizona hosts open-pit copper complexes such as Freeport-McMoRan's Morenci, Rio Tinto's Kennecott mines Bingham Canyon in Utah, and Nevada Gold Mines runs open-pit and underground gold operations. EIA data show that US crude oil production averaged 13.66 million barrels per day in 2025, led by Texas and New Mexico, and that coal output reached 527.6 million short tons from 472 producing mines. The US Census Bureau estimated September 2026 construction spending at an annual rate of $2,186.1 billion. MEK Parts, part of MEK Global LLC, deals only in genuine Cat® parts, engines and components and is not affiliated with Caterpillar Inc. It is based in Madeira, Portugal (European Union), and deliveries comply with EU sanctions and export-control law. It sources Cat parts through an international network at a discount to dealer list prices. Buyers in the United States can send requests through the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "In 2025, the value of US mineral production rose by 5.6% to $112 billion, according to the USGS Mineral Commodity Summaries 2026. Nevada was the leading mineral-producing state by value for the second year in a row, and Arizona overtook Texas for second place.",
+      "source": {
+        "title": "Value of U.S. mineral production rose last year, driven by precious metals prices",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://www.usgs.gov/news/national-news-release/value-us-mineral-production-rose-last-year-driven-precious-metals-prices",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "US coal production increased 2.9% in 2025 to 527.6 million short tons, while the number of producing coal mines fell from 524 to 472, according to EIA's Annual Coal Report.",
+      "source": {
+        "title": "Annual Coal Report 2025",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/coal/annual/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In 2022, about 594 million short tons of coal were produced in 21 US states, and Wyoming accounted for 41%. EIA reports that surface mines produced 63% of US coal and that the Black Thunder and North Antelope Rochelle mines in Wyoming, the two largest US coal mines, together produced 21% of the total.",
+      "source": {
+        "title": "Coal explained – Where our coal comes from",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/energyexplained/coal/where-our-coal-comes-from.php",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "US crude oil field production averaged 13,662 thousand barrels per day in 2025, up from 13,267 thousand in 2024. Texas produced 5,761 thousand barrels per day and New Mexico 2,205 thousand, according to EIA.",
+      "source": {
+        "title": "Crude Oil Production – Annual (Thousand Barrels per Day)",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/dnav/pet/pet_crd_crpdn_adc_mbblpd_a.htm",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "EIA ranks the United States as the world's largest oil producer in 2023, with 21.91 million barrels per day of total petroleum and other liquids, or 22% of world production, ahead of Saudi Arabia and Russia.",
+      "source": {
+        "title": "What countries are the top producers and consumers of oil?",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/tools/faqs/faq.php?id=709&t=6",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In 2025, US utility-scale electricity generation totalled about 4.43 trillion kWh. Natural gas was the top source at about 41%, while renewables supplied about 24%, nuclear about 18% and coal about 17%, according to EIA.",
+      "source": {
+        "title": "Electricity explained – Electricity in the United States",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Freeport-McMoRan describes Morenci in Greenlee County, Arizona, as an open-pit copper mining complex in continuous operation since 1939, with total electrowinning tank house capacity of approximately 900 million pounds of copper per year.",
+      "source": {
+        "title": "North America Operations",
+        "publisher": "Freeport-McMoRan",
+        "url": "https://www.fcx.com/operations/north-america",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Rio Tinto's Kennecott operation near Salt Lake City, Utah, has mined the Bingham Canyon ore body since 1903 and reports 133.6 kt of refined copper production in 2025. Its products are copper, gold, silver, molybdenum and tellurium.",
+      "source": {
+        "title": "Kennecott",
+        "publisher": "Rio Tinto",
+        "url": "https://www.riotinto.com/en/operations/us/kennecott",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Nevada Gold Mines is a joint venture between Barrick (61.5%) and Newmont (38.5%), which Barrick describes as the world's largest gold-producing complex. Its Carlin Complex comprises five underground mines and three active open pits.",
+      "source": {
+        "title": "Nevada Gold Mines",
+        "publisher": "Barrick",
+        "url": "https://www.barrick.com/English/operations/nevada-gold-mines/default.aspx",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The US Census Bureau estimated September 2026 construction spending at a seasonally adjusted annual rate of $2,186.1 billion, including $546.8 billion of public construction, within which highway construction ran at $149.2 billion.",
+      "source": {
+        "title": "Monthly Construction Spending, September 2026",
+        "publisher": "U.S. Census Bureau",
+        "url": "https://www.census.gov/construction/c30/current/index.html",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to the United States?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for buyers in the United States on request. Price, availability, delivery mode, Incoterm and lead time are confirmed in each quote. Requests can be sent through the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer in the United States?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC, based in Madeira, Portugal (European Union). It is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices."
+    },
+    {
+      "q": "Which US ports and cargo airports are relevant for heavy equipment parts?",
+      "a": "The Port of Los Angeles handled 10.2 million TEUs in 2025, and Port Houston operates eight public facilities on the Houston Ship Channel, including the area's largest breakbulk facility. The Maryland Port Administration lists roll-on/roll-off and project cargo among Baltimore's key commodities. For air freight, Alaska DOT&PF states that carriers can transfer international cargo between flights at Anchorage, and Memphis International Airport is home to the FedEx World Hub. The delivery point and Incoterm are agreed in each MEK Parts quote."
+    },
+    {
+      "q": "Which US mining regions drive demand for heavy equipment parts?",
+      "a": "USGS reports that Nevada and Arizona were the two leading mineral-producing states by value in 2025. Arizona and New Mexico host Freeport-McMoRan's open-pit copper complexes, Nevada Gold Mines runs open-pit and underground gold mines, and Rio Tinto's Kennecott mines Bingham Canyon in Utah. EIA reports that Wyoming produced 41% of US coal in 2022, that its Black Thunder and North Antelope Rochelle mines are the two largest US coal mines, and that all seven Wyoming mines among the ten largest US coal producers are surface mines."
+    },
+    {
+      "q": "What should a US buyer send for an accurate Cat parts quote?",
+      "a": "Send the Cat part number if known, the machine or engine model and serial number prefix, the quantity and the delivery location. Photos of the part help when the number is unclear. MEK Parts then confirms price, availability, lead time, shipping mode and Incoterm in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts in the United States | MEK Parts",
+    "description": "Genuine Cat parts for US mining, oil and gas, construction and power generation fleets, sourced below dealer list prices. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

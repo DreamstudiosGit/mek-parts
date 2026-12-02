@@ -1,0 +1,463 @@
+{
+  "slug": "dozers",
+  "name": "Dozers",
+  "models": [
+    {
+      "model": "D1",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Net power", "value": "80 hp / 59.7 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D1 Small Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=262&pid=105060",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D3",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Net power", "value": "104 hp / 77.6 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D3 Small Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=262&pid=106100",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D4",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight", "value": "29,259 lb / 13,272 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat D4 Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=131720",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D5",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Net power", "value": "170 hp / 127 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D5 Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=15969993",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D6",
+      "engine": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Net power", "value": "215 hp / 161 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D6 Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=15969751",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D6 XE",
+      "engine": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Operating weight (LGP 30 in VPAT)", "value": "51,333 lb / 23,285 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat D6 XE Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=15969752",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D7",
+      "engine": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Net power", "value": "265 hp / 197 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D7 Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=102647",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D8",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Net power", "value": "363 hp / 271 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D8 Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=120120",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D9",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Operating weight", "value": "110,225 lb / 49,988 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat D9 Large Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=322&pid=104260",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D10",
+      "engine": "Cat C27",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Net power (forward)", "value": "602 hp / 449 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D10 Large Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=322&pid=115080",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D11",
+      "engine": "Cat C32B",
+      "engineSlug": "c32",
+      "keySpec": { "label": "Net power (forward)", "value": "850 hp / 634 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D11 Large Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=322&pid=15969853",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D6 GC",
+      "engine": "Cat 3306B DIT",
+      "engineSlug": "3306",
+      "keySpec": { "label": "Net power", "value": "212 hp / 158 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D6 GC Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=103420",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D8 GC",
+      "engine": "Cat 3406C",
+      "engineSlug": "3406",
+      "keySpec": { "label": "Net power", "value": "303 hp / 226 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D8 GC Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=109920",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D9 GC",
+      "engine": "Cat 3408C",
+      "engineSlug": "3408",
+      "keySpec": { "label": "Net power", "value": "412 hp / 308 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D9 GC Large Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=322&pid=106220",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D6R2",
+      "engine": "Cat C9",
+      "engineSlug": "c9",
+      "keySpec": { "label": "Net power", "value": "198 hp / 148 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat D6R2 Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=112920",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "824 wheel dozer",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Net power (SAE J1349)", "value": "405 hp / 302 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat 824 Wheel Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=327&pid=123800",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "834 wheel dozer",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Net power (SAE J1349)", "value": "496 hp / 370 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat 834 Wheel Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=327&pid=128220",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "844 wheel dozer",
+      "engine": "Cat C27",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Net power (SAE J1349)", "value": "732 hp / 546 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat 844 Wheel Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=327&pid=127940",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "854 wheel dozer",
+      "engine": "Cat C32B",
+      "engineSlug": "c32",
+      "keySpec": { "label": "Net power (ISO 9249, Tier 4 Final)", "value": "814 hp / 607 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat 854 Wheel Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=327&pid=120400",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D11T",
+      "engine": "Cat C32 ACERT",
+      "engineSlug": "c32",
+      "keySpec": { "label": "Flywheel power", "value": "850 hp / 634 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat D11T/D11T CD Large Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=322&it=product&lid=en&nc=1&pid=18116766&sc=CA",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D10T2",
+      "engine": "Cat C27",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Net power (forward)", "value": "600 hp / 447 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat D10T2 (US EPA Tier 4 Final) Large Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=322&it=product&nc=1&pid=18500099&sc=US",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D9T",
+      "engine": "Cat C18 ACERT",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Net power (SAE J1349/ISO 9249)", "value": "436 hp / 325 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "D9T Dozer specifications (AEHQ7164-01, 12-2015)",
+        "publisher": "Caterpillar (PDF hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-31176.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D8T",
+      "engine": "Cat C15 ACERT",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Net power (ISO 9249)", "value": "310 hp / 231 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat D8T Large Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=R160&gid=322&pid=13883281&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "D8R",
+      "engine": "Cat 3406C DITA",
+      "engineSlug": "3406",
+      "keySpec": { "label": "Flywheel power", "value": "303 hp / 226 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat D8R Large Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=322&it=product&nc=1&pid=18297074&sc=J370",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "undercarriage",
+    "ground-engaging-tools",
+    "engine-parts",
+    "fuel-system",
+    "drivetrain",
+    "hydraulics",
+    "filters-and-fluids",
+    "hoses-and-couplings",
+    "seals-gaskets-and-hardware",
+    "electrical-and-electronics",
+    "cab-and-operator-station",
+    "structures-and-components",
+    "overhaul-kits"
+  ],
+  "wearPoints": [
+    {
+      "title": "Undercarriage",
+      "text": "Track links, pins and bushings, track rollers, carrier rollers, idlers and sprocket segments carry the full machine weight and wear through metal-to-metal contact and abrasive material. Internal pin and bushing wear lengthens track pitch, which in turn speeds up sprocket and roller wear if it is not measured and corrected in time."
+    },
+    {
+      "title": "Blade and ripper ground engaging tools",
+      "text": "Cutting edges, end bits, ripper tips and shank protectors are sacrificial wear parts. Rocky, abrasive or frozen ground wears them fastest, and replacing them on time protects the moldboard and the ripper shank from damage."
+    },
+    {
+      "title": "Final drives and power train",
+      "text": "Final drive gears, bearings and face seals work under high torque in mud, water and dust. A failed seal lets contaminants into the oil, so final drive, transmission and steering components are typical rebuild items on high-hour machines."
+    },
+    {
+      "title": "Engine air, cooling and fuel systems",
+      "text": "Dust, debris and long hours at high load stress air filters, radiator and cooler cores, turbochargers and fuel injectors. Landfill, forestry and quarry work can block cooling cores, so cleaning and filter intervals have a direct effect on engine life."
+    },
+    {
+      "title": "Hydraulics and pivot points",
+      "text": "Blade lift, tilt and ripper cylinders, hoses and linkage pins absorb shock loads during dozing and ripping. Rod seals, bushings, equalizer bar pins and pivot shaft bearings wear faster when greasing intervals are missed or seals are damaged."
+    }
+  ],
+  "industries": ["mining", "construction", "quarry-and-aggregates", "waste-and-recycling", "forestry"],
+  "summary": "MEK Parts supplies genuine Cat® dozer parts for the current track-type range from the D1 to the D11, the D6 GC, D8 GC and D9 GC, and the 824, 834, 844 and 854 wheel dozers, as well as non-current models such as the D8R, D8T, D9T, D10T2 and D11T. Requests can cover undercarriage, ground engaging tools, power train, hydraulic and engine parts. MEK Parts is an independent supplier, not affiliated with Caterpillar Inc.; price, availability, lead time and shipping mode are confirmed per quote.",
+  "intro": "Caterpillar groups its current Cat® dozer range into small dozers (D1 to D3), medium dozers (D4 to D8, plus the D6 XE), large dozers (D9 to D11, plus the D11 XE) and the 824, 834, 844 and 854 wheel dozers. Engine size rises with machine class: Caterpillar lists the C3.6 for the small dozers, the C4.4 for the D4, the C7.1 for the D5, the C9.3B for the D6 and D7, the C15 for the D8, the C18 for the D9, the C27 for the D10 and the C32B for the D11. The wheel dozers use the C15, C18, C27 and C32B in the same order. Caterpillar also lists GC models, with a 3306B DIT in the D6 GC, a 3406C in the D8 GC and a 3408C in the D9 GC. Non-current models include the D8R with a 3406C DITA, the D8T with a C15 ACERT, the D9T with a C18 ACERT, the D10T2 with a C27 and the D11T with a C32 ACERT. Because one model name can cover several machine builds, such as the next-generation D8 (build 22A) and earlier D8 builds, the serial number prefix decides which parts fit. MEK Parts supplies genuine Cat undercarriage, ground engaging tools, power train, hydraulic and engine parts for these machines, sourced through an international network at a discount to dealer list prices.",
+  "facts": [
+    {
+      "statement": "Caterpillar states that the Cat C15 engine in the next-generation D8 dozer eliminates the exhaust gas recirculation (EGR) system, and that the D5 through D8 share a common cab, interface and controls.",
+      "source": {
+        "title": "Cat D8 Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=120120",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists extended service intervals of 500 hours for the engine and 1,000 hours for the power train on the next-generation D8 dozer.",
+      "source": {
+        "title": "Cat D8 Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=120120",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar states that the D11 XE combines a Cat C32B engine with heavier-duty internals and an electric drive power train with 60% fewer parts, and that it burns up to 25% less fuel per unit of material moved than the D11.",
+      "source": {
+        "title": "Cat D11 XE Large Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=322&pid=132180",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar offers the C18 engine of the current D9 in U.S. EPA Tier 2 or Tier 3 equivalent and U.S. EPA Tier 4 Final / EU Stage V configurations, and states that the D9 power train and main components are built to be rebuilt.",
+      "source": {
+        "title": "Cat D9 Large Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=322&pid=104260",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the D8 GC with a Cat 3406C engine and a fully mechanical power train with a 3-speed planetary power shift transmission, and states up to 10 percent lower owning cost compared with the D8T.",
+      "source": {
+        "title": "Cat D8 GC Medium Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=323&pid=109920",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's D9T specification sheet (AEHQ7164-01) rates the C18 ACERT engine at 325 kW (436 hp) net at 1,800 rpm, with a torque rise of 36 percent.",
+      "source": {
+        "title": "D9T Dozer specifications (AEHQ7164-01, 12-2015)",
+        "publisher": "Caterpillar (PDF hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-31176.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to Caterpillar, the elevated sprocket design of the D9T transfers implement shock loads to the mainframe, so the final drives, axles and steering components are isolated from harsh impacts.",
+      "source": {
+        "title": "D9T Dozer specifications (AEHQ7164-01, 12-2015)",
+        "publisher": "Caterpillar (PDF hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-31176.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's D9T specification sheet states that customers can rebuild the tractor several times using the same frame with only minor repairs.",
+      "source": {
+        "title": "D9T Dozer specifications (AEHQ7164-01, 12-2015)",
+        "publisher": "Caterpillar (PDF hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-31176.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is fitted to my Cat dozer?",
+      "a": "It depends on the model and its build. Caterpillar lists the C9.3B for the current D6 and D7, the C15 for the D8, the C18 for the D9, the C27 for the D10 and the C32B for the D11, while the non-current D8R uses a 3406C DITA and the D9T a C18 ACERT. The serial number prefix on the machine plate identifies the exact configuration and should be included in every parts request."
+    },
+    {
+      "q": "Can MEK Parts supply undercarriage and ground engaging tools for Cat dozers?",
+      "a": "MEK Parts supplies genuine Cat parts, including undercarriage components and ground engaging tools, for Cat dozers. Undercarriage parts depend on the track arrangement and shoe type, so the machine serial number and, where possible, the part numbers of the existing components should be included in the request. Price, availability, lead time and shipping mode are confirmed per quote."
+    },
+    {
+      "q": "Does MEK Parts supply parts for older dozers such as the D8R, D9T or D11T?",
+      "a": "MEK Parts accepts requests for genuine Cat parts for older dozers such as the D8R, D9T and D11T as well as for current models. Whether a specific part number is still available is confirmed per request, together with price, lead time and shipping mode."
+    },
+    {
+      "q": "Are the GC models such as the D6 GC, D8 GC and D9 GC covered?",
+      "a": "Requests for genuine Cat parts for GC dozers are quoted in the same way as for other models. Caterpillar lists a 3306B DIT for the D6 GC, a 3406C for the D8 GC and a 3408C for the D9 GC, so engine parts differ from those of the standard D6, D8 and D9. Price, availability and lead time are confirmed per quote."
+    },
+    {
+      "q": "What should I send to get an accurate quote for dozer parts?",
+      "a": "Send the Cat part number if known, the machine model and serial number or serial number prefix, the engine serial number for engine parts, the quantity and the delivery destination. Photos of the part and its identification plate help when a part number is missing. Requests can be made via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Is MEK Parts part of the Caterpillar dealer network?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It sources genuine Cat parts through an international sourcing network at a discount to dealer list prices. MEK Parts is based in Madeira, Portugal (European Union), delivers in compliance with EU sanctions and export-control law, and is part of MEK Global LLC, whose team has experience in the heavy-machinery field."
+    }
+  ],
+  "seo": {
+    "title": "Cat Dozer Parts: D1 to D11 & Wheel Dozers | MEK Parts",
+    "description": "Genuine Cat parts for D1 to D11 dozers, GC models, 824 to 854 wheel dozers and legacy D8R to D11T: undercarriage, GET, engine. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

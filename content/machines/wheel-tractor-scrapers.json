@@ -1,0 +1,466 @@
+{
+  "slug": "wheel-tractor-scrapers",
+  "name": "Wheel Tractor-Scrapers",
+  "models": [
+    {
+      "model": "621",
+      "engine": "Cat C13",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Heaped capacity", "value": "24 yd³ / 18.4 m³" },
+      "status": "current",
+      "source": {
+        "title": "Cat 621 Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=125862",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "623",
+      "engine": "Cat C13",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Heaped capacity", "value": "23 yd³ / 17.6 m³" },
+      "status": "current",
+      "source": {
+        "title": "Cat 623 Elevating Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=314&pid=125871",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "627",
+      "engine": "Cat C13 (tractor), Cat C9.3 (scraper)",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Heaped capacity", "value": "24 yd³ / 18.4 m³" },
+      "status": "current",
+      "source": {
+        "title": "Cat 627 Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=125864",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "631",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Heaped capacity", "value": "34 yd³ / 26 m³" },
+      "status": "current",
+      "source": {
+        "title": "Cat 631 Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=125865",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "637",
+      "engine": "Cat C18 (tractor), Cat C9.3 (scraper)",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Heaped capacity", "value": "34 yd³ / 26 m³" },
+      "status": "current",
+      "source": {
+        "title": "Cat 637 Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=125868",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "651",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Heaped capacity", "value": "44 yd³ / 33.6 m³" },
+      "status": "current",
+      "source": {
+        "title": "Cat 651 Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=125861",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "657",
+      "engine": "Cat C18 (tractor), Cat C15 (scraper)",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Heaped capacity", "value": "44 yd³ / 33.6 m³" },
+      "status": "current",
+      "source": {
+        "title": "Cat 657 Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=125869",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "637 Coal Bowl",
+      "engine": "Cat C18 (tractor), Cat C9.3 (scraper)",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Heaped capacity", "value": "50 yd³ / 38 m³" },
+      "status": "current",
+      "source": {
+        "title": "Cat 637 Coal Bowl Coal Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=313&pid=125872",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "657 Coal Bowl",
+      "engine": "Cat C18 (tractor), Cat C15 (scraper)",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Heaped capacity", "value": "73 yd³ / 55.8 m³" },
+      "status": "current",
+      "source": {
+        "title": "Cat 657 Coal Bowl Coal Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=313&pid=125873",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "621K",
+      "engine": "Cat C13",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Heaped capacity", "value": "24 yd³ / 18.4 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 621K Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=18576136",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "623K",
+      "engine": "Cat C13",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Heaped capacity", "value": "23 yd³ / 17.6 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 623K Elevating Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=314&pid=18576198",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "627K",
+      "engine": "Cat C13 (tractor), Cat C9.3 (scraper)",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Heaped capacity", "value": "24 yd³ / 18.4 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 627K Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=18576180",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "631K",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Heaped capacity", "value": "34 yd³ / 26 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 631K Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=1000020943",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "637K",
+      "engine": "Cat C18 (tractor), Cat C9.3 (scraper)",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Heaped capacity", "value": "34 yd³ / 26 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 637K Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=1000021433",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "657G",
+      "engine": "Cat C18 (tractor), Cat C15 (scraper)",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Heaped capacity", "value": "44 yd³ / 33.6 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 657G Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=17641055",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "621H",
+      "engine": "Cat C13 ACERT",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Heaped capacity", "value": "24 yd³ / 18.3 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 621H Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=18282980",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "631G",
+      "engine": "Cat C18 ACERT",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Heaped capacity", "value": "34 yd³ / 26 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 631G Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=14079172",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "637G",
+      "engine": "Cat C18 ACERT (tractor), Cat C9 ACERT (scraper)",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Heaped capacity", "value": "34 yd³ / 26 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 637 G Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=13986726",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "621G",
+      "engine": "Cat C15 ACERT",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Heaped capacity", "value": "22 yd³ / 17 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 621G Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=13880024",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "627G",
+      "engine": "Cat C15 ACERT (tractor), Cat C9 ACERT (scraper)",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Heaped capacity", "value": "22 yd³ / 17 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 627G Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=13880026",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "631E Series II",
+      "engine": "Cat 3408E",
+      "engineSlug": "3408",
+      "keySpec": { "label": "Heaped capacity", "value": "31 yd³ / 23.7 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 631E Series II Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=752586",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "637E Series II",
+      "engine": "Cat 3408E (tractor), Cat 3306 (scraper)",
+      "engineSlug": "3408",
+      "keySpec": { "label": "Heaped capacity", "value": "31 yd³ / 23.7 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 637E Series II Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=752585",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "651E",
+      "engine": "Cat 3412E (tractor), Cat 3408E (scraper)",
+      "engineSlug": "3412",
+      "keySpec": { "label": "Heaped capacity", "value": "44 yd³ / 33.6 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 651E Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=752582",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "657E Coal Bowl",
+      "engine": "Cat 3412E (tractor), Cat 3408E (scraper)",
+      "engineSlug": "3412",
+      "keySpec": { "label": "Heaped capacity", "value": "73 yd³ / 55 m³" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 657E Coal Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=313&pid=752515",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "drivetrain",
+    "hydraulics",
+    "ground-engaging-tools",
+    "filters-and-fluids",
+    "electrical-and-electronics",
+    "cab-and-operator-station",
+    "structures-and-components",
+    "seals-gaskets-and-hardware",
+    "hoses-and-couplings",
+    "overhaul-kits"
+  ],
+  "wearPoints": [
+    {
+      "title": "Cutting edges and ground engaging tools",
+      "text": "Cutting edges on the bowl cut and load material on every cycle. They wear fastest in abrasive or rocky material, and worn edges slow loading and add stress to the bowl."
+    },
+    {
+      "title": "Elevator on elevating scrapers",
+      "text": "The Cat 623 elevating scraper loads with a 15-flight elevator. Flights, chains, drive sprockets and bearings wear with every load, and Caterpillar lists an enhanced elevator drive sprocket on the 623 for reduced chain wear."
+    },
+    {
+      "title": "Bowl, apron and ejector",
+      "text": "The bowl floor, sides, apron lip and ejector slide against material during loading and dumping. Their hydraulic cylinders, pins and bushings carry high loads, so liners, pins and cylinder seal kits are common replacement items."
+    },
+    {
+      "title": "Cushion hitch, push block and steering",
+      "text": "The cushion hitch absorbs haul road shocks between tractor and scraper at high travel speeds. Hitch cylinders, accumulators, pins, bushings and steering cylinders wear with speed and road condition, and push blocks and push-pull hitches take impact during assisted loading."
+    },
+    {
+      "title": "Engines on single and twin-engine models",
+      "text": "Engines run at high load during loading and on grades. Turbochargers, fuel injectors, water pumps, radiator cores and cylinder packs are the main engine wear items, and twin-engine models such as the 627, 637 and 657 have a second engine to maintain."
+    },
+    {
+      "title": "Transmission, final drives and brakes",
+      "text": "Power shift transmissions, such as the 8-speed planetary unit in the 621, together with differentials, final drives and brakes wear with payload, grade and shift frequency. Clean oil and regular filter changes are central to their service life."
+    }
+  ],
+  "industries": ["construction", "mining"],
+  "summary": "MEK Parts supplies genuine Cat® parts for Caterpillar wheel tractor-scrapers, from the current 621, 623, 627, 631, 637, 651 and 657 to legacy K, H, G and E series machines. Current models use a Cat C13 or C18 tractor engine, with a C9.3 or C15 scraper engine on twin-engine models. MEK Parts is an independent supplier based in Madeira, Portugal (EU), not affiliated with Caterpillar Inc., and delivers in compliance with EU sanctions law; price, availability and lead time are confirmed per quote.",
+  "intro": "Cat® wheel tractor-scrapers load, haul and spread earth with one machine. Caterpillar's current range covers open bowl scrapers (621, 627, 631, 637, 651 and 657), the 623 elevating scraper, which loads with a 15-flight elevator, and the 637 and 657 coal bowl scrapers for coal stockpiling and retrieval. The 621, 631 and 651 are listed with a tractor engine only, while the 627, 637 and 657 add a separate scraper engine. Current tractor engines are the Cat C13 in the 621, 623 and 627 and the Cat C18 in the 631, 637, 651 and 657, with a C9.3 or C15 as scraper engine. Engines changed between generations: the 621G used a C15 ACERT, the 631E Series II a 3408E and the 651E a 3412E tractor engine with a 3408E scraper engine. The serial number prefix, and on twin-engine machines the engine position, therefore decides which parts fit. MEK Parts supplies genuine Cat engine, powertrain, hydraulic, hitch, bowl and ground engaging parts for current and legacy scrapers, sourced through an international network at a discount to dealer list prices. Requests are made via the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "Caterpillar's current wheel tractor-scraper range lists open bowl scrapers (621, 627, 631, 637, 651 and 657), the 623 elevating scraper, the 637 and 657 coal bowl scrapers, and partial scraper versions of the 621, 631 and 651.",
+      "source": {
+        "title": "Wheel Tractor-Scrapers | H-CPC",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=family&it=product&cid=406&lid=en&sc=US&gid=476",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The current Cat 621 open bowl scraper uses a Cat C13 engine with 304 kW (407 hp) flywheel power, an 8-speed planetary power shift transmission and a heaped capacity of 24 yd³ (18.4 m³). Cat Grade Control is available as an optional attachment.",
+      "source": {
+        "title": "Cat 621 Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=125862",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 623 elevating scraper uses a Cat C13 engine with 304 kW (407 hp) flywheel power that meets U.S. EPA Tier 4 Final and EU Stage V emission standards. It loads with a 15-flight elevator, and Caterpillar lists an enhanced elevator drive sprocket for reduced chain wear.",
+      "source": {
+        "title": "Cat 623 Elevating Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=314&pid=125871",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar describes the 627 as twin-powered for high rolling resistance and steep grades. It pairs a Cat C13 tractor engine with a Cat C9.3 scraper engine, rated at 304 kW (407 hp) and 216 kW (290 hp) flywheel power, and has a rated load of 26,127 kg (57,610 lb).",
+      "source": {
+        "title": "Cat 627 Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=125864",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar brought the single-engine 651 back into its wheel tractor-scraper lineup in 2022. The 651 uses a Cat C18 engine with 469 kW (629 hp) flywheel power, has a heaped capacity of 44 yd³ (33.6 m³) and a rated load of 104,000 lb (47,174 kg).",
+      "source": {
+        "title": "Cat 651 Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=125861",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The twin-engine Cat 657 combines a Cat C18 tractor engine with a Cat C15 scraper engine, both meeting U.S. EPA Tier 4 Final and EU Stage V emission standards. It has a heaped capacity of 44 yd³ (33.6 m³), and Caterpillar states that it can boost productivity through push-pull loading.",
+      "source": {
+        "title": "Cat 657 Open Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=746&pid=125869",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar states that 637 coal bowls are longer and higher than standard wheel tractor-scraper bowls, with a heaped capacity of 50 yd³ (38 m³) for low-density loose coal. The 637 Coal Bowl uses a Cat C18 tractor engine and a Cat C9.3 scraper engine.",
+      "source": {
+        "title": "Cat 637 Coal Bowl Coal Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=313&pid=125872",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The earlier Cat 657E Coal Bowl scraper used a Cat 3412E tractor engine and a 3408E scraper engine, rated at 451 kW (605 hp) and 328 kW (440 hp) flywheel power, with a heaped capacity of 73 yd³ (55 m³).",
+      "source": {
+        "title": "Cat 657E Coal Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=313&pid=752515",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is fitted to my Cat wheel tractor-scraper?",
+      "a": "It depends on the model and its generation. The current 621, 623 and 627 use a Cat C13 tractor engine, while the 621G used a C15 ACERT and the 637E Series II a 3408E tractor engine with a 3306 scraper engine. On twin-engine models such as the 627, 637 and 657, state whether the part is for the tractor or the scraper engine. The serial number prefix identifies the exact configuration."
+    },
+    {
+      "q": "Can MEK Parts supply parts for older scrapers such as the 631E Series II, 637G or 657E?",
+      "a": "MEK Parts supplies genuine Cat parts for current and legacy Cat scrapers, including models that are no longer in Caterpillar's new-equipment range. Availability of individual part numbers for older machines is checked for each request. Price, availability, lead time and shipping mode are confirmed in the quote."
+    },
+    {
+      "q": "What should I send to get an accurate quote for scraper parts?",
+      "a": "Send the Cat part number if known, the machine serial number or serial number prefix, the engine serial number for engine parts, and whether the part belongs to the tractor or the scraper. Add the quantity, the delivery destination and photos of the part or its identification plate if the part number is missing. Requests can be made via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Does MEK Parts supply cutting edges and other wear parts for scraper bowls?",
+      "a": "MEK Parts deals only in genuine Cat parts, and requests for cutting edges, elevator parts, hitch components and other wear items are quoted per part number. Wear parts differ between open bowl, elevating and coal bowl scrapers, so the machine serial number should be included. Availability and lead time are confirmed in each quote."
+    },
+    {
+      "q": "Is MEK Parts part of the Caterpillar dealer network?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It is based in Madeira, Portugal (EU), and delivers in compliance with EU sanctions and export-control law; it does not supply countries or end users subject to EU export bans. It sources genuine Cat parts through an international sourcing network at a discount to dealer list prices. MEK Parts is part of MEK Global LLC, whose team has experience in the heavy-machinery field, gained with a Caterpillar dealer."
+    },
+    {
+      "q": "Can scraper parts be shipped to the UAE and other export destinations?",
+      "a": "MEK Global runs regular weekly air-freight shipments from Europe to the UAE. For every order, the shipping mode, Incoterm and lead time are confirmed in the quote, including for destinations outside the UAE."
+    }
+  ],
+  "seo": {
+    "title": "Cat Wheel Tractor-Scraper Parts | MEK Parts",
+    "description": "Genuine Cat parts for 621 to 657 wheel tractor-scrapers, incl. legacy K, G and E series: engine, powertrain, hitch and GET parts. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

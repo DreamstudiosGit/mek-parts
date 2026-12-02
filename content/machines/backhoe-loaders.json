@@ -1,0 +1,424 @@
+{
+  "slug": "backhoe-loaders",
+  "name": "Backhoe Loaders",
+  "models": [
+    {
+      "model": "416 (North America)",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Net power (SAE J1349), standard engine", "value": "70 hp / 52 kW" },
+      "status": "current",
+      "source": {
+        "title": "416 Backhoe Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/backhoe-loaders/center-pivot-backhoe-loaders/416-backhoe-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "420 (North America)",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Dig depth (standard)", "value": "14 ft" },
+      "status": "current",
+      "source": {
+        "title": "420 Backhoe Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/backhoe-loaders/center-pivot-backhoe-loaders/420-backhoe-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "420 XE",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Dig depth (standard)", "value": "14 ft" },
+      "status": "current",
+      "source": {
+        "title": "420 XE Backhoe Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/backhoe-loaders/center-pivot-backhoe-loaders/420-xe-backhoe-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "430",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Net power (SAE J1349)", "value": "80 kW / 107 hp" },
+      "status": "current",
+      "source": {
+        "title": "Cat 430 Backhoe Loader Specifications (AEHQ8245-03, 03-2026, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200122-ca5aa-074a8",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "440",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Dig depth (standard)", "value": "15.5 ft" },
+      "status": "current",
+      "source": {
+        "title": "440 Backhoe Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/backhoe-loaders/center-pivot-backhoe-loaders/440-backhoe-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "450",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Dig depth (standard)", "value": "17 ft" },
+      "status": "current",
+      "source": {
+        "title": "450 Backhoe Loader – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/backhoe-loaders/center-pivot-backhoe-loaders/450-backhoe-loader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "416 (Brazil)",
+      "engine": "Cat C4.4 (mechanical, turbo aftercooled)",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Net power (SAE J1349)", "value": "65 kW / 87 hp" },
+      "status": "current",
+      "source": {
+        "title": "Cat 416 Retroescavadeira – especificações (APHQ8333-01, 06-2021, Brazil only)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240227-93440-15ba4",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "420 (Brazil)",
+      "engine": "Cat C4.4 (mechanical, turbocharged)",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Net power (SAE J1349)", "value": "69 kW / 93 hp" },
+      "status": "current",
+      "source": {
+        "title": "Cat 420 Retroescavadeira – especificações (APHQ8335, 10-2020, Brazil only)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240227-3f96c-4a9fb",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "428 (Europe, Stage V)",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Operating weight (est., 55 kW engine)", "value": "8131 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat 428 Backhoe Loader Specifications (AEHQ8249-01, 10-2020, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/428/428-07_AEHQ8249-01_Medium_Specalog_EN.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "432 (Europe, Stage V)",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Operating weight", "value": "8322 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat 432 Backhoe Loader Specifications (AEHQ8250, 01-2020, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/432/432-07_AEHQ8250-00_Medium_Specalog_EN.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "434 (Europe, Stage V)",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Operating weight", "value": "9170 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat 434 Backhoe Loader Specifications (AEHQ8251-01, 10-2020, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/434/434-07_AEHQ8251-01_Medium_Specalog_EN.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "444 (Europe, Stage V)",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Operating weight", "value": "9462 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat 444 Backhoe Loader Specifications (AEHQ8252, 01-2020, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/444/444-07_AEHQ8252-00_Medium_Specalog_EN.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "426 (Tier 2/3 equivalent)",
+      "engine": "Cat 3054C (standard) or Cat C4.4 (optional)",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (nominal)", "value": "8425 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat 426 Backhoe Loader – specifications",
+        "publisher": "Barloworld Equipment",
+        "url": "https://barloworld-equipment.com/new-equipment/117580-426?hsLang=en",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "428 (Tier 2/3 equivalent)",
+      "engine": "Cat 3054C or Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (nominal)", "value": "8275 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat 428 Backhoe Loader – specifications",
+        "publisher": "Barloworld Equipment",
+        "url": "https://barloworld-equipment.com/new-equipment/103400-428?hsLang=en",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "432 (Tier 2/3 equivalent)",
+      "engine": "Cat 3054C or Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (nominal)", "value": "8444 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat 432 Backhoe Loader – specifications",
+        "publisher": "Barloworld Equipment",
+        "url": "https://barloworld-equipment.com/new-equipment/103260-432?hsLang=en",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "434 (Tier 2/3 equivalent)",
+      "engine": "Cat 3054C or Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (nominal)", "value": "9213 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat 434 Backhoe Loader – specifications",
+        "publisher": "Barloworld Equipment",
+        "url": "https://barloworld-equipment.com/new-equipment/103560-434?hsLang=en",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "444 (Tier 2/3 equivalent)",
+      "engine": "Cat 3054C or Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (nominal)", "value": "9543 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat 444 Backhoe Loader – specifications",
+        "publisher": "Barloworld Equipment",
+        "url": "https://barloworld-equipment.com/new-equipment/103620-444?hsLang=en",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "428 (previous EU model)",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": null,
+      "status": "legacy",
+      "source": {
+        "title": "Cat 428 Backhoe Loader Specifications (AEHQ8249-01, 10-2020, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/428/428-07_AEHQ8249-01_Medium_Specalog_EN.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "432 (previous EU model)",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": null,
+      "status": "legacy",
+      "source": {
+        "title": "Cat 432 Backhoe Loader Specifications (AEHQ8250, 01-2020, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/432/432-07_AEHQ8250-00_Medium_Specalog_EN.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "434 (previous EU model)",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": null,
+      "status": "legacy",
+      "source": {
+        "title": "Cat 434 Backhoe Loader Specifications (AEHQ8251-01, 10-2020, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/434/434-07_AEHQ8251-01_Medium_Specalog_EN.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "444 (previous EU model)",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": null,
+      "status": "legacy",
+      "source": {
+        "title": "Cat 444 Backhoe Loader Specifications (AEHQ8252, 01-2020, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/444/444-07_AEHQ8252-00_Medium_Specalog_EN.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "hydraulics",
+    "drivetrain",
+    "filters-and-fluids",
+    "ground-engaging-tools",
+    "electrical-and-electronics",
+    "cab-and-operator-station",
+    "seals-gaskets-and-hardware",
+    "hoses-and-couplings",
+    "overhaul-kits",
+    "attachments",
+    "structures-and-components"
+  ],
+  "wearPoints": [
+    {
+      "title": "Bucket teeth and cutting edges",
+      "text": "Backhoe bucket teeth, side cutters and the loader bucket cutting edge take the direct abrasion of trenching, digging and loading. Wear rate depends mainly on soil abrasiveness and operating technique, and these parts are routine replacement items on a backhoe loader."
+    },
+    {
+      "title": "Boom, stick and loader pins and bushings",
+      "text": "Boom, stick, swing and loader linkage pivots carry shock loads on every cycle. Missed greasing and contamination increase clearance between pins and bushings, which shows up as bucket play and a loss of digging precision."
+    },
+    {
+      "title": "Extendible stick and stabilizer wear pads",
+      "text": "Extendible sticks and stabilizer legs slide on wear pads that are adjusted as they wear and eventually replaced. Dirt on the sliding surfaces speeds up pad wear, so regular cleaning and adjustment extend their life."
+    },
+    {
+      "title": "Hydraulic cylinders, pump and hoses",
+      "text": "Boom, stick, bucket, loader and stabilizer cylinders, the piston pump, control valves and hoses work under repeated pressure peaks. Rod seals, wiper seals and hose assemblies wear fastest where dust, heat or contaminated oil are present."
+    },
+    {
+      "title": "Transmission, axles and brakes",
+      "text": "Backhoe loaders combine digging with frequent roading, so the transmission, torque converter, axles, differential lock and oil disc brakes see both heat and shock loads. Oil contamination and overheating are the usual drivers of clutch, bearing and seal wear."
+    },
+    {
+      "title": "Engine air, cooling and aftertreatment",
+      "text": "Dusty sites load the air filter and the cooling package quickly, which raises engine temperatures. On C3.6 machines built for Tier 4 Final or Stage V, the diesel exhaust fluid system, aftertreatment components and their sensors also belong to the parts scope, although Caterpillar describes the Stage V aftertreatment as maintenance-free."
+    }
+  ],
+  "industries": ["construction", "agriculture"],
+  "summary": "MEK Parts supplies genuine Cat® backhoe loader parts for current and earlier models, including the 416, 420, 430, 440, 450, 426, 428, 432, 434 and 444. Published specifications pair current North American and European Stage V machines with the Cat C3.6 engine; Brazilian builds and the Tier 2/3-equivalent versions listed by Barloworld Equipment use the C4.4 or 3054C. MEK Parts sources engine, hydraulic, powertrain and wear parts at a discount to dealer list prices; price, availability, lead time and Incoterm are confirmed per quote.",
+  "intro": "Cat® backhoe loaders are built in several regional configurations, and the engine depends on the emission standard of the market. In North America, the current 416, 420, 420 XE, 430, 440 and 450 use the Cat C3.6; Caterpillar's 430 specification states that this engine meets U.S. EPA Tier 4 Final/EU Stage V. In Europe, the Stage V 428, 432, 434 and 444 also use the C3.6; Caterpillar states that the previous models in this range used the C4.4. Caterpillar's Brazilian specifications for the 416 and 420 list a mechanical C4.4 that meets Brazil's MAR-1 requirements, and Barloworld Equipment lists the 426, 428, 432, 434 and 444 with a Tier 2-equivalent Cat 3054C or a Tier 3-equivalent C4.4. Because the same model number can carry a different engine, the machine serial number prefix is the reliable reference for identifying parts. MEK Parts, part of MEK Global LLC, supplies genuine Cat parts only, for example engine and fuel system parts, filters, aftertreatment components, hydraulic pumps, cylinders, seals and hoses, transmission and axle parts, linkage pins and bushings, bucket teeth and cutting edges. Requests can be sent through the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "Caterpillar states that its first backhoe loader was introduced in 1985 and was co-developed by a design team in Illinois, U.S., and a manufacturing team in Desford, UK.",
+      "source": {
+        "title": "Cat 428 Backhoe Loader Product Brochure (AEHQ8336-01, Build 07A, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/428/428-07A_AEHQ8336-01_Product_Brochure.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For the European Stage V 432, Caterpillar states that the Cat C3.6 engine gives up to 10% better fuel efficiency than the previous model and delivers power and torque density matching the C4.4 engine installed in that previous model.",
+      "source": {
+        "title": "Cat 432 Backhoe Loader Specifications (AEHQ8250, 01-2020, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/432/432-07_AEHQ8250-00_Medium_Specalog_EN.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar describes the C3.6 in the 428 as a turbocharged, direct-injection in-line four-cylinder diesel with 98 mm bore, 120 mm stroke and 3.6 L displacement. Its Stage V aftertreatment combines a DOC, SCR and DPF, which Caterpillar describes as maintenance-free.",
+      "source": {
+        "title": "Cat 428 Backhoe Loader Product Brochure (AEHQ8336-01, Build 07A, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/428/428-07A_AEHQ8336-01_Product_Brochure.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "On the North American 430, the Cat C3.6 meets U.S. EPA Tier 4 Final/EU Stage V using selective catalytic reduction with a diesel oxidation catalyst. The closed-center hydraulic system uses a variable-flow axial piston pump with a capacity of 187 L/min at 2,200 rpm and a system pressure of 25 000 kPa for backhoe and loader.",
+      "source": {
+        "title": "Cat 430 Backhoe Loader Specifications (AEHQ8245-03, 03-2026, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200122-ca5aa-074a8",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The standard equipment list of the 430 includes spin-on filters for fuel, engine oil, transmission oil and the water separator, a bowl-and-cartridge hydraulic filter and O-ring face seals.",
+      "source": {
+        "title": "Cat 430 Backhoe Loader Specifications (AEHQ8245-03, 03-2026, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200122-ca5aa-074a8",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's 416 specification for Brazil lists a mechanical, turbo aftercooled Cat C4.4 engine with 105 mm bore, 127 mm stroke and 4.4 L displacement that meets Brazil's MAR-1 requirements and emission standards equivalent to U.S. EPA Tier 3/EU Stage IIIA.",
+      "source": {
+        "title": "Cat 416 Retroescavadeira – especificações (APHQ8333-01, 06-2021, Brazil only)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240227-93440-15ba4",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Barloworld Equipment lists the Cat 434 backhoe loader with a choice of a Tier 2-equivalent Cat 3054C engine in 68.5 kW or 74.5 kW versions or a Tier 3-equivalent Cat C4.4 engine rated at 74.5 kW.",
+      "source": {
+        "title": "Cat 434 Backhoe Loader – specifications",
+        "publisher": "Barloworld Equipment",
+        "url": "https://barloworld-equipment.com/new-equipment/103560-434?hsLang=en",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For the 428, Caterpillar states that all Cat filters are vertically mounted for spill-free servicing, that the extendible stick is designed to be self-lubricating with adjustable wear pads, and that the front axle needs no daily greasing.",
+      "source": {
+        "title": "Cat 428 Backhoe Loader Product Brochure (AEHQ8336-01, Build 07A, Europe)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/BHL/428/428-07A_AEHQ8336-01_Product_Brochure.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is in my Cat backhoe loader?",
+      "a": "It depends on the model and the market it was built for. Published specifications list the C3.6 for current North American models and for the European Stage V 428, 432, 434 and 444, while Caterpillar's Brazilian specifications list a C4.4 for the 416 and 420. Barloworld Equipment lists 3054C or C4.4 engines for the 426, 428, 432, 434 and 444. The serial number prefix is the reliable reference."
+    },
+    {
+      "q": "Can MEK Parts quote parts for older backhoe loaders with the C4.4 or 3054C engine?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts for earlier and regional backhoe loader builds on request, including engine parts for the C4.4 and 3054C. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote, because availability for older part numbers varies."
+    },
+    {
+      "q": "Do Tier 4 Final and Stage V backhoe loaders need different engine parts?",
+      "a": "Often, yes. Caterpillar lists SCR with a diesel oxidation catalyst for the North American 430 and a DOC, SCR and DPF system in its European Stage V 428 brochure, while its Brazilian 416 specification lists a mechanical C4.4 that meets Brazil's MAR-1 requirements. Aftertreatment and diesel exhaust fluid parts only apply to builds equipped with them, so the configuration must be confirmed before ordering."
+    },
+    {
+      "q": "What should a backhoe loader parts request include?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the required quantity and, where the part number is unclear, photos of the part and its location on the machine. For engine parts, add the engine serial number and emission configuration; for buckets and couplers, add the bucket width and coupler type."
+    },
+    {
+      "q": "Does MEK Parts supply non-genuine or will-fit backhoe loader parts?",
+      "a": "No. MEK Parts is an independent supplier that deals only in genuine Cat parts, engines and components. It is not a Caterpillar dealer and is not affiliated with Caterpillar Inc.; it sources genuine parts through an international sourcing network at a discount to dealer list prices. MEK Parts is based in Madeira, Portugal (European Union) and delivers in compliance with EU sanctions and export-control law; it does not supply countries or end users subject to EU export bans."
+    }
+  ],
+  "seo": {
+    "title": "Cat Backhoe Loader Parts, 416 to 450 | MEK Parts",
+    "description": "Genuine Cat backhoe loader parts for 416 to 450 and 426 to 444: C3.6, C4.4 and 3054C engine, hydraulic and powertrain parts. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

@@ -1,0 +1,235 @@
+{
+  "slug": "poland",
+  "name": "Poland",
+  "industries": [
+    {
+      "industry": "underground-mining",
+      "headline": "Underground copper-silver mining and hard coal mining",
+      "text": "KGHM Polska Miedź, Poland's only copper producer in 2024, mines ore at three underground mines in Lower Silesia: Lubin, Rudna and Polkowice-Sieroszowice. The deposit lies from a few hundred metres to 1,500 m deep. At Polkowice-Sieroszowice, ore is extracted by room-and-pillar methods with drilling, bolting and blasting trucks, loaders and haulage trucks 1.4 to 2.0 m high. In 2024, KGHM mined 30.6 Mt of ore and recovered silver, rhenium and other by-products. Hard coal output was 43.0 Mt in 2025; for 2019, USGS listed hard coal producers with mines in Silesia and Lublin Voivodeship. Confined headings and abrasive rock drive demand for engine, hydraulic, drivetrain and electrical parts.",
+      "regions": [
+        "Lubin, Lower Silesia",
+        "Rudna, Lower Silesia",
+        "Polkowice-Sieroszowice, Lower Silesia",
+        "Silesian Voivodeship",
+        "Lublin Voivodeship"
+      ],
+      "commodities": [
+        "Copper",
+        "Silver",
+        "Rhenium",
+        "Rock salt",
+        "Hard coal"
+      ]
+    },
+    {
+      "industry": "mining",
+      "headline": "Open-pit lignite mining for power and heat plants",
+      "text": "In 2024, almost all lignite used in Poland was burned in power and heat plants: of 41.3 Mt consumed, 40.95 Mt went to thermal power, combined heat and power and district heating plants. Output fell from 63.1 Mt in 2015 to 37.8 Mt in 2025. In 2019, the Bełchatów deposit, worked from two open pits, supplied 36.4 Mt of the 50.3 Mt national total, with further output from the Adamów, Konin, Sieniawa and Turów mines. Support equipment such as dozers and wheel loaders working in abrasive overburden wears undercarriage, cutting edges, filters and engine components.",
+      "regions": [
+        "Bełchatów, Łódź Voivodeship",
+        "Konin, Greater Poland Voivodeship",
+        "Turów, Lower Silesia"
+      ],
+      "commodities": [
+        "Lignite"
+      ]
+    },
+    {
+      "industry": "quarry-and-aggregates",
+      "headline": "Sand, gravel, crushed stone and cement raw materials",
+      "text": "At the end of 2024, Statistics Poland counted 3,586 exploited sand and gravel deposits, 288 exploited crushed and block stone deposits and 46 exploited limestone and marl deposits for the cement and lime industry. Cement output was 17.1 Mt in 2025. According to USGS, Poland was the EU's third-ranked cement producer in 2024, and its cement industry comprised 9 manufacturers and 11 cement plants; listed facilities include plants at Górażdże, Ożarów, Małogoszcz and Chełm. Wheel loaders, excavators and haul trucks at pits and quarries wear bucket teeth, cutting edges, undercarriage, hydraulic hoses and filters.",
+      "regions": [
+        "Górażdże, Opole Voivodeship",
+        "Ożarów, Świętokrzyskie Voivodeship",
+        "Małogoszcz, Świętokrzyskie Voivodeship",
+        "Chełm, Lublin Voivodeship"
+      ],
+      "commodities": [
+        "Sand and gravel",
+        "Crushed stone",
+        "Limestone and marl",
+        "Cement"
+      ]
+    },
+    {
+      "industry": "construction",
+      "headline": "Building and civil engineering, including expressway expansion",
+      "text": "Construction and assembly output in Poland reached PLN 383.1 billion in 2025 at current prices, according to Statistics Poland. Civil engineering accounted for PLN 97.4 billion and construction of buildings for PLN 99.6 billion. The expressway network grew from 1,492 km at the end of 2015 to 3,315 km at the end of 2024, and motorways from 1,559 km to 1,888 km. Earthmoving and paving equipment on road and building sites typically needs hydraulic, undercarriage, engine and filter parts matched to the machine's serial number.",
+      "regions": [],
+      "commodities": [
+        "Cement",
+        "Sand and gravel",
+        "Crushed stone"
+      ]
+    },
+    {
+      "industry": "power-generation",
+      "headline": "Coal- and lignite-fired thermal power, with rising hydro, wind and solar output",
+      "text": "Poland generated 172.4 TWh of electricity in 2024, according to Statistics Poland. Public thermal power plants produced 111.1 TWh, while hydro, wind and solar PV plants produced 45.7 TWh, up from 13.35 TWh in 2015. Thermal power, combined heat and power and district heating plants consumed 29.4 Mt of hard coal and 40.95 Mt of lignite in 2024. Diesel and gas engines in standby and distributed generation, and mobile equipment at coal yards, need filters, fuel system parts and overhaul kits at regular intervals.",
+      "regions": [],
+      "commodities": [
+        "Hard coal",
+        "Lignite",
+        "Wind",
+        "Solar PV",
+        "Hydropower"
+      ]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Gdańsk (Baltic Sea)",
+      "Gdynia (Baltic Sea)",
+      "Świnoujście (Baltic Sea)",
+      "Szczecin (Oder river)",
+      "Police (near Szczecin)"
+    ],
+    "airports": [
+      "Warsaw Chopin Airport",
+      "Katowice Airport",
+      "Rzeszów-Jasionka Airport",
+      "Gdańsk Airport"
+    ],
+    "note": "In 2025, Polish seaports handled 128.0 Mt of cargo, of which Gdańsk accounted for 58.8%, Gdynia 16.0%, Świnoujście 15.4% and Szczecin 8.6%, according to Statistics Poland. In the same year, Polish airports handled 219.7 thousand t of freight and mail, about two-thirds of it at Warsaw Chopin, followed by Katowice and Rzeszów. Shipping mode, Incoterm and lead time are confirmed in each MEK Parts quote.",
+    "sources": [
+      {
+        "title": "Maritime economy in Poland in 2025 (news release, 28 April 2026)",
+        "publisher": "Statistics Poland (GUS), Statistical Office in Szczecin",
+        "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/en/defaultaktualnosci/3323/11/23/1/maritime_economy_in_poland_in_2025.pdf",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Transport – activity results in 2025, Table 10 (110): Freight/mail loaded and unloaded at airports in Poland",
+        "publisher": "Statistics Poland (GUS)",
+        "url": "https://stat.gov.pl/en/topics/transport-and-communications/transport/transport-activity-results-in-2025,6,21.html",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": [
+    "germany",
+    "sweden"
+  ],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to customers in Poland, sourced through an international network at a discount to dealer list prices. Relevant sectors include underground copper-silver and hard coal mining, open-pit lignite mining, aggregates and cement, construction and thermal power. USGS estimates Poland was the world's third-ranked rhenium producer in 2024. MEK Parts is based in Madeira, Portugal (EU) and delivers in compliance with EU sanctions and export-control law. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "According to U.S. Geological Survey estimates, Poland was the world's third-ranked producer of rhenium and fifth-ranked producer of silver in 2024, and one of Europe's major producers of lignite and refined copper. KGHM Polska Miedź mines copper and silver ore at three underground mines in Lower Silesia, Lubin, Rudna and Polkowice-Sieroszowice, in a deposit lying up to 1,500 m deep. Statistics Poland reports hard coal output of 43.0 Mt and lignite output of 37.8 Mt in 2025; in 2024, almost all lignite consumed in Poland went to power and heat plants. Poland was the EU's third-ranked cement producer in 2024, construction and assembly output reached PLN 383.1 billion in 2025, and seaports handled 128.0 Mt of cargo that year. Abrasive rock, confined underground headings and long duty cycles wear undercarriage, ground engaging tools, filters, hydraulics and engine components on Cat® machines, and each replacement part has to match the machine's serial number prefix. MEK Parts, part of MEK Global LLC, deals only in genuine Cat parts, engines and components and is not affiliated with Caterpillar Inc. It is based in Madeira, Portugal (EU) and delivers in compliance with EU sanctions and export-control law. Requests can be sent through the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed in each quote.",
+  "facts": [
+    {
+      "statement": "USGS estimates that in 2024 Poland was the world's third-ranked producer of rhenium, with 11.8% of world production, and the fifth-ranked producer of silver, with 5.2%. In Europe, Poland was one of the major producers of lignite and refined copper. Mining and quarrying accounted for 1.2% of GDP and employed 126,300 people, 71,400 of them in bituminous coal and lignite mining.",
+      "source": {
+        "title": "2024 Minerals Yearbook – Poland (Introduction; Minerals in the National Economy)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-poland.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "KGHM Polska Miedź was Poland's only copper producer in 2024. It mined 30.6 Mt of ore (dry weight) with an average copper content of 1.48% and produced 400,100 t of copper in concentrate and 588,700 t of electrolytic copper. By-products included 1,316 t of silver and 10,130 kg of rhenium, the latter recovered at the Legnica copper smelter.",
+      "source": {
+        "title": "2024 Minerals Yearbook – Poland (Copper; Rhenium)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-poland.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to KGHM, copper ore extraction in Poland is concentrated in three underground mines: Lubin, Rudna and Polkowice-Sieroszowice. The copper ore deposit in the Fore-Sudetic Monocline dips from a few hundred metres to 1,500 m deep, and the ore is processed in KGHM's concentrator plants.",
+      "source": {
+        "title": "Mining and enrichment",
+        "publisher": "KGHM Polska Miedź S.A.",
+        "url": "https://kghm.com/en/our-business/mining-and-enrichment",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "KGHM's Polkowice-Sieroszowice underground mine in Lower Silesia has a production capacity of about 12 Mt of ore per year. Ore is extracted by room-and-pillar methods with blasting, using drilling, bolting and blasting trucks, loaders and haulage trucks 1.4 to 2.0 m high. The mine also extracts over 300,000 t of rock salt a year for the domestic market.",
+      "source": {
+        "title": "Polkowice-Sieroszowice mine",
+        "publisher": "KGHM Polska Miedź S.A.",
+        "url": "https://kghm.com/en/our-business/mining-and-enrichment/polkowice-sieroszowice",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Statistics Poland reports that hard coal output fell from 72.5 Mt in 2015 to 43.0 Mt in 2025 and lignite output from 63.1 Mt to 37.8 Mt over the same period. The production figures cover economic entities with 50 or more employees.",
+      "source": {
+        "title": "Concise Statistical Yearbook of Poland 2026 – Table 5 (217): Production of major products",
+        "publisher": "Statistics Poland (GUS)",
+        "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/en/defaultaktualnosci/3328/1/27/1/concise_statistical_yearbook_of_poland_2026_21.08.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "USGS reports that in 2019 Poland mined 50.3 Mt of lignite, of which 36.4 Mt came from the Bełchatów deposit in Łódź Voivodeship, worked from two open pits. Lignite was also produced at the Adamów, Konin, Sieniawa and Turów mines. Hard coal producers listed for 2019 operated mines in Silesia and, in the case of Lubelski Węgiel Bogdanka, in Lublin Voivodeship.",
+      "source": {
+        "title": "2019 Minerals Yearbook – Poland (Coal; Table 2: Structure of the mineral industry)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2019/myb3-2019-poland.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In 2024, Poland generated 172.4 TWh of electricity: public thermal power plants produced 111.1 TWh and hydro, wind and solar PV plants 45.7 TWh, compared with 13.35 TWh in 2015. Thermal power, combined heat and power and district heating plants consumed 29.4 Mt of hard coal and 40.95 Mt of the 41.3 Mt of lignite used in the country.",
+      "source": {
+        "title": "Concise Statistical Yearbook of Poland 2026 – Tables 6–8 (218–220): Balances of hard coal, lignite and electricity",
+        "publisher": "Statistics Poland (GUS)",
+        "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/en/defaultaktualnosci/3328/1/27/1/concise_statistical_yearbook_of_poland_2026_21.08.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to USGS, Poland was the third-ranked cement producer in the EU in 2024. The cement industry comprised 9 manufacturers, 11 cement plants, 1 mill and 1 alumina cement plant; listed facilities include plants at Górażdże in Opole Voivodeship, Ożarów and Małogoszcz in Świętokrzyskie Voivodeship and Chełm in Lublin Voivodeship.",
+      "source": {
+        "title": "2024 Minerals Yearbook – Poland (Cement; Facilities table)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-poland.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "At the end of 2024, Poland had 3,586 exploited sand and gravel deposits, 288 exploited crushed and block stone deposits and 46 exploited limestone and marl deposits for the cement and lime industry, according to Statistics Poland. Cement production was 17.1 Mt in 2025, compared with 15.0 Mt in 2015.",
+      "source": {
+        "title": "Concise Statistical Yearbook of Poland 2026 – Table 10: Major mineral resources in 2024; Table 5 (217): Production of major products",
+        "publisher": "Statistics Poland (GUS)",
+        "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/en/defaultaktualnosci/3328/1/27/1/concise_statistical_yearbook_of_poland_2026_21.08.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Construction and assembly output in Poland totalled PLN 383.1 billion in 2025 at current prices, including PLN 97.4 billion of civil engineering work. Between the end of 2015 and the end of 2024, the expressway network grew from 1,492 km to 3,315 km and the motorway network from 1,559 km to 1,888 km, according to Statistics Poland.",
+      "source": {
+        "title": "Concise Statistical Yearbook of Poland 2026 – Table 10 (222): Construction and assembly production; Table 1 (225): Transport infrastructure",
+        "publisher": "Statistics Poland (GUS)",
+        "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/en/defaultaktualnosci/3328/1/27/1/concise_statistical_yearbook_of_poland_2026_21.08.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to Poland?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for customers in Poland on request. Price, availability, lead time, delivery mode and Incoterm are confirmed in each quote, because they depend on the part, the quantity and the destination. MEK Parts is based in Madeira, Portugal (EU) and delivers in compliance with EU sanctions and export-control law."
+    },
+    {
+      "q": "Through which ports and airports can Cat parts reach Poland?",
+      "a": "Statistics Poland data show that Gdańsk handled 58.8% of Polish seaport cargo in 2025, followed by Gdynia, Świnoujście and Szczecin. For air freight, Warsaw Chopin handled about 146,000 t of the 219.7 thousand t of freight and mail at Polish airports in 2025, followed by Katowice and Rzeszów. MEK Parts confirms the shipping mode and Incoterm in each quote."
+    },
+    {
+      "q": "Which mining operations shape parts demand in Poland?",
+      "a": "KGHM Polska Miedź mines copper and silver ore at the Lubin, Rudna and Polkowice-Sieroszowice underground mines in Lower Silesia. For 2019, USGS listed open-pit lignite mines such as Bełchatów and Konin, and hard coal mines in Silesia and in Lublin Voivodeship. This describes the sector only and does not indicate which equipment these operations use or that they buy from MEK Parts."
+    },
+    {
+      "q": "What should I send to get a precise quote for Cat parts in Poland?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the quantity and the delivery location. If the part number is unclear, add photos of the part and the machine's nameplate. For engine parts, the engine serial number helps to identify the correct arrangement."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices. MEK Parts is based in Madeira, Portugal (EU)."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts in Poland | MEK Parts",
+    "description": "Genuine Cat parts for mining, quarry, construction and power fleets in Poland, sourced below dealer list prices. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

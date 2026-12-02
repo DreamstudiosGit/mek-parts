@@ -1,0 +1,159 @@
+{
+  "slug": "power-generation",
+  "name": "Power Generation",
+  "fleet": [
+    {
+      "machineType": "dozers",
+      "note": "At coal-fired power stations, track-type tractors push, spread and compact coal stockpiles. Caterpillar's D9T specification lists a coal stockpile blade among the special application blades offered by Cat Work Tools."
+    },
+    {
+      "machineType": "wheel-loaders",
+      "note": "Wheel loaders handle bulk material such as coal in loading and stockpile work, for example in the fuel yards of coal-fired power stations."
+    },
+    {
+      "machineType": "wheel-tractor-scrapers",
+      "note": "Caterpillar builds 637 coal bowl scrapers to deliver loose coal to the stockpile and states that their compaction reduces the risk of spontaneous combustion in coal stockpiles."
+    }
+  ],
+  "engines": ["c4-4", "c7-1", "c9", "c13", "c15", "c18", "c27", "c32", "c175", "3412", "3508", "3512", "3516", "g3500"],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "filters-and-fluids",
+    "electrical-and-electronics",
+    "overhaul-kits",
+    "seals-gaskets-and-hardware",
+    "hoses-and-couplings",
+    "undercarriage",
+    "ground-engaging-tools"
+  ],
+  "challenges": [
+    {
+      "title": "Standby sets that rarely run",
+      "text": "Caterpillar gives typical standby operation as 200 hours per year. Between outages, batteries, starters, coolant, stored fuel, hoses and seals still age, so regular load testing and inspection keep a standby set ready to start."
+    },
+    {
+      "title": "Prime and continuous duty",
+      "text": "Prime and continuous ratings allow unlimited operating hours. Injectors, turbochargers, valves, liners and bearings therefore reach their service and overhaul intervals far sooner than on standby units, making overhaul kits a recurring need."
+    },
+    {
+      "title": "Fuel gas quality",
+      "text": "Gas generator sets depend on the quality of their fuel gas. Changes in gas composition and contaminants affect combustion, so spark plugs, valves, cylinder heads and engine oil condition need close monitoring."
+    },
+    {
+      "title": "Heat and high ambient temperatures",
+      "text": "Power plants in hot climates run their engines at high ambient temperatures. Caterpillar offers 3516C cooling systems for ambient temperatures up to 50 °C, and radiator cores, fans, water pumps and thermostats carry the extra thermal load."
+    },
+    {
+      "title": "Coal handling at thermal stations",
+      "text": "Coal yards are dusty and abrasive. Air filters, undercarriage, cutting edges and bucket wear parts on the dozers, loaders and scrapers that work the stockpiles are replaced on a regular cycle."
+    }
+  ],
+  "summary": "MEK Parts supplies genuine Cat® parts for generator sets and their engines, from the C4.4 in small diesel sets to the 3516C, the C175-16 rated up to 3,100 ekW and G3500 gas generator sets such as the G3520H. Relevant parts include injectors, turbochargers, cylinder heads, liner kits, filters and control components. In 2025, Caterpillar reported $10,275 million of Power & Energy sales to power generation users. MEK Parts is independent of Caterpillar; price, availability and lead time are confirmed per quote.",
+  "intro": "Cat® generator sets provide standby, prime and continuous power. Caterpillar's Power & Energy segment portfolio includes reciprocating engine-powered generator sets, turbines and integrated systems for electric power generation, and its external sales to power generation users rose from $7,756 million in 2024 to $10,275 million in 2025. Diesel examples range from the C4.4-powered DE110E3, rated 88 kW standby at 50 Hz, to the 3516C at 2,500 ekW standby and the C175-16 at up to 3,100 ekW at 60 Hz. The G3520H gas generator set delivers 2,519 ekW continuous at 45.3% genset efficiency. Caterpillar states that all 3516C ratings are Tier III/Tier IV compliant per Uptime Institute requirements for data centers. The rating defines the duty: standby sets typically run about 200 hours per year, while prime and continuous sets may run unlimited hours, which drives the wear of injectors, turbochargers, valves and liners. Coal-fired stations add dozers, wheel loaders and coal bowl scrapers for stockpile work.\n\nMEK Parts supplies genuine Cat parts for these engines and machines, sourced through an international network at a discount to dealer list prices. Requests are made via the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "Caterpillar's Power & Energy segment portfolio includes reciprocating engine-powered generator sets, turbines and integrated systems and solutions for the electric power generation industry. In 2025, the segment's external sales to power generation users were $10,275 million, up from $7,756 million in 2024 and $6,362 million in 2023.",
+      "source": {
+        "title": "Caterpillar Inc. Form 10-K 2025 – Segment information (Power & Energy external sales by end user application)",
+        "publisher": "Caterpillar Inc. (filed with the U.S. SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/R32.htm",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar rates the 60 Hz 3516C diesel generator set at 2,500 ekW standby and mission critical, 2,250 ekW prime and 2,050 ekW continuous. Its data sheet states that the set accepts 100% block load in one step, that cooling systems are available for ambient temperatures up to 50 °C, and that, for data center applications, all ratings are Tier III/Tier IV compliant per Uptime Institute requirements.",
+      "source": {
+        "title": "Cat 3516C Diesel Generator Sets, 60 Hz (LEHE1377-08)",
+        "publisher": "Caterpillar",
+        "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE1377-",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar defines standby and mission critical output as available for the duration of an interruption of the normal power source, with typical operation of 200 hours and a maximum of 500 hours per year. Prime output is available for unlimited time at varying load averaging 70% of the rating, and continuous output for unlimited time at non-varying load.",
+      "source": {
+        "title": "Cat 3516C Diesel Generator Sets, 60 Hz (LEHE1377-08)",
+        "publisher": "Caterpillar",
+        "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE1377-",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar offers the C175-16 generator set in ratings from 2,500 to 3,100 ekW at 60 Hz and 1,800 rpm, across standby, mission critical, prime and continuous duty, with a 175 mm bore, 220 mm stroke, 84.7 L displacement and common rail fuel system.",
+      "source": {
+        "title": "C175-16 Generator Set, Electric Power (SS-8096942-1000028916-070)",
+        "publisher": "Caterpillar",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=SS-8096942-1000028916-070.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's 2017 spec sheet rates the Cat G3520H gas generator set at 2,519 ekW continuous at 50 Hz and 1,500 rpm, with 45.3% genset efficiency, 41% thermal efficiency and 86.3% total efficiency.",
+      "source": {
+        "title": "Cat G3520H Gas Generator Sets spec sheet (LEHE1267-00)",
+        "publisher": "Caterpillar (PDF hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/ficha-tecnica/grupo-electrogeno/G3520H.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Among smaller diesel sets, Caterpillar's C4.4-powered DE110E3 diesel generator set is rated 110 kVA (88 kW) standby and 100 kVA (80 kW) prime at 50 Hz.",
+      "source": {
+        "title": "Cat C4.4 Diesel Generator Sets, Standby & Prime 50 Hz (LEHE0707-07)",
+        "publisher": "Caterpillar",
+        "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0707-",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar states that its 637 coal bowl scrapers are built to deliver incoming loose coal to the stockpile, have a heaped capacity of 38 m³ (50 yd³), and provide coal compaction that reduces the risk of spontaneous combustion in coal stockpiles.",
+      "source": {
+        "title": "Cat 637 Coal Bowl Scrapers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=313&pid=125872",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's D9T dozer specification (AEHQ7164-01, 2015) states that Cat Work Tools offers a range of special application blades, including a coal stockpile blade, a landfill blade, a cushion dozer blade, reclamation blades and a wood chip blade.",
+      "source": {
+        "title": "D9T Dozer specifications (AEHQ7164-01, 12-2015)",
+        "publisher": "Caterpillar (PDF hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-31176.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which Cat generator set engines does MEK Parts supply parts for?",
+      "a": "MEK Parts supplies genuine Cat parts for diesel generator set engines from the C4.4 to the 3516 and C175, for other C-series and 3500-series generator set engines, and for G3500 gas generator sets such as the G3520H. Send the engine serial number and the generator set arrangement number with each request. Price, availability and lead time are confirmed per quote."
+    },
+    {
+      "q": "What is the difference between standby, mission critical, prime and continuous ratings?",
+      "a": "Caterpillar defines standby and mission critical output as available for the duration of an interruption of the normal power source, with typical operation of 200 hours per year. Prime output is available for unlimited time at varying load averaging 70% of the rating, and continuous output for unlimited time at non-varying load. Sets on prime or continuous duty therefore accumulate far more running hours and reach overhaul intervals sooner."
+    },
+    {
+      "q": "Can MEK Parts supply parts for data center generator sets?",
+      "a": "Yes, genuine Cat parts for data center generator sets can be requested. Caterpillar states that all 3516C ratings are Tier III/Tier IV compliant per Uptime Institute requirements. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote, so spare parts can be planned around maintenance windows."
+    },
+    {
+      "q": "What should a request for generator set parts include?",
+      "a": "Include the Cat part number if known, the engine serial number, the generator set or engine arrangement number, the quantity and the delivery destination. Photos of the data plate or the old part help when no part number is available. Requests can be sent via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Is MEK Parts affiliated with Caterpillar?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It sources parts through an international network at a discount to dealer list prices. MEK Parts is based in Madeira, Portugal, and is part of MEK Global LLC, whose team has experience in the heavy-machinery field, gained with a Caterpillar dealer."
+    },
+    {
+      "q": "Can generator set parts be shipped to the UAE and other countries?",
+      "a": "Yes. MEK Parts is part of MEK Global LLC, which runs regular weekly air-freight shipments from Europe to the UAE. For every order, the shipping mode, Incoterm and lead time are confirmed in the quote, including for destinations outside the UAE. MEK Parts is based in the EU and delivers in compliance with EU sanctions and export-control law; it does not supply countries or end users subject to EU export bans."
+    }
+  ],
+  "seo": {
+    "title": "Cat Generator Set Parts for Power Plants | MEK Parts",
+    "description": "Genuine Cat parts for diesel and gas generator sets from C4.4 to C175 and G3500: injectors, turbochargers, overhaul kits. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

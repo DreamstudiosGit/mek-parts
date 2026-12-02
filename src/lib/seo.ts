@@ -1,0 +1,193 @@
+import type { Metadata } from 'next'
+import { absoluteUrl, site } from '@/config/site'
+import type { Faq } from './content/schema'
+import { ogPath } from './og-data'
+
+export function pageMetadata({
+  title,
+  description,
+  path,
+  type = 'website',
+  noindex,
+}: {
+  title: string
+  description: string
+  path: string
+  type?: 'website' | 'article'
+  noindex?: boolean
+}): Metadata {
+  const url = absoluteUrl(path)
+  // add the brand suffix only if it fits into ~60 characters (Google truncates beyond that)
+  const fullTitle = /mek parts/i.test(title) || title.length + 12 > 60 ? title : `${title} | MEK Parts`
+  const image = { url: absoluteUrl(ogPath(path)), width: 1200, height: 630, alt: fullTitle }
+  return {
+    title: { absolute: fullTitle },
+    description,
+    alternates: { canonical: url },
+    openGraph: {
+      type,
+      url,
+      title: fullTitle,
+      description,
+      siteName: site.name,
+      locale: site.ogLocale,
+      images: path.startsWith('/legal/') || noindex ? undefined : [image],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: fullTitle,
+      description,
+      images: path.startsWith('/legal/') || noindex ? undefined : [image.url],
+    },
+    // only set on noindex pages, so indexable pages inherit the layout's robots (max-image-preview etc.)
+    ...(noindex ? { robots: { index: false, follow: true } } : {}),
+  }
+}
+
+/* ----------------------------------------------------------------- JSON-LD */
+
+export const ORG_ID = `${site.url}/#organization`
+export const WEBSITE_ID = `${site.url}/#website`
+
+export function organizationLd() {
+  const address = site.legal.countryCode
+    ? {
+        '@type': 'PostalAddress',
+        streetAddress: site.legal.street ?? undefined,
+        postalCode: site.legal.postalCode ?? undefined,
+        addressLocality: site.legal.city ?? undefined,
+        addressRegion: site.legal.region ?? undefined,
+        addressCountry: site.legal.countryCode,
+      }
+    : undefined
+  return {
+    '@type': 'Organization',
+    '@id': ORG_ID,
+    name: site.name,
+    legalName: site.legal.companyName ?? undefined,
+    url: site.url,
+    logo: absoluteUrl('/brand/mek-parts-logo.png'),
+    description: site.description,
+    disambiguatingDescription:
+      'Independent supplier of genuine Caterpillar parts; not affiliated with, authorized or endorsed by Caterpillar Inc.',
+    email: site.contact.email,
+    telephone: site.contact.phone ?? undefined,
+    address,
+    parentOrganization: { '@type': 'Organization', name: site.parent.legalName, url: site.parent.url },
+    employee: site.contactPerson ? { '@type': 'Person', name: site.contactPerson.name, jobTitle: site.contactPerson.role } : undefined,
+    sameAs: [site.social.linkedin].filter(Boolean),
+    areaServed: { '@type': 'Place', name: 'Worldwide' },
+    knowsAbout: [
+      'Genuine Caterpillar parts',
+      'Cat engines',
+      'Cat engine components',
+      'Heavy equipment spare parts',
+      'Mining equipment parts',
+      'Undercarriage',
+      'Ground engaging tools',
+    ],
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        contactType: 'sales',
+        name: site.contactPerson?.name,
+        email: site.contactPerson?.email ?? site.contact.email,
+        telephone: site.contact.phone ?? `+${site.contact.whatsapp}`,
+        availableLanguage: ['English'],
+        areaServed: 'Worldwide',
+      },
+    ],
+  }
+}
+
+export function websiteLd() {
+  return {
+    '@type': 'WebSite',
+    '@id': WEBSITE_ID,
+    url: site.url,
+    name: site.name,
+    publisher: { '@id': ORG_ID },
+    inLanguage: 'en',
+  }
+}
+
+export function breadcrumbLd(items: { name: string; path: string }[]) {
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((it, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: it.name,
+      item: absoluteUrl(it.path),
+    })),
+  }
+}
+
+export function faqLd(faqs: Faq[]) {
+  return {
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  }
+}
+
+export function serviceLd({
+  name,
+  description,
+  path,
+  serviceType,
+  areaServed,
+}: {
+  name: string
+  description: string
+  path: string
+  serviceType: string
+  areaServed?: { type: 'Country' | 'Continent' | 'Place'; name: string }
+}) {
+  return {
+    '@type': 'Service',
+    '@id': `${absoluteUrl(path)}#service`,
+    name,
+    description,
+    serviceType,
+    url: absoluteUrl(path),
+    provider: { '@id': ORG_ID },
+    areaServed: areaServed ? { '@type': areaServed.type, name: areaServed.name } : { '@type': 'Place', name: 'Worldwide' },
+  }
+}
+
+export function articleLd({
+  title,
+  description,
+  path,
+  datePublished,
+  dateModified,
+  author,
+}: {
+  title: string
+  description: string
+  path: string
+  datePublished: string
+  dateModified: string
+  author: string
+}) {
+  return {
+    '@type': 'Article',
+    headline: title,
+    description,
+    mainEntityOfPage: absoluteUrl(path),
+    image: [absoluteUrl(ogPath(path))],
+    datePublished,
+    dateModified,
+    author: { '@type': 'Organization', name: author, url: site.url },
+    publisher: { '@id': ORG_ID },
+    inLanguage: 'en',
+  }
+}
+
+export function graph(...nodes: Array<Record<string, unknown> | null | undefined>) {
+  return { '@context': 'https://schema.org', '@graph': nodes.filter(Boolean) }
+}

@@ -1,0 +1,90 @@
+/**
+ * Post-build quality gate. Run after `npm run build`:
+ *   node scripts/check-site.mjs
+ * Checks every prerendered HTML page for: exactly one <h1>, <title> and meta description
+ * length, canonical URL, valid JSON-LD, trademark notice, forbidden dealer claims,
+ * and that every internal link points to an existing page.
+ */
+import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs'
+import { join, relative, sep } from 'node:path'
+
+const ROOT = join(import.meta.dirname, '..')
+const APP = join(ROOT, '.next', 'server', 'app')
+if (!existsSync(APP)) {
+  console.error('Run `npm run build` first.')
+  process.exit(1)
+}
+
+function walk(dir, out = []) {
+  for (const f of readdirSync(dir)) {
+    const p = join(dir, f)
+    if (statSync(p).isDirectory()) walk(p, out)
+    else if (f.endsWith('.html')) out.push(p)
+  }
+  return out
+}
+
+const pages = walk(APP)
+  .map((file) => {
+    let route = '/' + relative(APP, file).split(sep).join('/').replace(/\.html$/, '')
+    route = route === '/index' ? '/' : `${route}/`
+    return { file, route }
+  })
+  .filter((p) => !p.route.startsWith('/_') && !p.route.startsWith('/og/'))
+
+const routes = new Set(pages.map((p) => p.route))
+const extra = new Set(['/llms.txt', '/llms-full.txt', '/sitemap.xml', '/robots.txt', '/search-index.json', '/api/rfq/', '/world-map.svg'])
+const problems = []
+const warn = (route, msg) => problems.push(`${route}: ${msg}`)
+
+for (const { file, route } of pages) {
+  const html = readFileSync(file, 'utf8')
+  const isNotFound = route.includes('not-found')
+  const h1 = (html.match(/<h1[\s>]/g) || []).length
+  if (h1 !== 1) warn(route, `${h1} <h1> elements`)
+  const title = /<title>([^<]*)<\/title>/.exec(html)?.[1]?.replace(/&amp;/g, '&') ?? ''
+  if (!title) warn(route, 'missing <title>')
+  else if (title.length > 62 && !isNotFound) warn(route, `title ${title.length} chars: "${title}"`)
+  const desc = (/<meta name="description" content="([^"]*)"/.exec(html)?.[1] ?? '')
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+  if (!isNotFound) {
+    if (!desc) warn(route, 'missing meta description')
+    else if (desc.length > 160) warn(route, `description ${desc.length} chars`)
+    if (!/<link rel="canonical"/.test(html) && !route.includes('thanks')) warn(route, 'missing canonical')
+  }
+  for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    try {
+      JSON.parse(m[1])
+    } catch {
+      warn(route, 'invalid JSON-LD')
+    }
+  }
+  if (!/not affiliated with, authorized or endorsed by Caterpillar/.test(html)) warn(route, 'trademark notice missing')
+  const text = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ')
+  if (/MEK Parts (is|as) (an |the )?(authori[sz]ed|official|certified) (Cat|Caterpillar)? ?dealer/i.test(text)) warn(route, 'dealer claim found')
+  if (/\[to be completed\]/.test(text) && !route.startsWith('/legal/')) warn(route, 'placeholder text outside legal pages')
+  for (const m of html.matchAll(/<a\s[^>]*?href="(\/[^"#?]*)/g)) {
+    const href = m[1]
+    if (href.startsWith('/_next') || href.startsWith('/og/') || /\.(png|svg|ico|txt|xml|json|webmanifest)$/.test(href)) continue
+    const norm = href.endsWith('/') ? href : `${href}/`
+    if (!routes.has(norm) && !extra.has(href) && !extra.has(norm)) warn(route, `broken internal link ${href}`)
+  }
+}
+
+// orphan check: every page should be linked from at least one other page
+const linked = new Set()
+for (const { file, route } of pages) {
+  const html = readFileSync(file, 'utf8')
+  for (const m of html.matchAll(/<a\s[^>]*?href="(\/[^"#?]*)/g)) if (m[1] !== route) linked.add(m[1].endsWith('/') ? m[1] : `${m[1]}/`)
+}
+for (const r of routes) if (r !== '/' && !linked.has(r) && !r.includes('not-found') && !r.includes('thanks')) warn(r, 'orphan page (no internal links point here)')
+
+console.log(`Checked ${pages.length} pages.`)
+if (problems.length) {
+  console.log(`\n${problems.length} problem(s):`)
+  for (const p of problems) console.log(' - ' + p)
+  process.exit(1)
+}
+console.log('All checks passed.')

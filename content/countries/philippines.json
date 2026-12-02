@@ -1,0 +1,229 @@
+{
+  "slug": "philippines",
+  "name": "Philippines",
+  "industries": [
+    {
+      "industry": "mining",
+      "headline": "World number two in nickel mining, plus gold, copper, chromite and coal",
+      "text": "The USGS estimates Philippine nickel mine output at 270,000 t in 2025, second only to Indonesia. In 2024 the country mined 33.4 Mt of nickel direct-shipping ore; the largest producers were Taganito in Surigao del Norte, Rio Tuba in Palawan and two producers in Surigao del Sur. As of December 2024 there were also 11 operating gold, 4 chromite, 4 iron ore and 3 copper mines, and Filminera Resources, operator of the Masbate gold mine, was the largest gold producer in 2024. Semirara Mining and Power, which states that it accounts for 97% of Philippine coal production, runs truck-and-shovel open-cut operations on Semirara Island, Antique. Abrasive ore, mud and long shifts wear undercarriage, ground engaging tools and filters.",
+      "regions": ["Surigao del Norte", "Surigao del Sur", "Dinagat Islands", "Palawan", "Masbate", "Antique (Semirara Island)"],
+      "commodities": ["Nickel ore", "Cobalt", "Gold", "Copper", "Chromite", "Silver", "Coal"]
+    },
+    {
+      "industry": "underground-mining",
+      "headline": "Underground copper-gold mining: Didipio (Quirino) and the Padcal mine (Benguet)",
+      "text": "OceanaGold's Didipio gold-copper mine, which the USGS lists in Nagtipunan, Quirino, completed its open pit to final design in May 2017 and now mines underground by long hole open stoping with paste fill at about 1.9 Mt a year. Philex Mining's underground Padcal mine in Benguet accounted for 22% of Philippine copper production in 2022, according to the USGS, which also noted that Padcal was scheduled to cease operations by the end of 2024 unless extended; an extension to 2027 was under consideration. Water, heat and confined headings put load on filters, cooling systems, hoses and drivetrains of underground loaders and trucks.",
+      "regions": ["Nagtipunan, Quirino (Didipio)", "Tuba and Itogon, Benguet (Padcal)"],
+      "commodities": ["Copper", "Gold", "Silver"]
+    },
+    {
+      "industry": "construction",
+      "headline": "Build Better More infrastructure programme and domestic cement production",
+      "text": "The 2027 President's Budget Message proposes Php 1.467 trillion for public infrastructure in 2027 under the Build Better More programme; the Department of Public Works and Highways would receive Php 644.0 billion, and Php 195.0 billion is prioritised for rail transport. The message names the National Capital Region (Php 93.6 billion), Region III (Central Luzon, Php 49.5 billion) and Region IV-A (CALABARZON, Php 49.2 billion) among the regions receiving substantial shares of the infrastructure budget. The USGS estimates 2024 cement output at 26.5 Mt, and a new 3 Mt/yr cement line was commissioned in San Fernando, Cebu, in July 2024. Road, rail and quarry work relies on excavators, dozers, wheel loaders, motor graders and compactors.",
+      "regions": ["National Capital Region", "Central Luzon (Region III)", "CALABARZON (Region IV-A)", "Cebu"],
+      "commodities": ["Cement", "Limestone", "Sand and gravel", "Steel"]
+    },
+    {
+      "industry": "power-generation",
+      "headline": "Fossil-heavy grid and diesel-based power plants on off-grid islands",
+      "text": "Ember data show that fossil fuels generated 77% of Philippine electricity in 2025. Semirara Mining and Power operates four coal-fired units with 900 MW of installed capacity in Calaca, Batangas. On off-grid islands, the National Power Corporation counted 217 missionary-area power plants as of December 2024, with 281.99 MW of diesel and 150.63 MW of bunker/diesel dependable capacity. NPC policy is to no longer procure new diesel generating sets, and NPC is adding diesel-solar-battery hybrid plants; existing diesel units still need filters, fuel system parts and overhaul kits.",
+      "regions": ["Calaca, Batangas", "Palawan", "Mindoro and Romblon", "Masbate", "Basilan"],
+      "commodities": ["Coal", "Diesel", "Bunker fuel", "Solar"]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Port of Manila – Manila International Container Terminal (MICT)",
+      "Manila North Harbor (domestic inter-island cargo)",
+      "Subic Bay – Subic Bay International Terminal",
+      "Batangas – Bauan International Port (RoRo and project cargo)",
+      "Cebu Baseport – Cebu International Port",
+      "Mindanao Container Terminal, Tagoloan (Misamis Oriental)"
+    ],
+    "airports": [
+      "Ninoy Aquino International Airport (NAIA), Manila",
+      "Clark International Airport, Pampanga",
+      "Mactan-Cebu International Airport, Cebu"
+    ],
+    "note": "ICTSI describes the Manila International Container Terminal as the Philippines' largest international container terminal, and Manila North Harbor as the domestic gateway linking Metro Manila to the archipelago. Subic Bay serves northern and central Luzon, and Bauan in Batangas is a roll-on/roll-off and project cargo terminal. NAIA handled about 404,600 t of international air cargo in 2024. Shipping mode, Incoterm and lead time are confirmed per quote.",
+    "sources": [
+      {
+        "title": "Manila International Container Terminal",
+        "publisher": "International Container Terminal Services, Inc. (ICTSI)",
+        "url": "https://www.ictsi.com/our-offering/our-terminals/manila-international-container-terminal",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Manila North Harbor Port, Inc.",
+        "publisher": "International Container Terminal Services, Inc. (ICTSI)",
+        "url": "https://www.ictsi.com/our-offering/our-terminals/manila-north-harbor-port-inc",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Subic Bay International Terminal Corp.",
+        "publisher": "International Container Terminal Services, Inc. (ICTSI)",
+        "url": "https://www.ictsi.com/our-offering/our-terminals/subic-bay-international-terminal-corp",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Bauan International Port, Inc.",
+        "publisher": "International Container Terminal Services, Inc. (ICTSI)",
+        "url": "https://www.ictsi.com/our-offering/our-terminals/bauan-international-port-inc",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Mindanao Container Terminal",
+        "publisher": "International Container Terminal Services, Inc. (ICTSI)",
+        "url": "https://www.ictsi.com/our-offering/our-terminals/mindanao-container-terminal",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "The Cebu Port System",
+        "publisher": "Cebu Port Authority",
+        "url": "https://www.cpa.gov.ph/the-cebu-port-system",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "NAIA Operational Statistics – Cargo",
+        "publisher": "Manila International Airport Authority",
+        "url": "https://www.miaa.gov.ph/images/stories/operational-statistics/20260916_Cargo_Statistics.pdf",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "FedEx Signs Agreement to Expand Philippine Gateway in Clark",
+        "publisher": "Clark International Airport (LIPAD Corp.)",
+        "url": "https://clarkinternationalairport.com/fedex-signs-agreement-to-expand-philippine-gateway-in-clark/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Statistics (cargo section)",
+        "publisher": "Mactan-Cebu International Airport Authority",
+        "url": "https://mciaa.gov.ph/statistics/",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": ["indonesia", "malaysia", "vietnam"],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to buyers in the Philippines, quoted per request. In mining, the USGS ranks the Philippines second in world nickel mine output, and in December 2024 the country had 58 operating metal mines, 36 of them nickel. This page also covers coal, underground copper-gold mining, infrastructure construction and off-grid power. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote.",
+  "intro": "The Philippines mines nickel from laterite deposits. The U.S. Geological Survey estimates national nickel mine output at 270,000 t in 2025, second only to Indonesia, and reports 33.4 Mt of nickel ore mined in 2024, led by mines in Surigao del Norte, Surigao del Sur and Palawan. As of December 2024 the country also had 11 operating gold mines, 4 chromite, 4 iron ore and 3 copper mines. Semirara Mining and Power, which states that it accounts for 97% of national coal production, runs truck-and-shovel open-cut coal operations on Semirara Island, Antique, and OceanaGold's Didipio mine in Quirino works underground by long hole open stoping. Outside mining, the 2027 budget proposal allocates Php 1.467 trillion to public infrastructure, and as of December 2024 the National Power Corporation counted 217 off-grid power plants. Abrasive ore and long operating hours wear undercarriage, ground engaging tools and filters on Cat® machines. MEK Parts supplies genuine Cat parts for these applications, sourced through an international network at a discount to dealer list prices. MEK Parts is part of MEK Global LLC, is based in Madeira, Portugal (EU), delivers in compliance with EU sanctions and export-control law, and is not affiliated with Caterpillar Inc. Requests are made via the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "The USGS estimates that Philippine nickel mine production fell by 24% from 354,000 t in 2024 to 270,000 t in 2025 after multiple mines reported production cuts, leaving the country second only to Indonesia (2.6 million t). A 50-year ban on new mining permits announced in Palawan did not affect existing operations.",
+      "source": {
+        "title": "Mineral Commodity Summaries 2026 – Nickel",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "As of December 2024, the Philippines had 58 operating metal mines (36 nickel, 11 gold, 4 chromite, 4 iron ore and 3 copper) and 59 operating nonmetal mines, according to the USGS. Mined gold output was 28,870 kg in 2024, led by Filminera Resources Corp., operator of the Masbate gold mine, with 6,036 kg.",
+      "source": {
+        "title": "2024 Minerals Yearbook – The Philippines",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-philippines.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In 2024, the Philippines mined 33.4 Mt of nickel direct-shipping ore. The largest producers were Taganito Mining in Surigao del Norte (5.30 Mt), Rio Tuba Nickel in Palawan (4.05 Mt), and CTP Construction and Mining (3.35 Mt) and Carrascal Nickel (2.96 Mt) in Surigao del Sur. Nickel ore exports of 44.5 Mt (wet) went to China (77%) and Indonesia (23%).",
+      "source": {
+        "title": "2024 Minerals Yearbook – The Philippines",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-philippines.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Semirara Mining and Power Corporation states that it accounts for 97% of Philippine coal production. Its truck-and-shovel operations on Semirara Island, Antique, 350 km south of Manila, can produce 16 million metric tons of coal a year, and it operates four coal-fired power units with 900 MW of installed capacity in Calaca, Batangas.",
+      "source": {
+        "title": "Our Business",
+        "publisher": "Semirara Mining and Power Corporation",
+        "url": "https://semiraramining.com/our-business",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "OceanaGold's Didipio gold-copper mine completed its open pit to final design in May 2017 and now mines underground using long hole open stoping with paste fill at about 1.9 Mt a year; surface stockpiles bring combined processing to about 4.0 Mt a year.",
+      "source": {
+        "title": "Didipio Mine",
+        "publisher": "OceanaGold (Philippines) Inc.",
+        "url": "https://didipiomine.com.ph/didipio-mine/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The USGS reports that Philex Mining's Padcal mine in Benguet, an underground mine, accounted for 22% of Philippine copper production in 2022. Its remaining reserves at the end of 2022 were 40.7 Mt grading 0.21 g/t gold and 0.17% copper. The USGS yearbook noted that Padcal was scheduled to cease operations by the end of 2024 and that the company was considering extending operations until 2027.",
+      "source": {
+        "title": "2022 Minerals Yearbook – Philippines",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2022/myb3-2022-philippines.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 2027 President's Budget Message of 11 August 2026 proposes a public infrastructure budget of Php 1.467 trillion for 2027 under the Build Better More programme. The Department of Public Works and Highways is proposed to receive Php 644.0 billion and the Department of Transportation Php 301.0 billion, with Php 195.0 billion prioritised for rail.",
+      "source": {
+        "title": "2027 President's Budget Message",
+        "publisher": "Department of Budget and Management, Republic of the Philippines",
+        "url": "https://www.dbm.gov.ph/wp-content/uploads/Our%20Budget/2027/2027-President%27s-Budget-Message.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The USGS estimates Philippine cement production at 26.5 Mt in 2024, down from 30.0 Mt in 2023. In July 2024, Taiheiyo Cement Philippines commissioned a new 3 Mt/yr production line at its San Fernando cement plant in Cebu.",
+      "source": {
+        "title": "2024 Minerals Yearbook – The Philippines",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-philippines.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "As of December 2024, the National Power Corporation counted 217 power plants (excluding the 95 Masbate PRES areas) in 187 off-grid missionary areas on 165 islands, with dependable capacity of 281.99 MW from diesel and 150.63 MW from bunker/diesel units. NPC policy is to no longer procure new diesel generating sets, and NPC targeted completion of 14 diesel-solar-battery hybrid power plants in 2025.",
+      "source": {
+        "title": "Missionary Electrification Plan 2025–2029",
+        "publisher": "National Power Corporation",
+        "url": "https://www.napocor.gov.ph/wp-content/uploads/Operations/NPC_Missionary_Electrification_Plan_2025-2029.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Fossil fuels generated 77% of the Philippines' electricity in 2025 and low-carbon sources 23%, including 4% from solar and wind, according to Ember.",
+      "source": {
+        "title": "Philippines – electricity country profile",
+        "publisher": "Ember",
+        "url": "https://ember-energy.org/countries-and-regions/philippines-the/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to the Philippines?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts, engines and components to customers in the Philippines, and every request is quoted individually. Price, availability, delivery mode, Incoterm and lead time are confirmed in the quote."
+    },
+    {
+      "q": "Which seaports and airports can receive parts shipments to the Philippines?",
+      "a": "In Manila, ICTSI's Manila International Container Terminal handles international containers and Manila North Harbor handles domestic inter-island cargo. Subic Bay serves northern and central Luzon, Bauan in Batangas is a roll-on/roll-off and project cargo terminal, and the Cebu Baseport includes the Cebu International Port. Air cargo can be routed via NAIA in Manila, which handled about 404,600 t of international cargo in 2024, or Clark International Airport; the delivery point and Incoterm are agreed in each quote."
+    },
+    {
+      "q": "Where are the main nickel mines in the Philippines?",
+      "a": "USGS data list the largest nickel ore producers in 2024 as Taganito Mining in Surigao del Norte, Rio Tuba Nickel in Palawan, and CTP Construction and Mining and Carrascal Nickel in Surigao del Sur. The USGS facilities table also lists nickel mines in the Dinagat Islands, Zambales, Davao Oriental, Eastern Samar and Isabela. A 50-year ban on new mining permits announced in Palawan did not affect existing operations."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer in the Philippines?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It is part of MEK Global LLC and sources genuine Cat parts through an international network at a discount to dealer list prices."
+    },
+    {
+      "q": "What should a buyer in the Philippines send with a parts request?",
+      "a": "Send the Cat part number if known, the machine or engine model and serial number prefix, the quantity and the delivery destination, for example a mine site, Manila, Subic, Batangas or Cebu. Photos of the part and its nameplate help when the part number is missing. Requests can be made via the quote form, WhatsApp or e-mail."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts in the Philippines | MEK Parts",
+    "description": "Genuine Cat parts for nickel, gold and coal mining, construction and power fleets in the Philippines, below dealer list prices. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

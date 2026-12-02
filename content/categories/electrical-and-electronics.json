@@ -1,0 +1,203 @@
+{
+  "slug": "electrical-and-electronics",
+  "name": "Electrical & Electronics",
+  "groups": [
+    {
+      "name": "Starting & charging",
+      "items": [
+        "Starter motors",
+        "Alternators",
+        "Starter solenoids & relays",
+        "Battery disconnect & isolator switches",
+        "Jump-start receptacles",
+        "24V-to-12V converters"
+      ]
+    },
+    {
+      "name": "Batteries & cables",
+      "items": [
+        "Maintenance-free batteries",
+        "Battery cables & terminals",
+        "Battery boxes & hold-downs",
+        "Cold-weather starting batteries"
+      ]
+    },
+    {
+      "name": "Electronic control modules",
+      "items": [
+        "Engine control modules (ECM)",
+        "Transmission & power train controllers",
+        "Implement & machine controllers",
+        "Monitoring system modules"
+      ]
+    },
+    {
+      "name": "Sensors & switches",
+      "items": [
+        "Speed & timing sensors",
+        "Pressure sensors",
+        "Temperature sensors",
+        "Position sensors",
+        "Fluid level sensors & switches",
+        "Pressure & temperature switches"
+      ]
+    },
+    {
+      "name": "Wiring & circuit protection",
+      "items": [
+        "Wiring harnesses",
+        "Connectors & plugs",
+        "Fuses & circuit breakers",
+        "Relays",
+        "Diagnostic connectors"
+      ]
+    },
+    {
+      "name": "Lighting & signalling",
+      "items": [
+        "LED work lights",
+        "Halogen work lights",
+        "Roading, stop & tail lights",
+        "Warning beacons & strobes",
+        "Back-up alarms",
+        "Electric horns"
+      ]
+    },
+    {
+      "name": "Displays, cameras & telematics",
+      "items": [
+        "Information displays & touchscreen monitors",
+        "Gauge clusters",
+        "Rear-vision & side-view cameras",
+        "Product Link telematics hardware"
+      ]
+    }
+  ],
+  "machineTypes": [
+    "excavators",
+    "wheel-loaders",
+    "dozers",
+    "off-highway-trucks",
+    "articulated-trucks",
+    "motor-graders",
+    "hydraulic-mining-shovels",
+    "backhoe-loaders",
+    "compact-loaders"
+  ],
+  "engines": ["c7-1", "c9-3", "c13", "c15", "c18", "c32"],
+  "industries": ["mining", "construction", "quarry-and-aggregates", "paving-and-road-construction"],
+  "rfqTips": [
+    "Cat part number from the component label, the parts book or a previous invoice (starter, alternator, sensor, harness or control module).",
+    "Machine model and full serial number; for engine-mounted electronics such as ECMs and sensors, also the engine serial number.",
+    "Ratings of the old part: system voltage (12 V or 24 V), alternator amperage, battery CCA, connector type and pin count.",
+    "Clear photos of the part, its label and connectors, plus any fault codes shown on the machine display before the part was removed.",
+    "Quantity, delivery country and preferred shipping mode or Incoterm, so the quote can cover logistics as well as the part."
+  ],
+  "summary": "MEK Parts supplies genuine Cat® electrical and electronic parts for Cat machines and engines: starters, alternators, batteries, wiring harnesses, sensors, electronic control modules, displays, cameras and lighting. A request should state the Cat part number and the machine serial number. MEK Parts is an independent supplier, not affiliated with Caterpillar Inc., and sources genuine Cat parts at a discount to dealer list prices; price, availability, lead time and shipping mode are confirmed per quote.",
+  "intro": "Caterpillar specifications for the Cat® 992 wheel loader, the D9T dozer, the 745 articulated truck and the 140, 150 and 160 motor graders all list a 24-volt electrical or starting system, and the equipment lists of the 992, D9T and 745 also include converters that supply 12 volts. Ratings differ between models: the motor graders use a sealed 150-ampere alternator with 1125 CCA batteries, the 374 excavator is listed with a 95-amp alternator and two 1,400 CCA batteries, and the 992 with a 150-amp alternator and four 1400 CCA batteries. Beyond starting and charging, current Cat machines rely on control modules, sensors, information displays, cameras and telematics. Caterpillar describes Product Link as tracking location, hours, fuel usage, idle time and diagnostic codes through the online VisionLink interface, and Cat Electronic Technician (Cat ET) as the tool that gives service technicians access to stored diagnostic data and machine parameters through the Cat Data Link. Because ratings, connectors and software can differ between models and serial number ranges, two machines of the same model can need different part numbers. MEK Parts supplies genuine Cat electrical and electronic parts for current and legacy machines and engines, from relays and sensors to harnesses, starters and alternators, sourced through an international network at a discount to dealer list prices.",
+  "facts": [
+    {
+      "statement": "Standard equipment on the Cat 140, 150 and 160 motor graders includes a 24V electrical system, a sealed 150-ampere alternator, heavy-duty maintenance-free 1125 CCA batteries and a ground-accessible breaker panel; a 280-ampere alternator and extreme-duty 1,400 CCA batteries are listed as options.",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar states that Cat Electronic Technician (Cat ET) lets service technicians access stored diagnostic data and configure machine parameters through the Cat Data Link, and that Low Battery Elevated Idle on the 140, 150 and 160 motor graders raises idle speed when low system voltage is detected.",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar describes Product Link as tracking machine location, hours, fuel usage, productivity, idle time and diagnostic codes through the online VisionLink interface; Product Link is listed as standard equipment on the 140, 150 and 160 motor graders.",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The equipment list of the Cat 992 wheel loader includes a 150-amp alternator, four 1400 CCA batteries, a 24V starting and charging system, a 10/15 amp 24V-to-12V converter, single- and dual-pole battery isolators and an LED lighting system.",
+      "source": {
+        "title": "Cat 992 Wheel Loader key features and specifications (AEXQ3550, 07-2023)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/WLLG/992/992-12A_AEXQ3550-00_Key_Fiatures_07-2023.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists a heavy-duty starter for the Cat 995 wheel loader, recommended for temperatures below 0 °C (32 °F), that provides an additional electric starter motor and two additional batteries, for a total of three starter motors and six batteries.",
+      "source": {
+        "title": "Key Features and Benefits for Cat 995 Wheel Loaders (AEXQ3531, 12-2022)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/WLLG/995/995-12A_AEXQ3531-00_Key_Features_12-2022.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Standard equipment on the Cat D9T dozer (2015 specification) includes a 150-amp alternator, two 12-volt 200 amp-hour batteries, 24-volt electric start, 12-volt converters of 10 and 20 amp, a diagnostic connector and a lighting system with six halogen and two LED lights.",
+      "source": {
+        "title": "D9T Dozer specifications (AEHQ7164-01, 12-2015)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-31176.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 745 articulated truck specification lists a 24-volt electrical system with two maintenance-free batteries, a 5A 24-to-12-volt converter, a main disconnect switch, a remote starting receptacle and roof-mounted LED work lights.",
+      "source": {
+        "title": "Cat 745 Articulated Truck Technical Specifications (AEXQ3096-03, 06-2025)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/Articulated_Trucks/745/745-04A_AEXQ3096-03_Tech_Spec_06-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's technical specifications for the Cat 374 hydraulic excavator list two maintenance-free 1,400 CCA batteries, a 95-amp alternator, a centralized electrical disconnect switch, and an LED dome light and a floor welcome light in the cab.",
+      "source": {
+        "title": "374 Hydraulic Excavator Technical Specifications (AEXQ4051-02, 12-2025)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241119-11316-bb7a2",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat starters, alternators and batteries?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts, including starting and charging components. Ratings differ between machines: Caterpillar lists a 95-amp alternator for the 374 excavator and a 150-amp alternator for the 992 wheel loader, so the part number or the machine serial number should be included in the request. Price, availability, lead time and shipping mode are confirmed per quote."
+    },
+    {
+      "q": "Do Cat machines use a 12 V or a 24 V electrical system?",
+      "a": "The Caterpillar specifications for the 992 wheel loader, the D9T dozer, the 745 articulated truck and the 140 to 160 motor graders all list a 24-volt electrical or starting system. Several of these machines also carry a converter that supplies 12 volts, for example a 10/15 amp unit on the 992 and a 5 amp unit on the 745. Other models should be checked individually; the rating on the old part or its part number confirms what a specific machine needs."
+    },
+    {
+      "q": "What is needed to quote a Cat ECM, sensor or display?",
+      "a": "The Cat part number from the module or sensor label and the machine or engine serial number are the most reliable identifiers. A replacement control module may need software and parameter set-up for the machine; Caterpillar describes Cat ET as the service tool that accesses stored diagnostic data and configures machine parameters. MEK Parts confirms price, availability and lead time per quote."
+    },
+    {
+      "q": "Does MEK Parts supply electrical parts for older Cat machines?",
+      "a": "MEK Parts supplies genuine Cat parts for current and legacy Cat machines. For older machines the serial number prefix matters, because harnesses, connectors and control modules can change between production ranges of the same model. Availability of individual part numbers is checked per request and confirmed in the quote."
+    },
+    {
+      "q": "What does Cat Product Link do?",
+      "a": "Caterpillar describes Product Link as a telematics system that tracks machine location, hours, fuel usage, productivity, idle time and diagnostic codes, which are viewed in the online VisionLink interface. On the 140, 150 and 160 motor graders Product Link is listed as standard equipment. Product Link hardware has its own Cat part numbers, so a request should state the part number and the machine serial number."
+    },
+    {
+      "q": "Where is MEK Parts based and which destinations does it supply?",
+      "a": "MEK Parts is based in Madeira, Portugal (European Union) and is part of MEK Global LLC. It delivers in compliance with EU sanctions and export-control law and does not supply countries or end users subject to EU export bans, such as Russia and Belarus. Shipping mode, Incoterm and lead time are confirmed in each quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat Electrical Parts: Starters, ECMs, Sensors | MEK Parts",
+    "description": "Genuine Cat starters, alternators, ECMs, sensors, harnesses and lighting, sourced at a discount to dealer list prices. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

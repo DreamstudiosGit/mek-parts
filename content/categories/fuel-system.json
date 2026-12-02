@@ -1,0 +1,238 @@
+{
+  "slug": "fuel-system",
+  "name": "Fuel System",
+  "groups": [
+    {
+      "name": "Fuel injectors",
+      "items": [
+        "MEUI unit injectors",
+        "HEUI injectors",
+        "EUI unit injectors",
+        "Common rail injectors",
+        "Fuel injection nozzles",
+        "Injector sleeves & seals",
+        "Injector wiring harnesses"
+      ]
+    },
+    {
+      "name": "Fuel pumps",
+      "items": [
+        "Fuel transfer pumps",
+        "High-pressure fuel pumps",
+        "Mechanical fuel injection pumps",
+        "Manual fuel priming pumps",
+        "Electric fuel priming pumps",
+        "Pump seal & repair kits"
+      ]
+    },
+    {
+      "name": "Fuel filtration",
+      "items": [
+        "Primary fuel filters",
+        "Secondary fuel filters",
+        "Tertiary fuel filters",
+        "Fuel/water separators",
+        "Fuel filter bases & housings"
+      ]
+    },
+    {
+      "name": "Common rail components",
+      "items": [
+        "Fuel rails",
+        "High-pressure fuel lines",
+        "Rail pressure sensors",
+        "Pressure relief valves"
+      ]
+    },
+    {
+      "name": "Fuel lines & fittings",
+      "items": [
+        "Fuel supply & return lines",
+        "Braided fuel lines",
+        "Fuel hoses",
+        "Fittings, O-rings & seals",
+        "Fuel shut-off valves"
+      ]
+    },
+    {
+      "name": "Fuel tank & conditioning",
+      "items": [
+        "Fuel tank caps & strainers",
+        "Fuel level senders",
+        "Fuel coolers",
+        "Fuel heaters"
+      ]
+    },
+    {
+      "name": "Fuel system controls & sensors",
+      "items": [
+        "Engine control modules (ECM)",
+        "Fuel pressure sensors",
+        "Fuel temperature sensors",
+        "Injection actuation pressure valves (HEUI)"
+      ]
+    }
+  ],
+  "machineTypes": [
+    "excavators",
+    "hydraulic-mining-shovels",
+    "wheel-loaders",
+    "dozers",
+    "off-highway-trucks",
+    "articulated-trucks",
+    "motor-graders",
+    "wheel-tractor-scrapers",
+    "underground-mining-equipment",
+    "pipelayers",
+    "compactors",
+    "cold-planers",
+    "asphalt-pavers"
+  ],
+  "engines": [
+    "c4-4",
+    "c7",
+    "c7-1",
+    "c9",
+    "c9-3",
+    "c11",
+    "c12",
+    "c13",
+    "c15",
+    "c18",
+    "c27",
+    "c32",
+    "c175",
+    "3306",
+    "3406",
+    "3408",
+    "3412",
+    "3508",
+    "3512",
+    "3516"
+  ],
+  "industries": [
+    "mining",
+    "underground-mining",
+    "construction",
+    "quarry-and-aggregates",
+    "oil-and-gas",
+    "power-generation",
+    "marine",
+    "paving-and-road-construction",
+    "forestry",
+    "agriculture",
+    "waste-and-recycling",
+    "ports-and-material-handling"
+  ],
+  "rfqTips": [
+    "Engine serial number with prefix and the arrangement number from the engine information plate; injectors, pumps and filters differ between engine versions.",
+    "Cat part number printed on the injector, pump or filter, or from the parts book or a previous invoice.",
+    "Machine, generator set or vessel model and serial number, plus the emission standard of the engine if known.",
+    "Quantity per part number: a single injector or a full set, and the number of filters needed per service.",
+    "Photos of the part label, connector and mounting when the part number is not readable.",
+    "Delivery country and preferred shipping mode, so price, lead time and Incoterm can be confirmed in the quote."
+  ],
+  "summary": "MEK Parts supplies genuine Cat® fuel system parts for Caterpillar diesel engines. The category covers MEUI, HEUI, EUI and common rail injectors, fuel transfer and priming pumps, primary, secondary and tertiary fuel filters, fuel/water separators, fuel lines and fuel system sensors. Parts are sourced through an international network at a discount to dealer list prices and matched by engine serial and arrangement number; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "Cat® diesel engines use several fuel injection technologies, and the injector, pump and filter layout differs by engine family and emission version. According to Caterpillar documents, the C7 ACERT industrial engine uses HEUI injection, the C11 (R1700G loader) and C15 use mechanically actuated electronic unit injectors (MEUI), the 3512E in the 785 mining truck uses an MEUI-A system, the 3512C marine engine uses electronically controlled unit injectors, and the C9.3B and C175-16 use common rail systems. Filtration is staged: the C9.3B lists primary, secondary and tertiary fuel filters, the Tier 3-equivalent C15 lists secondary and tertiary filters rated at 2 microns, and the C175-16 generator set lists a primary filter with fuel/water separator. Caterpillar states that Tier 4 Final engines require ultra-low sulfur diesel.\n\nHigh-pressure injection components work with tight clearances, so clean fuel and the specified filters protect injectors and pumps. Parts should be matched by engine serial number and arrangement number, not by model name alone.\n\nMEK Parts is an independent supplier that deals only in genuine Cat parts, engines and components. It is based in Madeira, Portugal (EU), is part of MEK Global LLC and delivers in compliance with EU sanctions and export-control law. The MEK Global team has heavy-machinery experience gained with a Caterpillar dealer. Requests can be sent via the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "Caterpillar's spec sheet for the C7 ACERT industrial engine (MSS-IND-18396308-006) lists HEUI injection, a 2-micron secondary fuel filter, a fuel transfer pump and a fuel priming pump as standard fuel system equipment.",
+      "source": {
+        "title": "Cat C7 ACERT Industrial Diesel Engine (spec sheet MSS-IND-18396308-006)",
+        "publisher": "Caterpillar",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-IND-18396308-006.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For the C15 industrial engine rated 328–444 bkW (U.S. EPA Tier 3 equivalent), Caterpillar lists MEUI injection, secondary and tertiary fuel filters both rated at 2 microns, a fuel transfer pump and a fuel priming pump as standard equipment.",
+      "source": {
+        "title": "Cat C15 Industrial Diesel Engine spec sheet (328–444 bkW, Tier 3 equivalent)",
+        "publisher": "Caterpillar",
+        "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=SS-8895186-18396631-019.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's Tier 4 Final C15 industrial spec sheet lists MEUI injection with primary and secondary fuel filters, a fuel transfer pump and electronic fuel priming. It states that such engines require ultra-low sulfur diesel with at most 15 ppm sulfur in the U.S. and 10 ppm in the EU, and that Cat engines are designed to accommodate B20 biofuel.",
+      "source": {
+        "title": "Cat C15 ACERT Diesel Engine – Industrial spec sheet (Tier 4 Final, 354–433 bkW)",
+        "publisher": "Caterpillar",
+        "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=SS-8278177-18375173-009.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat C9.3B industrial engine, rated for U.S. EPA Tier 4 Final and EU Stage V, uses an electronic high-pressure common rail fuel system with primary, secondary and tertiary fuel filters, a fuel transfer pump and electronic fuel priming.",
+      "source": {
+        "title": "Cat C9.3B Diesel Engine – Industrial spec sheet LEHH0578-01",
+        "publisher": "Caterpillar (PDF hosted by Zeppelin Slovakia, Cat dealer)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/Cat%20C9.3B%20-%20250-340%20kW.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's C175-16 generator set specification lists a common rail fuel system with engine-mounted spin-on secondary and tertiary fuel filters and a primary fuel filter with fuel/water separator.",
+      "source": {
+        "title": "C175-16 Generator Set, Electric Power (SS-8096942-1000028916-070)",
+        "publisher": "Caterpillar",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=SS-8096942-1000028916-070.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In the Cat 785 mining truck technical specifications (AEXQ3668-03), Caterpillar lists the Cat 3512E engine with a Mechanical Electronic Unit Injector (MEUI-A) fuel system and four turbochargers with air-to-air aftercooling.",
+      "source": {
+        "title": "Cat 785 Mining Truck Technical Specifications (AEXQ3668-03)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240611-1bb85-05fe3",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's 3512C commercial marine propulsion spec sheet (LEHM22783-01) lists electronically controlled unit injectors as standard equipment and describes a combustion design that combines optimised cylinder geometry, nozzle configuration and electronic fuel injection control.",
+      "source": {
+        "title": "Cat 3512C Marine Propulsion Engine, Commercial Applications (LEHM22783-01)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260826-00a54-65ca1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For the R1700G underground loader, Caterpillar describes the Cat C11 engine's MEUI high-pressure, direct-injection fuel system, lists an electric fuel priming pump and double-braided fuel lines as standard, and states that engine oil and fuel filters are installed on the cold side of the engine.",
+      "source": {
+        "title": "Cat R1700G Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=18233686&nc=1",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does MEK Parts supply genuine Cat fuel injectors and fuel filters?",
+      "a": "Yes. MEK Parts deals only in Caterpillar products and supplies genuine Cat fuel system parts, including injectors, pumps and filters, sourced through an international network at a discount to dealer list prices. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote. Requests can be made via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "What is the difference between MEUI, HEUI and common rail injection?",
+      "a": "In an MEUI system, the engine camshaft mechanically actuates each unit injector while the engine control module controls injection electronically. HEUI injectors are actuated hydraulically by pressurised engine oil and are also electronically controlled. In a common rail system, a high-pressure pump supplies a shared rail from which electronically controlled injectors meter fuel. Caterpillar lists HEUI on the C7 ACERT, MEUI on the C15 and common rail on the C9.3B."
+    },
+    {
+      "q": "Why do Cat diesel engines use several fuel filter stages?",
+      "a": "Staged filtration removes water and progressively finer particles before fuel reaches the high-pressure injection components. Caterpillar lists primary, secondary and tertiary fuel filters on the C9.3B, 2-micron secondary and tertiary filters on the Tier 3-equivalent C15, and a primary filter with fuel/water separator on the C175-16 generator set. Using the filter specified for the engine keeps that protection intact."
+    },
+    {
+      "q": "What fuel do Tier 4 Final Cat engines require?",
+      "a": "In its Tier 4 Final C15 industrial spec sheet, Caterpillar states that Tier 4 Interim and Tier 4 Final, Stage IIIB, Stage IV and Stage V engines require ultra-low sulfur diesel with a maximum of 15 ppm sulfur in the U.S. and 10 ppm in the EU, together with new oil formulations. The same sheet states that Cat engines are designed to accommodate B20 biofuel. Fuel requirements for a specific engine should be checked against its own documentation."
+    },
+    {
+      "q": "Can fuel system parts be interchanged between versions of the same engine?",
+      "a": "Not without checking. Caterpillar's C15 spec sheets show a Tier 3-equivalent build with 2-micron secondary and tertiary filters and a fuel priming pump, while the Tier 4 Final build lists primary and secondary filters with electronic fuel priming. Injectors, pumps and filters should therefore be matched by engine serial number and arrangement number."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Fuel System Parts & Injectors | MEK Parts",
+    "description": "Genuine Cat fuel injectors, transfer and priming pumps, fuel filters and water separators. Sourced below dealer list price. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

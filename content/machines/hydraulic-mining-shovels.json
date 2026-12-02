@@ -1,0 +1,307 @@
+{
+  "slug": "hydraulic-mining-shovels",
+  "name": "Hydraulic Mining Shovels",
+  "models": [
+    {
+      "model": "6015",
+      "engine": "Cat C27",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Bucket payload (backhoe)", "value": "14.6 t (16.1 US tons)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 6015 Hydraulic Mining Shovel - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=130421",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "6020",
+      "engine": "Cat C32B (spec table: C32 ACERT)",
+      "engineSlug": "c32",
+      "keySpec": { "label": "Bucket payload (backhoe)", "value": "21.6 t (23.8 US tons)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 6020 Hydraulic Mining Shovel - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=124120",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "6030",
+      "engine": "2 x Cat C27",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Bucket payload (face shovel)", "value": "30 t (33 US tons)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 6030 Hydraulic Mining Shovel - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=102960",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "6040",
+      "engine": "2 x Cat C32B",
+      "engineSlug": "c32",
+      "keySpec": { "label": "Bucket payload (face shovel)", "value": "40 t (44 US tons)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 6040 Hydraulic Mining Shovel - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=131020",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "6060",
+      "engine": "2 x Cat 3512E",
+      "engineSlug": "3512",
+      "keySpec": { "label": "Bucket payload (face shovel)", "value": "61 t (67 US tons)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 6060 Hydraulic Mining Shovel - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=104540",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "6060 Electric",
+      "engine": "2 x 1,000 kW electric motors (no diesel engine)",
+      "engineSlug": null,
+      "keySpec": { "label": "Bucket payload (face shovel)", "value": "61 t (67 US tons)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 6060 Electric Hydraulic Mining Shovel - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=131600",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "6015B",
+      "engine": "Cat C27",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Bucket payload", "value": "14.6 t (16.1 US tons)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 6015B Hydraulic Mining Shovel (2015, Tier 4 Final, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=1000012100&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "6020B",
+      "engine": "Cat C32 ACERT",
+      "engineSlug": "c32",
+      "keySpec": { "label": "Bucket payload", "value": "21.6 t (23.8 US tons)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 6020B Hydraulic Mining Shovel (2013, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=18436200&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "6040 / 6040 FS (2012)",
+      "engine": "2 x Cat C32",
+      "engineSlug": "c32",
+      "keySpec": { "label": "Bucket payload (backhoe)", "value": "39.6 t (43.7 US tons)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 6040/6040 FS Hydraulic Mining Shovel (2012, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=18316373&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "6060 / 6060 FS (2012)",
+      "engine": "2 x Cat 3512C",
+      "engineSlug": "3512",
+      "keySpec": { "label": "Bucket payload", "value": "61.2 t (67.5 US tons)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 6060/6060 FS Hydraulic Mining Shovel (2012, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=18313392&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "6050 / 6050 FS",
+      "engine": "2 x Cummins K1500E or 2 x Cummins QSK38",
+      "engineSlug": null,
+      "keySpec": { "label": "Bucket payload (backhoe)", "value": "50.4 t (55.6 US tons)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 6050/6050 FS Hydraulic Mining Shovel (2014, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=18560111&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "6090 FS",
+      "engine": "2 x Cummins QSK60",
+      "engineSlug": null,
+      "keySpec": { "label": "Bucket payload", "value": "93.6 t (103 US tons)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 6090 FS Hydraulic Mining Shovel (2013, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=18490663&nc=1",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "ground-engaging-tools",
+    "undercarriage",
+    "hydraulics",
+    "hoses-and-couplings",
+    "engine-parts",
+    "fuel-system",
+    "filters-and-fluids",
+    "drivetrain",
+    "electrical-and-electronics",
+    "seals-gaskets-and-hardware",
+    "structures-and-components",
+    "cab-and-operator-station",
+    "overhaul-kits"
+  ],
+  "wearPoints": [
+    {
+      "title": "Bucket and ground engaging tools",
+      "text": "Teeth, adapters, lip shrouds and side protectors on face shovel and backhoe buckets are in direct contact with blasted rock, so abrasive or high-impact material shortens their replacement intervals."
+    },
+    {
+      "title": "Undercarriage",
+      "text": "Track pads, rollers, idlers, sprockets and travel drives carry the full machine weight on uneven pit floors. Abrasive fines and frequent repositioning at the face accelerate wear on these components."
+    },
+    {
+      "title": "Hydraulic pumps, cylinders and hoses",
+      "text": "Main pumps, cylinders, control valves and high-pressure hoses work under continuous high load. Contaminated or overheated oil degrades seals and wears pump and valve components, so filtration and hose condition need regular attention."
+    },
+    {
+      "title": "Swing system",
+      "text": "The swing ring, swing gearboxes and swing motors absorb cyclic loads in every dig-and-dump cycle. Worn gear teeth, bearing play and leaking seals are typical findings at inspection."
+    },
+    {
+      "title": "Front attachment pins and bushings",
+      "text": "Pins and bushings in the boom, stick and bucket linkage articulate under high breakout forces. Worn bushings increase play and, if left unchecked, can damage the bores of the structure."
+    },
+    {
+      "title": "Engines, cooling and filtration",
+      "text": "Diesel shovels run long shifts in dusty pits, so air and fuel filters, injectors, turbochargers and radiator cores need regular service. Twin-engine models carry two sets of these engine wear components."
+    }
+  ],
+  "industries": ["mining"],
+  "summary": "MEK Parts, based in Madeira, Portugal (EU), supplies genuine Cat® parts for Cat hydraulic mining shovels: the current 6015, 6020, 6030, 6040, 6060 and 6060 Electric, and legacy models such as the 6015B, 6020B and the 2012-spec 6040 and 6060. Caterpillar lists Cat C27, C32B and 3512E engines for the current diesel models. MEK Parts sources genuine Cat parts at a discount to dealer list prices; price, availability, lead time and shipping are confirmed per quote.",
+  "intro": "Caterpillar's spec pages list the current Cat® hydraulic mining shovels as the 6015, 6020, 6030, 6040, 6060 and 6060 Electric. Listed bucket payloads include 14.6 t for the 6015 backhoe and 61 t for the 6060 face shovel; Caterpillar describes the 6060 as tailor-made for mines using 240-ton (218-tonne) haul trucks. The 6015 uses one Cat C27 engine. For the 6020, the overview names a new C32B engine while the spec table lists a C32 ACERT. The 6030, 6040 and 6060 carry twin engines: two C27, two C32B and two 3512E respectively, while the 6060 Electric uses two 1,000 kW electric motors. Engine generations matter when ordering: the 2012-spec 6040 was listed with two C32 engines, the 2012-spec 6060 with two 3512C, and Caterpillar's non-current pages list Cummins engines for the 6050 and 6090 FS. Wear parts include bucket teeth, undercarriage, hydraulics, swing components, filters and engine parts. MEK Parts is an independent supplier of genuine Cat parts, based in Madeira, Portugal (EU), and part of MEK Global LLC; deliveries comply with EU sanctions and export-control law. The MEK Global team has experience in the heavy-machinery field gained with a Caterpillar dealer. Buyers request quotes via the quote form, WhatsApp or e-mail; the machine serial number and part numbers make a quote precise.",
+  "facts": [
+    {
+      "statement": "Caterpillar lists the current Cat 6015 with one Cat C27 engine rated at 824 hp (615 kW) gross (SAE J1995) in the U.S. EPA Tier 4 Final version and 839 hp (626 kW) in the version equivalent to U.S. EPA Tier 2.",
+      "source": {
+        "title": "Cat 6015 Hydraulic Mining Shovel - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=130421",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "On the current Cat 6020 spec page, Caterpillar states that the new C32B engine offers greater durability and reliability than its predecessor and meets emission standards without the need for DEF; the spec table lists a C32 ACERT with 1,040 hp (776 kW) gross (SAE J1995) in the version equivalent to U.S. EPA Tier 2.",
+      "source": {
+        "title": "Cat 6020 Hydraulic Mining Shovel - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=124120",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's current spec page for the Cat 6040 lists two Cat C32B engines with 2,079 hp (1,550 kW) engine output (SAE J1995) and states that the machine can run with only one engine active to maintain production or move away from the face for repair.",
+      "source": {
+        "title": "Cat 6040 Hydraulic Mining Shovel - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=131020",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The current Cat 6060 is listed with two Cat 3512E engines, 3,015 hp (2,248 kW) gross output (SAE J1995) in the highly regulated rating and a 61 t (67 US ton) face shovel bucket payload; Caterpillar describes it as tailor-made for mines using 240-ton (218-tonne) haul trucks.",
+      "source": {
+        "title": "Cat 6060 Hydraulic Mining Shovel - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=104540",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's 2012 spec page for the 6060/6060 FS lists two Cat 3512C engines with 2,996 hp (2,236 kW) gross output (SAE J1995), with emissions equivalent to U.S. EPA Tier 2.",
+      "source": {
+        "title": "Cat 6060/6060 FS Hydraulic Mining Shovel (2012, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=18313392&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the Cat 6060 Electric with two squirrel-cage induction motors, a rated output of 2 x 1,000 kW, a rated current of 235 A at 6.0 kV and a bucket capacity of 34 m³ (44.5 yd³).",
+      "source": {
+        "title": "Cat 6060 Electric Hydraulic Mining Shovel - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=131600",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's non-current spec page for the 6090 FS (2013, Tier 2) lists two Cummins QSK60 engines with 3,360 kW (4,500 hp) total rated power, a 52 m³ (68 yd³) face shovel bucket and an operating weight of 1,000 t.",
+      "source": {
+        "title": "Cat 6090 FS Hydraulic Mining Shovel (2013, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=18490663&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's non-current spec page for the 6050/6050 FS lists two Cummins K1500E (Tier 1) or two Cummins QSK38 (Tier 2) engines with 1,880 kW (2,520 hp), plus an electric-drive 6050 AC version with a 1,600 kW motor.",
+      "source": {
+        "title": "Cat 6050/6050 FS Hydraulic Mining Shovel (2014, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=18560111&nc=1",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engines power the current Cat hydraulic mining shovels?",
+      "a": "According to Caterpillar's current spec pages, the 6015 uses one Cat C27, the 6030 two C27, the 6040 two C32B and the 6060 two 3512E engines. The 6020 page names a C32B in its overview and a C32 ACERT in its spec table, and the 6060 Electric uses two 1,000 kW electric motors instead of diesel engines. Ratings differ between highly and lesser regulated versions, so the serial number decides which engine arrangement and parts apply."
+    },
+    {
+      "q": "Does MEK Parts supply parts for older shovels such as the 6015B, 6020B or the 2012-spec 6060?",
+      "a": "Yes, MEK Parts quotes genuine Cat parts for legacy models on request. Engine generations changed over time: Caterpillar lists two C32 engines for the 2012-spec 6040 and two C32B for the current 6040, and two 3512C engines for the 2012-spec 6060 against two 3512E today. Sending the serial number avoids ordering parts for the wrong generation. Availability and lead time are confirmed per quote."
+    },
+    {
+      "q": "The 6050 and 6090 FS have Cummins engines. What can MEK Parts quote for them?",
+      "a": "Caterpillar's non-current spec pages list Cummins engines for the 6050 and the 6090 FS. MEK Parts deals only in Caterpillar products, so parts for these Cummins engines are outside its range. For other components on these machines, send the part numbers and serial number; whether genuine Cat parts are available is confirmed per quote."
+    },
+    {
+      "q": "What information is needed for an accurate quote on hydraulic mining shovel parts?",
+      "a": "Send the Cat part number, the machine model and serial number, the configuration (face shovel, backhoe or electric drive), the quantity and the delivery destination. Photos help with structural or hydraulic components that have no readable part number. Price, availability, lead time, shipping mode and Incoterm are confirmed in the quote."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is not affiliated with Caterpillar Inc. It is based in Madeira, Portugal (EU), and is part of MEK Global LLC, whose team has experience in the heavy-machinery field gained with a Caterpillar dealer. Parts are sourced through an international sourcing network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Cat Hydraulic Mining Shovel Parts | MEK Parts",
+    "description": "Genuine Cat parts for 6015, 6020, 6030, 6040 and 6060 hydraulic mining shovels and legacy models: engine, hydraulics, GET. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

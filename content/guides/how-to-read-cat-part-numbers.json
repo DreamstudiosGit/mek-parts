@@ -1,0 +1,209 @@
+{
+  "slug": "how-to-read-cat-part-numbers",
+  "title": "How to read a Cat part number: where to find it and how to avoid errors",
+  "description": "Where to find a Cat® part number, how it differs from the serial number, what superseded numbers mean and how to avoid copying errors before ordering.",
+  "author": "MEK Parts Technical Team",
+  "datePublished": "2026-11-24",
+  "dateModified": "2026-11-24",
+  "readingMinutes": 9,
+  "keyTakeaways": [
+    "A Cat part number identifies the part; the serial number (PIN) identifies the machine it must fit. A precise quote request includes both.",
+    "Places to find the number: the label or tag on the part itself, SIS 2.0 parts manuals, a serial-number search on parts.cat.com, and previous invoices for the same machine.",
+    "Cat dealer pages print part numbers such as 153-5720, 9X-9730 or 1R-1807, and sometimes without a hyphen (1623300). These are examples, not a published format rule.",
+    "Older numbers can be superseded by newer ones. Send the number as found, say where it came from, and have the current number confirmed against the serial number.",
+    "Typical copying mistakes: letters read as digits, dropped or swapped characters, dealer suffixes copied into the number, or an engine serial number entered as the machine serial number."
+  ],
+  "sections": [
+    {
+      "heading": "Part number, serial number, model: three different identifiers",
+      "body": "A Cat® part number identifies one specific part, kit or assembly. It is not the same as the machine model (for example a 320 excavator) and not the same as the machine serial number. A quote request should keep the three apart.\n\n- **Part number:** identifies the part itself. It is the number used to order, search parts.cat.com and look up Cat parts manuals.\n- **Serial number / PIN:** identifies the individual machine. According to [Warren CAT](https://www.warrencat.com/parts/online-partstore/), the Product Identification Number (PIN) on the machine's serial number plate has 8 or 17 characters depending on when the machine was built: models built before 2002 have 8 characters, newer models 17. An 8-character PIN is the serial number; for a 17-character PIN, the last eight characters are the serial number.\n- **Engine serial number:** engines have their own serial number plate. Warren CAT notes that the number is typically labelled \"Serial Number\" or abbreviated as \"S/N\" or \"SER. NO\", and warns that a label titled \"Serial Number\" may be the engine serial number, not the machine serial number.\n\n[Thompson Machinery](https://thompsonmachinery.com/about-us/blog/finding-the-best-cat-parts/) adds that machines carry several identification numbers (main machine, engine and larger systems) and that the primary PIN drives the parts lookup. In short: the part number answers \"which part?\", the serial number answers \"which machine must it fit?\". A precise quote needs both.",
+      "table": null
+    },
+    {
+      "heading": "Where to find a Cat part number",
+      "body": "A Cat part number can be found in several places. It is good practice to take it from one of them and cross-check it against another.\n\n1. **On the part, its label or its tag.** [Gregory Poole](https://www.gregorypoole.com/benefits-of-used-parts/) notes that a part number can be found in the owner's manual or directly on the component being replaced. Cat hydraulic hoses are a clear case: [Finning](https://www.finning.com/en_CA/parts/maintenance-products/hydraulics.html) states that the Cat part number is on the hose label, and [Foley](https://www.foleyinc.com/parts/hose-shop/) describes a metal tag on factory-installed hoses whose single number identifies all components and build specifications.\n2. **Parts manuals in Cat SIS 2.0.** Cat SIS 2.0 is an online service reference tool for Cat products, and its parts manuals can be used to double-check a part number (see the next section).\n3. **parts.cat.com.** The Cat online parts store can be searched by part number, keyword or category, and filtered by the machine's serial number or model.\n4. **The QR code on newer machines.** [WesTrac](https://www.westrac.com.au/blog/get-instant-access-to-parts-and-support-information-with-new-qr-codes) reported in July 2023 that QR codes added to new Cat machines open a serial-number-specific page on parts.cat.com with access to the parts manual, maintenance kits and SIS 2.0.\n5. **Previous invoices and maintenance records.** If the same part was bought before, the earlier invoice or work order is a practical source. Check that it belongs to the same machine serial number.\n\nWhen the part number cannot be found, Gregory Poole's advice is to use the machine's serial or model number to find the right part instead.",
+      "table": null
+    },
+    {
+      "heading": "Using Cat SIS 2.0 and parts.cat.com to confirm the number",
+      "body": "[Warren CAT](https://www.warrencat.com/parts/resources/cat-sis/) describes Cat SIS 2.0 as an online electronic service reference tool with service information for Cat products from 1977 to today, including 1.5 million part numbers. Access is tiered:\n\n- **Level 1 (free):** a basic version available by creating an account on parts.cat.com. It includes parts identification, kits information and microfiche, among other items.\n- **Level 2 (paid):** a full subscription with an annual fee, which Warren CAT sells to its customers.\n\n[Toromont Cat](https://www.toromontcat.com/parts/cat-parts-online) lists what parts.cat.com offers for identifying parts: search by part number, keyword or category; saving a serial number or model to find parts that fit the equipment; diagrams that show individual parts and part groupings; the free, parts-only version of SIS 2.0 and parts manuals; and quick ordering by entering part numbers or uploading a file.\n\nTwo features help when checking a number:\n\n- **Serial-number filtering.** Thompson Machinery states that the serial number is the most precise way to find compatible parts and that the serial number filter on parts.cat.com marks verified-to-fit parts with a green checkmark.\n- **Parts manuals as a second check.** [Gregory Poole](https://www.gregorypoole.com/parts/buy-parts-online/) advises searching with the full serial number (or at least the model number), using the verification checkmark, and referencing SIS parts manuals to double-check the exact part number before ordering.\n\nModel-only searches are possible, but the dealers quoted above rank the full serial number as the more precise input. Use it whenever it is available.",
+      "table": null
+    },
+    {
+      "heading": "What Cat part numbers look like: examples, not a rule",
+      "body": "The sources reviewed for this guide do not include a published Caterpillar numbering specification, so this guide does not claim one. What can be shown is how genuine Cat part numbers are printed on Cat dealer pages.\n\nIn the examples below, the number is printed as a short prefix, a hyphen and four digits. The prefix is either three digits (153-5720) or a digit followed by a letter (9X-9730, 1R-1807). Numbers also appear without a hyphen: Hastings Deering, for example, writes a hose part number as 1623300.\n\nTwo practical consequences follow:\n\n- **Letters are part of the number.** Copying 1R-1807 as 11-1807 produces a different number.\n- **Dealer suffixes are not part of the Cat number.** Some dealers add their own codes for a service or exchange variant. [Hastings Deering](https://www.hastingsdeering.com.au/parts/genuine-cat-parts/hose-and-couplings) asks customers to add \"_111\" to a hose part number to order a pressure-tested hose, and Finning lists an exchange cylinder as 6058795-EXC while showing the Cat new part number as 6058795.",
+      "table": {
+        "caption": "Cat part numbers as printed on Cat dealer pages (observations, not a format rule)",
+        "columns": ["As printed", "Item", "Where it appears", "What it shows"],
+        "rows": [
+          ["153-5720", "Heavy-duty battery, BCI group 8D", "Hastings Deering battery table", "Three-digit prefix, hyphen, four digits"],
+          ["9X-9730", "Heavy-duty battery, BCI group 4D", "Hastings Deering battery table", "Digit-and-letter prefix, hyphen, four digits"],
+          ["1R-1807", "Advanced Efficiency engine oil filter", "Stowers CAT filter page", "Digit-and-letter prefix, hyphen, four digits"],
+          ["1623300", "Hose part number used as an example", "Hastings Deering hose page", "Number printed without a hyphen"],
+          ["1623300_111", "Pressure-tested version of that hose", "Hastings Deering hose page", "Dealer ordering suffix added to the number"],
+          ["6058795-EXC", "Exchange blade lift cylinder", "Finning exchange listing", "Exchange suffix on a dealer listing; Cat new part number shown as 6058795"]
+        ]
+      }
+    },
+    {
+      "heading": "Superseded and replaced part numbers",
+      "body": "Part numbers are not frozen. In parts catalogues, a number is called superseded when a newer number replaces it, for example after a design change; the old number then points to the current one. Cat dealer sources show that this history is kept for Cat parts:\n\n- [Barloworld Equipment](https://barloworld-equipment.com/insights/news/streamlining-parts-procurement-in-mining-and-construction) wrote in June 2025 that parts.cat.com holds information on over 1.6 million active and inactive service parts.\n- [MacAllister Machinery](https://www.macallister.com/parts-service/parts-solutions/buy-parts-online/) lists current replacement part information among the benefits of buying genuine Cat parts through parts.cat.com.\n- Dealer listings show the link directly: [Finning's exchange listing](https://www.finning.com/en_CA/parts/ExchangePart/cyl-blade-lift-6058795-exc.html) for blade lift cylinder 6058795-EXC carries the note \"Supersedes 5530359-EXC\".\n\nHow to handle a superseded number when buying:\n\n1. Send the number exactly as found and say where it came from (part label, old invoice, parts manual).\n2. Add the machine model and full serial number so the current number can be confirmed for that machine.\n3. Do not assume that old and new parts look identical or are interchangeable in every direction; confirm fit against the serial number.\n4. Record both numbers in the maintenance file, so the next order starts from the current number.",
+      "table": null
+    },
+    {
+      "heading": "Common transcription errors and how to avoid them",
+      "body": "[Barloworld Equipment](https://barloworld-equipment.com/insights/news/streamlining-parts-procurement-in-mining-and-construction) points out that a misplaced digit in a part number can result in receiving the wrong component. Such errors are easy to make when a number is copied by hand from a worn plate, a photo or an old printout. Patterns to watch for:\n\n- **Letters read as digits, and the reverse:** O and 0, I and 1, S and 5, B and 8, Z and 2 are easy to confuse in handwriting or on worn labels. Because Cat numbers can contain letters (9X-9730, 1R-1807), do not \"correct\" a letter into a digit.\n- **Dropped or swapped characters:** 153-5720 copied as 153-5702 or 15-5720 points to a different number.\n- **Formatting differences:** dealer pages print Cat numbers both with a hyphen (153-5720) and without (1623300). Compare two numbers character by character rather than by their overall shape.\n- **Dealer suffixes copied into the Cat number:** codes such as \"_111\" (Hastings Deering's pressure-test ordering suffix) or \"-EXC\" (as listed by Finning for an exchange part) are not part of the Cat new part number.\n- **Wrong serial number:** Warren CAT warns that a plate labelled \"Serial Number\" may belong to the engine, not the machine. Thompson Machinery adds that identification plates can wear over time.\n\nThe simplest safeguard is a photo: send a clear picture of the label, tag or plate together with the typed number. Hastings Deering, for example, asks hose customers buying in store to take a clear photo of the hose label.",
+      "table": null
+    },
+    {
+      "heading": "Reman and exchange parts: why the number on the core matters",
+      "body": "Remanufactured and exchange parts add a second reason to record numbers carefully. Cat dealers can publish core acceptance criteria that refer to the part number of the returned core. [Stowers CAT](https://www.stowerscat.com/parts/re-manufactured-parts/piston-packs/), for example, states that to receive a full refund a Cat piston pack core must have an acceptable Caterpillar part number, be fully assembled and complete, have a matched rod and end cap, and have an unbent, unbroken connecting rod.\n\nExchange and reman items can also carry numbers that differ from the new part. Finning's exchange listings show separate fields for the Cat new part number and the Cat Reman number. When requesting a reman or exchange item, state which version is wanted and give the number from the old part.",
+      "table": null
+    },
+    {
+      "heading": "What to send for a precise quote",
+      "body": "A complete request for genuine Cat parts contains:\n\n- Part number(s) exactly as found, with the source (label, tag, invoice, parts manual) and any older number on file\n- Quantity per part number\n- Machine make, model and full serial number (PIN)\n- For engine parts: engine serial number and arrangement number\n- A short plain-language description, for example \"blade lift cylinder\" or \"engine oil filter\"\n- Photos of the part label or tag and of the serial number plate\n\nDealer quote forms ask for the same details. The parts quote form of [Kelly Tractor](https://www.kellytractor.com/parts-service/parts/quote/quote-form/), for example, requests make, model, machine serial number, engine serial number, arrangement number, quantity, part number and description.\n\nMEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. Requests can be sent through the quote form, WhatsApp or e-mail. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote.",
+      "table": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the serial number on the machine plate the same as a part number?",
+      "a": "No. The serial number, or Product Identification Number (PIN), identifies the machine; the part number identifies the part. According to Warren CAT, machines built before 2002 carry an 8-character PIN and newer machines a 17-character PIN, whose last eight characters are the serial number. Both numbers are needed for a precise quote."
+    },
+    {
+      "q": "What should a quote request include if only an old or superseded Cat part number is known?",
+      "a": "The number exactly as it appears on the part, label, invoice or parts manual, together with the machine model and full serial number. The serial number allows the current number to be confirmed for that machine. In a MEK Parts quote, price, availability, lead time, shipping mode and Incoterm are confirmed per request."
+    },
+    {
+      "q": "Where is the part number on a Cat hydraulic hose?",
+      "a": "On the hose itself. Finning states that the Cat part number is on the hose label, and Foley describes a metal tag on factory-installed hoses carrying a single part number that identifies all components and build specifications. A clear photo of the label or tag is the most reliable way to pass it on."
+    },
+    {
+      "q": "Is a paid Cat SIS subscription needed to look up part numbers?",
+      "a": "Not necessarily. Warren CAT describes a free Level 1 version of Cat SIS 2.0, available by creating an account on parts.cat.com, which includes parts identification and kits information. The full Level 2 version is a paid subscription with an annual fee, which Warren CAT sells. Toromont Cat also describes a free, parts-only version of SIS 2.0 on parts.cat.com."
+    },
+    {
+      "q": "What if the part number on the old part is worn or missing?",
+      "a": "Use the machine serial number instead. Gregory Poole recommends the serial or model number when the part number cannot be found, and Thompson Machinery notes that parts diagrams help when a part has to be identified by what it looks like rather than by its number. Photos of the old part and of the serial number plate also help."
+    },
+    {
+      "q": "Does MEK Parts supply aftermarket parts that cross-reference Cat numbers?",
+      "a": "No. MEK Parts deals only in Caterpillar products and supplies genuine Cat parts, sourced at a discount to dealer list prices through an international sourcing network. A Cat part number in a request is quoted as the genuine Cat part."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cat Online Parts Store: Buy Cat Parts Online (FAQ: How do I find the right Cat part number?)",
+      "publisher": "Warren CAT",
+      "url": "https://www.warrencat.com/parts/online-partstore/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Cat SIS 2.0: Service Information System",
+      "publisher": "Warren CAT",
+      "url": "https://www.warrencat.com/parts/resources/cat-sis/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Cat Parts: Order Cat Parts Online",
+      "publisher": "Toromont Cat",
+      "url": "https://www.toromontcat.com/parts/cat-parts-online",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "How to Find the Best Cat Parts for Your Machine (4 September 2026)",
+      "publisher": "Thompson Machinery",
+      "url": "https://thompsonmachinery.com/about-us/blog/finding-the-best-cat-parts/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Benefits of Buying Used Cat Parts (27 March 2025)",
+      "publisher": "Gregory Poole",
+      "url": "https://www.gregorypoole.com/benefits-of-used-parts/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Buy Cat Parts Online: Parts.Cat.Com (FAQ)",
+      "publisher": "Gregory Poole",
+      "url": "https://www.gregorypoole.com/parts/buy-parts-online/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Hydraulic Hoses and Couplings",
+      "publisher": "Finning",
+      "url": "https://www.finning.com/en_CA/parts/maintenance-products/hydraulics.html",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Hydraulic Hose Shop: Cat Hoses & Couplings",
+      "publisher": "Foley, Inc.",
+      "url": "https://www.foleyinc.com/parts/hose-shop/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Cat Hydraulic Hoses & Couplings",
+      "publisher": "Hastings Deering",
+      "url": "https://www.hastingsdeering.com.au/parts/genuine-cat-parts/hose-and-couplings",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Cat Batteries: battery specification tables",
+      "publisher": "Hastings Deering",
+      "url": "https://www.hastingsdeering.com.au/parts/genuine-cat-parts/cat-batteries",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Oil & Lube Filters",
+      "publisher": "Stowers CAT",
+      "url": "https://www.stowerscat.com/parts/oil-lube-filters/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "6058795-EXC Exchange Part (blade lift cylinder)",
+      "publisher": "Finning",
+      "url": "https://www.finning.com/en_CA/parts/ExchangePart/cyl-blade-lift-6058795-exc.html",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Order Genuine Cat Parts Online",
+      "publisher": "MacAllister Machinery",
+      "url": "https://www.macallister.com/parts-service/parts-solutions/buy-parts-online/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Streamlining Parts Procurement in Mining and Construction (30 June 2025)",
+      "publisher": "Barloworld Equipment",
+      "url": "https://barloworld-equipment.com/insights/news/streamlining-parts-procurement-in-mining-and-construction",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Get instant access to parts and support information with new QR codes (24 July 2023)",
+      "publisher": "WesTrac",
+      "url": "https://www.westrac.com.au/blog/get-instant-access-to-parts-and-support-information-with-new-qr-codes",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Piston Packs (Cat Reman core criteria)",
+      "publisher": "Stowers CAT",
+      "url": "https://www.stowerscat.com/parts/re-manufactured-parts/piston-packs/",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Parts Quote Request",
+      "publisher": "Kelly Tractor Co.",
+      "url": "https://www.kellytractor.com/parts-service/parts/quote/quote-form/",
+      "accessed": "2026-11"
+    }
+  ],
+  "related": {
+    "engines": [],
+    "partCategories": ["hoses-and-couplings", "filters-and-fluids", "hydraulics", "electrical-and-electronics", "engine-parts"],
+    "machineTypes": [],
+    "industries": []
+  },
+  "seo": {
+    "title": "How to Read a Cat Part Number | MEK Parts",
+    "description": "Find a Cat® part number on labels, in SIS 2.0 or on parts.cat.com, handle superseded numbers and avoid copying errors. Request a quote for genuine Cat parts."
+  }
+}

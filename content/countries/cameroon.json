@@ -1,0 +1,246 @@
+{
+  "slug": "cameroon",
+  "name": "Cameroon",
+  "industries": [
+    {
+      "industry": "mining",
+      "headline": "Iron ore, gold and marble projects alongside artisanal gold mining",
+      "text": "Cameroon's 2022 EITI report describes the mining sector as dominated by artisanal and semi-mechanised gold mining, with industrial projects developing. Listed conventions include the Kribi-Lobe iron project (Sinosteel Cam), with 632.82 Mt of magnetite ore reserves and 4 Mt a year of concentrate planned, and the Mbalam iron project (Cameroon Mining Company), with 805 Mt at 62.3% iron grade and 2–3 Mt a year of direct-shipping ore planned. USGS lists the Colomine gold mine in the East Region. Excavators, loaders and trucks in hard-rock and overburden work wear undercarriage, ground engaging tools, hydraulic hoses and filters.",
+      "regions": [
+        "Kribi-Lobe",
+        "Mbalam",
+        "Colomine (East Region)",
+        "Biou Sud (South Region)",
+        "Bidzar (North Region)"
+      ],
+      "commodities": [
+        "Iron ore",
+        "Gold",
+        "Marble",
+        "Bauxite"
+      ]
+    },
+    {
+      "industry": "quarry-and-aggregates",
+      "headline": "Cement plants, limestone, pumice and construction sand",
+      "text": "USGS estimates that Cameroon produced 5.0 Mt of hydraulic cement in 2024, up from 4.0 Mt in 2023, together with 1.72 Mt of construction sand, 940,000 t of pumice and related materials and 200,000 t of crushed limestone. Cement plants listed by USGS are at Bonaberi and Douala, Nomayos near Yaoundé, Figuil and Kribi, and CIMENCAM is also listed with quarries at Figuil, Biou Sud, Bidzar and Foumbot. Loaders and excavators at these pits and quarries wear bucket teeth, cutting edges, hydraulic hoses and filters.",
+      "regions": [
+        "Douala (Bonaberi)",
+        "Nomayos",
+        "Figuil",
+        "Kribi",
+        "Foumbot"
+      ],
+      "commodities": [
+        "Cement",
+        "Limestone",
+        "Pumice (pozzolan)",
+        "Sand and gravel",
+        "Marble"
+      ]
+    },
+    {
+      "industry": "oil-and-gas",
+      "headline": "Offshore and onshore oil, gas and the Chad–Cameroon pipeline",
+      "text": "Cameroon's oil activity is concentrated in the Rio del Rey and Douala/Kribi-Campo basins. Total liquid hydrocarbon output was 24.95 million barrels in 2022, 2.58% below 2021, which the EITI report attributes mainly to ageing fields. Remaining oil reserves in concessions were estimated at 284.36 million barrels at the end of 2021. The 1,070 km Chad–Cameroon pipeline runs from Doba to Kribi, and Sanaga Sud gas reaches the Kribi power plant through the Bipaga–Mpolongwe pipeline. Generator sets, gas compression and site support machines need filters, fuel system parts and overhaul kits at regular intervals.",
+      "regions": [
+        "Rio del Rey basin",
+        "Douala/Kribi-Campo basin",
+        "Kribi"
+      ],
+      "commodities": [
+        "Crude oil",
+        "Condensate",
+        "Natural gas"
+      ]
+    },
+    {
+      "industry": "power-generation",
+      "headline": "Hydropower growth, gas-fired generation at Kribi and standby power",
+      "text": "The U.S. International Trade Administration reports Cameroon's hydropower potential at about 115,000 GWh a year, of which only 4% is developed, and lists the Nachtigal project at 420 MW. The government aims to add at least 3,500 MW of generation capacity over the coming decade, and the sector faces frequent outages and low rural electrification. The Kribi gas-fired plant had an initial capacity of 216 MW, with a 114 MW extension cited in the EITI report. Standby generator sets and earthmoving fleets on plant and dam sites need engine, fuel system and filter parts.",
+      "regions": [
+        "Kribi"
+      ],
+      "commodities": [
+        "Hydropower",
+        "Natural gas"
+      ]
+    },
+    {
+      "industry": "ports-and-material-handling",
+      "headline": "Port expansion at Kribi and multi-terminal Douala",
+      "text": "Phase II of the Port Autonome de Kribi was launched on 9 May 2025 at an investment of about USD 793 million, with a 715 m quay, 16 m depth alongside and a 51 ha platform. The port has received the MSC TÜRKIYE, a ship able to carry nearly 24,000 TEU. The Port of Douala lists container, multipurpose, timber, hydrocarbon, ore and LNG terminals among its specialised terminals. Loaders and material-handling machines at bulk, timber and ore terminals need engine, hydraulic and filter parts matched to the serial number prefix.",
+      "regions": [
+        "Kribi",
+        "Douala"
+      ],
+      "commodities": [
+        "Containers",
+        "Timber",
+        "Hydrocarbons",
+        "Ore"
+      ]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Douala (Littoral Region)",
+      "Kribi (South Region), Phase II operations launched 2025"
+    ],
+    "airports": [
+      "Douala International Airport",
+      "Yaoundé-Nsimalen International Airport",
+      "Garoua International Airport"
+    ],
+    "note": "Douala and Kribi are the main seaports. Kribi Phase II launched on 9 May 2025 with a 715 m quay, and the port recorded 268,026 t of transit traffic for Chad, the Central African Republic and Congo in 2023. Cameroon's airports handled 20,329 t of cargo in 2024, over 96% on international routes, and Douala airport accounted for 53.94% of passengers. Shipping mode, Incoterm and lead time are confirmed per quote.",
+    "sources": [
+      {
+        "title": "Phase 2: le Port Autonome de Kribi change de palier",
+        "publisher": "Port Autonome de Kribi (PAK)",
+        "url": "https://pak.cm/fr/phase-2-le-port-autonome-de-kribi-change-de-palier/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Statistiques générales (transit traffic 2018–2023)",
+        "publisher": "Port Autonome de Kribi (PAK)",
+        "url": "https://pak.cm/fr/apropos/statistiques-generales/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Terminaux (specialised terminals)",
+        "publisher": "Port Autonome de Douala (PAD)",
+        "url": "https://pad.cm/fr/terminaux/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Aéroports du Cameroun",
+        "publisher": "Cameroon Civil Aviation Authority (CCAA)",
+        "url": "https://www.ccaa.aero/index.php/fr/aviation-civile-au-cameroun-aeroports-du-cameroun",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Statistiques sur le transport aérien (2024 bulletin)",
+        "publisher": "Cameroon Civil Aviation Authority (CCAA)",
+        "url": "https://www.ccaa.aero/index.php/fr/espace-informations-statitiques-sur-le-transport-aerien",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": [
+    "nigeria",
+    "gabon"
+  ],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to customers in Cameroon, sourced through an international network at a discount to dealer list prices. Relevant sectors include iron ore and gold mining projects, cement and aggregates, oil and gas, power generation and the port at Kribi. USGS estimates that Cameroon produced 5.0 Mt of cement in 2024. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote, in compliance with EU sanctions and export-control law.",
+  "intro": "USGS estimates that Cameroon produced 5.0 Mt of hydraulic cement in 2024, up from 4.0 Mt in 2023, while nonfuel minerals contributed only about 0.2% of GDP. Mining is dominated by artisanal and semi-mechanised gold production, but mining agreements for bauxite, gold, iron ore and marble were signed between 2019 and 2024, and the Kribi-Lobe and Mbalam iron projects list planned outputs of 4 Mt and 2–3 Mt a year. Oil and gas, concentrated in the Rio del Rey and Douala/Kribi-Campo basins, produced 24.95 million barrels of liquid hydrocarbons in 2022, and the Chad–Cameroon pipeline ends at Kribi, where Phase II of the port was launched in May 2025. Abrasive quarry material, long haul cycles and standby power duty wear undercarriage, ground engaging tools, filters, hydraulics and engine components on Cat® machines, and each replacement part has to match the machine's serial number prefix. MEK Parts, part of MEK Global LLC and based in Madeira, Portugal, deals only in genuine Cat parts, engines and components and is not affiliated with Caterpillar Inc. Deliveries comply with EU sanctions and export-control law; price, availability, lead time, shipping mode and Incoterm are confirmed in each quote.",
+  "facts": [
+    {
+      "statement": "USGS reports that in 2024 Cameroon was the world's 12th-ranked producer of pumice (pozzolan), with 1.8% of global production. Nonfuel mineral production was about 0.2% (estimated) of GDP, diamond, gold and sapphire came from artisanal and small-scale miners, and between 2019 and 2024 companies signed mining agreements for bauxite, gold, iron ore and marble. A new Mining Code was enacted on 19 December 2023.",
+      "source": {
+        "title": "2024 Minerals Yearbook – Cameroon (Overview)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-cameroon.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "USGS estimates Cameroon's 2024 output at 5,000,000 t of hydraulic cement (4,000,000 t in 2023), 1,720,000 t of construction sand, 940,000 t of pumice and related materials and 200,000 t of crushed limestone. Primary aluminium output was 28,600 t in 2024, down from 47,200 t in 2023, and mine gold output was 855 kg.",
+      "source": {
+        "title": "2024 Minerals Yearbook – Cameroon (Production table)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-cameroon.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "USGS lists cement plants at Bonaberi near Douala, Nomayos near Yaoundé, Figuil, Kribi and Douala, operated by CIMENCAM, CIMAF, CIMPOR Cameroon, Dangote Cement Cameroon, Egin, Medcem Cameroun and MIRA. It also lists a 100,000 t aluminium smelter at Edéa, the Colomine gold mine in the East Region, and CIMENCAM quarries at Figuil, Biou Sud, Bidzar and Foumbot.",
+      "source": {
+        "title": "2024 Minerals Yearbook – Cameroon (Facilities table)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-cameroon.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to Cameroon's 2022 EITI report, the mining sector is dominated by artisanal and semi-mechanised gold mining. The Kribi-Lobe iron project (Sinosteel Cam) lists 632.82 Mt of magnetite ore reserves at 33% iron and 4 Mt a year of concentrate planned; the Mbalam project (Cameroon Mining Company) lists 805 Mt at 62.3% iron grade and 2–3 Mt a year of direct-shipping ore planned.",
+      "source": {
+        "title": "Rapport ITIE Cameroun 2022 (mining exploration activities and major projects)",
+        "publisher": "Initiative pour la Transparence dans les Industries Extractives du Cameroun (EITI)",
+        "url": "https://eiti.org/sites/default/files/Rapport-ITIE-Cameroun-2022_11.03.2025_0.pdf?hash=1756807200",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 2022 EITI report states that total liquid hydrocarbon production reached 24.95 million barrels in 2022, down about 2.58% from 25.61 million barrels in 2021. The Rio del Rey and Douala/Kribi-Campo basins are described as the most exploited in the country, and remaining oil reserves in concessions were estimated at 284.36 million barrels at the end of 2021.",
+      "source": {
+        "title": "Rapport ITIE Cameroun 2022 (hydrocarbons sector overview and production)",
+        "publisher": "Initiative pour la Transparence dans les Industries Extractives du Cameroun (EITI)",
+        "url": "https://eiti.org/sites/default/files/Rapport-ITIE-Cameroun-2022_11.03.2025_0.pdf?hash=1756807200",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 2022 EITI report states that the Chad–Cameroon pipeline is 1,070 km long from the Doba fields to Kribi, with an 890 km Cameroonian section operated by COTCO. The Bipaga–Mpolongwe gas pipeline, commissioned on 25 February 2013, carries Sanaga Sud gas to the Kribi thermal power plant, whose initial capacity was 216 MW; a 114 MW extension is cited.",
+      "source": {
+        "title": "Rapport ITIE Cameroun 2022 (hydrocarbon transport revenues; energy policy)",
+        "publisher": "Initiative pour la Transparence dans les Industries Extractives du Cameroun (EITI)",
+        "url": "https://eiti.org/sites/default/files/Rapport-ITIE-Cameroun-2022_11.03.2025_0.pdf?hash=1756807200",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The U.S. International Trade Administration reports Cameroon's hydropower potential at about 115,000 GWh a year, of which only 4% is developed. The government aims to add at least 3,500 MW of generation capacity over the coming decade, the Nachtigal project is listed at 420 MW, and the sector faces frequent outages.",
+      "source": {
+        "title": "Cameroon – Energy (Country Commercial Guide)",
+        "publisher": "U.S. International Trade Administration",
+        "url": "https://www.trade.gov/country-commercial-guides/cameroon-energy",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The U.S. International Trade Administration reports that in 2024 mineral fuels including oil were Cameroon's top export at $3.50 billion, 48.6% of exports, with crude petroleum exports of $2.1 billion. It describes the Chad–Cameroon oil pipeline and the Port of Douala as part of the country's regional energy and transport infrastructure.",
+      "source": {
+        "title": "Cameroon – Market Overview (Country Commercial Guide)",
+        "publisher": "U.S. International Trade Administration",
+        "url": "https://www.trade.gov/country-commercial-guides/cameroon-market-overview",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Port Autonome de Kribi reports that Phase II operations were launched on 9 May 2025, at an investment of about USD 793 million. It includes a 715 m quay with 16 m depth alongside, a 51 ha platform and STS gantry, RTG and mobile cranes, and the MSC TÜRKIYE, a ship able to carry nearly 24,000 TEU, docked at the port.",
+      "source": {
+        "title": "Phase 2: le Port Autonome de Kribi change de palier",
+        "publisher": "Port Autonome de Kribi (PAK)",
+        "url": "https://pak.cm/fr/phase-2-le-port-autonome-de-kribi-change-de-palier/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to Cameroon?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for customers in Cameroon on request, and price, availability, delivery mode, Incoterm and lead time are confirmed in each quote. MEK Parts is based in Madeira, Portugal, in the European Union, and all deliveries are subject to EU sanctions and export-control law."
+    },
+    {
+      "q": "How do Cat parts reach Cameroon?",
+      "a": "Douala and Kribi are the main seaports. The Port of Douala lists container, multipurpose, timber, hydrocarbon and ore terminals, and Phase II of the Port Autonome de Kribi was launched on 9 May 2025 with a 715 m quay. Douala, Yaoundé-Nsimalen and Garoua are listed international airports, and MEK Parts confirms the shipping mode and Incoterm in each quote."
+    },
+    {
+      "q": "Which sectors shape Cat parts demand in Cameroon?",
+      "a": "Sourced sectors include cement and aggregates (5.0 Mt of cement estimated by USGS for 2024), iron ore and gold mining projects, oil and gas in the Rio del Rey and Douala/Kribi-Campo basins, hydropower and gas-fired power, and port expansion at Kribi. This describes the sectors only and does not indicate which equipment any operator uses or that it buys from MEK Parts."
+    },
+    {
+      "q": "What should I send to get a precise quote for Cat parts in Cameroon?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the quantity and the delivery location. If the part number is unclear, add photos of the part and the machine's nameplate. For engine parts, the engine serial number helps to identify the correct arrangement."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts for Cameroon | MEK Parts",
+    "description": "Genuine Cat parts for mining, quarry, oil and gas, power and port equipment in Cameroon, below dealer list prices. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

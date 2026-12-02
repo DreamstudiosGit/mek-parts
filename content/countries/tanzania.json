@@ -1,0 +1,216 @@
+{
+  "slug": "tanzania",
+  "name": "Tanzania",
+  "industries": [
+    {
+      "industry": "mining",
+      "headline": "Gold mining in north-western Tanzania, open-pit and underground",
+      "text": "Tanzania mines gold, silver, copper, diamonds, tanzanite, coal and gypsum; USGS reports gold mine output of 59,638 kg in 2021. Operating gold mines in north-western Tanzania include Geita (AngloGold Ashanti) in Geita Region, part of the Lake Victoria goldfields, North Mara (Barrick) in Tarime district, Mara Region, and Bulyanhulu (Barrick) in Kahama district, Shinyanga Region. Geita uses conventional truck-and-shovel open-pit mining plus underground stoping, and North Mara combines the Nyabirama open pit with the Gokona underground mine. Parts demand in such operations typically covers ground engaging tools, undercarriage, hydraulics and engine components.",
+      "regions": [
+        "Lake Victoria goldfields",
+        "Geita Region",
+        "Mara Region (Tarime district)",
+        "Shinyanga Region (Kahama district)"
+      ],
+      "commodities": ["Gold", "Silver", "Copper", "Diamonds", "Tanzanite", "Coal", "Gypsum"]
+    },
+    {
+      "industry": "construction",
+      "headline": "Standard Gauge Railway, cement and crushed-stone output",
+      "text": "Tanzania Railways Corporation plans the Standard Gauge Railway as a network of at least 2,561 km linking Dar es Salaam with Mwanza, Kigoma and Katavi. The main line is built in sections: Dar es Salaam–Morogoro (300 km), Morogoro–Makutupora, Makutupora–Tabora, Tabora–Isaka and Isaka–Mwanza. USGS data show cement output of 6.53 million tonnes and an estimated 6.8 million tonnes of crushed limestone in 2021. Earthworks, quarrying and haulage on projects of this kind typically involve excavators, dozers, wheel loaders, motor graders and trucks.",
+      "regions": ["Dar es Salaam", "Morogoro", "Tabora", "Mwanza"],
+      "commodities": ["Cement", "Crushed limestone", "Sand and gravel"]
+    },
+    {
+      "industry": "power-generation",
+      "headline": "Natural gas and hydropower in main-grid electricity generation",
+      "text": "According to the Energy and Water Utilities Regulatory Authority (EWURA), natural gas supplied 67.1% of main-grid electricity generation in FY 2023/24 and hydropower 32.4%, and installed capacity of entities generating electricity for sale reached 2,411.33 MW by June 2024. The gas is produced from the Songo Songo field in Lindi Region and the Mnazi Bay field in Mtwara Region. The Ministry of Energy lists the Julius Nyerere Hydropower Project in Pwani Region at 2,115 MW, from nine 235 MW units. Generator sets and gas engines in this sector need filters, fuel-system components and overhaul parts.",
+      "regions": [
+        "Pwani Region (Julius Nyerere Hydropower Project)",
+        "Lindi Region (Songo Songo)",
+        "Mtwara Region (Mnazi Bay)"
+      ],
+      "commodities": ["Natural gas"]
+    },
+    {
+      "industry": "ports-and-material-handling",
+      "headline": "Dar es Salaam, Tanga and Mtwara seaports",
+      "text": "Tanzania Ports Authority describes Dar es Salaam as the principal port, handling about 95% of Tanzania's international trade, with a rated capacity of 14.1 million tonnes of dry cargo and 6.0 million tonnes of bulk liquid cargo. It also serves landlocked Zambia, DR Congo, Burundi, Rwanda, Malawi, Uganda and Zimbabwe. The authority lists Tanga, on the northern coast, with a capacity of 3 million tonnes, and Mtwara in the south with a grain facility and an inland container depot. Port cargo-handling machines wear hydraulic, drivetrain and engine components.",
+      "regions": ["Dar es Salaam", "Tanga", "Mtwara"],
+      "commodities": ["Dry cargo", "Liquid bulk", "Containers", "Grain"]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": ["Dar es Salaam", "Tanga", "Mtwara"],
+    "airports": [
+      "Julius Nyerere International Airport, Dar es Salaam",
+      "Kilimanjaro International Airport"
+    ],
+    "note": "Dar es Salaam is Tanzania's principal port and, according to Tanzania Ports Authority, handles about 95% of the country's international trade; it also serves landlocked countries including Zambia, DR Congo, Malawi and Rwanda. The authority also operates Tanga on the northern coast and Mtwara in the south. AngloGold Ashanti puts the Geita gold mine roughly 1,200 km from Dar es Salaam. Tanzania Airports Authority publishes cargo tonnage statistics for both international airports listed. Shipping mode and Incoterm are confirmed per quote.",
+    "sources": [
+      {
+        "title": "Dar es Salaam Ports",
+        "publisher": "Tanzania Ports Authority",
+        "url": "https://www.ports.go.tz/index.php/en/ports/dar-es-salaam-ports",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Tanga Ports",
+        "publisher": "Tanzania Ports Authority",
+        "url": "https://www.ports.go.tz/index.php/en/ports/tanga-ports",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Mtwara Ports",
+        "publisher": "Tanzania Ports Authority",
+        "url": "https://www.ports.go.tz/index.php/en/ports/mtwara-ports",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Our airports: JNIA and KIA international airports (in Swahili)",
+        "publisher": "Tanzania Airports Authority",
+        "url": "https://www.taa.go.tz/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Statistics: cargo tonnage at JNIA and KIA",
+        "publisher": "Tanzania Airports Authority",
+        "url": "https://www.taa.go.tz/statistics",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Geita, Tanzania",
+        "publisher": "AngloGold Ashanti",
+        "url": "https://www.anglogoldashanti.com/portfolio/africa/geita/",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": ["kenya", "zambia", "dr-congo", "mozambique"],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to buyers in Tanzania, sourced through an international network at a discount to dealer list prices. Relevant sectors include open-pit and underground gold mining in north-western Tanzania around Geita, Tarime and Kahama, railway construction, power generation and port operations. Dar es Salaam, the principal seaport, handles about 95% of Tanzania's international trade. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "Tanzania's extractive sector accounted for 10.1% of GDP in 2024, according to EITI. USGS data show gold mine output of 59,638 kg in 2021. In north-western Tanzania, AngloGold Ashanti operates the Geita mine, which combines truck-and-shovel open-pit mining with underground stoping, and Barrick's North Mara mine combines open-pit and underground mining; Barrick's Bulyanhulu is a narrow-vein gold mine in Kahama district. Construction activity includes the Standard Gauge Railway, planned by Tanzania Railways Corporation as a network of at least 2,561 km, and cement output reached 6.53 million tonnes in 2021. In the power sector, natural gas supplied 67.1% of main-grid electricity generation in FY 2023/24, according to EWURA, and the Ministry of Energy lists the Julius Nyerere Hydropower Project at 2,115 MW.\n\nMEK Parts supplies genuine Cat® parts, engines and components for machines and engines working in these sectors. MEK Parts is an independent supplier based in Madeira, Portugal (European Union), and part of MEK Global LLC; deliveries comply with EU sanctions and export-control law. The MEK Global team has heavy-machinery experience gained with a Caterpillar dealer. Requests can be sent via the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "Tanzania's extractive sector accounted for 10.1% of national GDP in 2024, up from 9% the previous year, according to EITI.",
+      "source": {
+        "title": "Tanzania country page",
+        "publisher": "Extractive Industries Transparency Initiative (EITI)",
+        "url": "https://eiti.org/countries/tanzania",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In 2021, Tanzania's mine production contained 59,638 kg of gold, up from 43,490 kg in 2017, plus 100,732 carats of diamonds; the country also produced 6.53 million tonnes of hydraulic cement, an estimated 6.8 million tonnes of crushed limestone, 976,319 tonnes of bituminous coal and 1,850 million cubic metres of marketable natural gas.",
+      "source": {
+        "title": "2020–21 Minerals Yearbook, Tanzania: production of mineral commodities (advance data release)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb3-2020-21-Tanzania-advrel.xlsx",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Geita gold mine, wholly owned and operated by AngloGold Ashanti in the Geita Region about 120 km west of Mwanza, combines conventional truck-and-shovel open-pit mining with underground stoping and produced 492,000 ounces of gold in FY2025.",
+      "source": {
+        "title": "Geita, Tanzania",
+        "publisher": "AngloGold Ashanti",
+        "url": "https://www.anglogoldashanti.com/portfolio/africa/geita/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Barrick's North Mara gold mine in Tarime district, Mara Region, about 20 km south of the Kenyan border, combines the Nyabirama open pit and the Gokona underground mine; its process plant has the capacity to process an average of 8,000 tonnes of ore per day.",
+      "source": {
+        "title": "North Mara",
+        "publisher": "Barrick",
+        "url": "https://www.barrick.com/English/operations/north-mara/default.aspx",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Barrick's Bulyanhulu mine in Kahama district, Shinyanga Region, north-west Tanzania, is a narrow-vein gold mine with gold, silver and copper mineralisation in sulphides; commercial production began in 2001.",
+      "source": {
+        "title": "Bulyanhulu",
+        "publisher": "Barrick",
+        "url": "https://www.barrick.com/English/operations/bulyanhulu/default.aspx",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Dar es Salaam port handles about 95% of Tanzania's international trade, has a rated capacity of 14.1 million tonnes of dry cargo and 6.0 million tonnes of bulk liquid cargo, and serves landlocked Zambia, DR Congo, Burundi, Rwanda, Malawi, Uganda and Zimbabwe.",
+      "source": {
+        "title": "Dar es Salaam Ports",
+        "publisher": "Tanzania Ports Authority",
+        "url": "https://www.ports.go.tz/index.php/en/ports/dar-es-salaam-ports",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Julius Nyerere Hydropower Project in Pwani Region is listed at 2,115 MW, with nine generating units of 235 MW each; the Ministry of Energy's project brief reports that three of the nine units had been commissioned by June 2024.",
+      "source": {
+        "title": "Julius Nyerere Hydro Power Project: project brief, June 2024 (in Swahili)",
+        "publisher": "Ministry of Energy, United Republic of Tanzania",
+        "url": "https://www.nishati.go.tz/uploads/documents/en-1730270316-1.jnhpp.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Tanzania Railways Corporation describes the Standard Gauge Railway as a network of at least 2,561 km linking Dar es Salaam with Mwanza, Kigoma and Katavi, for electric trains running at no less than 160 km/h; the first section, Dar es Salaam–Morogoro, is 300 km long.",
+      "source": {
+        "title": "About SGR (in Swahili)",
+        "publisher": "Tanzania Railways Corporation",
+        "url": "https://www.trc.co.tz/pages/about-sgr",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In FY 2023/24, natural gas supplied 67.1% of Tanzania's main-grid electricity generation, hydropower 32.4% and liquid fuel 0.5%; installed capacity of entities generating electricity for sale reached 2,411.33 MW by June 2024, up from 1,911.46 MW a year earlier.",
+      "source": {
+        "title": "Electricity Sub-Sector Regulatory Performance Report for the Financial Year 2023/24",
+        "publisher": "Energy and Water Utilities Regulatory Authority (EWURA)",
+        "url": "https://www.nishati.go.tz/uploads/documents/en-1763039348-Electricty%20Sub-Sector%20Peformance%20Report%20FY%202023-24.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In FY 2023/24, Tanzania's natural gas was produced from two fields, Songo Songo in Lindi Region and Mnazi Bay in Mtwara Region, and power generation consumed 85.41% of the gas used in the country, according to EWURA.",
+      "source": {
+        "title": "Natural Gas Sub-Sector Regulatory Performance Report for the Year Ended 30th June 2024",
+        "publisher": "Energy and Water Utilities Regulatory Authority (EWURA)",
+        "url": "https://www.nishati.go.tz/uploads/documents/en-1763039715-Natural%20Gas%20Sub-Sector%20Performance%20Report%20FY%202023-_25.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to Tanzania?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts, engines and components to customers in Tanzania, quoted per request. MEK Parts is based in Madeira, Portugal (European Union), and delivers in compliance with EU sanctions and export-control law. Price, availability, delivery mode, Incoterm and lead time are confirmed in each quote. Requests can be sent via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Which seaport handles most of Tanzania's international trade?",
+      "a": "Dar es Salaam. Tanzania Ports Authority describes it as the principal port, handling about 95% of the country's international trade. The authority also operates Tanga on the northern coast and Mtwara in the south. The shipping mode and Incoterm for a parts order are confirmed in the quote."
+    },
+    {
+      "q": "Where are the Geita, North Mara and Bulyanhulu gold mines?",
+      "a": "All three are in north-western Tanzania. Geita (AngloGold Ashanti) lies in Geita Region, about 120 km west of Mwanza and roughly 1,200 km from Dar es Salaam. North Mara (Barrick) is in Tarime district, Mara Region, about 20 km south of the Kenyan border, and Bulyanhulu (Barrick) is in Kahama district, Shinyanga Region."
+    },
+    {
+      "q": "How is grid electricity generated in Tanzania?",
+      "a": "Mainly from natural gas and hydropower. EWURA reports that natural gas supplied 67.1% of main-grid generation in FY 2023/24, hydropower 32.4% and liquid fuel 0.5%. The Ministry of Energy lists the Julius Nyerere Hydropower Project in Pwani Region at 2,115 MW."
+    },
+    {
+      "q": "What information should a buyer in Tanzania send for an accurate Cat parts quote?",
+      "a": "Send the Cat part number if known, the machine or engine model, the serial number prefix, the quantity and the delivery destination in Tanzania. Photos of the old part or of the machine nameplate help where the part number is unclear or the machine has been modified."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer in Tanzania?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It is part of MEK Global LLC, whose team has heavy-machinery experience gained with a Caterpillar dealer."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts for Tanzania | MEK Parts",
+    "description": "Genuine Cat® parts, engines and components for Tanzania's mines, construction and power sectors, at a discount to dealer list. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

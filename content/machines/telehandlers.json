@@ -1,0 +1,305 @@
+{
+  "slug": "telehandlers",
+  "name": "Telehandlers",
+  "models": [
+    {
+      "model": "TH0642",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated load capacity", "value": "6,000 lb" },
+      "status": "current",
+      "source": {
+        "title": "TH0642 Telehandler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/telehandlers/all-telehandlers/th0642-telehandler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TH0842",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated load capacity", "value": "8,000 lb" },
+      "status": "current",
+      "source": {
+        "title": "TH0842 Telehandler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/telehandlers/all-telehandlers/th0842-telehandler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TH1055",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated load capacity", "value": "10,000 lb" },
+      "status": "current",
+      "source": {
+        "title": "Cat TH1055 Telehandler (AEHQ8498-01, 08-2025)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250102-2b594-0a16d",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TH1255",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated load capacity", "value": "12,000 lb" },
+      "status": "current",
+      "source": {
+        "title": "TH1255 Telehandler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/telehandlers/all-telehandlers/th1255-telehandler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TH314D",
+      "engine": "TCD 3.6 L4",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated load capacity", "value": "3600 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat TH314D Telehandler specifications (AEHQ7874-01, 04-2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170525-48434-23313",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TH417D",
+      "engine": "TCD 3.6 L4",
+      "engineSlug": null,
+      "keySpec": { "label": "Max. lift height (stabilizers down)", "value": "17.0 m" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat TH417D Telehandler specifications (AEHQ8051-01, 05-2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170619-44966-05293",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TH357D",
+      "engine": "Cat C3.4B (std.) or Cat C4.4 ACERT (option)",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Rated load capacity", "value": "3500 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat TH357D, TH408D, TH3510D Ag Handler Telehandlers (AEHQ7954-02, 02-2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170112-55352-53001",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TH408D",
+      "engine": "Cat C3.4B (std.) or Cat C4.4 ACERT (option)",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Rated load capacity", "value": "4000 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat TH357D, TH408D, TH3510D Ag Handler Telehandlers (AEHQ7954-02, 02-2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170112-55352-53001",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TH3510D",
+      "engine": "Cat C3.4B (std.) or Cat C4.4 ACERT (option)",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Maximum lift height", "value": "9.8 m" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat TH357D, TH408D, TH3510D Ag Handler Telehandlers (AEHQ7954-02, 02-2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170112-55352-53001",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TL943",
+      "engine": "Cat C3.6L",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated load capacity", "value": "9,000 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat TL943 telehandler – rental fleet specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/rental/telehandler/caterpillar-tl943-0t7400221/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TL1055",
+      "engine": "Cat C3.6L",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated load capacity", "value": "10,000 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat TL1055 telehandler – rental fleet specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/rental/telehandler/caterpillar-tl1055-0t7800406/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TL1255",
+      "engine": "Cat C3.6L",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated load capacity", "value": "12,000 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat TL1255 telehandler – rental fleet specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/rental/telehandler/caterpillar-tl1255-0t8202202/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "TH255C",
+      "engine": "TD 2.9L L4",
+      "engineSlug": null,
+      "keySpec": { "label": "Rated load capacity", "value": "5,512 lb" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat TH255C telehandler – rental fleet specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/rental/telehandler/caterpillar-th255c-0jk204179/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "filters-and-fluids",
+    "hydraulics",
+    "hoses-and-couplings",
+    "drivetrain",
+    "electrical-and-electronics",
+    "cab-and-operator-station",
+    "seals-gaskets-and-hardware",
+    "structures-and-components",
+    "attachments"
+  ],
+  "wearPoints": [
+    {
+      "title": "Boom wear pads and extension chains",
+      "text": "Telescopic boom sections slide on wear pads, and on chain-driven booms such as the TH314D and TH417D, chains extend and retract the inner sections. Pads wear thin and chains stretch with use. Caterpillar's TH1055 brochure describes a service tool that checks the chain for tension, link wear and stretching and gauges the boom wear pads."
+    },
+    {
+      "title": "Boom, cylinder and coupler pins and bushings",
+      "text": "The boom pivot, the lift, tilt and compensation cylinder mounts and the quick coupler take shock loads from forks and buckets. Missed greasing and contamination increase pin and bushing clearance, which shows up as play at the work tool."
+    },
+    {
+      "title": "Hydraulic cylinders, hoses and seals",
+      "text": "Lift, telescope and tilt cylinders, stabilizer and frame-leveling cylinders where fitted, the pump and the control valves work under repeated pressure peaks. Rod seals, wiper seals and hose assemblies routed along the boom are regular wear items, particularly where dust, heat or fluid contamination are present."
+    },
+    {
+      "title": "Axles, brakes and transmission",
+      "text": "Drive axles, wet disc brakes, planetary hubs and the transmission absorb frequent direction changes and rough-terrain travel. Oil contamination and overheating accelerate brake disc, bearing and seal wear."
+    },
+    {
+      "title": "Engine air, cooling and aftertreatment",
+      "text": "Dust, chaff and site debris load air filters and radiator cores, which raises engine temperatures. Caterpillar fits a hydraulic reversing demand fan on its D Series Ag Handlers, which it states helps reduce maintenance costs. Engines with aftertreatment, such as the DOC and SCR system on the Stage IV Ag Handlers, add aftertreatment parts and sensors as service items."
+    }
+  ],
+  "industries": ["construction", "agriculture"],
+  "summary": "MEK Parts supplies genuine Cat® telehandler parts for current and legacy models, including the Next Generation TH0642, TH0842, TH1055 and TH1255, the TH314D and TH417D, the TH357D, TH408D and TH3510D Ag Handlers and the older TL943, TL1055, TL1255 and TH255C. Engines listed for these models include the Cat C3.6, Cat C3.6L, Cat C3.4B, Cat C4.4 ACERT and TCD 3.6 L4. MEK Parts sources engine, hydraulic, boom, axle and filter parts at a discount to dealer list prices; price, availability, lead time and Incoterm are confirmed per quote.",
+  "intro": "Cat® telehandlers lift, place and load material with pallet forks, buckets and other work tools on construction sites and farms. A U.S. Cat dealer's specification pages list the Next Generation TH0642, TH0842, TH1055 and TH1255, all with a Cat C3.6 engine that meets U.S. EPA Tier 4 Final and EU Stage V. Caterpillar's European spec sheets list the TH314D and TH417D with a TCD 3.6 L4 engine that meets EU Stage V, and the TH357D, TH408D and TH3510D Ag Handlers with a Cat C3.4B as standard and a Cat C4.4 ACERT as an option. Earlier models such as the TL943, TL1055 and TL1255 (Cat C3.6L) and the TH255C (TD 2.9L L4) are also covered. Engine options and emission configurations differ by region and build, so the machine serial number prefix should be included with every request. Typical telehandler part groups are engine and fuel system parts, filters, boom wear pads and chains, hydraulic cylinders and seals, hoses, axle and brake components, electrical parts and work tool couplers. MEK Parts, part of MEK Global LLC, deals only in genuine Cat parts. It is based in Madeira, Portugal (European Union) and delivers in compliance with EU sanctions and export-control law. Requests can be sent through the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "Caterpillar states that it has been producing telehandlers since the 1980s, beginning with the RT Series.",
+      "source": {
+        "title": "Cat TH357D, TH408D, TH3510D Ag Handler Telehandlers (AEHQ7954-02, 02-2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170112-55352-53001",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The engines of the TH357D, TH408D and TH3510D Ag Handlers meet EU Stage IV using DOC and SCR aftertreatment, and Caterpillar states that no diesel particulate filter is required. The TH357D carries a 19 L diesel exhaust fluid tank.",
+      "source": {
+        "title": "Cat TH357D, TH408D, TH3510D Ag Handler Telehandlers (AEHQ7954-02, 02-2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170112-55352-53001",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For its D Series Ag Handlers, Caterpillar states that hydraulic oil service intervals were increased by 500 hours and that Cat filters are mounted vertically for spill-free servicing and reduced oil contamination.",
+      "source": {
+        "title": "Cat TH357D, TH408D, TH3510D Ag Handler Telehandlers (AEHQ7954-02, 02-2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170112-55352-53001",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For the Next Generation TH1055, Caterpillar lists a 500-hour greasing interval, 3,000-hour hydraulic oil, 6,000-hour extended life coolant, engine idle shutdown and a variable displacement hydraulic pump.",
+      "source": {
+        "title": "Cat TH1055 Telehandler (AEHQ8498-01, 08-2025)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250102-2b594-0a16d",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's TH1055 brochure describes a service tool for checking the chain for tension, link wear or stretching, with integrated go/no-go gauges for checking the boom wear pads.",
+      "source": {
+        "title": "Cat TH1055 Telehandler (AEHQ8498-01, 08-2025)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250102-2b594-0a16d",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The TH0642 is listed with a Cat C3.6 engine of 74 hp gross power that meets U.S. EPA Tier 4 Final and EU Stage V, inboard wet disc brakes on the front and rear axles, and a manual TH coupler as standard with manual or hydraulic IT couplers as options.",
+      "source": {
+        "title": "TH0642 Telehandler – specifications",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/telehandlers/all-telehandlers/th0642-telehandler/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The TH417D uses a TCD 3.6 L4 engine with 55.4 kW gross power that meets EU Stage V. It has a rated load capacity of 4000 kg and a maximum lift height of 17.0 m with stabilizers down, and Caterpillar describes its boom as chain driven.",
+      "source": {
+        "title": "Cat TH417D Telehandler specifications",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170619-44966-05293",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is in my Cat telehandler?",
+      "a": "It depends on the model, region and build. Specification data lists the Cat C3.6 for the Next Generation TH0642, TH0842, TH1055 and TH1255 and the Cat C3.6L for the TL943, TL1055 and TL1255. Caterpillar's European spec sheets list a Cat C3.4B as standard and a Cat C4.4 ACERT as an option for the TH357D, TH408D and TH3510D, and a TCD 3.6 L4 for the TH314D and TH417D. The serial number prefix is the reliable reference."
+    },
+    {
+      "q": "Can MEK Parts quote parts for older Cat telehandlers such as the TL943 or TH255C?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts for legacy telehandlers on request. Availability of older part numbers varies, so price, availability, lead time, shipping mode and Incoterm are confirmed in each quote."
+    },
+    {
+      "q": "What should be included in a telehandler parts request?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the required quantity and, where the part number is unclear, photos of the part and its position on the machine. For boom parts such as wear pads or chains, state the boom section; for engine parts, add the engine serial number and emission configuration."
+    },
+    {
+      "q": "Do Stage IV, Stage V and Tier 4 Final telehandlers need different engine parts?",
+      "a": "Often, yes. Caterpillar lists DOC and SCR aftertreatment with diesel exhaust fluid on the Stage IV TH357D, TH408D and TH3510D, while other models and regions use different engines and emission packages. Aftertreatment parts and sensors only fit the matching configuration, so the configuration should be confirmed from the serial number before ordering."
+    },
+    {
+      "q": "Does MEK Parts supply non-genuine or will-fit telehandler parts?",
+      "a": "No. MEK Parts is an independent supplier that deals only in genuine Cat parts, engines and components. It is not a Caterpillar dealer and is not affiliated with Caterpillar Inc.; it sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Cat Telehandler Parts: TH, TL & Ag Handler | MEK Parts",
+    "description": "Genuine Cat telehandler parts for TH0642 to TH1255, TH357D, TH408D, TH417D and legacy TL models: engine, boom and hydraulics. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

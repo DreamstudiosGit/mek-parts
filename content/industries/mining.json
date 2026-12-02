@@ -1,0 +1,170 @@
+{
+  "slug": "mining",
+  "name": "Mining",
+  "fleet": [
+    {
+      "machineType": "off-highway-trucks",
+      "note": "Rigid-frame mining trucks haul ore and waste from the face to crushers, stockpiles and dumps. Caterpillar lists the Cat 793 with a Cat C175-16 engine and a nominal rated payload of 240 tonnes."
+    },
+    {
+      "machineType": "hydraulic-mining-shovels",
+      "note": "Hydraulic mining shovels load trucks at the face. Caterpillar states that the 6060, powered by two Cat 3512E engines, was the first shovel tailor-made for mines using 240-ton (218-tonne) haul trucks."
+    },
+    {
+      "machineType": "wheel-loaders",
+      "note": "Large wheel loaders load trucks at the face and on stockpiles. Caterpillar states that the 995, powered by a Cat 3516E engine, offers a one-pass reduction when loading Cat 785, 789 and 793 mining trucks."
+    },
+    {
+      "machineType": "dozers",
+      "note": "Large dozers prepare benches, rip, push material and clean up around loading areas. The Cat D11 XE combines a Cat C32B engine with a Caterpillar-designed electric powertrain."
+    },
+    {
+      "machineType": "motor-graders",
+      "note": "Caterpillar lists the 24 motor grader with a 7.3 m (24 ft) moldboard and a Cat C27 engine, and states that its high performance circle improves performance when maintaining haul roads at large mines."
+    }
+  ],
+  "engines": ["c175", "3516", "3512", "c32", "c27"],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "drivetrain",
+    "hydraulics",
+    "undercarriage",
+    "ground-engaging-tools",
+    "filters-and-fluids",
+    "electrical-and-electronics",
+    "structures-and-components",
+    "seals-gaskets-and-hardware",
+    "hoses-and-couplings",
+    "overhaul-kits"
+  ],
+  "challenges": [
+    {
+      "title": "Round-the-clock duty cycles",
+      "text": "Caterpillar describes the machines of its Resource Industries segment, which serves mining, as running 24 hours a day, seven days a week, 365 days a year. High annual operating hours make engine overhauls, powertrain component exchanges and full machine rebuilds recurring planned events, so overhaul kits and major components are best sourced well before the planned shutdown."
+    },
+    {
+      "title": "Abrasive rock and ore",
+      "text": "Blasted rock and ore wear down bucket teeth, adapters, cutting edges, truck body liners and dozer undercarriage. Wear rates depend on the hardness and abrasiveness of the material, so ground engaging tools and undercarriage parts are consumed continuously in hard-rock pits."
+    },
+    {
+      "title": "Heat, cold, dust and altitude",
+      "text": "Caterpillar cites environments from minus 40 to 120 degrees Fahrenheit and high altitude for its Resource Industries machines. Fine dust loads air filters and cooling cores, heat stresses hoses, seals and fluids, and altitude affects engine performance, so filtration, cooling and engine parts must match the configuration of each machine."
+    },
+    {
+      "title": "Remote sites",
+      "text": "Caterpillar notes that its Resource Industries machines operate in some of the most remote locations. A missing part can stop a truck or shovel until it arrives, so holding critical spares and planning shipments early reduces the risk of downtime. Shipping mode and Incoterm are confirmed in each quote."
+    },
+    {
+      "title": "Ageing fleets and rebuilds",
+      "text": "Caterpillar puts the average age of a Cat large mining truck at more than 14 years and reports a fivefold increase in full machine rebuilds over the past 20 years. Older machines often need parts for earlier engine and component arrangements, which makes the serial number prefix essential for correct identification."
+    }
+  ],
+  "summary": "MEK Parts, based in Madeira, Portugal, supplies genuine Cat® parts for surface mining fleets: mining trucks such as the 785, 789 and 793, the 6060 hydraulic mining shovel, the 995 wheel loader, the D11 XE dozer and the 24 motor grader. MEK Parts is an independent supplier, not affiliated with Caterpillar Inc. Deliveries comply with EU sanctions and export-control law. Price, availability, lead time and shipping mode are confirmed per quote.",
+  "intro": "Surface mining is a load-and-haul operation. Hydraulic mining shovels and large wheel loaders load rigid-frame mining trucks, while dozers and motor graders prepare benches, push material and maintain haul roads. Caterpillar describes the machines of its Resource Industries segment as running 24 hours a day, seven days a week, in environments from minus 40 to 120 degrees Fahrenheit, and states that the average Cat® large mining truck is more than 14 years old. Long service lives make rebuilds and component replacement a regular part of fleet maintenance. Engines differ across the fleet: Caterpillar lists the C175-16 for the 793 mining truck, two 3512E engines for the 6060 hydraulic mining shovel, the 3516E for the 995 wheel loader, the C32B for the D11 XE dozer and the C27 for the 24 motor grader. The serial number prefix and engine arrangement therefore decide which parts fit. MEK Parts supplies genuine Cat engine, powertrain, hydraulic, undercarriage, ground engaging and structural parts for these machines, sourced through an international network at a discount to dealer list prices. Requests are made via the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "At its November 2025 Investor Day, Caterpillar described the machines of its Resource Industries segment, which serves mining, heavy construction and quarry and aggregates, as operating in some of the most remote locations, running 24 hours a day, seven days a week, 365 days a year, in environments from minus 40 to 120 degrees Fahrenheit.",
+      "source": {
+        "title": "Caterpillar 2025 Investor Day – transcript (November 4, 2025)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://s25.q4cdn.com/358376879/files/doc_events/2025/11-4-25-Investor-Day-Transcript.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "At its November 2025 Investor Day, Caterpillar stated that the average age of a Cat large mining truck is over 14 years, against about 12 years for the mining and quarry and aggregates industry, and that full machine rebuilds have increased fivefold over the past 20 years.",
+      "source": {
+        "title": "Caterpillar 2025 Investor Day – transcript (November 4, 2025)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://s25.q4cdn.com/358376879/files/doc_events/2025/11-4-25-Investor-Day-Transcript.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "On October 31, 2023, Caterpillar announced that Freeport-McMoRan would convert its fleet of 33 Cat 793 haul trucks at the Bagdad copper mine, about 161 km (100 mi) northwest of Phoenix, Arizona, to autonomous haulage with Cat MineStar Command for hauling in a three-year project.",
+      "source": {
+        "title": "Freeport-McMoRan to convert fleet of Cat 793 trucks at its Bagdad mine in Arizona to autonomous haulage using Cat MineStar Command for hauling",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://investors.caterpillar.com/news/news-details/2023/Freeport-McMoRan-to-convert-fleet-of-Cat-793-trucks-at-its-Bagdad-mine-in-Arizona-to-autonomous-haulage-using-Cat-MineStar-Command-for-hauling/default.aspx",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 793 mining truck (Next Gen 2022 version) is powered by a Cat C175-16 engine rated at 2,650 hp (1,976 kW) gross under SAE J1995 and has a nominal rated payload of 265 tons (US) / 240 tonnes.",
+      "source": {
+        "title": "Cat 793 Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=116620",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar states that the Cat 6060 hydraulic mining shovel, with a rated payload of 61 tonnes (67 tons), was the first shovel in the mining industry tailor-made for mines using 240-ton (218-tonne) haul trucks. Caterpillar lists the 6060 with two Cat 3512E engines.",
+      "source": {
+        "title": "Cat 6060 Hydraulic Mining Shovels | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=104540",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar states that the Cat 995 wheel loader, built to the same size as the 994K but with a higher rated payload, offers a one-pass reduction when loading Cat 785, 789 and 793 mining trucks. The 995 is powered by a Cat 3516E engine.",
+      "source": {
+        "title": "Cat 995 Large Wheel Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=324&pid=118720",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar describes the Cat D11 XE as the most efficient, highest-producing D11 ever, combining a Cat C32B engine with a Caterpillar-designed electric powertrain, and states that it is built to last 20% longer between rebuilds.",
+      "source": {
+        "title": "Cat D11 XE Large Dozers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=322&pid=132180",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's 24 motor grader brochure (AEXQ2938-02, March 2025) lists a Cat C27 engine and a 7.3 m (24 ft) moldboard, states that the high performance circle improves performance when maintaining haul roads at large mines, and says the redesigned powertrain increases rebuild life by 33% compared with the 24M.",
+      "source": {
+        "title": "Cat 24 Motor Grader brochure (AEXQ2938-02, 3-2025)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210211-fcf6a-0ca6d?$Type1$",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which Cat surface mining machines does MEK Parts supply parts for?",
+      "a": "MEK Parts supplies genuine Cat parts for mining trucks, hydraulic mining shovels, large wheel loaders, dozers and motor graders. Each request is quoted per part number. Price, availability, lead time and shipping mode are confirmed in the quote."
+    },
+    {
+      "q": "Do parts differ between mining machines with the same model name?",
+      "a": "They can. Caterpillar lists the 6060 shovel with separate engine ratings for highly regulated markets (U.S. EPA Tier 4 Final) and lesser regulated markets, and offers the 24 motor grader with two variations of the C27 engine. The serial number prefix identifies the configuration and should be included in every parts request."
+    },
+    {
+      "q": "What should I send to get an accurate quote for mining machine parts?",
+      "a": "Send the Cat part number if known, the machine serial number or serial number prefix, the engine serial number for engine parts, the quantity and the delivery destination. Photos of the part and its identification plate help when a part number is missing. Requests can be made via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Can MEK Parts supply parts for planned rebuilds and overhauls?",
+      "a": "Requests for overhaul kits, major components and complete parts lists for planned rebuilds are quoted per part number, and MEK Parts deals only in genuine Cat parts, engines and components. Caterpillar reports a fivefold increase in full machine rebuilds over the past 20 years, so early planning of parts lists helps. Availability and lead time are confirmed in each quote."
+    },
+    {
+      "q": "Is MEK Parts part of the Caterpillar dealer network?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It sources genuine Cat parts through an international sourcing network at a discount to dealer list prices. MEK Parts is based in Madeira, Portugal, and is part of MEK Global LLC, whose team has experience in the heavy-machinery field, gained with a Caterpillar dealer."
+    },
+    {
+      "q": "Can parts be shipped to mine sites outside the UAE?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts to customers worldwide, in compliance with EU sanctions and export-control law; it does not supply countries or end users subject to EU export bans, such as Russia and Belarus. MEK Global runs regular weekly air-freight shipments from Europe to the UAE; for every order, the shipping mode, Incoterm and lead time are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat Surface Mining Equipment Parts | MEK Parts",
+    "description": "Genuine Cat parts for mining trucks, hydraulic shovels, large wheel loaders, dozers and graders. Independent supplier. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

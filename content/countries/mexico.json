@@ -1,0 +1,206 @@
+{
+  "slug": "mexico",
+  "name": "Mexico",
+  "industries": [
+    {
+      "industry": "mining",
+      "headline": "Gold, copper, silver and zinc production led by Sonora and Zacatecas",
+      "text": "According to the U.S. International Trade Administration, Mexico operated over 97 open-pit mines in 2024. The agency puts Sonora's share of national mineral production at 34.4% and notes significant gold and copper output there; Zacatecas follows with 26.1% and is a major silver and zinc producer. Newmont's Peñasquito in Zacatecas, which the agency describes as the country's largest gold producer, is an open-pit operation made up of the Peñasco and Chile Colorado pits.",
+      "regions": ["Sonora", "Zacatecas", "Durango", "Chihuahua", "Guerrero"],
+      "commodities": ["Gold", "Copper", "Silver", "Zinc", "Lead"]
+    },
+    {
+      "industry": "underground-mining",
+      "headline": "Underground polymetallic mines producing silver, zinc and lead",
+      "text": "Mexico operated 152 underground mines in 2024, according to the U.S. International Trade Administration. Industrias Peñoles lists its Sabinas unit in Sombrerete, Zacatecas, as an underground polymetallic mine that produced 2,113 thousand ounces of silver in 2025. Its Velardeña unit in Cuencamé, Durango, is an underground mine with an installed capacity of 2.8 million tons of milled ore per year and produced 77,955 tons of zinc in 2025.",
+      "regions": ["Zacatecas", "Durango"],
+      "commodities": ["Silver", "Zinc", "Lead", "Copper", "Gold"]
+    },
+    {
+      "industry": "oil-and-gas",
+      "headline": "Most proved oil reserves lie in the Sureste Basin, and 70% are offshore",
+      "text": "Mexico averaged 1.48 million barrels per day of oil production in 2024, ranking fourth in the Americas after the United States, Canada and Brazil, according to the U.S. International Trade Administration. The agency reports that Pemex's 2025–2030 investment plan calls for 18 new fields and 15 platforms, and describes the USD 12 billion Dos Bocas refinery in Tabasco as nearly completed. EIA reports that, as of January 2023, 81% of Mexico's proved oil reserves were in the Sureste Basin and 70% were located offshore.",
+      "regions": ["Sureste Basin", "Tampico-Misantla Basin", "Veracruz Basin", "Tabasco"],
+      "commodities": ["Crude oil", "Natural gas"]
+    },
+    {
+      "industry": "construction",
+      "headline": "Federal rail, road and airport investment programmes",
+      "text": "Plan México envisions more than 3,000 km of new rail lines built in four phases, and the 2025 federal budget includes approximately USD 7.8 billion for rail infrastructure, according to the U.S. International Trade Administration. Projects include the 65 km Mexico City–AIFA–Pachuca line and the Saltillo–Nuevo Laredo and Querétaro–Irapuato sections tendered in July 2025. The government also plans to invest MXN 150 billion in roads during the 2025–2030 administration, and SICT plans over MXN 132 billion for 62 airport terminals.",
+      "regions": ["Mexico City–AIFA–Pachuca", "Saltillo–Nuevo Laredo", "Querétaro–Irapuato"],
+      "commodities": []
+    },
+    {
+      "industry": "ports-and-material-handling",
+      "headline": "Container and bulk ports on the Pacific and Gulf coasts",
+      "text": "Mexican ports moved 272.6 million tons of cargo and 9.37 million TEUs in 2024, according to the U.S. International Trade Administration. In December 2024, President Claudia Sheinbaum and the Secretary of the Navy announced plans to invest more than USD 1.6 billion in six priority ports, including Manzanillo and Lázaro Cárdenas on the Pacific. In November 2026, ASIPONA Altamira reported a new iron ore operation through the Cooper/T. Smith de México terminal, planned at 2.2 million tonnes a year, for Ternium's new steel plant in Pesquería, Nuevo León.",
+      "regions": ["Manzanillo", "Lázaro Cárdenas", "Veracruz", "Altamira", "Ensenada", "Progreso"],
+      "commodities": ["Containers", "Iron ore"]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Manzanillo",
+      "Lázaro Cárdenas",
+      "Veracruz",
+      "Altamira",
+      "Ensenada",
+      "Progreso"
+    ],
+    "airports": [
+      "Felipe Ángeles International Airport (AIFA, Santa Lucía)",
+      "Mexico City International Airport (AICM)",
+      "Guadalajara International Airport",
+      "Monterrey International Airport",
+      "Querétaro International Airport"
+    ],
+    "note": "Mexico's federal system has 16 international commercial cargo and passenger ports managed by National Port System Administrations (ASIPONAs), including Altamira, Veracruz and Progreso on the Gulf and Ensenada, Manzanillo and Lázaro Cárdenas on the Pacific. According to SICT, trucks carried 58.3% of goods transported in Mexico in 2024, boats 27.8%, rail 13.8% and air 0.1%. AFAC data show that from January to September 2026, Santa Lucía (AIFA) handled the most international air cargo, followed by Mexico City, Guadalajara and Monterrey.",
+    "sources": [
+      {
+        "title": "Mexico – Transportation Infrastructure, Equipment and Services (Country Commercial Guide, published 12 February 2026)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/country-commercial-guides/mexico-transportation-infrastructure-equipment-and-services",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Estadística Operacional de Aeropuertos / Airports Operational Statistics, September 2026 (international air cargo by main airports, Jan–Sep 2026)",
+        "publisher": "Agencia Federal de Aviación Civil (AFAC), SICT",
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/1112825/producto-aeropuertos-2006-2026-sep-27102026.xlsx",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "El Puerto de Altamira fortalece su participación en el movimiento de carga mineral (4 November 2026)",
+        "publisher": "ASIPONA Altamira",
+        "url": "https://www.puertoaltamira.com.mx/el-puerto-de-altamira-fortalece-su-participacion-en-el-movimiento-de-carga-mineral/",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": ["united-states", "canada", "colombia", "peru", "chile", "brazil"],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to buyers in Mexico. According to the U.S. International Trade Administration, Mexico is the largest global producer of silver, operated over 97 open-pit and 152 underground mines in 2024 and averaged 1.48 million barrels per day of oil production that year. MEK Parts sources parts for mining, oil and gas, construction and port fleets at a discount to dealer list prices. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "Mexico combines mining with oil and gas production and federal infrastructure programmes. The U.S. International Trade Administration reports that mining contributed 4.7% of GDP in 2024. Sonora, Zacatecas, Durango, Chihuahua and Guerrero hold the largest shares of mineral production, and gold and copper account for the largest shares of mining and metallurgical output, followed by silver and zinc. Surface operations such as Newmont's Peñasquito open pits in Zacatecas run alongside underground polymetallic mines such as the Sabinas and Velardeña units of Industrias Peñoles. As of January 2023, most proved oil reserves lay in the Sureste Basin, and the government has announced investment in six priority seaports, new rail lines and roads. MEK Parts, part of MEK Global LLC, deals only in genuine Cat® parts, engines and components and is not affiliated with Caterpillar Inc. It sources Cat parts through an international network at a discount to dealer list prices. Requests can be sent through the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "The U.S. International Trade Administration's February 2026 guide describes Mexico as the largest global producer of silver and the second-largest producer of calcium fluoride. It puts gold at 30.6% of national mining and metallurgical production, copper at 27.2%, silver at 17.6% and zinc at 7.1%.",
+      "source": {
+        "title": "Mexico – Mining and Minerals (Country Commercial Guide, published 12 February 2026)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/country-commercial-guides/mexico-mining-and-minerals",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In 2024, mining contributed 4.7% of Mexico's GDP. Mexico imported USD 3.61 billion of mining equipment that year, of which USD 1.33 billion came from the United States.",
+      "source": {
+        "title": "Mexico – Mining and Minerals (Country Commercial Guide, published 12 February 2026)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/country-commercial-guides/mexico-mining-and-minerals",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Mexico operated over 97 open-pit mines and 152 underground mines in 2024. The U.S. International Trade Administration puts Sonora's share of national mineral production at 34.4%, followed by Zacatecas (26.1%), Durango (11%), Chihuahua (10.2%) and Guerrero (5.1%).",
+      "source": {
+        "title": "Mexico – Mining and Minerals (Country Commercial Guide, published 12 February 2026)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/country-commercial-guides/mexico-mining-and-minerals",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Newmont's Peñasquito operation in Zacatecas, about 780 km northwest of Mexico City, is an open-pit mine made up of the Peñasco and Chile Colorado pits. It produces gold, silver, lead and zinc.",
+      "source": {
+        "title": "Peñasquito – Mexico",
+        "publisher": "Newmont Corporation",
+        "url": "https://operations.newmont.com/latin-america/penasquito-mexico",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Industrias Peñoles describes its Velardeña unit in Cuencamé, Durango, as an underground mine with an installed capacity of 2.8 million tons of milled ore per year. In 2025 it milled 2,763 thousand tons of ore and produced 77,955 tons of zinc.",
+      "source": {
+        "title": "Velardeña – Mining Units",
+        "publisher": "Industrias Peñoles",
+        "url": "https://www.penoles.com.mx/en/our-operations/mining-units/velardena.html",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Industrias Peñoles lists its Sabinas unit in Sombrerete, Zacatecas, as an underground polymetallic mine with an installed capacity of 1.3 million tons of milled ore per year. In 2025 it produced 2,113 thousand ounces of silver.",
+      "source": {
+        "title": "Sabinas – Mining Units",
+        "publisher": "Industrias Peñoles",
+        "url": "https://www.penoles.com.mx/en/our-operations/mining-units/sabinas.html",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Mexico averaged 1.48 million barrels per day of oil production in 2024, ranking fourth in the Americas after the United States, Canada and Brazil. Pemex's 2025–2030 investment plan calls for the development of 18 new fields and the construction of 15 platforms.",
+      "source": {
+        "title": "Mexico – Oil and Gas (Country Commercial Guide, published 12 February 2026)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/country-commercial-guides/mexico-oil-and-gas",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "As of January 2023, Mexico's proved oil reserves were 6.0 billion barrels. The Sureste Basin held 81% of them, the Tampico-Misantla Basin 14% and the Veracruz Basin 5%, and 70% of the reserves were located offshore.",
+      "source": {
+        "title": "Country Analysis: Mexico (last updated 31 March 2023)",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/international/analysis/country/MEX",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In 2024, Mexican ports moved 272.6 million tons of cargo, 7.7% less than in 2023, and 9.37 million TEUs. In December 2024, President Claudia Sheinbaum and the Secretary of the Navy announced plans to invest more than USD 1.6 billion in six priority ports, including USD 671 million for Manzanillo and USD 303.5 million for Lázaro Cárdenas.",
+      "source": {
+        "title": "Mexico – Transportation Infrastructure, Equipment and Services (Country Commercial Guide, published 12 February 2026)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/country-commercial-guides/mexico-transportation-infrastructure-equipment-and-services",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Plan México envisions more than 3,000 km of new rail lines, and the 2025 federal budget includes approximately USD 7.8 billion for rail infrastructure. The government also plans to invest MXN 150 billion in road infrastructure during the 2025–2030 administration.",
+      "source": {
+        "title": "Mexico – Transportation Infrastructure, Equipment and Services (Country Commercial Guide, published 12 February 2026)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/country-commercial-guides/mexico-transportation-infrastructure-equipment-and-services",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to Mexico?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for buyers in Mexico on request. Price, availability, delivery mode, Incoterm and lead time are confirmed in each quote. Requests can be sent through the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer in Mexico?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices."
+    },
+    {
+      "q": "Which Mexican states lead mineral production?",
+      "a": "According to the U.S. International Trade Administration, Sonora leads with 34.4% of Mexico's mineral production and produces significant amounts of gold and copper. Zacatecas follows with 26.1% and is a major silver and zinc producer, ahead of Durango (11%), Chihuahua (10.2%) and Guerrero (5.1%)."
+    },
+    {
+      "q": "Which Mexican seaports are being upgraded?",
+      "a": "In December 2024, President Claudia Sheinbaum and the Secretary of the Navy (SEMAR) announced plans to invest more than USD 1.6 billion in six priority ports: Ensenada, Manzanillo, Lázaro Cárdenas, Acapulco, Veracruz and Progreso. Manzanillo has the largest allocation, USD 671 million for 2025–2029, according to the U.S. International Trade Administration."
+    },
+    {
+      "q": "Which Mexican airports handle the most international air cargo?",
+      "a": "According to AFAC airport statistics, Santa Lucía (Felipe Ángeles International Airport, AIFA) handled 308,453 tons of international air cargo from January to September 2026, followed by Mexico City (146,847 tons), Guadalajara (119,888 tons), Monterrey (35,261 tons) and Querétaro (18,012 tons). The shipping mode for each MEK Parts order is confirmed in the quote."
+    },
+    {
+      "q": "What should a buyer in Mexico send for an accurate Cat parts quote?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the quantity and the delivery location. Photos of the part help when the number is unclear. MEK Parts then confirms price, availability, lead time, shipping mode and Incoterm in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts in Mexico | MEK Parts",
+    "description": "Genuine Cat parts for Mexican mining, oil and gas, construction and port fleets, sourced below dealer list prices. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

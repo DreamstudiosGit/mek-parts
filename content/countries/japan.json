@@ -1,0 +1,240 @@
+{
+  "slug": "japan",
+  "name": "Japan",
+  "industries": [
+    {
+      "industry": "construction",
+      "headline": "Building and civil construction across Japan",
+      "text": "The Ministry of Land, Infrastructure, Transport and Tourism (MLIT) estimates Japan's construction investment at ¥73.21 trillion in fiscal 2024, of which ¥25.98 trillion was civil construction and ¥47.23 trillion building construction. For fiscal 2025 it forecasts ¥75.57 trillion in total. Building repair, renovation and refurbishment accounted for ¥15.36 trillion of the fiscal 2024 estimate. Excavators, wheel loaders and dozers on civil sites and demolition or refurbishment jobs need undercarriage, hydraulic, engine and filter parts matched to the machine's serial number.",
+      "regions": [],
+      "commodities": [
+        "Cement",
+        "Crushed stone",
+        "Sand and gravel"
+      ]
+    },
+    {
+      "industry": "quarry-and-aggregates",
+      "headline": "Limestone quarrying, cement and sand and gravel pits",
+      "text": "METI reports limestone production of 113.7 Mt in 2025, alongside 7.1 Mt of silica stone, 2.3 Mt of dolomite and 1.6 Mt of silica sand. Cement production was 39.5 Mt in 2025. The 2021 Economic Census counted 1,374 establishments in stone quarrying and sand and gravel pits, employing 12,293 people. Wheel loaders, excavators and haul trucks in these pits wear bucket teeth, cutting edges, undercarriage, hydraulic hoses and filters, and abrasive stone shortens component life.",
+      "regions": [],
+      "commodities": [
+        "Limestone",
+        "Silica stone",
+        "Dolomite",
+        "Silica sand",
+        "Cement"
+      ]
+    },
+    {
+      "industry": "underground-mining",
+      "headline": "Underground gold mining at Hishikari, Kagoshima Prefecture",
+      "text": "Sumitomo Metal Mining states that its Hishikari mine in northern Kagoshima Prefecture has produced gold since 1985, from underground workings with drilling, blasting and hauling of ore to the surface by dump truck. The company puts the ore grade at around 20 grams of gold per tonne and describes Hishikari as the only metal mine in Japan operating on a commercial scale. METI reports national mine gold output of 4.49 t in 2024 and 3.66 t in 2025. Underground loaders and trucks working in confined headings need engine, hydraulic, drivetrain and electrical parts matched to the machine's serial number.",
+      "regions": [
+        "Northern Kagoshima Prefecture"
+      ],
+      "commodities": [
+        "Gold"
+      ]
+    },
+    {
+      "industry": "power-generation",
+      "headline": "Thermal, nuclear and hydro power with imported coal and gas",
+      "text": "According to the Agency for Natural Resources and Energy, Japan generated 934.5 billion kWh in fiscal 2024, of which thermal plants supplied 712.3 billion kWh, nuclear 89.3 billion kWh, hydro 83.4 billion kWh and photovoltaic 36.0 billion kWh. EIA reports that Japan relies mainly on imports for coal and natural gas, and that domestic coal output was 740,000 short tons in 2021. Mobile equipment at coal and fuel yards, and diesel and gas engines in standby generation, need filters, fuel system parts and overhaul kits at regular intervals.",
+      "regions": [],
+      "commodities": [
+        "Coal",
+        "Natural gas",
+        "Hydropower",
+        "Solar"
+      ]
+    },
+    {
+      "industry": "ports-and-material-handling",
+      "headline": "Bulk and container cargo handling at Nagoya, Yokohama and other ports",
+      "text": "Nagoya Port Authority reports total cargo throughput of 159.4 Mt and 2.64 million TEU at the Port of Nagoya in 2025. It lists LNG, iron ore, crude oil and coal among the main imports and completed automobiles, automobile parts, industrial machinery and steel materials among the main exports. MLIT counts 5 Strategic International Hub Ports, 18 International Hub Ports, 102 Major Ports and 807 Regional Ports. Wheel loaders, material handlers and yard equipment at bulk and container terminals run long duty cycles and need engine, hydraulic and filter parts.",
+      "regions": [
+        "Nagoya",
+        "Yokohama"
+      ],
+      "commodities": [
+        "Coal",
+        "Iron ore",
+        "LNG",
+        "Steel",
+        "Automobiles"
+      ]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Nagoya",
+      "Yokohama (Minami Honmoku Wharf container terminals)"
+    ],
+    "airports": [
+      "Narita International Airport",
+      "Kansai International Airport",
+      "Chubu Centrair International Airport",
+      "Tokyo International Airport (Haneda)"
+    ],
+    "note": "Japan's port system comprises 5 Strategic International Hub Ports, 18 International Hub Ports, 102 Major Ports and 807 Regional Ports, according to MLIT. Nagoya Port Authority states that Nagoya is Japan's largest port by total cargo throughput, and MLIT describes the Minami Honmoku container terminals in Yokohama. Kansai International Airport is described by MLIT as Japan's first 24-hour international airport. Shipping mode, Incoterm and lead time are confirmed per quote.",
+    "sources": [
+      {
+        "title": "Classification of Ports and Harbours",
+        "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT), Ports and Harbours Bureau",
+        "url": "https://www.mlit.go.jp/en/kowan/kowan_fr4_000004.html",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "International Container Hubs (Minami Honmoku Wharf, Yokohama Port)",
+        "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT), Ports and Harbours Bureau",
+        "url": "https://www.mlit.go.jp/en/kowan/kowan_fr4_000007.html",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Port Profile – Port of Nagoya",
+        "publisher": "Nagoya Port Authority",
+        "url": "https://www.port-of-nagoya.jp/english/aboutport/1001385.html",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Kansai International Airport",
+        "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT), Civil Aviation Bureau",
+        "url": "https://www.mlit.go.jp/koku/15_hf_000033.html",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Civil Aviation Bureau (links to Narita, Kansai, Chubu Centrair and Tokyo International Airport)",
+        "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT)",
+        "url": "https://www.mlit.go.jp/en/koku/index.html",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": [
+    "south-korea",
+    "china"
+  ],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to customers in Japan, sourced through an international network at a discount to dealer list prices. Relevant sectors include construction, limestone and cement quarrying, underground gold mining, power generation and port cargo handling. METI reports limestone production of 113.7 Mt in Japan in 2025. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote, in compliance with EU sanctions and export-control law.",
+  "intro": "METI reports limestone production of 113.7 Mt in Japan in 2025 and cement production of 39.5 Mt, and the 2021 Economic Census counted 1,374 stone quarrying and sand and gravel establishments. MLIT estimates construction investment at ¥73.21 trillion in fiscal 2024, of which ¥25.98 trillion was civil construction. Thermal plants generated 712.3 billion kWh of electricity in fiscal 2024, and Japan relies mainly on imported coal, which arrives through ports such as Nagoya, where 159.4 Mt of cargo was handled in 2025. Gold is mined underground at Sumitomo Metal Mining's Hishikari mine in northern Kagoshima Prefecture. Abrasive stone, long loading cycles at terminals and confined underground headings wear undercarriage, ground engaging tools, filters, hydraulics and engine components on Cat® machines, and each replacement part has to match the machine's serial number prefix. MEK Parts, part of MEK Global LLC and based in Madeira, Portugal, deals only in genuine Cat parts, engines and components and is not affiliated with Caterpillar Inc. Deliveries comply with EU sanctions and export-control law; price, availability, lead time, shipping mode and Incoterm are confirmed in each quote.",
+  "facts": [
+    {
+      "statement": "METI reports limestone production of 113.7 Mt in 2025, down from 117.2 Mt in 2024 and 120.1 Mt in 2023, for establishments with 10 or more regular employees. Cement production was 39.5 Mt in 2025, compared with 42.0 Mt in 2024.",
+      "source": {
+        "title": "Japan Statistical Yearbook – Chapter 9 Mining and Manufacturing (Tables 9-2 and 9-10)",
+        "publisher": "Statistics Bureau of Japan, Ministry of Internal Affairs and Communications (data: METI)",
+        "url": "https://www.stat.go.jp/english/data/nenkan/76nenkan/pdf/09e.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 2021 Economic Census counted 1,374 establishments in stone quarrying and sand and gravel pits, with 12,293 persons engaged. It also counted 7 metal mining establishments, 18 coal and lignite mining establishments and 21 crude petroleum and natural gas production establishments.",
+      "source": {
+        "title": "Japan Statistical Yearbook – Chapter 9 Mining and Manufacturing (Table 9-1)",
+        "publisher": "Statistics Bureau of Japan, Ministry of Internal Affairs and Communications",
+        "url": "https://www.stat.go.jp/english/data/nenkan/76nenkan/pdf/09e.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "METI reports Japanese mine gold output of 4.49 t in 2024 and 3.66 t in 2025. Domestic crude oil production was 367,403 kL and natural gas production 1.80 billion m³ in 2025.",
+      "source": {
+        "title": "Japan Statistical Yearbook – Chapter 9 Mining and Manufacturing (Table 9-2)",
+        "publisher": "Statistics Bureau of Japan, Ministry of Internal Affairs and Communications (data: METI)",
+        "url": "https://www.stat.go.jp/english/data/nenkan/76nenkan/pdf/09e.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Sumitomo Metal Mining states that its Hishikari mine in northern Kagoshima Prefecture is an underground gold mine in production since 1985, with an ore grade of around 20 grams of gold per tonne, and that it is the only metal mine in Japan operating on a commercial scale.",
+      "source": {
+        "title": "Hishikari Mine",
+        "publisher": "Sumitomo Metal Mining Co., Ltd.",
+        "url": "https://www.smm.co.jp/en/corp_info/location/domestic/hishikari/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "MLIT estimates Japan's construction investment at ¥73.21 trillion in fiscal 2024, comprising ¥47.23 trillion building construction (including ¥15.36 trillion repair and renovation) and ¥25.98 trillion civil construction. The fiscal 2025 forecast is ¥75.57 trillion.",
+      "source": {
+        "title": "Japan Statistical Yearbook – Chapter 10 Construction (Table 10-1, Construction Investment, nominal)",
+        "publisher": "Statistics Bureau of Japan, Ministry of Internal Affairs and Communications (data: MLIT)",
+        "url": "https://www.stat.go.jp/english/data/nenkan/76nenkan/pdf/10e.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In fiscal 2024, Japan generated 934.5 billion kWh of electricity: 712.3 billion kWh thermal, 89.3 billion kWh nuclear, 83.4 billion kWh hydro, 36.0 billion kWh photovoltaic and 10.8 billion kWh wind. Nuclear output was 9.4 billion kWh in fiscal 2015.",
+      "source": {
+        "title": "Japan Statistical Yearbook – Chapter 11 Energy and Water (Table 11-13, Electric Energy Output)",
+        "publisher": "Statistics Bureau of Japan (data: Agency for Natural Resources and Energy)",
+        "url": "https://www.stat.go.jp/english/data/nenkan/76nenkan/pdf/11e.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "EIA reports that Japan relies mainly on imports for coal: domestic production was 740,000 short tons in 2021, the lowest in over four decades, while coal imports were about 202 million short tons in 2022. Japan also depends on imports for natural gas and crude oil.",
+      "source": {
+        "title": "Japan – Country Analysis Brief",
+        "publisher": "U.S. Energy Information Administration (EIA)",
+        "url": "https://www.eia.gov/international/analysis/country/JPN",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Nagoya Port Authority states that Nagoya is the largest port in Japan by total cargo throughput, which reached 156.71 Mt in 2024. It lists completed automobiles, automobile parts, industrial machinery and steel materials as main exports, and LNG, iron ore, crude oil and coal as main imports.",
+      "source": {
+        "title": "Port Profile – Port of Nagoya",
+        "publisher": "Nagoya Port Authority",
+        "url": "https://www.port-of-nagoya.jp/english/aboutport/1001385.html",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Nagoya Port Authority reports that total cargo throughput at the Port of Nagoya in 2025 was 159.4 Mt, up 1.7% from the previous year, with container volume of 2.64 million TEU, up 1.9%.",
+      "source": {
+        "title": "Statistics 2025 – Port of Nagoya",
+        "publisher": "Nagoya Port Authority",
+        "url": "https://www.port-of-nagoya.jp/english/aboutport/statistics/1004447.html",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "MLIT classifies Japan's ports into 5 Strategic International Hub Ports, 18 International Hub Ports, 102 Major Ports and 807 Regional Ports, citing the Port and Harbour Handbook of Japan 2020.",
+      "source": {
+        "title": "Classification of Ports and Harbours",
+        "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT), Ports and Harbours Bureau",
+        "url": "https://www.mlit.go.jp/en/kowan/kowan_fr4_000004.html",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to Japan?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for customers in Japan on request, and price, availability, delivery mode, Incoterm and lead time are confirmed in each quote. MEK Parts is based in Madeira, Portugal, in the European Union, and all deliveries are subject to EU sanctions and export-control law."
+    },
+    {
+      "q": "Which Japanese ports and airports are relevant for Cat parts deliveries?",
+      "a": "MLIT classifies Japan's ports into 5 Strategic International Hub Ports, 18 International Hub Ports, 102 Major Ports and 807 Regional Ports. Nagoya Port Authority reports 159.4 Mt of cargo handled at Nagoya in 2025, and Yokohama has the Minami Honmoku container terminals. Kansai International Airport is Japan's first 24-hour international airport, according to MLIT. MEK Parts confirms shipping mode and Incoterm in each quote."
+    },
+    {
+      "q": "Which industries shape heavy equipment parts demand in Japan?",
+      "a": "METI reports 113.7 Mt of limestone and 39.5 Mt of cement produced in 2025, and MLIT estimates construction investment at ¥73.21 trillion in fiscal 2024. Sumitomo Metal Mining runs the underground Hishikari gold mine in Kagoshima Prefecture, and ports such as Nagoya handle bulk cargo including coal and iron ore. This describes the sectors only and does not indicate which equipment any operator uses."
+    },
+    {
+      "q": "What should I send to get a precise quote for Cat parts in Japan?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the quantity and the delivery location. If the part number is unclear, add photos of the part and the machine's nameplate. For engine parts, the engine serial number helps to identify the correct arrangement."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts in Japan | MEK Parts",
+    "description": "Genuine Cat parts for construction, quarries, cement, gold mining, ports and power plants in Japan, below dealer list prices. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

@@ -1,0 +1,210 @@
+{
+  "slug": "mozambique",
+  "name": "Mozambique",
+  "industries": [
+    {
+      "industry": "mining",
+      "headline": "Mineral sands, graphite, rubies and coal in the north and in Tete",
+      "text": "Kenmare's Moma Titanium Minerals Mine on the north-east coast produced 842,300 t of ilmenite plus zircon, rutile and concentrates in 2025, using dredges, two dry mining operations and front-end loaders. Syrah Resources mines graphite from a low-strip open pit at Balama in southern Cabo Delgado, and Gemfields runs the open-pit, largely mechanised Montepuez ruby mine in the same province. EIA's 2020 country brief places Mozambique's active coal mines in Tete Province, with most output being metallurgical coal. Abrasive sand and ore wear ground engaging tools, undercarriage, filters and engine components.",
+      "regions": ["Moma (north-east coast)", "Balama, Cabo Delgado", "Montepuez, Cabo Delgado", "Moatize, Tete"],
+      "commodities": ["Ilmenite", "Zircon", "Rutile", "Graphite", "Rubies", "Metallurgical coal"]
+    },
+    {
+      "industry": "oil-and-gas",
+      "headline": "Offshore gas and LNG in the Rovuma Basin, onshore gas in Inhambane",
+      "text": "More than 160 Tcf of natural gas has been discovered in the Rovuma Basin. Eni's Coral Sul FLNG has exported LNG since November 2022, and Eni announced the final investment decision for a second vessel, Coral Norte, in October 2025. The Mozambique LNG consortium, whose project the U.S. International Trade Administration describes as led by TotalEnergies, decided on 7 November 2025 to lift the force majeure declared in 2021 and announced a full restart at Afungi in January 2026. Gas produced by Sasol from the Pande and Temane fields in Inhambane Province is processed at Temane and exported to South Africa through an 865 km pipeline.",
+      "regions": ["Rovuma Basin", "Afungi (Mozambique LNG)", "Pande and Temane, Inhambane"],
+      "commodities": ["Natural gas", "LNG"]
+    },
+    {
+      "industry": "ports-and-material-handling",
+      "headline": "Maputo-Matola, Beira and Nacala ports, plus graphite exports via Pemba",
+      "text": "The U.S. International Trade Administration names Maputo, Beira and Nacala as the country's three major ports. The Port of Maputo handled a record 32.0 Mt in 2025, with rail volumes up 17% to 11.7 Mt. Its Matola Bulk Terminal has aluminium, coal and grain terminals, and the port's investment programme includes expanding the bulk terminal to 16 Mt and capacity expansion works at Grindrod's magnetite and coal terminal. Balama graphite is exported through Nacala and, in breakbulk shipments, through Pemba. Stockpile handling and ship loading put loaders, material handlers and their hydraulics and engines under heavy duty cycles.",
+      "regions": ["Maputo and Matola", "Beira", "Nacala", "Pemba"],
+      "commodities": ["Coal", "Magnetite", "Aluminium", "Grain", "Graphite"]
+    },
+    {
+      "industry": "power-generation",
+      "headline": "Hydropower, gas-to-power and diesel generation at remote sites",
+      "text": "Hidroeléctrica de Cahora Bassa (HCB) operates the country's largest power generation facility on the Zambezi River in Tete Province and sends 65% of its 2,075 MW capacity to South Africa. The 420 MW Temane combined cycle gas plant was expected to start operating in 2026. The U.S. International Trade Administration notes that some mines and heavy industries lack sufficient electricity and must run diesel generators. Syrah's Balama graphite operation has a 15.4 MW on-site diesel power station of seven 2.2 MW generators alongside a solar array and battery storage. Generator sets at such sites need engine, fuel system and filter parts matched to the engine serial number.",
+      "regions": ["Zambezi River, Tete", "Temane, Inhambane", "Balama, Cabo Delgado"],
+      "commodities": ["Hydropower", "Natural gas", "Diesel"]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": ["Port of Maputo (incl. Matola Bulk Terminal)", "Port of Beira", "Port of Nacala", "Port of Pemba"],
+    "airports": ["Maputo International Airport (MPM)", "Beira International Airport (BEW)", "Nacala International Airport (MNC)", "Pemba International Airport (POL)"],
+    "note": "The U.S. International Trade Administration names Maputo, Beira and Nacala as Mozambique's three major ports. The Port of Maputo handled 32.0 Mt in 2025, and the Maputo Development Corridor, which comprises road, rail, border posts, port and terminal facilities, connects it with Gauteng, Mpumalanga and Limpopo in South Africa. EIA's 2020 brief describes a railway carrying coal from Moatize to Nacala port, and Balama graphite is exported through Nacala and Pemba. Shipping mode, routing and Incoterm are confirmed in each MEK Parts quote.",
+    "sources": [
+      {
+        "title": "Maputo Development Corridor",
+        "publisher": "Maputo Port Development Company (MPDC)",
+        "url": "https://www.portmaputo.com/who-we-are/maputo-development-corridor/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Matola Bulk Terminal",
+        "publisher": "Maputo Port Development Company (MPDC)",
+        "url": "https://www.portmaputo.com/port-info/matola-bulk-terminal/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Port of Maputo Achieves Historic Records in Volumes and Strengthens Its Contribution to National Development",
+        "publisher": "Maputo Port Development Company (MPDC)",
+        "url": "https://www.portmaputo.com/port-of-maputo-achieves-historic-records-in-volumes-and-strengthens-its-contribution-to-national-development/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Mozambique – Market Opportunities (Country Commercial Guide)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/country-commercial-guides/mozambique-market-opportunities",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Sales, Marketing & Logistics",
+        "publisher": "Syrah Resources Limited",
+        "url": "https://www.syrahresources.com.au/our-business/sales-marketing-logistics",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Country Analysis Brief: Mozambique (last updated July 2020)",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/international/analysis/country/MOZ",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Aeroportos",
+        "publisher": "Aeroportos de Moçambique",
+        "url": "https://aeroportos.co.mz/aeroportos",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": ["south-africa", "tanzania", "zambia", "zimbabwe"],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to buyers in Mozambique and quotes every request individually. Relevant sectors include mineral sands, graphite, ruby and coal mining, offshore gas and LNG, the ports of Maputo-Matola, Beira and Nacala, and diesel power generation at mines that lack sufficient electricity. MEK Parts sources genuine Cat parts at a discount to dealer list prices; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "Relevant sectors in Mozambique include mineral sands, graphite, gemstone and coal mining, offshore gas and LNG, bulk ports and power generation. Kenmare's Moma mine on the north-east coast produced about 1.0 million t of ilmenite, zircon, rutile and concentrates in 2025, Syrah Resources produced 67 kt of graphite at Balama, and Gemfields runs the open-pit Montepuez ruby mine; both of the latter are in Cabo Delgado Province. EIA's 2020 country brief places the active coal mines in Tete Province, with a railway from Moatize to Nacala port. More than 160 Tcf of gas has been discovered in the Rovuma Basin; Coral Sul FLNG has exported LNG since November 2022, and Mozambique LNG announced a full restart in January 2026. The Port of Maputo handled a record 32.0 Mt in 2025, and some mines run diesel generators because they lack sufficient electricity. Abrasive sand and ore wear ground engaging tools, undercarriage and filters, and remote sites put engines and generator sets under long duty cycles. MEK Parts, part of MEK Global LLC and based in Madeira, Portugal (EU), deals only in genuine Cat® parts, engines and components and is not affiliated with Caterpillar Inc. Deliveries comply with EU sanctions and export-control law. Requests go through the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "Kenmare Resources' Moma Titanium Minerals Mine on Mozambique's north-east coast produced 842,300 t of ilmenite, 50,000 t of zircon, 8,600 t of rutile and 103,100 t of concentrates in 2025, a total of 1,004,000 t. Kenmare's mine overview attributes 7% of Mozambique's exports to Moma.",
+      "source": {
+        "title": "The Moma Mine",
+        "publisher": "Kenmare Resources plc",
+        "url": "https://www.kenmareresources.com/our-business/the-moma-mine/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "At Moma, four dredges in three artificial ponds feed three wet concentrator plants and mine almost 40 million t of titanium-rich sands per year. Two dry mining operations supplement ore feed to one plant, and front-end loaders transfer heavy mineral concentrate from stockpiles.",
+      "source": {
+        "title": "Moma's operating process",
+        "publisher": "Kenmare Resources plc",
+        "url": "https://www.kenmareresources.com/our-business/the-moma-mine/momas-operating-process/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Syrah Resources' Balama graphite operation in southern Cabo Delgado Province is a low-strip open-pit mine with plant capacity of 2 Mtpa ore throughput, yielding about 350 ktpa of graphite. Its ore reserve is 110 Mt at 16% total graphitic carbon, and it produced 67 kt of natural graphite in 2025. On-site power comes from a 15.4 MW diesel power station of seven 2.2 MW generators plus solar and battery storage.",
+      "source": {
+        "title": "Balama Graphite Operation",
+        "publisher": "Syrah Resources Limited",
+        "url": "https://www.syrahresources.com.au/our-business/balama-graphite-operation",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Montepuez Ruby Mine in Cabo Delgado Province, 75% owned by Gemfields and 25% by the Mozambican company Mwiriti Limitada, is an open-pit, largely mechanised operation that began in 2012 and covers 33,600 hectares.",
+      "source": {
+        "title": "Montepuez Ruby Mine",
+        "publisher": "Gemfields Group",
+        "url": "https://gemfields.com/about/our-mines-and-brands/montepuez-ruby-mine/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to EIA's country brief (last updated July 2020), Mozambique holds 1,975 million short tons of coal reserves, its active coal mines are in Tete Province and most output is metallurgical (coking) coal. The Nacala Corridor rail and port project began operations in May 2017, carrying coal from Moatize to Nacala port over a 567-mile railway.",
+      "source": {
+        "title": "Country Analysis Brief: Mozambique (last updated July 2020)",
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/international/analysis/country/MOZ",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The U.S. International Trade Administration reports over 160 Tcf of natural gas discovered in the Rovuma Basin. Eni's Coral Sul FLNG has exported LNG since November 2022, Eni announced the final investment decision for a second FLNG vessel, Coral Norte, in October 2025, and the TotalEnergies-led Mozambique LNG project reached FID in 2019 at over US$20 billion.",
+      "source": {
+        "title": "Mozambique – Oil & Gas (Country Commercial Guide)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/country-commercial-guides/mozambique-oil-gas-0",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Mozambique LNG consortium decided on 7 November 2025 to lift the force majeure declared in 2021, and on 29 January 2026 at Afungi the full restart of project activities onshore and offshore was announced.",
+      "source": {
+        "title": "Mozambique LNG announces the full restart of all its activities onshore and offshore in Mozambique",
+        "publisher": "Mozambique LNG",
+        "url": "https://www.mozambiquelng.co.mz/mozambique-lng-announces-the-full-restart-of-all-its-activities-onshore-and-offshore-in-mozambique/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Port of Maputo handled a record 32.0 million t in 2025, 3.4% more than in 2024, and rail volumes rose 17% from 9.7 to 11.7 million t. The port's investment programme includes expanding the bulk terminal to 16 million t and capacity expansion works at Grindrod's magnetite and coal terminal to 12 million (the source does not state the unit).",
+      "source": {
+        "title": "Port of Maputo Achieves Historic Records in Volumes and Strengthens Its Contribution to National Development",
+        "publisher": "Maputo Port Development Company (MPDC)",
+        "url": "https://www.portmaputo.com/port-of-maputo-achieves-historic-records-in-volumes-and-strengthens-its-contribution-to-national-development/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cahora Bassa dam on the Zambezi River in Tete Province is Mozambique's largest power generation facility; its operator HCB sends 65% of its 2,075 MW capacity to South Africa. As of April 2026, the 420 MW Temane combined cycle gas plant was expected to start operating in 2026, and in October 2025 the government signed a concession agreement for the 1,500 MW Mphanda Nkuwa hydroelectric project.",
+      "source": {
+        "title": "Mozambique – Power Generation, Transmission & Distribution (Country Commercial Guide)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/country-commercial-guides/mozambique-power-generation-transmission-distribution",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The U.S. International Trade Administration notes that some mines and other heavy industries in Mozambique lack sufficient electricity and must run diesel generators for their operations.",
+      "source": {
+        "title": "Mozambique – Market Challenges (Country Commercial Guide)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/country-commercial-guides/mozambique-market-challenges",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to Mozambique?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for customers in Mozambique on request. Each quote confirms price, availability, lead time, delivery mode and Incoterm, because these depend on the part, the quantity and the delivery point, for example Maputo, Beira, Nacala or Pemba."
+    },
+    {
+      "q": "Which seaports and airports serve Mozambique's mining and gas regions?",
+      "a": "The U.S. International Trade Administration names Maputo, Beira and Nacala as the country's three major ports, and Balama graphite is also exported in breakbulk through Pemba. The Port of Maputo handled a record 32.0 Mt in 2025. Aeroportos de Moçambique lists Maputo, Beira, Nacala and Pemba among its international airports. The shipping mode and destination for each order are agreed in the MEK Parts quote."
+    },
+    {
+      "q": "Is the Mozambique LNG project at Afungi active again?",
+      "a": "According to the project, yes. The Mozambique LNG consortium decided on 7 November 2025 to lift the force majeure declared in 2021, and the full restart of onshore and offshore activities was announced at Afungi on 29 January 2026. Contractors working in the area can request quotes for genuine Cat parts from MEK Parts."
+    },
+    {
+      "q": "Does MEK Parts quote parts for Cat generator sets at off-grid sites in Mozambique?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components, including parts for Cat engines used in generator sets. The U.S. International Trade Administration notes that some mines and heavy industries in Mozambique lack sufficient electricity and run diesel generators. Send the engine model and serial number so the correct arrangement can be identified."
+    },
+    {
+      "q": "What information does MEK Parts need for a precise quote?",
+      "a": "Send the Cat part number if known, the machine or engine model and serial number prefix, the quantity and the delivery location in Mozambique. If the part number is unclear, photos of the part and its nameplate help to identify it."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer in Mozambique?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is based in Madeira, Portugal (EU), is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts in Mozambique | MEK Parts",
+    "description": "Genuine Cat parts for mineral sands, graphite, LNG and port fleets in Mozambique, sourced below dealer list prices. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

@@ -1,0 +1,465 @@
+{
+  "slug": "off-highway-trucks",
+  "name": "Off-Highway Trucks",
+  "models": [
+    {
+      "model": "770 (07)",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Nominal payload class", "value": "41.2 ton (US) / 38 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 770 (07) Off-Highway Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=307&pid=122080",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "772 (07)",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Nominal payload class", "value": "51.6 ton (US) / 46.8 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 772 (07) Off-Highway Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=307&pid=122060",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "773 (07)",
+      "engine": "Cat C27",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Gross power (SAE J1995)", "value": "825 hp / 615 kW" },
+      "status": "current",
+      "source": {
+        "title": "Cat 773 (07) Off-Highway Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=307&pid=121420",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "775 (07)",
+      "engine": "Cat C27",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Nominal payload class", "value": "70.5 ton (US) / 64 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 775 (07) Off-Highway Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=307&pid=122020",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "777 (07)",
+      "engine": "Cat C32B",
+      "engineSlug": "c32",
+      "keySpec": { "label": "Target payload", "value": "101.1 ton (US) / 91.7 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 777 (07) Off-Highway Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=307&pid=115560",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "785",
+      "engine": "Cat 3512E",
+      "engineSlug": "3512",
+      "keySpec": { "label": "Nominal rated payload", "value": "162 ton (US) / 147 t (36.00R51 tires)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 785 Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=104480",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "785 (04)",
+      "engine": "Cat 3512C HD-EUI",
+      "engineSlug": "3512",
+      "keySpec": { "label": "Nominal rated payload", "value": "160 ton (US) / 145 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 785 (04) Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=18089285",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "789",
+      "engine": "Cat 3516E",
+      "engineSlug": "3516",
+      "keySpec": { "label": "Nominal rated payload", "value": "213 ton (US) / 193 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 789 Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=116180",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "789 (04)",
+      "engine": "Cat 3516C HD (optional: Cat 3516B EUI)",
+      "engineSlug": "3516",
+      "keySpec": { "label": "Nominal rated payload", "value": "214 ton (US) / 194 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 789 (04) Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=18107706",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "793",
+      "engine": "Cat C175-16",
+      "engineSlug": "c175",
+      "keySpec": { "label": "Nominal rated payload", "value": "265 ton (US) / 240 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 793 Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=116620",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "793D",
+      "engine": "Cat 3516B (optional: 3516E DGB Ready)",
+      "engineSlug": "3516",
+      "keySpec": { "label": "Nominal rated payload", "value": "256 ton (US) / 232 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 793D Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=AE&gid=715&pid=13894258",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "794 AC",
+      "engine": "Cat C175-16",
+      "engineSlug": "c175",
+      "keySpec": { "label": "Nominal rated payload", "value": "327 ton (US) / 297 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 794 AC Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=1000021630",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "796 AC",
+      "engine": "Cat C175-16",
+      "engineSlug": "c175",
+      "keySpec": { "label": "Nominal rated payload", "value": "360 ton (US) / 327 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 796 AC Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=15970072",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "797F",
+      "engine": "Cat C175-20",
+      "engineSlug": "c175",
+      "keySpec": { "label": "Nominal rated payload", "value": "400 ton (US) / 363 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 797F Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=18093014",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "798 AC",
+      "engine": "Cat C175-16 (C175-20 for high altitude)",
+      "engineSlug": "c175",
+      "keySpec": { "label": "Nominal rated payload", "value": "410 ton (US) / 372 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 798 AC Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=15970073",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "773E",
+      "engine": "Cat 3412E",
+      "engineSlug": "3412",
+      "keySpec": null,
+      "status": "legacy",
+      "source": {
+        "title": "Cat 773E Off-Highway Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=307&pid=752352",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "777D",
+      "engine": "Cat 3508B EUI",
+      "engineSlug": "3508",
+      "keySpec": { "label": "Gross power (SAE J1995)", "value": "1,000 hp / 746 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 777D Off-Highway Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=307&pid=752347",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "777F",
+      "engine": "Cat C32 ACERT",
+      "engineSlug": "c32",
+      "keySpec": { "label": "Gross power (SAE J1995)", "value": "1,016 hp / 758 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 777F Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=17798627",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "777G",
+      "engine": "Cat C32",
+      "engineSlug": "c32",
+      "keySpec": { "label": "Nominal payload class", "value": "98.4 ton (US) / 89.4 t" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 777G Off-Highway Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=307&pid=18265926",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "785C",
+      "engine": "Cat 3512B-EUI",
+      "engineSlug": "3512",
+      "keySpec": { "label": "Gross power (SAE J1995)", "value": "1,450 hp / 1,082 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 785C Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=18089787",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "789C",
+      "engine": "Cat 3516B EUI",
+      "engineSlug": "3516",
+      "keySpec": { "label": "Gross power (SAE J1995)", "value": "1,900 hp / 1,417 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 789C Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=18090266",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "793C",
+      "engine": "Cat 3516B",
+      "engineSlug": "3516",
+      "keySpec": null,
+      "status": "legacy",
+      "source": {
+        "title": "Cat 793C Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=752290",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "793F",
+      "engine": "Cat C175-16",
+      "engineSlug": "c175",
+      "keySpec": { "label": "Nominal rated payload", "value": "256 ton (US) / 231 t" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 793F Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=18092621",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "795F AC",
+      "engine": "Cat C175-16",
+      "engineSlug": "c175",
+      "keySpec": { "label": "Nominal rated payload", "value": "372 ton (US) / 338 t" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 795F AC Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=18232553",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "drivetrain",
+    "hydraulics",
+    "filters-and-fluids",
+    "electrical-and-electronics",
+    "cab-and-operator-station",
+    "structures-and-components",
+    "seals-gaskets-and-hardware",
+    "overhaul-kits",
+    "hoses-and-couplings"
+  ],
+  "wearPoints": [
+    {
+      "title": "Engine and cooling system",
+      "text": "Haul cycles keep engines under sustained high load, so cylinder packs, turbochargers, fuel injectors, water pumps and radiator cores are typical wear items. Overhaul planning depends on the engine family, from the C15 and C27 in the smaller off-highway trucks to the 3516 and C175 in large mining trucks."
+    },
+    {
+      "title": "Transmission, differential and final drives",
+      "text": "Power shift transmission clutch packs, torque converter parts, differential gears and planetary final drives wear with payload, grade and shift frequency. Contaminated or overheated oil accelerates this wear, which makes oil sampling and filter changes central to mechanical drive truck maintenance."
+    },
+    {
+      "title": "Brakes and retarding",
+      "text": "The 777 (07) and 793 use oil-cooled wet disc brakes on all four corners, and the 793 adds automatic retarder control and an optional retarding package for downhill hauls. Friction discs, seals and brake cooling components typically wear faster on long downhill hauls. AC drive trucks such as the 798 AC use electric dynamic retarding instead."
+    },
+    {
+      "title": "Suspension, steering and wheels",
+      "text": "Suspension cylinders, steering cylinders, kingpins, bushings and wheel bearings absorb loading impact and rough haul roads. Seal kits, rods and bearings are common replacement items, and poorly maintained haul roads shorten their service life."
+    },
+    {
+      "title": "Body, hoist and frame",
+      "text": "Dump body liners, body pivot pins and bushings, hoist cylinders and frame sections take repeated impact from loading tools and abrasive material. Worn liners and pins are typically replaced during planned downtime before damage spreads to the structure."
+    },
+    {
+      "title": "Electric drive components",
+      "text": "AC electric drive trucks such as the 794 AC, 796 AC and 798 AC add AC induction wheel motors and IGBT inverter electronics in an air-cooled, filtered cabinet, with cooling fans, filters, sensors, connectors and cabling that need regular inspection and replacement."
+    }
+  ],
+  "industries": ["mining", "quarry-and-aggregates", "construction"],
+  "summary": "MEK Parts supplies genuine Cat® parts for Caterpillar off-highway and mining trucks, from the 770 (07) with a Cat C15 engine to the 798 AC electric drive truck with a C175-16. Coverage includes current models and legacy trucks such as the 777D, 785C, 789C and 793C. MEK Parts is an independent supplier, not affiliated with Caterpillar Inc.; price, availability, lead time and shipping mode are confirmed per quote.",
+  "intro": "Cat® off-highway trucks are rigid-frame haul trucks in two groups. Caterpillar lists the 770 (07) to 777 (07) as off-highway trucks and describes the 770 for construction and quarry applications, while the 785 to 798 AC are listed as mining trucks. The 785, 789 and 793 use a six-speed automatic power shift transmission and double-reduction planetary final drives; the 794 AC, 796 AC and 798 AC are AC electric drive trucks. Engines across the range include the Cat C15, C18, C27 and C32 in the smaller trucks, the 3512 and 3516 families in the 785, 789 and earlier 793 models, and the C175-16 or C175-20 in the current 793, the 797F and the electric drive trucks. The same model name can carry different engines across generations and options: the 793C lists the 3516B, the 793D lists the 3516B with a 3516E DGB Ready option, the current 793 the C175-16, and the 789 (04) lists a 3516C HD as standard with a 3516B EUI as an option. The serial number prefix therefore decides which parts fit. MEK Parts supplies genuine Cat engine, powertrain, brake, hydraulic, electrical and structural parts for these trucks, sourced through an international network at a discount to dealer list prices. Requests are made via the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "Caterpillar describes the 785 Large Mining Truck as its first entry into the mining industry more than three decades ago. The current 785 lists a Cat 3512E engine rated at 1,600 hp (1,193 kW) gross and a nominal rated payload of 162 ton (US) / 147 t on 36.00R51 tires.",
+      "source": {
+        "title": "Cat 785 Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=104480",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 797F is powered by a Cat C175-20 engine rated at 4,000 hp (2,983 kW) gross power under SAE J1995 and has a nominal rated payload of 400 ton (US) / 363 t.",
+      "source": {
+        "title": "Cat 797F Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=18093014",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 798 AC is an AC electric drive truck with a nominal rated payload of 410 ton (US) / 372 t. Its engine is the Cat C175-16 rated at 3,500 hp (2,610 kW) gross, with a C175-20 listed for high-altitude use only.",
+      "source": {
+        "title": "Cat 798 AC Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=15970073",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists a first overhaul life of 25,000 hours for the 796 AC electric drive truck, which uses a Cat C175-16 engine rated at 3,500 hp (2,610 kW) gross and has a nominal rated payload of 360 ton (US) / 327 t.",
+      "source": {
+        "title": "Cat 796 AC Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=15970072",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 789 (04) lists the Cat 3516C HD as its standard engine and the Cat 3516B EUI as an optional engine, so the engine actually fitted has to be confirmed before engine parts are ordered.",
+      "source": {
+        "title": "Cat 789 (04) Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=18107706",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In October 2023, Caterpillar announced that Freeport-McMoRan would convert its fleet of 33 Cat 793 haul trucks at the Bagdad copper mine in Arizona to autonomous haulage with Cat MineStar Command for hauling, in a three-year project.",
+      "source": {
+        "title": "Freeport-McMoRan to convert fleet of Cat 793 trucks at its Bagdad mine in Arizona to autonomous haulage using Cat MineStar Command for hauling",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://investors.caterpillar.com/news/news-details/2023/Freeport-McMoRan-to-convert-fleet-of-Cat-793-trucks-at-its-Bagdad-mine-in-Arizona-to-autonomous-haulage-using-Cat-MineStar-Command-for-hauling/default.aspx",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In October 2023, Caterpillar reported more than 620 autonomous trucks operating with 15 customers on three continents and stated that these trucks had hauled more than 6.3 billion tonnes of material.",
+      "source": {
+        "title": "Freeport-McMoRan to convert fleet of Cat 793 trucks at its Bagdad mine in Arizona to autonomous haulage using Cat MineStar Command for hauling",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://investors.caterpillar.com/news/news-details/2023/Freeport-McMoRan-to-convert-fleet-of-Cat-793-trucks-at-its-Bagdad-mine-in-Arizona-to-autonomous-haulage-using-Cat-MineStar-Command-for-hauling/default.aspx",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In November 2024, Caterpillar announced that it had demonstrated fully autonomous operation of a Cat 777 off-highway truck at Luck Stone's Bull Run plant in Chantilly, Virginia, and that this would expand its autonomous truck fleet to include the 100-ton-class (90-tonne-class) 777.",
+      "source": {
+        "title": "Caterpillar Paves the Way for Future Technology Advancements with Launch of Autonomous Cat 777 Off-Highway Truck at Luck Stone Quarry",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://investors.caterpillar.com/news/news-details/2024/Caterpillar-Paves-the-Way-for-Future-Technology-Advancements-with-Launch-of-Autonomous-Cat-777-Off-Highway-Truck-at-Luck-Stone-Quarry/default.aspx",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is fitted to my Cat off-highway or mining truck?",
+      "a": "It depends on the model and its generation. The 793C lists the Cat 3516B, the 793D lists the 3516B with a 3516E DGB Ready option, the current 793 uses a C175-16, and the 789 (04) lists a 3516C HD as standard and a 3516B EUI as an option. The serial number prefix on the machine or engine plate identifies the exact configuration, so it should be included with every parts request."
+    },
+    {
+      "q": "Can MEK Parts supply parts for older trucks such as the 777D, 785C or 793C?",
+      "a": "MEK Parts supplies genuine Cat parts for current and legacy Cat trucks, including models that are no longer in Caterpillar's new-equipment range. Availability of individual part numbers for older machines is checked for each request. Price, availability, lead time and shipping mode are confirmed in the quote."
+    },
+    {
+      "q": "What should I send to get an accurate quote for truck parts?",
+      "a": "Send the Cat part number if known, the machine serial number or serial number prefix, the engine serial number for engine parts, the quantity and the delivery destination. Photos of the part and its identification plate help when a part number is missing. Requests can be made via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Does MEK Parts handle parts for AC electric drive trucks such as the 794 AC or 798 AC?",
+      "a": "These trucks combine a Cat C175-16 engine with an AC electric drive that uses AC induction wheel motors and IGBT inverter controls; the 798 AC also lists a C175-20 for high-altitude use only. MEK Parts deals only in genuine Cat parts, and requests for engine, drive, brake or structural parts for these models are quoted per part number. Availability and lead time are confirmed in each quote."
+    },
+    {
+      "q": "Is MEK Parts part of the Caterpillar dealer network?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It sources genuine Cat parts through an international sourcing network at a discount to dealer list prices. MEK Parts is based in Madeira, Portugal (EU) and is part of MEK Global LLC, whose team has experience in the heavy-machinery field, gained with a Caterpillar dealer."
+    },
+    {
+      "q": "Can truck parts be shipped to the UAE and other export destinations?",
+      "a": "MEK Global runs regular weekly air-freight shipments from Europe to the UAE. For every order, the shipping mode, Incoterm and lead time are confirmed in the quote, including for destinations outside the UAE. MEK Parts is based in Madeira, Portugal (EU); deliveries comply with EU sanctions and export-control law, so MEK Parts does not supply countries or end users subject to EU export bans, such as Russia and Belarus."
+    }
+  ],
+  "seo": {
+    "title": "Cat Off-Highway & Mining Truck Parts | MEK Parts",
+    "description": "Genuine Cat parts for 770 (07) to 798 AC off-highway and mining trucks: engine, powertrain, brake and body parts. Independent supplier. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

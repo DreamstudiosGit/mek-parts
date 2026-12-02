@@ -1,0 +1,279 @@
+{
+  "slug": "articulated-trucks",
+  "name": "Articulated Trucks",
+  "models": [
+    {
+      "model": "725 (05A build)",
+      "engine": "Cat C13B",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Rated payload", "value": "24 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 725 Knickgelenkter Muldenkipper, brochure AGXQ4389-00 (09-2025), build 05A (German)",
+        "publisher": "Caterpillar (hosted by Avesco AG, Cat dealer)",
+        "url": "https://www.avesco.ch/mosale-images/?url=https%3A%2F%2Fmosale.avesco.ch%2Fmosale%2Frestv1%2Fproductmedia%3Fproductmediaid%3D4883%26productadditionalmediaid%3D13482%26binary%3Dtrue",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "725 (04A build)",
+      "engine": "Cat C9.3",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Rated payload", "value": "24 t" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 725 Articulated Truck Technical Specifications, AEXQ2697-03 (06-2025)",
+        "publisher": "Caterpillar (hosted by Zeppelin CZ, Cat dealer)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/Articulated_Trucks/725/725-05A_AEXQ2697-03_Tech_Spec_06-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "730 (05A build)",
+      "engine": "Cat C13B",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Rated payload", "value": "28 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 730 Articulated Truck Key Features, AEXQ4405-00 (08-2025), build 05A",
+        "publisher": "Caterpillar (hosted by Zeppelin CZ, Cat dealer)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/Articulated_Trucks/730/730-05A_AEXQ4405-00_Key_Features_08-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "730 (04A build)",
+      "engine": "Cat C13 ACERT",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Rated payload", "value": "28 t" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 730 Articulated Truck spec sheet, AEHQ8130-02 (03-2019)",
+        "publisher": "Caterpillar (hosted by Avesco AG, Cat dealer)",
+        "url": "https://www.avesco.ch/fileadmin/avescoproducts/08bfa9c67920cdb031faceeb17eb06b8.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "730 EJ",
+      "engine": "Cat C13B",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Rated payload", "value": "30 US tons" },
+      "status": "current",
+      "source": {
+        "title": "730 EJ Articulated Truck",
+        "publisher": "Warren CAT (Cat dealer, USA)",
+        "url": "https://www.warrencat.com/new/equipment/articulated-trucks/three-axle-articulated-trucks/730-ej-articulated-truck-1/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "735 (05A build)",
+      "engine": "Cat C13B",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Rated payload", "value": "32 t" },
+      "status": "current",
+      "source": {
+        "title": "Muldenkipper Cat 735-05A",
+        "publisher": "Avesco AG (Cat dealer, Switzerland)",
+        "url": "https://www.avesco.ch/produkte/detail/4902-cat-73505a/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "735 (04A build)",
+      "engine": "Cat C13",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Rated payload", "value": "32 t" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 735 Articulated Truck Technical Specifications, AEXQ2712-03 (07-2025)",
+        "publisher": "Caterpillar (hosted by Zeppelin CZ, Cat dealer)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/Articulated_Trucks/735/735-04A_AEXQ2712-03_Tech_Spec_07-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "740 GC",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Rated payload", "value": "36.3 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 740 GC Articulated Truck Technical Specifications, AEXQ2608-03 (07-2025)",
+        "publisher": "Caterpillar (hosted by Zeppelin CZ, Cat dealer)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/Articulated_Trucks/740GC/740GC-04A_AEXQ2608-03_Tech_Spec_07-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "740 EJ",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Rated payload", "value": "38 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 740 EJ Articulated Truck Technical Specifications, AEXQ3005-03 (08-2025)",
+        "publisher": "Caterpillar (hosted by Zeppelin CZ, Cat dealer)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/Articulated_Trucks/740EJ/740EJ-04A_AEXQ3005-03_Tech_Spec_08-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "745",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Rated payload", "value": "41 t" },
+      "status": "current",
+      "source": {
+        "title": "Cat 745 Articulated Truck Technical Specifications, AEXQ3096-03 (06-2025)",
+        "publisher": "Caterpillar (hosted by Zeppelin CZ, Cat dealer)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/Articulated_Trucks/745/745-04A_AEXQ3096-03_Tech_Spec_06-2025.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "drivetrain",
+    "hydraulics",
+    "filters-and-fluids",
+    "electrical-and-electronics",
+    "cab-and-operator-station",
+    "seals-gaskets-and-hardware",
+    "hoses-and-couplings",
+    "structures-and-components",
+    "overhaul-kits"
+  ],
+  "wearPoints": [
+    {
+      "title": "Dump body, chute and tailgate",
+      "text": "Abrasive rock and gravel wear the body floor, chute and side plates, and loading impacts dent them. Cat specifies Brinell HB450 wear-resistant plate for bodies such as the 740 GC and 745; body liners, tailgate parts and hoist cylinder seals are typical replacement items."
+    },
+    {
+      "title": "Articulation and oscillation hitch",
+      "text": "The hitch carries steering articulation and frame oscillation on every haul cycle. Pins, bushings and bearings in the hitch area wear under load and contamination, so greasing these points on schedule extends their service life."
+    },
+    {
+      "title": "Wet brakes and retarding",
+      "text": "Oil-immersed brakes and the retarder (engine compression brake or hydraulic retarder, depending on the model) control speed on loaded downhill hauls. Long descents heat the brake oil and wear the friction discs, which makes brake discs, brake seals and brake cooling oil regular service items."
+    },
+    {
+      "title": "Transmission, axles and differentials",
+      "text": "Automatic shifting, torque converter operation and differential lock clutches carry high loads on soft or steep ground. Transmission clutch packs, output transfer gear parts, differential lock clutches and axle seals wear with hours and with degraded oil."
+    },
+    {
+      "title": "Engine air, fuel and aftertreatment",
+      "text": "Dusty haul roads load air filters quickly, and contaminated fuel wears injectors. On Tier 4 Final and Stage V trucks, the Clean Emissions Module, the diesel exhaust fluid system and its sensors add further service and replacement parts."
+    },
+    {
+      "title": "Suspension, steering and hydraulics",
+      "text": "Front suspension cylinders, rear suspension mounts, steering cylinders and hydraulic hoses absorb shock loads on rough haul roads. Leaking cylinder seals and chafed hoses are common findings on high-hour trucks."
+    }
+  ],
+  "industries": ["construction", "quarry-and-aggregates", "mining", "waste-and-recycling", "forestry"],
+  "summary": "MEK Parts supplies genuine Cat® parts for Cat articulated trucks, from the 725 to the 745, including the 730 EJ and 740 EJ ejector models. Current trucks use Cat C13B, C15 or C18 engines, while the earlier 725 04A build uses the Cat C9.3. MEK Parts sources engine, powertrain, brake, hydraulic, filter and body parts at a discount to dealer list prices; price, availability and lead time are confirmed per quote.",
+  "intro": "Cat® articulated trucks are three-axle, six-wheel-drive haulers with an articulating and oscillating hitch, used on construction sites, quarries and mines where haul roads are soft, steep or uneven. Caterpillar's articulated truck line runs from the 725 with a 24-tonne rated payload to the 745 with 41 tonnes, plus the 730 EJ and 740 EJ, which push the load out with an ejector blade instead of tipping the body. In September 2025 Caterpillar announced a next generation of the 725, 730, 730 EJ and 735 with a new Cat C13 engine. Earlier builds with the same model numbers remain in service with different engines, such as the Cat C9.3 in the 725 04A build. For parts buyers, the model number alone is therefore not enough: the serial number prefix decides which parts fit. MEK Parts supplies genuine Cat parts for these trucks through an international sourcing network, at a discount to dealer list prices. Requests can be sent via the quote form, WhatsApp or e-mail, and price, availability, lead time, shipping mode and Incoterm are confirmed per quote. MEK Parts is based in Madeira, Portugal (EU), and deliveries comply with EU sanctions and export-control law.",
+  "facts": [
+    {
+      "statement": "In September 2025, Caterpillar announced next-generation 725, 730, 730 EJ and 735 articulated trucks powered by a new Cat C13 engine rated from 345 to 424 hp, depending on the model.",
+      "source": {
+        "title": "Next Generation Cat Articulated Trucks Enhance Performance, Safety, Efficiency",
+        "publisher": "Construction Equipment Guide (Caterpillar-authored release, 22 Sep 2025)",
+        "url": "https://www.constructionequipmentguide.com/next-generation-cat-articulated-trucks-enhance-performance-safety-efficiency/69094",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Production of the next-generation Cat articulated trucks was scheduled to start in January 2026, beginning with the 730 model.",
+      "source": {
+        "title": "Next Generation Cat Articulated Trucks Enhance Performance, Safety, Efficiency",
+        "publisher": "Construction Equipment Guide (Caterpillar-authored release, 22 Sep 2025)",
+        "url": "https://www.constructionequipmentguide.com/next-generation-cat-articulated-trucks-enhance-performance-safety-efficiency/69094",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar states that the C13B engine raises the productivity of the 725 by up to 14% compared with the 725 04A build, based on its own January 2022 tests at the Cornforth test ground in Peterlee, UK.",
+      "source": {
+        "title": "Cat 725 Knickgelenkter Muldenkipper, brochure AGXQ4389-00 (09-2025), build 05A (German)",
+        "publisher": "Caterpillar (hosted by Avesco AG, Cat dealer)",
+        "url": "https://www.avesco.ch/mosale-images/?url=https%3A%2F%2Fmosale.avesco.ch%2Fmosale%2Frestv1%2Fproductmedia%3Fproductmediaid%3D4883%26productadditionalmediaid%3D13482%26binary%3Dtrue",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to Cat dealer Avesco, the engine and transmission service intervals of the next-generation 725 were extended to 1,000 and 2,000 hours, twice as long as on the previous models.",
+      "source": {
+        "title": "Muldenkipper Cat 725-05A",
+        "publisher": "Avesco AG (Cat dealer, Switzerland)",
+        "url": "https://www.avesco.ch/produkte/detail/4883-cat-72505a/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 745 technical specification lists a 41-tonne rated payload, a Cat C18 engine with 381 kW gross power and a body of high-strength Brinell HB450 wear-resistant steel that is 14 mm thick at the base.",
+      "source": {
+        "title": "Cat 745 Articulated Truck Technical Specifications, AEXQ3096-03 (06-2025)",
+        "publisher": "Caterpillar (hosted by Zeppelin CZ, Cat dealer)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/Articulated_Trucks/745/745-04A_AEXQ3096-03_Tech_Spec_06-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 740 EJ ejector truck pairs a Cat C18 engine with the CX38 automatic transmission, which has nine forward and two reverse speeds, and carries a 38-tonne rated payload.",
+      "source": {
+        "title": "Cat 740 EJ Articulated Truck Technical Specifications, AEXQ3005-03 (08-2025)",
+        "publisher": "Caterpillar (hosted by Zeppelin CZ, Cat dealer)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/Articulated_Trucks/740EJ/740EJ-04A_AEXQ3005-03_Tech_Spec_08-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Cat Advanced Automatic Traction Control engages the inter-axle and cross-axle differential locks automatically. Caterpillar states that it reduces tire and driveline abuse and avoids the efficiency losses caused by improper manual operation of the differential clutches.",
+      "source": {
+        "title": "Cat 745 Articulated Truck spec sheet, AEHQ8057-04 (03-2019)",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovakia, Cat dealer)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/745_EN_2019.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For the 730 EJ, Warren CAT lists a 12-second eject time and a 15-second retract time; the load is pushed out by an ejector blade driven by a horizontally mounted three-stage, double-acting cylinder.",
+      "source": {
+        "title": "730 EJ Articulated Truck",
+        "publisher": "Warren CAT (Cat dealer, USA)",
+        "url": "https://www.warrencat.com/new/equipment/articulated-trucks/three-axle-articulated-trucks/730-ej-articulated-truck-1/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is fitted to a Cat 725 articulated truck?",
+      "a": "It depends on the build. Next-generation 725 trucks (05A build) use the Cat C13B engine, while the earlier 725 04A build uses the Cat C9.3. Check the serial number prefix on the machine plate before ordering engine parts, and include it in the request to MEK Parts."
+    },
+    {
+      "q": "Do next-generation Cat articulated trucks use the same service parts as earlier builds?",
+      "a": "Not necessarily. The next-generation 725, 730, 730 EJ and 735 received a new Cat C13 engine, and on the 725 this replaced the Cat C9.3. Filters, engine parts and service kits should therefore be matched to the serial number, not only to the model number."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for 740 EJ and 745 trucks?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for Cat articulated trucks, including the C18-powered 740 EJ and 745. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote."
+    },
+    {
+      "q": "What should be included in a parts request for a Cat articulated truck?",
+      "a": "Send the Cat part number if known, the machine serial number or serial number prefix, the quantity and, for engine parts, the engine serial number. Photos of the old part and its position on the truck help when no part number is available. Requests can be made via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Does MEK Parts supply parts for older Cat articulated truck builds?",
+      "a": "MEK Parts deals only in genuine Cat parts and accepts requests for earlier articulated truck builds as well as current models. Whether a specific part is still available, and at what price and lead time, is confirmed per quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat Articulated Truck Parts 725–745 | MEK Parts",
+    "description": "Genuine Cat parts for 725, 730, 735, 740 and 745 articulated trucks: engine, powertrain, brake and body parts. Send the serial number and request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

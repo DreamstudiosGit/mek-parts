@@ -1,0 +1,466 @@
+{
+  "slug": "compactors",
+  "name": "Compactors",
+  "models": [
+    {
+      "model": "816",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Operating weight (Tier 4 Final/Stage V)", "value": "26,052 kg (57,345 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 816 Landfill Compactor (2020) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=286&pid=106540",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "826",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Operating weight (Tier 4 Final/Stage V)", "value": "40,917 kg (90,207 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 826 Landfill Compactor (2026) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=286&pid=123860",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "836",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Operating weight (Tier 4 Final/Stage V)", "value": "56,275 kg (124,063 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 836 Landfill Compactor (2022) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=286&pid=120420",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "815",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Operating weight (Tier 4 Final/Stage V)", "value": "22,522 kg (49,652 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 815 Soil Compactor (2026) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=287&pid=106520",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "825",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Max. operating weight (Tier 4 Final)", "value": "35,528 kg (78,326 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 825 Soil Compactor (2026) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=287&pid=123880",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CS10 GC",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Operating weight (with cab)", "value": "10,494 kg (23,136 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat CS10 GC Vibratory Soil Compactor - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=290&pid=105540",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CS11 GC",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Operating weight (with cab)", "value": "11,238 kg (24,775 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat CS11 GC Vibratory Soil Compactor - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=290&pid=106380",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CS12",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (with cab)", "value": "11,500 kg (25,353 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat CS12 Vibratory Soil Compactor - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=290&pid=119819",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CS19",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (with cab)", "value": "18,888 kg (41,641 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat CS19 Vibratory Soil Compactor - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=290&pid=119815",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CB10",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Operating weight (with cab)", "value": "10,095 kg (22,255 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat CB10 Tandem Vibratory Roller - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=288&pid=124080",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CB13",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (standard)", "value": "12,500 kg (27,557 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat CB13 Tandem Vibratory Roller (2022) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=288&pid=89679631983",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CB15",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (standard)", "value": "13,135 kg (28,958 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat CB15 Tandem Vibratory Roller (2022) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=288&pid=15970008",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CW34",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (empty / max ballast)", "value": "10,000 kg / 27,000 kg (22,050 / 59,525 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat CW34 Pneumatic Roller - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=289&pid=18350755",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CW16",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Operating weight (base / max ballast)", "value": "5,200 kg / 15,000 kg (11,466 / 33,069 lb)" },
+      "status": "current",
+      "source": {
+        "title": "Cat CW16 Pneumatic Roller - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=289&pid=129840",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "816K",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Operating weight (Tier 4 Final/Stage IV)", "value": "25,809 kg (56,899 lb)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 816K Landfill Compactor (2015, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=286&pid=1000020360&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "816F Series 2",
+      "engine": "Cat C9 ACERT",
+      "engineSlug": "c9",
+      "keySpec": { "label": "Operating weight", "value": "23,748 kg (52,364 lb)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 816F Series 2 Landfill Compactor (non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=286&pid=14136184&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "826K",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Operating weight", "value": "40,917 kg (90,207 lb)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 826K Landfill Compactor (2014, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=286&pid=18579838&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "836K",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Operating weight (Tier 4 Final/Stage IV)", "value": "55,927 kg (123,319 lb)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 836K Landfill Compactor (2013, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=286&pid=18482468&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "815F Series 2",
+      "engine": "Cat C9 ACERT",
+      "engineSlug": "c9",
+      "keySpec": { "label": "Operating weight", "value": "20,755 kg (45,765 lb)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 815F Series 2 Soil Compactor (non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=287&pid=14133405&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "825K",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Operating weight (Tier 4 Final/Stage IV)", "value": "35,528 kg (78,326 lb)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 825K Soil Compactor (2014, non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=287&pid=18593477&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CS54B",
+      "engine": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (with cab)", "value": "10,555 kg (23,265 lb)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat CS54B Vibratory Soil Compactor (non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=290&pid=18277446&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CS56B",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (with cab)", "value": "11,500 kg (25,346 lb)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat CS56B Vibratory Soil Compactor (non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=290&pid=18332369&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CS74B",
+      "engine": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight (with cab)", "value": "16,000 kg (35,264 lb)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat CS74B Vibratory Soil Compactor (non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=290&pid=18339268&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "CB54B (solid drum)",
+      "engine": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Operating weight", "value": "9,710 kg (21,407 lb)" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat CB54B Tandem Vibratory Roller, solid drum (non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=288&pid=18348397&nc=1",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "ground-engaging-tools",
+    "engine-parts",
+    "fuel-system",
+    "filters-and-fluids",
+    "hydraulics",
+    "hoses-and-couplings",
+    "drivetrain",
+    "electrical-and-electronics",
+    "seals-gaskets-and-hardware",
+    "structures-and-components",
+    "cab-and-operator-station",
+    "overhaul-kits"
+  ],
+  "wearPoints": [
+    {
+      "title": "Wheel tips and tamping feet",
+      "text": "Landfill and soil compactor wheels carry replaceable tips or tamping feet that strike waste, rock and fill on every pass. Abrasive material and turning on hard ground wear the tips down, so tip height and fastening need regular checks."
+    },
+    {
+      "title": "Blade cutting edges and end bits",
+      "text": "Landfill and soil compactors also push and spread material with a dozer blade. Cutting edges and end bits work against the ground during dozing and wear fastest in abrasive cover soil or rocky fill."
+    },
+    {
+      "title": "Drums and vibratory system",
+      "text": "Vibratory soil compactors and tandem rollers generate vibration with eccentric weights inside the drum. Eccentric bearings, drum seals and the isolation mounts between drum and frame carry continuous cyclic loads and are typical wear items."
+    },
+    {
+      "title": "Cleaner bars, scrapers and guarding",
+      "text": "Cleaner bars and scrapers keep material off wheels and drums, and waste guarding protects key components on landfill machines. Contact with abrasive material and debris such as wire wears these parts and the seals behind them."
+    },
+    {
+      "title": "Hydraulic pumps, motors and hoses",
+      "text": "Hydraulic pumps, motors, valves and hoses work under continuous load on compactors and rollers. Contaminated or overheated oil degrades seals and wears pump components, so filtration and hose condition need regular attention."
+    },
+    {
+      "title": "Engine air intake and cooling",
+      "text": "Landfill and earthwork sites are dusty, and light debris can block radiator and cooler cores. Air filters, fuel filters, cooling packages and fans therefore need frequent cleaning and service on these machines."
+    }
+  ],
+  "industries": ["waste-and-recycling", "construction", "paving-and-road-construction"],
+  "summary": "MEK Parts supplies genuine Cat® parts for Cat compactors, including the 816, 826 and 836 landfill compactors, the 815 and 825 soil compactors, CS-series vibratory soil compactors, CB-series tandem rollers and CW pneumatic rollers, plus legacy models such as the 816F Series 2, 826K, 836K, CS56B and CB54B. Caterpillar spec pages list Cat C3.6, C4.4, C7.1, C9, C15 and C18 engines across this range. Price, availability, lead time and shipping are confirmed per quote.",
+  "intro": "Caterpillar's current Cat® compactor range includes landfill compactors (816, 826, 836), soil compactors (815, 825), vibratory soil compactors (CS models), tandem vibratory rollers (CB models) and pneumatic rollers (CW16, CW34). Engine size follows machine size. Caterpillar lists the Cat C7.1 for the 815 and 816, the C15 for the 825 and 826, and the C18 for the 836. The CS12, CS19, CB13, CB15 and CW34 use the Cat C4.4, while the CS10 GC, CS11 GC, CB10 and CW16 use the Cat C3.6. Older machines differ: the 815F Series 2 and 816F Series 2 were listed with a C9 ACERT engine, and B-series machines such as the CS54B, CS74B and CB54B with a C4.4 ACERT. Common wear and service items on these machines include wheel tips and tamping feet, blade cutting edges, drum and vibratory components, hydraulic hoses, filters and engine parts. MEK Parts is an independent supplier of genuine Cat parts, based in Madeira, Portugal (EU), and part of MEK Global LLC. Deliveries comply with EU sanctions and export-control law. The MEK Global team has experience gained with a Caterpillar dealer. Buyers request quotes via the quote form, WhatsApp or e-mail; the machine serial number and part numbers make a quote precise.",
+  "facts": [
+    {
+      "statement": "Caterpillar's 2020 spec page for the Cat 816 landfill compactor lists a Cat C7.1 engine with 284 hp (212 kW) gross power (SAE J1995:2014) in the U.S. EPA Tier 4 Final/EU Stage V version and an operating weight of 26,052 kg (57,345 lb); a Brazil MAR-1 version emitting equivalent to Tier 3/Stage IIIA is also listed.",
+      "source": {
+        "title": "Cat 816 Landfill Compactor (2020) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=286&pid=106540",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 2026 spec page for the Cat 826 landfill compactor lists a Cat C15 engine with 435 hp (324 kW) gross power (SAE J1995:2014), hydraulically actuated engine and powertrain guards among its waste guarding, and wheel tip options including paddle, plus, combination and diamond tips.",
+      "source": {
+        "title": "Cat 826 Landfill Compactor (2026) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=286&pid=123860",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the Cat 836 landfill compactor (2022) with a Cat C18 engine rated at 562 hp (419 kW) gross (SAE J1995:2014), an operating weight of 56,275 kg (124,063 lb) in the Tier 4 Final/Stage V version and wheel and tip types including paddle, plus, combination and diamond tips.",
+      "source": {
+        "title": "Cat 836 Landfill Compactor (2022) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=286&pid=120420",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar describes the Cat 815 soil compactor as built for heavy-duty compaction and dozing, lists a Cat C7.1 engine with 284 hp (212 kW) gross power and specifies wheels with replaceable, full-perimeter chevron tamping tips and two cleaner bars per wheel.",
+      "source": {
+        "title": "Cat 815 Soil Compactor (2026) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=287&pid=106520",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat CS10 GC vibratory soil compactor is listed with a Cat C3.6 engine meeting U.S. EPA Tier 4 Final, EU Stage V and Korea Stage V, an 84 in (2,134 mm) compaction width, a pod-style eccentric weight vibratory system and dual amplitude, dual frequency vibration.",
+      "source": {
+        "title": "Cat CS10 GC Vibratory Soil Compactor - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=290&pid=105540",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar presents the 2022 Cat CB13 tandem vibratory roller as an asphalt compactor for urban streets, rural roads, highways and interstates, with a Cat C4.4 engine rated at 142 hp (106 kW) gross, a 2,000 mm (79 in) standard compaction width and a 12,500 kg (27,557 lb) standard operating weight.",
+      "source": {
+        "title": "Cat CB13 Tandem Vibratory Roller (2022) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=288&pid=89679631983",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat CW34 pneumatic roller has eight wheels with 13/80 R20 tires, a Cat C4.4 engine and a 2,090 mm (82 in) compaction width; its operating weight ranges from 10,000 kg (22,050 lb) empty to 27,000 kg (59,525 lb) at maximum ballast, and Caterpillar states it works on asphalt and aggregates.",
+      "source": {
+        "title": "Cat CW34 Pneumatic Roller - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=289&pid=18350755",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's non-current spec page for the 816F Series 2 landfill compactor lists a Cat C9 ACERT engine with 253 hp (189 kW) gross power, meeting U.S. EPA Tier 3 and EU Stage IIIA, and an operating weight of 23,748 kg (52,364 lb).",
+      "source": {
+        "title": "Cat 816F Series 2 Landfill Compactor (non-current) - specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=286&pid=14136184&nc=1",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engines power Cat landfill compactors?",
+      "a": "According to Caterpillar's current spec pages, the 816 uses a Cat C7.1, the 826 a Cat C15 and the 836 a Cat C18. Earlier generations vary: the 816F Series 2 was listed with a C9 ACERT, while the 826K and 836K were listed with the same C15 and C18. Emission versions also vary by market, so the serial number decides which engine parts apply."
+    },
+    {
+      "q": "Can MEK Parts supply wheel tips for Cat landfill and soil compactors?",
+      "a": "Yes, MEK Parts quotes genuine Cat wheel tips and tamping tips on request. Caterpillar offers several wheel and tip configurations, for example paddle, plus, combination and diamond tips on the 826, so the part number or the exact tip type and quantity are needed. Availability and lead time are confirmed per quote."
+    },
+    {
+      "q": "Does MEK Parts quote parts for older B-series compactors such as the CS56B, CS54B or CB54B?",
+      "a": "Yes, legacy models are quoted on request. Caterpillar lists a Cat C4.4 for these machines, but emission versions differ: the CS56B page names Tier 4 Final/EU Stage IV, while the CB54B page names Tier 4 Interim/EU Stage IIIB. Sending the serial number avoids ordering engine parts for the wrong version."
+    },
+    {
+      "q": "Some smaller Cat rollers use a Cat C3.6 engine. Are parts for it available?",
+      "a": "Caterpillar lists the Cat C3.6 for the CS10 GC, CS11 GC, CB10 and CW16. It is a Cat engine, so MEK Parts can quote genuine Cat parts for it like any other Cat engine. Send the engine or machine serial number and part numbers; price, availability and lead time are confirmed per quote."
+    },
+    {
+      "q": "What information is needed for an accurate quote on compactor parts?",
+      "a": "Send the Cat part number, the machine model and serial number, the drum or wheel configuration (smooth drum, padfoot or tip type), the quantity and the delivery destination. Photos help with drum, structural or hydraulic components that have no readable part number. Price, availability, lead time, shipping mode and Incoterm are confirmed in the quote."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is not affiliated with Caterpillar Inc. It is part of MEK Global LLC, whose team has experience in the heavy-machinery field gained with a Caterpillar dealer. Parts are sourced through an international sourcing network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Cat Compactor & Roller Parts | MEK Parts",
+    "description": "Genuine Cat parts for 816, 826 and 836 landfill compactors, CS soil compactors and CB/CW rollers: engine, hydraulics, tips. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

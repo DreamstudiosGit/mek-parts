@@ -1,0 +1,159 @@
+{
+  "slug": "find-cat-serial-number-prefix",
+  "title": "Finding your Cat serial number prefix and arrangement number",
+  "description": "How to find the PIN and serial number on Cat machines and engines, read the three-character serial number prefix and use the arrangement number.",
+  "author": "MEK Parts Technical Team",
+  "datePublished": "2026-11-24",
+  "dateModified": "2026-11-24",
+  "readingMinutes": 7,
+  "keyTakeaways": [
+    "Caterpillar states that Cat machine models began using a 17-character Product Identification Number (PIN) in 2001. The last eight characters of that PIN are the machine serial number.",
+    "The serial number prefix is the first three characters of the serial number and can mix letters and numbers. The last five digits are the sequence ID, from 00001 to 99999.",
+    "Caterpillar states that the machine PIN is located on the outer frame. Engines within a machine and some larger systems have their own serial numbers, and engines and generator sets carry serial number plates.",
+    "For engine parts, use the engine serial number, not the machine PIN. Caterpillar's publication search uses the prefix of the product concerned: machine, transmission, engine or generator set.",
+    "One engine model can be built in different configurations: Caterpillar lists two C15 industrial versions with 18.0:1 and 17.0:1 compression ratios. Where an arrangement number is shown, send it together with the engine serial number."
+  ],
+  "sections": [
+    {
+      "heading": "Why Cat parts are matched by serial number",
+      "body": "A Cat model name such as C15 describes a product family, not a single build. The same model name can cover different emission levels, ratings and options, and parts can differ between them. Caterpillar's own publication search reflects this: for operator's and parts manuals that cannot be found, the [Cat Publications FAQ](https://catpublications.com/en-US/FAQ) advises searching with the serial number prefix of the product concerned, such as a machine, transmission, engine or generator set.\n\nFor buyers, this means collecting the serial number, its prefix and, for engines, the arrangement number before part numbers are confirmed. The same details belong in any request for genuine Cat parts sent to MEK Parts.",
+      "table": null
+    },
+    {
+      "heading": "The Product Identification Number (PIN) on Cat machines",
+      "body": "Caterpillar calls the machine serial number the Product Identification Number, or PIN. According to the [guided search help on Cat Publications](https://catpublications.com/en-US/Search/GuidedSearch), Cat machine models began using a 17-character PIN on the machine plate starting in 2001. Only the last eight characters of that PIN form the serial number: a three-character prefix followed by a five-digit sequence ID.\n\nMost Cat machine models built in 2001 and earlier carry an 8-character PIN, which is also the machine serial number. Because the changeover took place around 2001, the plate itself is the reliable way to tell which format a machine uses.\n\nMachines can carry several identification plates and serial numbers. Caterpillar notes that additional serial numbers may exist on the plate but should not be used. On its example of a machine plate from before 2002, the engine serial number appears under the label SERIAL, while the machine serial number appears under PIN NUMBER. Reading the wrong field sends a parts search to a different product.",
+      "table": {
+        "caption": "Cat identification numbers as described in Caterpillar's guided search help on Cat Publications",
+        "columns": ["Identifier", "Where it appears", "Format"],
+        "rows": [
+          ["17-character PIN", "Machine plate, Cat machine models from 2001", "17 characters; the last 8 are the serial number"],
+          ["8-character PIN", "Machine plate, most machines built in 2001 and earlier", "8 characters; identical to the machine serial number"],
+          ["Serial number prefix", "Start of the serial number", "3 characters, letters and numbers"],
+          ["Sequence ID", "End of the serial number", "5 digits, 00001 to 99999"],
+          ["Engine or generator set serial number", "Engine or generator set plate, labelled “serial number”, S/N or SER. NO.", "Prefix = first 3 characters"]
+        ]
+      }
+    },
+    {
+      "heading": "How to read the serial number prefix",
+      "body": "Caterpillar defines the serial number prefix as the first three characters of a Cat serial number. The prefix can mix letters and numbers. The sequence ID is the last five characters of the serial number, contains digits only and runs from 00001 to 99999.\n\nTo find the prefix on a machine:\n\n1. Locate the machine plate and read the full PIN exactly as it is stamped.\n2. For a 17-character PIN, take the last eight characters: this is the serial number.\n3. For an 8-character PIN, the PIN already is the serial number.\n4. The first three characters of the serial number are the prefix; the five digits after them are the sequence ID.\n\nIn schematic form, a serial number reads XXX followed by five digits. On a 17-character PIN, the prefix therefore starts at the tenth character. Caterpillar's publication search accepts either the serial number prefix or the sales model. Sending the full serial number rather than the prefix alone gives a more complete basis for matching parts.",
+      "table": null
+    },
+    {
+      "heading": "Where to find the PIN plate on a Cat machine",
+      "body": "Caterpillar's guidance is that the machine PIN is located on the outer frame of the machine and that ID plates are typically located on the machine frame. The exact position can differ between models, and a machine can carry more than one plate.\n\nPractical points when reading the plate:\n\n- Clean the plate before reading it; paint, grease and dust can hide characters.\n- Photograph the whole plate square-on, then take a close-up of the PIN.\n- Check look-alike characters, such as 0 and O or 1 and I, against the photo.\n- Record every number on the plate, but mark clearly which one is the PIN.\n- Look for the engine serial number and other component numbers as well: Caterpillar notes that engines within a machine have their own serial number, as do some larger systems within the equipment.\n\nA machine completed under the Cat Certified Rebuild programme receives a new serial number or product identification number, according to [Toromont Cat](https://www.toromontcat.com/service/rebuild/cat-certified-rebuild). For such machines, the number on the current plate is the one to quote.",
+      "table": null
+    },
+    {
+      "heading": "Engine and generator set serial numbers",
+      "body": "Engines and generator sets carry their own serial number plates. Caterpillar notes that the serial number is usually identified on these plates by a label such as “serial number” or an abbreviation such as S/N or SER. NO. As with machines, the prefix is the first three characters of the engine or generator set serial number.\n\nFor engine parts, the engine serial number is the relevant reference, not the machine PIN. The [Cat Publications FAQ](https://catpublications.com/en-US/FAQ) states the principle directly: use a machine serial number prefix to find machine publications and a generator set serial number prefix to find generator set publications, and so on for engines and transmissions.\n\nFor a machine, record the machine PIN and the engine serial number. For a generator set, record the generator set serial number and the engine serial number where both are present. Sending both numbers avoids a quote being built on the wrong product.",
+      "table": null
+    },
+    {
+      "heading": "The arrangement number and why configuration matters",
+      "body": "A serial number identifies an individual unit. Caterpillar's technical documents also identify configurations by their own numbers, and the model name alone does not show which configuration is installed. Caterpillar's C15 industrial spec sheets, for example, describe a range of factory-configurable ratings and options for the engine.\n\nThe technical spec sheet for a 3000 ekW, 60 Hz, 1800 rpm C175-16 standby generator set lists Performance No. DM8451-06, Feature Code 175DR69 and Generator Arrangement 3723068 ([C175-16 Generator Set spec sheet](https://emc.cat.com/pubdirect.ashx?media_string_id=SS-8096942-1000028916-070.pdf)).\n\nThe C15 shows why the model name alone is not enough. Caterpillar lists the same 137 mm bore, 171 mm stroke and 15.2 L displacement for two industrial versions, yet the [Tier 3-equivalent engine](https://emc.cat.com/n/api/pubdirect?media_string_id=SS-8895186-18396631-019.pdf) has an 18.0:1 compression ratio with secondary and tertiary 2-micron fuel filters, while the [Tier 4 Final engine](https://emc.cat.com/n/api/pubdirect?media_string_id=SS-8278177-18375173-009.pdf) has 17.0:1, primary and secondary fuel filters, electronic fuel priming and DOC, DPF and SCR aftertreatment.\n\nArrangement differences also show up in kits. Toromont Cat notes on its [engine rebuild options page](https://www.toromontcat.com/parts/engine-rebuild-kits/engine-rebuild-options) that main bearings and thrust plates are not included in its Cat machine engine rebuild kits because machine arrangements vary.\n\nIf an arrangement number is visible on the engine plates or in the equipment documents, include it in the request together with the engine serial number. If none can be found, the engine serial number and clear photos of every plate on the engine are the next best basis.",
+      "table": {
+        "caption": "Two Cat C15 industrial engine versions compared (Caterpillar spec sheets SS-8895186-18396631-019 and SS-8278177-18375173-009)",
+        "columns": ["Item", "C15 industrial, Tier 3 equivalent", "C15 ACERT industrial, Tier 4 Final"],
+        "rows": [
+          ["Bore × stroke", "137 mm × 171 mm", "137 mm × 171 mm"],
+          ["Displacement", "15.2 L", "15.2 L"],
+          ["Rating range", "328–444 bkW (440–595 bhp)", "354–433 bkW (475–580 bhp)"],
+          ["Compression ratio", "18.0:1", "17.0:1"],
+          ["Fuel filters and priming", "Secondary and tertiary 2-micron filters, fuel priming pump", "Primary and secondary filters, electronic fuel priming"],
+          ["Aftertreatment", "None listed in standard equipment", "DOC, DPF and SCR"],
+          ["Emission standards", "U.S. EPA Tier 3 equivalent, EU Stage IIIA equivalent", "U.S. EPA Tier 4 Final, EU Stage IV"]
+        ]
+      }
+    },
+    {
+      "heading": "Checklist: what to send with a Cat parts request",
+      "body": "The more of these identifiers a request contains, the less room there is for a mismatch. For genuine Cat parts from MEK Parts, send:\n\n- Machine model and the full PIN exactly as shown on the machine plate\n- Serial number prefix (the first three characters of the serial number)\n- Engine serial number, plus the generator set or transmission serial number where relevant\n- Arrangement number, if it appears on the engine plates or in the equipment documents\n- Cat part numbers of the required parts, if known, and the quantities\n- Photos of each identification plate and of the old part and its markings\n- Delivery country and preferred shipping mode\n\nRequests can be made via the quote form, WhatsApp or e-mail. MEK Parts is an independent supplier that deals only in genuine Cat parts, engines and components and sources them at a discount to dealer list prices through an international sourcing network. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+      "table": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a Cat PIN and a serial number?",
+      "a": "On Cat machines, the Product Identification Number (PIN) is the identification on the machine plate. Caterpillar states that machine models from 2001 use a 17-character PIN whose last eight characters are the serial number, while most machines built in 2001 and earlier carry an 8-character PIN that is the serial number itself. Engines, generator sets and transmissions carry their own serial numbers."
+    },
+    {
+      "q": "How many characters does a Cat serial number prefix have?",
+      "a": "Three. Caterpillar defines the serial number prefix as the first three characters of the serial number, and the prefix can mix letters and numbers. The five digits that follow are the sequence ID, which runs from 00001 to 99999. On a 17-character machine PIN the serial number is the last eight characters, so the prefix starts at the tenth character."
+    },
+    {
+      "q": "Where is the PIN plate on a Cat machine?",
+      "a": "Caterpillar's guidance is that the machine PIN is located on the outer frame of the machine and that ID plates are typically located on the machine frame. The exact position can differ by model. A machine can carry several serial numbers, including those of the engine and some larger systems, so note which number is the PIN before ordering parts."
+    },
+    {
+      "q": "Should the machine PIN or the engine serial number be used for engine parts?",
+      "a": "Use the engine serial number for engine parts and the machine PIN for machine parts. Caterpillar's publication search follows the same rule: a machine prefix finds machine publications and a generator set prefix finds generator set publications. When requesting engine parts for a machine, sending both numbers gives the most complete basis for matching the correct parts."
+    },
+    {
+      "q": "Why is the arrangement number needed if the engine model is already known?",
+      "a": "The same engine model can be built in different configurations. Caterpillar lists two C15 industrial versions with identical bore, stroke and displacement but different compression ratios (18.0:1 and 17.0:1), fuel filtration and aftertreatment. Toromont Cat leaves main bearings and thrust plates out of its Cat machine engine rebuild kits because machine arrangements vary. Together with the engine serial number, any arrangement number shown on the plates or in the equipment documents helps narrow parts down to the actual build."
+    },
+    {
+      "q": "What if the machine has been rebuilt or the plate is missing?",
+      "a": "A machine completed under the Cat Certified Rebuild programme receives a new serial number or product identification number, according to Toromont Cat, so the number on the current plate should be used. If a plate is missing or unreadable, send photos of all remaining plates, any Cat part numbers visible on the old parts and the machine model."
+    },
+    {
+      "q": "What should be sent to MEK Parts to get a quote for Cat parts?",
+      "a": "Send the machine model and full PIN, the engine serial number and arrangement number where relevant, Cat part numbers if known, quantities, photos of the identification plates and the delivery country. Requests can be made via the quote form, WhatsApp or e-mail. MEK Parts is an independent supplier of genuine Cat parts; price, availability, lead time, shipping mode and Incoterm are confirmed per quote."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guided Search",
+      "publisher": "Caterpillar (Cat Publications Online)",
+      "url": "https://catpublications.com/en-US/Search/GuidedSearch",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Customer Service – FAQ",
+      "publisher": "Caterpillar (Cat Publications Online)",
+      "url": "https://catpublications.com/en-US/FAQ",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Cat C15 Industrial Diesel Engine spec sheet, 328–444 bkW, Tier 3 equivalent (SS-8895186-18396631-019)",
+      "publisher": "Caterpillar",
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=SS-8895186-18396631-019.pdf",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Cat C15 ACERT Diesel Engine, Industrial, Tier 4 Final spec sheet (SS-8278177-18375173-009)",
+      "publisher": "Caterpillar",
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=SS-8278177-18375173-009.pdf",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "C175-16 Generator Set, Electric Power spec sheet (SS-8096942-1000028916-070)",
+      "publisher": "Caterpillar",
+      "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=SS-8096942-1000028916-070.pdf",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Cat Certified Rebuild",
+      "publisher": "Toromont Cat (Cat dealer, Canada)",
+      "url": "https://www.toromontcat.com/service/rebuild/cat-certified-rebuild",
+      "accessed": "2026-11"
+    },
+    {
+      "title": "Engine Rebuild Options",
+      "publisher": "Toromont Cat (Cat dealer, Canada)",
+      "url": "https://www.toromontcat.com/parts/engine-rebuild-kits/engine-rebuild-options",
+      "accessed": "2026-11"
+    }
+  ],
+  "related": {
+    "engines": ["c15", "c175"],
+    "partCategories": ["engine-parts", "overhaul-kits", "fuel-system", "filters-and-fluids"],
+    "machineTypes": ["excavators", "wheel-loaders", "dozers", "off-highway-trucks"],
+    "industries": ["construction", "mining", "power-generation"]
+  },
+  "seo": {
+    "title": "Find Your Cat Serial Number Prefix & PIN | MEK Parts",
+    "description": "Where to find the PIN on Cat machines and the serial number on engines, how to read the prefix and why the arrangement number matters. Request a quote."
+  }
+}

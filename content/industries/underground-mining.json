@@ -1,0 +1,157 @@
+{
+  "slug": "underground-mining",
+  "name": "Underground Mining",
+  "fleet": [
+    {
+      "machineType": "underground-mining-equipment",
+      "note": "Caterpillar's underground hard rock range includes the R1300G, R1600H and R1700 LHD loaders, the battery-electric R1700 XE and the diesel-electric R2900 XE, plus AD30, AD45 and AD63 underground trucks, with Cat engines from the 3306B (R1300G) to the C27 (AD63)."
+    },
+    {
+      "machineType": "wheel-loaders",
+      "note": "On the surface of underground mines, wheel loaders are used for stockpile handling and truck loading, where tires, buckets and cutting edges, engines and hydraulics are typical wear and service items."
+    }
+  ],
+  "engines": ["3306", "c11", "c13", "c15", "c18", "c27"],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "drivetrain",
+    "hydraulics",
+    "ground-engaging-tools",
+    "filters-and-fluids",
+    "electrical-and-electronics",
+    "structures-and-components",
+    "seals-gaskets-and-hardware",
+    "hoses-and-couplings",
+    "overhaul-kits"
+  ],
+  "challenges": [
+    {
+      "title": "Ventilation and diesel particulate",
+      "text": "Diesel exhaust underground has to be diluted by the mine ventilation system. Caterpillar offers loaders such as the R1700 with Stage V, Tier 3 and Ventilation Reduction (VR) engine options, and optional diesel particulate filters for models such as the R1300G and R1600H. Engine, filter and aftertreatment parts can differ between these configurations, so the exact arrangement must be confirmed before ordering."
+    },
+    {
+      "title": "Steep ramps and heavy braking",
+      "text": "Loaded trucks climb long ramps and descend them under braking. Torque converters, planetary power shift transmissions and the oil-cooled SAFR wet multiple-disc brakes used on models such as the AD45 and R1700 carry high loads, so friction discs, seals and transmission parts are recurring wear items."
+    },
+    {
+      "title": "Confined headings, heat and water",
+      "text": "Machines work in narrow drives with limited clearance, high temperatures and frequent water. Contact with walls damages hoses, lights and guards, while heat and humidity stress cooling systems, seals and electrical connectors."
+    },
+    {
+      "title": "Abrasive draw points",
+      "text": "LHD buckets dig blasted ore at the draw point and load it into trucks. Cutting edges, bucket lips, wear plates and truck body liners wear quickly in abrasive rock, which makes ground engaging tools and wear parts a recurring consumable."
+    },
+    {
+      "title": "Electric drive and battery systems",
+      "text": "The R1700 XE uses a 213 kWh lithium-ion battery pack and the R2900 XE a switched reluctance electric drive. Cables, connectors, sensors and cooling components on these systems need regular inspection and, when worn or damaged, replacement alongside the mechanical parts."
+    }
+  ],
+  "summary": "MEK Parts supplies genuine Cat® parts for underground hard rock mining: R-series load haul dump (LHD) loaders from the R1300G to the battery-electric R1700 XE and diesel-electric R2900 XE, and AD30, AD45 and AD63 underground trucks. Parts are quoted per part number. MEK Parts is an independent supplier based in Madeira, Portugal (EU), not affiliated with Caterpillar Inc., and delivers in compliance with EU sanctions law. Price, availability, lead time and shipping mode are confirmed per quote.",
+  "intro": "Caterpillar's underground hard rock range includes load haul dump (LHD) loaders and underground mining trucks. Its Cat® loaders include the R1300G, R1600H, R1700, R1700 XE and R2900 XE, with nominal payloads from 6,800 kg (R1300G) to 18,500 kg (R2900 XE); its trucks include the AD30, AD45 and AD63, with nominal payloads of 30,000 kg, 45,000 kg and 63,000 kg. Caterpillar pairs loaders and trucks, describing the AD30 as a perfect match to the R1600H. Exhaust, heat and ventilation shape the equipment underground: Caterpillar offers Stage V, Tier 3 and Ventilation Reduction (VR) engine options, optional diesel particulate filters, a battery-electric loader with zero exhaust emissions and a diesel-electric loader with a switched reluctance drive. Engine and aftertreatment parts can differ between these configurations, so the serial number prefix decides what fits. Engines range from the Cat 3306B in the R1300G through the C11, C13 and C15 to the C18 in the AD45 and the C27 in the AD63. MEK Parts supplies genuine Cat parts for these machines, sourced through an international network at a discount to dealer list prices, and quotes parts for older models on request. Requests are made via the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "Caterpillar offers the Cat R1700 underground loader with three engine emission options, including one that meets EU Stage V, and states that the engine can be tailored to a mine's ventilation requirements. Its Cat C13 engine is rated at 345 hp (257 kW) in Stage V form and 361 hp (269 kW) in Tier 3 and VR form (ISO 14396).",
+      "source": {
+        "title": "Cat R1700 Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=730743084457382",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For the Cat R1600H, Caterpillar offers an optional Ventilation Reduction (VR) package that uses selective engine hardware and software to reduce diesel particulate matter in the exhaust, and an optional Cat diesel particulate filter that further reduces particulate matter.",
+      "source": {
+        "title": "Cat R1600H Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=18509152",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar describes the R1300G as its smallest underground loader and states that it brings production capability to smaller mines. It uses a Cat 3306B engine rated at 157 hp (117 kW) and offers an optional flow-through diesel particulate filter with a greater than 50% reduction in diesel particulate matter.",
+      "source": {
+        "title": "Cat R1300G Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=18192466",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar states that the battery-electric Cat R1700 XE produces zero exhaust emissions and significantly less heat. Its 213 kWh lithium-ion battery pack charges from 0 to 100% in less than 20 minutes with two Cat MEC500 chargers, and its nominal payload is 15,000 kg.",
+      "source": {
+        "title": "Cat R1700 XE (Battery-Electric) Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=112700",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar describes the R2900 XE as the first Cat diesel-electric underground LHD. It pairs a Cat C15 engine (EU Stage V optional) with a Cat switched reluctance electric drive, and Caterpillar states a 20% increase in productivity and greater than 31% increased fuel efficiency compared with the R2900G.",
+      "source": {
+        "title": "Cat R2900 XE (Diesel-Electric) Underground Mining Load Haul Dump (LHD) Loaders | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866081&pid=112580",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat AD63 underground truck has a nominal payload of 63,000 kg, 5% more than its predecessor, the AD60. Its Cat C27 engine meets EU Stage V and U.S. EPA Tier 4 Final without diesel exhaust fluid, and Caterpillar cites reduced ventilation costs.",
+      "source": {
+        "title": "Cat AD63 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=108020",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar describes the AD30 underground truck as a perfect match to the Cat R1600H loader. The AD30 has a nominal payload of 30,000 kg and a Cat C15 engine rated at 401 hp (299 kW) in its Tier 3 and VR versions (ISO 14396).",
+      "source": {
+        "title": "Cat AD30 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=17796875",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat AD45 underground truck uses a Cat C18 engine rated at 598 hp (446 kW) in its EU Stage V version (ISO 14396), a seven-speed planetary power shift transmission with a lock-up torque converter and SAFR oil-cooled wet multiple-disc brakes, with a nominal payload of 45,000 kg.",
+      "source": {
+        "title": "Cat AD45 Underground Mining Trucks | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13866079&pid=104983",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which Cat underground machines does MEK Parts supply parts for?",
+      "a": "MEK Parts supplies genuine Cat parts for R-series LHD loaders and AD-series underground trucks, and accepts requests for older models that are no longer in Caterpillar's new-equipment range. Each request is quoted per part number. Price, availability, lead time and shipping mode are confirmed in the quote."
+    },
+    {
+      "q": "Why does the engine emission configuration matter when ordering underground parts?",
+      "a": "Caterpillar offers loaders such as the R1700 with Stage V, Tier 3 and Ventilation Reduction (VR) engine options, and optional diesel particulate filters on models such as the R1300G and R1600H. Engine, filter and aftertreatment parts can differ between these configurations. Including the serial number prefix and engine arrangement in the request identifies the correct genuine Cat part numbers."
+    },
+    {
+      "q": "Does MEK Parts handle parts for the R1700 XE and R2900 XE?",
+      "a": "Yes, requests for genuine Cat parts for both machines are quoted per part number. The R1700 XE is a battery-electric loader, and the R2900 XE combines a Cat C15 engine with a switched reluctance electric drive. Availability and lead time are confirmed in each quote."
+    },
+    {
+      "q": "What should I send to get an accurate quote for underground equipment parts?",
+      "a": "Send the Cat part number if known, the machine serial number or serial number prefix, the engine serial number and emission configuration for engine parts, the quantity and the delivery destination. Photos of the part and its identification plate help when a part number is missing. Requests can be made via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Is MEK Parts part of the Caterpillar dealer network?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, based in Madeira, Portugal (EU), and is not affiliated with Caterpillar Inc. It sources genuine Cat parts through an international sourcing network at a discount to dealer list prices. MEK Parts is part of MEK Global LLC, whose team has experience in the heavy-machinery field, gained with a Caterpillar dealer."
+    },
+    {
+      "q": "Can MEK Parts ship parts to underground mines in other countries?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts to customers worldwide, in compliance with EU sanctions and export-control law; it does not supply countries or end users subject to EU export bans, such as Russia and Belarus. MEK Global runs regular weekly air-freight shipments from Europe to the UAE; for every order, the shipping mode, Incoterm and lead time are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat Underground Mining Parts: LHDs & Trucks | MEK Parts",
+    "description": "Genuine Cat parts for R1300G to R2900 XE underground loaders and AD30 to AD63 trucks, including Stage V and VR engines. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

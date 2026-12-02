@@ -1,0 +1,453 @@
+{
+  "slug": "asphalt-pavers",
+  "name": "Asphalt Pavers",
+  "models": [
+    {
+      "model": "AP300",
+      "engine": "Cat C3.3B",
+      "engineSlug": null,
+      "keySpec": { "label": "Operating weight (SE34 VT screed)", "value": "8,200 kg / 18,078 lb" },
+      "status": "current",
+      "source": {
+        "title": "Cat AP300 Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=AE&gid=309&pid=120340",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP355",
+      "engine": "Cat C3.3B",
+      "engineSlug": null,
+      "keySpec": { "label": "Operating weight (SE34 VT screed)", "value": "8,700 kg / 19,246 lb" },
+      "status": "current",
+      "source": {
+        "title": "Cat AP355 Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=AE&gid=13000583&pid=120440",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP400",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Max. throughput capacity", "value": "853 ton (US)/h / 774 t/h" },
+      "status": "current",
+      "source": {
+        "title": "Cat AP400 Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=114280",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP455",
+      "engine": "Cat C3.6",
+      "engineSlug": null,
+      "keySpec": { "label": "Max. throughput capacity", "value": "853 ton (US)/h / 774 t/h" },
+      "status": "current",
+      "source": {
+        "title": "Cat AP455 Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=115060",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP500",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Max. throughput capacity", "value": "1,100 ton (US)/h / 1,000 t/h" },
+      "status": "current",
+      "source": {
+        "title": "Cat AP500 Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=115100",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP555",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Max. throughput capacity", "value": "1,100 ton (US)/h / 1,000 t/h" },
+      "status": "current",
+      "source": {
+        "title": "Cat AP555 Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=115140",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP600",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Max. throughput capacity", "value": "1,433 ton (US)/h / 1,300 t/h" },
+      "status": "current",
+      "source": {
+        "title": "Cat AP600 Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=114660",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP655",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Max. throughput capacity", "value": "1,433 ton (US)/h / 1,300 t/h" },
+      "status": "current",
+      "source": {
+        "title": "Cat AP655 Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=114840",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP1000",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Max. throughput capacity", "value": "1,766 ton (US)/h / 1,602 t/h" },
+      "status": "current",
+      "source": {
+        "title": "Cat AP1000 Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=131340",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP1055",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Max. throughput capacity", "value": "1,766 ton (US)/h / 1,602 t/h" },
+      "status": "current",
+      "source": {
+        "title": "Cat AP1055 Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=131280",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP500F",
+      "engine": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Gross power", "value": "142 hp / 106 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP500F Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=1000012260&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP555F",
+      "engine": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Gross power", "value": "142 hp / 106 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP555F Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=1000012261&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP600F",
+      "engine": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Gross power", "value": "173 hp / 129 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP600F Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=1000001778&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP655F",
+      "engine": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Gross power", "value": "173 hp / 129 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP655F Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=1000001773&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP1000F",
+      "engine": "Cat C7.1 ACERT",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Gross power", "value": "225 hp / 168 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP1000F Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=1000000900&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP1055F",
+      "engine": "Cat C7.1 ACERT",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Gross power", "value": "225 hp / 168 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP1055F Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=1000001220&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP600D",
+      "engine": "Cat C6.6 ACERT",
+      "engineSlug": null,
+      "keySpec": { "label": "Gross power", "value": "174 hp / 129 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP600D Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=18185236&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP655D",
+      "engine": "Cat C6.6 ACERT",
+      "engineSlug": null,
+      "keySpec": { "label": "Gross power", "value": "174 hp / 129 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP655D Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=18182688&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP-1000D",
+      "engine": "Cat C7 ACERT",
+      "engineSlug": "c7",
+      "keySpec": { "label": "Gross power", "value": "224 hp / 167 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP-1000D Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=14119446&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP-1055D",
+      "engine": "Cat C7 ACERT",
+      "engineSlug": "c7",
+      "keySpec": { "label": "Gross power", "value": "224 hp / 167 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP-1055D Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=13960611&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "BG-260D",
+      "engine": "Cat C7 ACERT",
+      "engineSlug": "c7",
+      "keySpec": { "label": "Gross power", "value": "224 hp / 167 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat BG-260D Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=17539225&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP755",
+      "engine": "Cat C7 ACERT",
+      "engineSlug": "c7",
+      "keySpec": { "label": "Gross power", "value": "202 hp / 149 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP755 Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=16874342&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "AP-1050B",
+      "engine": "Cat 3116TA",
+      "engineSlug": null,
+      "keySpec": { "label": "Gross power", "value": "174 hp / 130 kW" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat AP-1050B Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=752362&nc=1",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "engine-parts",
+    "fuel-system",
+    "undercarriage",
+    "hydraulics",
+    "drivetrain",
+    "filters-and-fluids",
+    "electrical-and-electronics",
+    "hoses-and-couplings",
+    "seals-gaskets-and-hardware",
+    "attachments",
+    "structures-and-components",
+    "overhaul-kits"
+  ],
+  "wearPoints": [
+    {
+      "title": "Screed plates and heating",
+      "text": "Screed plates slide over hot, abrasive mix and wear gradually, which affects mat texture. Electric heating elements, wiring and the generator that powers them also need regular inspection; on the AP1055 the heating elements slide out for replacement. The screed model and serial number decide which plates and elements fit."
+    },
+    {
+      "title": "Conveyors, augers and feeder",
+      "text": "Conveyor chains, flight bars, conveyor bed plates, auger flights and auger bearings carry hot, abrasive mix through the machine and wear with tonnage. Caterpillar designs bed plates and chain guards for lower-cost replacement. Contact-type or sonic feed sensors that control material delivery are exposed to heat and material build-up."
+    },
+    {
+      "title": "Tracks, wheels and drive",
+      "text": "Current track pavers such as the AP555, AP655 and AP1055 use the rubber Mobil-trac belt undercarriage, where belts, drive wheels, idlers and rollers wear. Wheel pavers wear drive tires and front wheels, and the all-wheel-drive option listed for the AP1000 adds further drive components."
+    },
+    {
+      "title": "Engine and cooling",
+      "text": "Engines range from the Cat C3.3B and C3.6 in the smaller pavers to the C4.4 and C7.1 in larger models, with the C6.6 and C7 in earlier D-series machines. Heat from the mix and dust load air filters and cooling cores; Caterpillar lists optional cooling-system pre-filtration for the AP1000 and AP1055."
+    },
+    {
+      "title": "Hopper and truck interface",
+      "text": "Hopper wings, hopper flashing and the adjustable push roller that contacts haul truck tires take repeated loads during truck exchanges. Flashing, push-roller parts and damaged hopper edges are replaced as wear and damage require."
+    },
+    {
+      "title": "Hydraulics and controls",
+      "text": "Hydraulic pumps, motors, cylinders and hoses drive propulsion, conveyors, augers, hopper wings and screed extenders. Hoses and seals near the hot mix and screed age faster, and grade and slope sensors, switches and wiring harnesses need replacement after damage."
+    }
+  ],
+  "industries": ["paving-and-road-construction", "construction"],
+  "summary": "MEK Parts supplies genuine Cat® parts for Caterpillar asphalt pavers, from the AP300 and AP355 with a Cat C3.3B engine to the AP1000 and AP1055 with a Cat C7.1. Requests can cover legacy pavers such as the AP-1055D, AP655D, AP600F and AP1055F, as well as parts for SE-Series screeds. MEK Parts is an independent supplier, not affiliated with Caterpillar Inc.; price, availability, lead time and shipping mode are confirmed per quote.",
+  "intro": "Cat® asphalt pavers come in two layouts. Caterpillar lists wheel pavers (AP300, AP400, AP500, AP600 and AP1000) and track pavers (AP355, AP455, AP555, AP655 and AP1055), together with SE-Series vibratory and tamper bar screeds. The current track models are built around the rubber Mobil-trac belt undercarriage, and Caterpillar also lists a steel-track AP655. Engines in the current range are the Cat C3.3B, C3.6, C4.4 and C7.1. Earlier generations used different engines under similar model names: the AP-1055D and AP-1000D used a Cat C7, the AP655D and AP600D a C6.6, and the F-series a C4.4 or C7.1 with ACERT. The serial number prefix therefore decides which engine and machine parts fit. Paver wear concentrates on the material path and the screed, from hopper, conveyors and augers to screed plates and heating elements, alongside tracks or drive tires, the engine and the hydraulic system. MEK Parts supplies genuine Cat parts for these machines, sourced through an international network at a discount to dealer list prices. MEK Parts is based in Madeira, Portugal (EU) and delivers in compliance with EU sanctions and export-control law. Requests are made via the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "Caterpillar lists the AP1055 track paver with a Cat C7.1 engine rated at 225 hp (168 kW), a maximum throughput capacity of 1,766 ton (US)/h (1,602 t/h) and a paving width of up to 10 m (33 ft) with the SE60 V XW or SE60 VT XW screed.",
+      "source": {
+        "title": "Cat AP1055 Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=131280",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the AP455 track paver with a four-cylinder Cat C3.6 engine rated at 90 kW (120 hp) that meets U.S. EPA Tier 4 Final and EU Stage V emissions, and a maximum paving speed of 61 m/min (200 ft/min).",
+      "source": {
+        "title": "Cat AP455 Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=115060",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat AP300 wheel paver uses a Cat C3.3B engine rated at 55 kW, and Caterpillar offers a reduction option that narrows the paving width to 700 mm (27.5 in) for trenches and other narrow applications.",
+      "source": {
+        "title": "Cat AP300 Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=AE&gid=309&pid=120340",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For the AP1000 wheel paver with a Cat C7.1 engine, Caterpillar specifies an integrated 70 kW generator for screed heating and a maximum paving speed of 76 m/min (250 ft/min), or 25 m/min (82 ft/min) with a tamper bar screed.",
+      "source": {
+        "title": "Cat AP1000 Wheel Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=131340",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the non-current AP-1055D track paver with a Cat C7 engine with ACERT Technology, rated at 224 hp (167 kW) gross and 221 hp (165 kW) net under SAE J1349, and a maximum paving speed of 67 m/min (220 ft/min).",
+      "source": {
+        "title": "Cat AP-1055D Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=13960611&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the non-current AP655D track paver with a Cat C6.6 engine with ACERT, rated at 174 hp (129 kW) gross, and a standard paving width of 2.55 to 5.0 m.",
+      "source": {
+        "title": "Cat AP655D Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=18182688&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The non-current AP555F track paver used a Cat C4.4 engine with ACERT rated at 142 hp (106 kW) gross, which Caterpillar states met U.S. EPA Tier 4 Final and EU Stage IV emission standards.",
+      "source": {
+        "title": "Cat AP555F Track Asphalt Pavers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=13000583&pid=1000012261&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar supplies its SDX screed plates in modular 300 mm (12 in) sections and states that, in its ASTM G65 dry sand rubber wheel tests, the chromium-alloy material of SDX extended-life plates provided 4.2 times more abrasion resistance than standard-wear Cat plate material; it notes that test results do not guarantee similar gains in paving.",
+      "source": {
+        "title": "Cat® SDX Screed Plate System Screeds | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=360&pid=121760",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is fitted to my Cat asphalt paver?",
+      "a": "It depends on the model and its generation. Caterpillar lists the Cat C3.3B for the AP300 and AP355, the C3.6 for the AP400 and AP455, the C4.4 for the AP500 to AP655 and the C7.1 for the AP1000 and AP1055. Earlier machines differ: the AP-1055D and AP-1000D use a Cat C7, and the AP655D and AP600D a C6.6. The serial number prefix on the machine plate confirms the exact configuration."
+    },
+    {
+      "q": "Can MEK Parts supply parts for older pavers such as the AP-1055D, AP655D or F-series models?",
+      "a": "MEK Parts supplies genuine Cat parts for current and legacy Cat pavers, including models that are no longer in Caterpillar's current new-equipment range. Availability of individual part numbers for older machines is checked for each request. Price, availability, lead time and shipping mode are confirmed in the quote."
+    },
+    {
+      "q": "Does MEK Parts quote screed parts such as screed plates and heating elements?",
+      "a": "Yes. MEK Parts deals only in genuine Cat parts, and screed components are quoted per part number like any other request. Caterpillar offers several SE-Series screeds, such as the SE47 V, SE50 V and SE60 V XW, so include the screed model and serial number as well as the paver serial number. Availability and lead time are confirmed in each quote."
+    },
+    {
+      "q": "What should I send to get an accurate quote for paver parts?",
+      "a": "Send the Cat part number if known, the paver serial number or serial number prefix, the screed model and serial number for screed parts, the engine serial number for engine parts, the quantity and the delivery destination. Photos of the part and its identification plate help when a part number is missing. Requests can be made via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Is MEK Parts part of the Caterpillar dealer network?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It sources genuine Cat parts through an international sourcing network at a discount to dealer list prices. MEK Parts is part of MEK Global LLC, whose team has experience in the heavy-machinery field, gained with a Caterpillar dealer. MEK Parts is based in Madeira, Portugal (EU) and does not supply countries or end users subject to EU export bans."
+    },
+    {
+      "q": "Can paver parts be shipped to the UAE and other export destinations?",
+      "a": "MEK Global runs regular weekly air-freight shipments from Europe to the UAE. For every order, the shipping mode, Incoterm and lead time are confirmed in the quote, including for destinations outside the UAE."
+    }
+  ],
+  "seo": {
+    "title": "Cat Asphalt Paver Parts AP300–AP1055 | MEK Parts",
+    "description": "Genuine Cat parts for AP300 to AP1055 wheel and track pavers and legacy D and F models: engine, screed and conveyor parts. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

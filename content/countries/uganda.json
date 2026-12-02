@@ -1,0 +1,245 @@
+{
+  "slug": "uganda",
+  "name": "Uganda",
+  "industries": [
+    {
+      "industry": "oil-and-gas",
+      "headline": "Lake Albert oil fields and the EACOP export pipeline",
+      "text": "Uganda's Lake Albert oil is being developed through the Tilenga project, with 31 well pads and a 204,000 bbl/d processing facility, and the Kingfisher project, with 4 well pads and a 42,000 bbl/d facility. Both are linked to Kabaale in Hoima, where the East African Crude Oil Pipeline (EACOP) starts; its peak capacity is 246,000 bbl/d. EACOP reported the pipeline about 92% complete on 2 September 2026. Right-of-way clearing, trenching and backfilling are earthmoving work, so undercarriage, hydraulic and engine parts on that equipment wear with ground conditions and duty cycle.",
+      "regions": [
+        "Hoima",
+        "Kabaale",
+        "Kikuube District",
+        "Lake Albert"
+      ],
+      "commodities": [
+        "Crude oil"
+      ]
+    },
+    {
+      "industry": "construction",
+      "headline": "Buildings, roads and civil works with double-digit growth",
+      "text": "According to the Uganda Bureau of Statistics (UBOS), construction contributed 5.5% of GDP in 2024/25 and grew by 11.2%, led by building construction. The national road network measured 21,200 km in June 2024, of which 6,199 km was paved. Domestic cement production reached 5,939 thousand tonnes in 2024. Road building and site preparation involve excavators, dozers, motor graders, compactors and wheel loaders, and their undercarriage, hydraulic and engine parts wear faster on unpaved and abrasive ground.",
+      "regions": [],
+      "commodities": [
+        "Cement",
+        "Aggregates",
+        "Construction sand"
+      ]
+    },
+    {
+      "industry": "quarry-and-aggregates",
+      "headline": "Cement plants, limestone, pozzolana and aggregates",
+      "text": "USGS reports that Uganda's cement output rose to 3.07 Mt in 2019, after Hima Cement raised capacity to 1.7 Mt/yr and Simba Cement opened a 1 Mt/yr plant at Tororo; UBOS puts 2024 production at 5,939 thousand tonnes. USGS estimated 2019 output of 7.4 Mt of aggregates and 3.8 Mt of construction sand, and records pozzolana mining in Kapchorwa and Kabarole districts. Loaders and excavators at pits and quarries wear bucket teeth, cutting edges, hydraulic hoses and filters.",
+      "regions": [
+        "Tororo",
+        "Kapchorwa",
+        "Kabarole"
+      ],
+      "commodities": [
+        "Cement",
+        "Limestone",
+        "Pozzolana",
+        "Aggregates",
+        "Construction sand"
+      ]
+    },
+    {
+      "industry": "power-generation",
+      "headline": "A hydropower-led grid with fast-growing installed capacity",
+      "text": "The Electricity Regulatory Authority (ERA) reports that installed capacity grew from 1,361.6 MW in 2021 to 2,098.2 MW at the end of 2025, with hydropower at 82.1%, bagasse 9% and solar 4.2%. Grid-connected generation reached 8,021.8 GWh in 2025, up 18% on 2024, and hydropower supplied 89% of it. UBOS reports that 206 MW of capacity was added in 2024, mostly hydropower. Dam, canal and transmission-line works involve earthmoving, and diesel generator sets provide standby supply at sites and facilities.",
+      "regions": [],
+      "commodities": [
+        "Hydropower",
+        "Bagasse",
+        "Solar"
+      ]
+    },
+    {
+      "industry": "mining",
+      "headline": "Gold refining at Entebbe and small-scale mining of gold and minerals",
+      "text": "UBOS reports that gold and gold compounds were Uganda's leading formal export in 2024, worth USD 3,379 million or 42% of formal exports. USGS reports that African Gold Refinery produced 17,000 kg of refined gold at Entebbe in 2019, using gold produced by artisanal miners in several countries, and that artisanal and small-scale miners produced all or most of the country's mined gold, sand, crushed stone and brick clay. Mining and quarrying contributed 1.2% of GDP in 2024/25.",
+      "regions": [
+        "Mubende",
+        "Karamoja",
+        "Entebbe"
+      ],
+      "commodities": [
+        "Gold",
+        "Vermiculite",
+        "Tungsten",
+        "Tin"
+      ]
+    }
+  ],
+  "logistics": {
+    "landlocked": true,
+    "seaports": [
+      "Mombasa (Kenya), via the Northern Corridor",
+      "Dar es Salaam (Tanzania)",
+      "Port Bell (Lake Victoria), ferry link from Kisumu and Mwanza"
+    ],
+    "airports": [
+      "Entebbe International Airport"
+    ],
+    "note": "Uganda is landlocked. The Port of Mombasa and Dar es Salaam port both name Uganda among the hinterland countries they serve, and ferries on Lake Victoria connect Kisumu and Mwanza with Port Bell. UBOS reports 21,200 km of national roads in June 2024, of which 6,199 km was paved. Entebbe International Airport handled 22,380 t of cargo in 2024. Shipping mode, Incoterm and lead time are confirmed per quote.",
+    "sources": [
+      {
+        "title": "2025 Statistical Abstract (Chapter 10: Transport statistics, Tables 10.1 and 10.5)",
+        "publisher": "Uganda Bureau of Statistics (UBOS)",
+        "url": "https://www.ubos.org/wp-content/uploads/publications/10_2026Statistical_Abstract_2025_October_2026.pdf",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Port of Mombasa",
+        "publisher": "Northern Corridor Transit and Transport Coordination Authority (NCTTCA)",
+        "url": "https://www.ttcanc.org/corridor-infrastructure/port-of-mombasa/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Inland waterways",
+        "publisher": "Northern Corridor Transit and Transport Coordination Authority (NCTTCA)",
+        "url": "https://www.ttcanc.org/corridor-infrastructure/inland-waterways/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Dar es Salaam Ports",
+        "publisher": "Tanzania Ports Authority",
+        "url": "https://www.ports.go.tz/index.php/en/ports/dar-es-salaam-ports",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Entebbe International Airport",
+        "publisher": "Uganda Civil Aviation Authority",
+        "url": "https://caa.go.ug/entebbe-international-airport/",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": [
+    "kenya",
+    "tanzania",
+    "dr-congo"
+  ],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to customers in Uganda, sourced through an international network at a discount to dealer list prices. Relevant sectors include the Lake Albert oil developments and the EACOP pipeline, construction, cement and aggregates, power generation and gold mining. UBOS reports that domestic cement production reached 5,939 thousand tonnes in 2024. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote, in compliance with EU sanctions and export-control law.",
+  "intro": "Construction contributed 5.5% of Uganda's GDP in 2024/25 and grew by 11.2%, according to UBOS, and domestic cement production reached 5,939 thousand tonnes in 2024. Lake Albert oil is being developed through the Tilenga and Kingfisher projects, which feed the East African Crude Oil Pipeline from Kabaale in Hoima; EACOP reported the pipeline about 92% complete on 2 September 2026. Installed power capacity reached 2,098.2 MW at the end of 2025, 82.1% of it hydropower, and gold was the leading formal export in 2024. Mined gold, sand, crushed stone and brick clay come mostly from artisanal and small-scale miners, so mining activity includes many small operators. Earthmoving on pipeline routes, roads and quarries wears undercarriage, ground engaging tools, filters, hydraulics and engine components on Cat® machines, and each replacement part has to match the machine's serial number prefix. MEK Parts, part of MEK Global LLC and based in Madeira, Portugal, deals only in genuine Cat parts, engines and components and is not affiliated with Caterpillar Inc. Deliveries comply with EU sanctions and export-control law; price, availability, lead time, shipping mode and Incoterm are confirmed in each quote.",
+  "facts": [
+    {
+      "statement": "UBOS reports that construction contributed 5.5% of GDP in 2024/25, with value added of UGX 12,468 billion and growth of 11.2%, led by building construction (16.1%) and specialised construction (9.1%). Mining and quarrying contributed 1.2% of GDP, with value added of UGX 2,622 billion.",
+      "source": {
+        "title": "2025 Statistical Abstract (Chapter 12: National accounts, Industry sector)",
+        "publisher": "Uganda Bureau of Statistics (UBOS)",
+        "url": "https://www.ubos.org/wp-content/uploads/publications/10_2026Statistical_Abstract_2025_October_2026.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to UBOS, domestic cement production rose from 5,059 thousand tonnes in 2023 to 5,939 thousand tonnes in 2024, an increase of 17.4%. Cement exports were 604 thousand tonnes in 2024 and imports 65 thousand tonnes.",
+      "source": {
+        "title": "2025 Statistical Abstract (Table 5.3: Production, imports, exports and net domestic supply of cement)",
+        "publisher": "Uganda Bureau of Statistics (UBOS)",
+        "url": "https://www.ubos.org/wp-content/uploads/publications/10_2026Statistical_Abstract_2025_October_2026.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Gold and gold compounds were Uganda's leading commodity export in 2024, with export earnings of USD 3,379 million, up from USD 2,229.9 million in 2023, and 42% of total formal exports, according to UBOS. Coffee ranked second at USD 1,548.1 million.",
+      "source": {
+        "title": "2025 Statistical Abstract (Section 8.1.4: Performance of formal commodity exports)",
+        "publisher": "Uganda Bureau of Statistics (UBOS)",
+        "url": "https://www.ubos.org/wp-content/uploads/publications/10_2026Statistical_Abstract_2025_October_2026.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "USGS reports that Uganda's cement production rose to 3.07 Mt in 2019 from 2.56 Mt in 2018. Hima Cement increased capacity to 1.7 Mt/yr in 2018, Simba Cement opened a 1 Mt/yr plant at Tororo, and aggregates output was estimated at 7.4 Mt and construction sand at 3.8 Mt in 2019.",
+      "source": {
+        "title": "2019 Minerals Yearbook – Uganda (Advance release; Commodity review: Cement, construction sand and crushed stone)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb3-2019-uganda.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "USGS reports that African Gold Refinery produced 17,000 kg of refined gold at its Entebbe refinery in 2019, with a capacity of 70,000 kg a year, and that an estimated 65,000 artisanal miners worked gold in Karamoja and Mubende districts. Artisanal and small-scale miners accounted for all or most of Uganda's mined gold, sand, crushed stone and brick clay.",
+      "source": {
+        "title": "2019 Minerals Yearbook – Uganda (Advance release; Structure of the mineral industry; Gold)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb3-2019-uganda.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "EACOP runs from Kabaale in Hoima, Uganda, to the Chongoleani Peninsula near Tanga, Tanzania, as a buried 24-inch insulated pipeline of 1,447 km with a peak capacity of 246,000 bbl/d and six pumping stations. Tilenga has 31 well pads and a 204,000 bbl/d processing facility; Kingfisher has 4 well pads and a 42,000 bbl/d facility.",
+      "source": {
+        "title": "EACOP overview",
+        "publisher": "East African Crude Oil Pipeline Company (EACOP)",
+        "url": "https://www.eacop.com/overview/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "EACOP reported that, as of 2 September 2026, the pipeline was about 92% complete and in final construction and commissioning. Combined peak production from the Kingfisher and Tilenga developments is expected to reach about 230,000 barrels per day, according to the same article.",
+      "source": {
+        "title": "Pearl Sweet: Uganda names its crude oil as EACOP nears completion",
+        "publisher": "East African Crude Oil Pipeline Company (EACOP)",
+        "url": "https://www.eacop.com/pearl-sweet-uganda-names-its-crude-oil-as-eacop-nears-completion/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to Petroleum Authority of Uganda data published by UBOS, investment in Uganda's oil and gas sector was USD 1,270 million in 2024, up 2.9% from USD 1,234 million in 2023. The sector employed 16,375 people in 2024, up from 5,046 in 2021.",
+      "source": {
+        "title": "2025 Statistical Abstract (Chapter 4: Petroleum statistics, Sections 4.1.1 and 4.1.2)",
+        "publisher": "Uganda Bureau of Statistics (UBOS)",
+        "url": "https://www.ubos.org/wp-content/uploads/publications/10_2026Statistical_Abstract_2025_October_2026.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Electricity Regulatory Authority reports that Uganda's installed generation capacity grew from 1,361.6 MW in 2021 to 2,098.2 MW at the end of 2025. In December 2025, renewables made up 95.2% of capacity: hydropower 82.1%, bagasse 9% and solar 4.2%.",
+      "source": {
+        "title": "Installed capacity",
+        "publisher": "Electricity Regulatory Authority (ERA), Uganda",
+        "url": "https://www.era.go.ug/installed-capacity/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Electricity Regulatory Authority reports that grid-connected generation reached 8,021.8 GWh in 2025, up 18% from 6,788.5 GWh in 2024. At the end of 2025, hydropower plants accounted for 89% of generation, solar for 2% and thermal plants for 1%.",
+      "source": {
+        "title": "Energy generated to the national grid",
+        "publisher": "Electricity Regulatory Authority (ERA), Uganda",
+        "url": "https://www.era.go.ug/energy-generated-to-the-national-grid/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to Uganda?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for customers in Uganda on request, and price, availability, delivery mode, Incoterm and lead time are confirmed in each quote. MEK Parts is based in Madeira, Portugal, in the European Union, and all deliveries are subject to EU sanctions and export-control law."
+    },
+    {
+      "q": "How do Cat parts reach Uganda, which is landlocked?",
+      "a": "The Port of Mombasa in Kenya and Dar es Salaam port in Tanzania both name Uganda among the hinterland countries they serve, and ferries on Lake Victoria connect Kisumu and Mwanza with Port Bell. Entebbe International Airport handled 22,380 t of cargo in 2024. MEK Parts confirms the shipping mode and Incoterm in each quote."
+    },
+    {
+      "q": "Which sectors shape parts demand in Uganda?",
+      "a": "Sectors include the Lake Albert oil developments and the EACOP pipeline, construction, cement and aggregates, hydropower-led power generation and gold mining. UBOS reports that construction grew by 11.2% in 2024/25 and cement production reached 5,939 thousand tonnes in 2024. This describes the sectors only and does not indicate which equipment any company uses or that it buys from MEK Parts."
+    },
+    {
+      "q": "What should I send to get a precise quote for Cat parts in Uganda?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the quantity and the delivery location. If the part number is unclear, add photos of the part and the machine's nameplate. For engine parts, the engine serial number helps to identify the correct arrangement."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts in Uganda | MEK Parts",
+    "description": "Genuine Cat parts for oil and gas projects, construction, cement, quarrying and power in Uganda, below dealer list prices. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

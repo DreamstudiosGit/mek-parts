@@ -1,0 +1,245 @@
+{
+  "country": "brazil",
+  "industry": "mining",
+  "h1": "Genuine Cat parts for surface mining in Brazil",
+  "operations": [
+    {
+      "name": "Serra Norte (Carajás)",
+      "operator": "Vale S.A.",
+      "location": "Parauapebas, Pará",
+      "focus": "Iron ore (open pit)",
+      "source": {
+        "title": "Vale in Pará – Serra Norte, Serra Sul (S11D), Salobo and Sossego",
+        "publisher": "Vale S.A.",
+        "url": "https://vale.com/para",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "S11D (Serra Sul)",
+      "operator": "Vale S.A.",
+      "location": "Canaã dos Carajás, Pará",
+      "focus": "Iron ore (truckless system: conveyor belts replace off-road trucks)",
+      "source": {
+        "title": "Vale in Pará – Serra Norte, Serra Sul (S11D), Salobo and Sossego",
+        "publisher": "Vale S.A.",
+        "url": "https://vale.com/para",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Salobo",
+      "operator": "Vale S.A.",
+      "location": "Marabá, Pará",
+      "focus": "Copper (open pit)",
+      "source": {
+        "title": "Vale in Pará – Serra Norte, Serra Sul (S11D), Salobo and Sossego",
+        "publisher": "Vale S.A.",
+        "url": "https://vale.com/para",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Minas-Rio",
+      "operator": "Anglo American",
+      "location": "Minas Gerais",
+      "focus": "Iron ore; 529 km slurry pipeline to the Port of Açu",
+      "source": {
+        "title": "Premium iron ore – Minas-Rio",
+        "publisher": "Anglo American plc",
+        "url": "https://www.angloamerican.com/our-portfolio/our-products/premium-iron-ore",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Casa de Pedra Mine",
+      "operator": "CSN Mineração",
+      "location": "Minas Gerais",
+      "focus": "Iron ore (30 Mt per year production capacity)",
+      "source": {
+        "title": "CSN Mining – Casa de Pedra, MRS and Port of Itaguaí (TECAR)",
+        "publisher": "Companhia Siderúrgica Nacional (CSN)",
+        "url": "https://www.csn.com.br/en/about-us/csn-group/csn-mining/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Chapada Mine",
+      "operator": "Mineração Maracá (Lundin Mining)",
+      "location": "Northern Goiás, about 320 km north of Goiânia",
+      "focus": "Copper-gold (open pit, conventional truck and shovel)",
+      "source": {
+        "title": "Chapada – operations",
+        "publisher": "Lundin Mining Corporation",
+        "url": "https://lundinmining.com/our-portfolio/operations/chapada/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Paragominas Bauxite Mine",
+      "operator": "Norsk Hydro",
+      "location": "Pará",
+      "focus": "Bauxite (244 km slurry pipeline to the Alunorte refinery)",
+      "source": {
+        "title": "Managing our operations – operating in the Brazilian Amazon",
+        "publisher": "Norsk Hydro ASA",
+        "url": "https://www.hydro.com/en/global/sustainability/operating-in-the-brazilian-amazon/managing-our-operations/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Mineração Rio do Norte (Porto Trombetas)",
+      "operator": "Mineração Rio do Norte (Glencore 45%, South32 33%, Rio Tinto 22%)",
+      "location": "Porto Trombetas, Oriximiná, Pará",
+      "focus": "Bauxite (12.8 Mt produced in 2025)",
+      "source": {
+        "title": "Quem somos – Mineração Rio do Norte",
+        "publisher": "Mineração Rio do Norte S.A.",
+        "url": "https://mrn.com.br/quem-somos/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "name": "Grota do Cirilo",
+      "operator": "Sigma Lithium",
+      "location": "Minas Gerais",
+      "focus": "Hard-rock lithium (two-pit mining operation)",
+      "source": {
+        "title": "Operations – Grota do Cirilo",
+        "publisher": "Sigma Lithium Corporation",
+        "url": "https://sigmalithiumcorp.com/operations/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "equipment": [
+    {
+      "machineType": "off-highway-trucks",
+      "note": "Rigid-frame mining trucks haul ore and waste in truck-and-shovel pits. In Caterpillar's range, the 793 mining truck has a nominal rated payload of 240 t and a Cat C175-16 engine."
+    },
+    {
+      "machineType": "hydraulic-mining-shovels",
+      "note": "Caterpillar states that its 6060 hydraulic mining shovel, with two Cat 3512E engines and a 61 t bucket payload, was the first shovel tailor-made for mines using 240-ton (218-tonne) haul trucks."
+    },
+    {
+      "machineType": "excavators",
+      "note": "Large hydraulic excavators load trucks at smaller pits, dig selectively in narrow ore bodies and clean up benches after blasting, which concentrates wear on buckets, teeth, pins and bushings."
+    },
+    {
+      "machineType": "dozers",
+      "note": "Track-type tractors build and maintain benches, ramps and waste dumps at open pits. Pushing and ripping blasted rock and overburden concentrates wear on undercarriage, cutting edges and ripper tips."
+    },
+    {
+      "machineType": "wheel-loaders",
+      "note": "Large wheel loaders load haul trucks, feed crushers and rehandle ore stockpiles, which concentrates wear on buckets, cutting edges, drivetrain and hydraulic components."
+    },
+    {
+      "machineType": "motor-graders",
+      "note": "Haul roads at large open pits need regular grading to keep rolling resistance and tyre wear down, which makes motor graders a standard part of a truck-and-shovel fleet."
+    }
+  ],
+  "engines": ["c175", "3512", "3516", "c32", "c27", "c18", "c15", "c13"],
+  "summary": "MEK Parts supplies genuine Cat® parts for surface mining fleets in Brazil, where Minas Gerais and Pará generated 39.9% and 34.5% of mineral-sector revenue in 2025, according to IBRAM. Surface mines in Pará, Minas Gerais and Goiás produce iron ore, copper, gold, bauxite and lithium. MEK Parts sources truck, shovel, dozer, loader and grader parts at a discount to dealer list prices; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "IBRAM reports that Minas Gerais and Pará generated 39.9% and 34.5% of Brazil's mineral-sector revenue in 2025. In Pará, Vale mines iron ore at Serra Norte near Parauapebas, which it describes as the largest open pit iron ore mine in the world, and at S11D in Canaã dos Carajás, where a truckless system of conveyor belts replaces off-road trucks. Vale also mines copper at Salobo and Sossego, Hydro mines bauxite at Paragominas, and Mineração Rio do Norte produced 12.8 million tonnes of bauxite at Porto Trombetas in 2025. In Minas Gerais, Anglo American's Minas-Rio sends iron ore through a 529 km slurry pipeline to the Port of Açu, CSN Mineração operates the Casa de Pedra iron ore mine and Sigma Lithium runs a two-pit hard-rock lithium operation at Grota do Cirilo. In Goiás, Lundin Mining runs Chapada as a truck-and-shovel copper-gold mine. In open-pit work, haul trucks, shovels, dozers, loaders and graders wear engine components, undercarriage, ground engaging tools and drivetrain parts. MEK Parts, part of MEK Global LLC, is based in Madeira, Portugal (EU), deals only in genuine Cat® parts, engines and components, delivers in compliance with EU sanctions and export-control law and is not affiliated with Caterpillar Inc. Listing an operation here does not mean that it uses Cat equipment or buys from MEK Parts. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "IBRAM reports that Brazil's mineral sector generated R$298.8 billion of revenue in 2025. Minas Gerais accounted for 39.9%, Pará for 34.5% and Bahia for 4.5%, and iron ore for 52.6% of the total, or R$157.2 billion.",
+      "source": {
+        "title": "Setor Mineral 2025 (IBRAM sector data, February 2026)",
+        "publisher": "Instituto Brasileiro de Mineração (IBRAM)",
+        "url": "https://ibram.org.br/wp-content/uploads/2026/02/02.02.2026-Setor-Mineral-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Vale's iron ore production totalled 84.3 Mt in the second quarter of 2026, 1% higher year on year. Its Northern System produced 39.6 Mt, including a second-quarter record of 23.4 Mt at S11D, and its Southeastern System 24.3 Mt.",
+      "source": {
+        "title": "Check out the production and sales in 2Q26",
+        "publisher": "Vale S.A.",
+        "url": "https://vale.com/check-out-the-production-and-sales-in-2q26/-/categories/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Vale states that its Carajás/Serra Norte complex in Parauapebas contains the largest open pit iron ore mine in the world and is currently responsible for 150 million tonnes of iron per year.",
+      "source": {
+        "title": "Vale in Pará – Serra Norte, Serra Sul (S11D), Salobo and Sossego",
+        "publisher": "Vale S.A.",
+        "url": "https://vale.com/para",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "At S11D in Canaã dos Carajás, Vale uses a truckless system that replaces traditional off-road trucks with conveyor belts, which Vale says reduces diesel consumption by around 70%.",
+      "source": {
+        "title": "Vale in Pará – Serra Norte, Serra Sul (S11D), Salobo and Sossego",
+        "publisher": "Vale S.A.",
+        "url": "https://vale.com/para",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Mineração Rio do Norte, owned by Glencore (45%), South32 (33%) and Rio Tinto (22%), produced 12.8 million tonnes of bauxite in 2025 at Porto Trombetas in the municipality of Oriximiná, Pará. It has operated there since 1979.",
+      "source": {
+        "title": "Quem somos – Mineração Rio do Norte",
+        "publisher": "Mineração Rio do Norte S.A.",
+        "url": "https://mrn.com.br/quem-somos/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Lundin Mining describes Chapada in northern Goiás as a large-scale open-pit copper-gold mine using conventional truck-and-shovel mining. In 2025 it produced 43,974 t of copper and 61,331 oz of gold.",
+      "source": {
+        "title": "Chapada – operations",
+        "publisher": "Lundin Mining Corporation",
+        "url": "https://lundinmining.com/our-portfolio/operations/chapada/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's 793 mining truck has a nominal rated payload of 240 t and is powered by a Cat C175-16 engine with a gross power of 1,976 kW (2,650 hp, SAE J1995).",
+      "source": {
+        "title": "Cat 793 Mining Truck – product page",
+        "publisher": "Caterpillar (Cat product content, h-cpc.cat.com)",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=715&pid=116620",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar states that the 6060 hydraulic mining shovel, powered by two Cat 3512E engines and rated for a 61 t bucket payload, was the first shovel tailor-made for mines using 240-ton (218-tonne) haul trucks.",
+      "source": {
+        "title": "Cat 6060 Hydraulic Mining Shovel – specifications",
+        "publisher": "Caterpillar (Cat product content, h-cpc.cat.com)",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=18312767&pid=104540",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to mines in Brazil?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for mining buyers in Brazil on request. Price, availability, delivery mode, Incoterm and lead time are confirmed in each quote. Requests can be sent through the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Does MEK Parts supply the mines named on this page?",
+      "a": "The operations are listed to show where surface mining takes place, based on operator publications. The list does not state which equipment brands these mines use, and it does not mean that any of them is a MEK Parts customer."
+    },
+    {
+      "q": "Which Cat engines power large mining trucks and shovels?",
+      "a": "Caterpillar lists the Cat C175-16 for the 793 mining truck and two Cat 3512E engines for the 6060 hydraulic mining shovel. Older builds can carry different engines, so the machine serial number prefix is the reliable reference when ordering engine parts."
+    },
+    {
+      "q": "Which Cat parts wear fastest in open-pit mining?",
+      "a": "Wear depends on the material, haul road condition and duty cycle, so there is no single answer. In abrasive ore and blasted rock, ground engaging tools and undercarriage components are typically replaced most often, along with filters, hydraulic hoses and cylinder seals. MEK Parts quotes these as genuine Cat parts matched to the machine serial number prefix."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Cat Mining Parts in Brazil | MEK Parts",
+    "description": "Genuine Cat parts for Brazil's iron ore, copper, gold and bauxite mines: trucks, shovels, dozers, loaders, graders. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

@@ -1,0 +1,359 @@
+{
+  "slug": "motor-graders",
+  "name": "Motor Graders",
+  "summary": "MEK Parts supplies genuine Cat® motor grader parts for current and earlier models, from the 120 GC to the 24. Relevant parts include cutting edges and end bits, drawbar and circle wear inserts, moldboard wear strips, tandem and brake components, filters, hydraulic parts and parts for the Cat C4.4, C7, C7.1, C9, C9.3, C13 and C27 engines fitted to these machines. Price, availability and lead time are confirmed per quote.",
+  "intro": "Motor graders cut, spread and shape material to grade, from road building and site preparation to haul-road maintenance at mines. Dealer listings for new Cat® motor graders include the 120 GC, 120 and 140 GC, the 140, 150 and 160 in several regional versions, and the larger 14, 16, 18 and 24. A dealer listing for the 24 describes it for maintaining haul roads at large mines. Engine fitment depends on model and emissions version: the 120 GC uses a Cat C4.4, the 120, 140 GC and 140 Next Gen a C7.1, the 150 and 160 Next Gen a C9.3B, the 14, 16 and 18 a C13 and the 24 a C27. The earlier Tier 4 Final/Stage V 140, 150 and 160 described in Caterpillar's 2022 brochure use the C9.3, and Tier 3-equivalent versions listed in Australia use the C7 or C9. Because one model number can carry different engines, the serial number prefix identifies which parts fit. MEK Parts, part of MEK Global LLC, is an independent supplier of genuine Cat parts and sources them at a discount to dealer list prices through an international sourcing network. It is based in Madeira, Portugal (European Union) and delivers in compliance with EU sanctions and export-control law. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "models": [
+    {
+      "model": "120 GC",
+      "engine": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Net power (ISO 9249/SAE J1349)", "value": "171 hp" },
+      "status": "current",
+      "source": {
+        "title": "120 GC Motor Grader",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/motor-graders/all-motor-graders/120-gc-motor-grader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "120",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Net power (ISO 9249/SAE J1349)", "value": "174 hp" },
+      "status": "current",
+      "source": {
+        "title": "120 Motor Grader",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/motor-graders/all-motor-graders/120-1/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "140 GC",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Net power (ISO 9249/SAE J1349)", "value": "197 hp" },
+      "status": "current",
+      "source": {
+        "title": "140 GC Motor Grader",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/motor-graders/all-motor-graders/140-gc-motor-grader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "140 Next Gen",
+      "engine": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "keySpec": { "label": "Net power (ISO 9249/SAE J1349)", "value": "255 hp (190 kW)" },
+      "status": "current",
+      "source": {
+        "title": "Cat 140 Next Gen Motor Grader",
+        "publisher": "WesTrac",
+        "url": "https://www.westrac.com.au/products/equipment/motor-graders/motor-graders-motor-graders/140-next-gen-130280",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "140 (Tier 3 equivalent)",
+      "engine": "Cat C7",
+      "engineSlug": "c7",
+      "keySpec": { "label": "Net power range (Tier 3)", "value": "183 hp (136 kW)" },
+      "status": "current",
+      "source": {
+        "title": "140 Motor Grader",
+        "publisher": "WesTrac",
+        "url": "https://www.westrac.com.au/products/equipment/motor-graders/motor-graders-motor-graders/140-18573199",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "140 / 140 AWD (C9.3)",
+      "engine": "Cat C9.3",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Base power (1st gear, net)", "value": "179 hp (133 kW)" },
+      "status": "legacy",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "150 Next Gen",
+      "engine": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Net power (ISO 9249/SAE J1349)", "value": "264 hp (197 kW)" },
+      "status": "current",
+      "source": {
+        "title": "150 Next Gen Motor Grader",
+        "publisher": "WesTrac",
+        "url": "https://www.westrac.com.au/products/equipment/motor-graders/motor-graders-motor-graders/150-next-gen-131240",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "150 / 150 AWD JOY",
+      "engine": "Cat C9.3",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Net power range (Tier 4)", "value": "200 hp (149 kW)" },
+      "status": "current",
+      "source": {
+        "title": "150 / 150 AWD JOY Motor Grader",
+        "publisher": "WesTrac",
+        "url": "https://www.westrac.com.au/products/equipment/motor-graders/motor-graders-motor-graders/150-150-awd-joy-125720",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "150 / 150 AWD (Tier 3 equiv.)",
+      "engine": "Cat C7 (AWD version: Cat C9)",
+      "engineSlug": "c7",
+      "keySpec": { "label": "Net power range (Tier 3)", "value": "183 hp (136 kW)" },
+      "status": "current",
+      "source": {
+        "title": "150 / 150 AWD Motor Grader",
+        "publisher": "WesTrac",
+        "url": "https://www.westrac.com.au/products/equipment/motor-graders/motor-graders-motor-graders/150-150-awd-18573459",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "160 Next Gen",
+      "engine": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Moldboard blade width", "value": "14 ft" },
+      "status": "current",
+      "source": {
+        "title": "160 Next Gen Motor Grader",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/motor-graders/all-motor-graders/160-motor-grader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "160 / 160 AWD (C9.3)",
+      "engine": "Cat C9.3",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Base power (1st gear, net)", "value": "221 hp (165 kW)" },
+      "status": "legacy",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "160 / 160 AWD (Tier 3 equiv.)",
+      "engine": "Cat C9",
+      "engineSlug": "c9",
+      "keySpec": { "label": "Base power (1st gear, net)", "value": "213 hp (159 kW)" },
+      "status": "current",
+      "source": {
+        "title": "160 / 160 AWD Motor Grader",
+        "publisher": "WesTrac",
+        "url": "https://www.westrac.com.au/products/equipment/motor-graders/motor-graders-motor-graders/160-160-awd-18574226",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "14",
+      "engine": "Cat C13",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Net power (ISO 9249/SAE J1349)", "value": "286 hp" },
+      "status": "current",
+      "source": {
+        "title": "14 Motor Grader",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/motor-graders/all-motor-graders/14-motor-grader-1/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "16",
+      "engine": "Cat C13",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Base power (1st gear, net)", "value": "290 hp" },
+      "status": "current",
+      "source": {
+        "title": "16 Motor Grader",
+        "publisher": "Warren CAT",
+        "url": "https://www.warrencat.com/new/equipment/motor-graders/all-motor-graders/16-motor-grader/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "18",
+      "engine": "Cat C13",
+      "engineSlug": "c13",
+      "keySpec": { "label": "Base power (1st gear, net)", "value": "304 hp (227 kW)" },
+      "status": "current",
+      "source": {
+        "title": "18 Motor Grader",
+        "publisher": "Toromont Cat",
+        "url": "https://www.toromontcat.com/new-equipment/motor-graders/1000007681-18",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "24",
+      "engine": "Cat C27",
+      "engineSlug": "c27",
+      "keySpec": { "label": "Net power", "value": "535 hp (399 kW)" },
+      "status": "current",
+      "source": {
+        "title": "24 Motor Grader",
+        "publisher": "Toromont Cat",
+        "url": "https://www.toromontcat.com/mining/equipment/details/1000034758-24",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "ground-engaging-tools",
+    "engine-parts",
+    "fuel-system",
+    "filters-and-fluids",
+    "hydraulics",
+    "drivetrain",
+    "hoses-and-couplings",
+    "seals-gaskets-and-hardware",
+    "electrical-and-electronics",
+    "cab-and-operator-station",
+    "structures-and-components",
+    "attachments",
+    "overhaul-kits"
+  ],
+  "wearPoints": [
+    {
+      "title": "Cutting edges and end bits",
+      "text": "Cutting edges and end bits run in constant contact with gravel, rock and road base, so they are consumable parts that need regular replacement. Running them past their wear limit exposes the moldboard itself to damage."
+    },
+    {
+      "title": "Drawbar, circle and moldboard wear strips",
+      "text": "The wear inserts in the drawbar and circle and the moldboard wear strips loosen and wear with use. Excess play causes blade chatter and poorer grade control, so these parts are adjusted and replaced at intervals."
+    },
+    {
+      "title": "Tandem drive and service brakes",
+      "text": "The tandem housings carry drive chains, sprockets, wheel bearings and brakes. Long roading distances, heavy blade loads and contaminated oil increase wear on chains, bearings and brake discs."
+    },
+    {
+      "title": "Engine air, fuel and aftertreatment",
+      "text": "Grading raises fine dust that loads air filters quickly, and contaminated fuel damages injectors. Tier 4 Final and Stage V engines also depend on clean ultra-low sulfur diesel and Diesel Exhaust Fluid for their aftertreatment systems."
+    },
+    {
+      "title": "Hydraulic cylinders and hoses",
+      "text": "Blade lift, sideshift, centershift, wheel lean and articulation cylinders cycle constantly during grading. Rod seals, hoses and couplings wear from dust, impacts and pressure cycles, and leaks reduce blade control."
+    },
+    {
+      "title": "Front axle, steering and articulation",
+      "text": "Spindle bearings, wheel lean and steering pins and the articulation hitch absorb side loads when the blade is angled or the machine works on slopes, so play develops in these joints over time."
+    }
+  ],
+  "industries": ["construction", "paving-and-road-construction", "mining", "quarry-and-aggregates"],
+  "facts": [
+    {
+      "statement": "Caterpillar's 2017 specification sheet for the Cat 24 motor grader lists a 12-cylinder, 27.0 L Cat C27 ACERT engine with 399 kW (535 hp) net base power in first gear and a 7.3 m (24 ft) moldboard. The engine is offered in a U.S. EPA Tier 4 Final/EU Stage IV version and in a version equivalent to Tier 2/Stage II.",
+      "source": {
+        "title": "Cat 24 Motor Grader specifications (AEHQ8102-01, 12-2017)",
+        "publisher": "Caterpillar (document hosted by California Public Utilities Commission)",
+        "url": "https://ia.cpuc.ca.gov/Environment/info/dudek/Egbert/Egbert-CPUC-DR4_Attachment3_MotorGrader-Specs.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The same Caterpillar specification sheet gives a power train rebuild life target of 16,000 hours for the 24 and states that its transmission and cooling package can be removed up to 70 percent faster than on the earlier 24M.",
+      "source": {
+        "title": "Cat 24 Motor Grader specifications (AEHQ8102-01, 12-2017)",
+        "publisher": "Caterpillar (document hosted by California Public Utilities Commission)",
+        "url": "https://ia.cpuc.ca.gov/Environment/info/dudek/Egbert/Egbert-CPUC-DR4_Attachment3_MotorGrader-Specs.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 2017 specification sheet for the 24 lists flat 406 × 60 mm and serrated 406 × 75 mm cutting edges among its optional work tools, together with a Miningbit cutting edge system of 355.6 × 75 mm.",
+      "source": {
+        "title": "Cat 24 Motor Grader specifications (AEHQ8102-01, 12-2017)",
+        "publisher": "Caterpillar (document hosted by California Public Utilities Commission)",
+        "url": "https://ia.cpuc.ca.gov/Environment/info/dudek/Egbert/Egbert-CPUC-DR4_Attachment3_MotorGrader-Specs.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's 2022 brochure for the 140, 150 and 160 motor graders specifies a six-cylinder, 9.3 L Cat C9.3 engine meeting U.S. EPA Tier 4 Final/EU Stage V for all three models.",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In the same brochure, Caterpillar describes top-adjust drawbar wear inserts that can be adjusted or replaced from the top of the drawbar plate, nylon composite circle wear inserts, and sacrificial brass wear strips between the blade mounting group and the moldboard that can be adjusted and replaced.",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Standard cutting edges on the 140, 150 and 160 are 152 × 16 mm curved DH-2 steel with 19 mm mounting bolts, and the standard end bits are 16 mm DH-2 steel.",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "On the 140, 150 and 160, oil-bathed multi-disc service brakes are located at each tandem wheel, and the tandem drive chain has a pitch of 50.8 mm (2 in).",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar requires ultra-low sulfur diesel with 15 ppm sulfur or less for the Tier 4 Final/Stage V C9.3 engine in these graders, and Diesel Exhaust Fluid meeting ISO 22241-1 for its Selective Catalytic Reduction system.",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine does my Cat 140 motor grader have?",
+      "a": "It depends on the version. The 140 Next Gen and the 140 GC use a Cat C7.1, the 140 / 140 AWD described in Caterpillar's 2022 brochure uses a C9.3, and the Tier 3-equivalent 140 listed in Australia uses a C7. The serial number prefix on the machine plate identifies the exact build, so it should be part of every engine parts request."
+    },
+    {
+      "q": "Can MEK Parts supply cutting edges and end bits for Cat motor graders?",
+      "a": "Yes. MEK Parts supplies genuine Cat ground engaging tools for motor graders on request. Sizes differ by model: the 140, 150 and 160 described in Caterpillar's 2022 brochure come with 152 × 16 mm DH-2 steel cutting edges as standard, while Caterpillar's 2017 sheet for the 24 lists 406 mm cutting edges and a Miningbit cutting edge system as options. Send the part number, or the model, serial number prefix and blade width, for a precise quote."
+    },
+    {
+      "q": "Does MEK Parts supply parts for the larger Cat 16, 18 and 24 motor graders?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for these machines, quoted per request. The 16 and 18 use the Cat C13 engine and the 24 uses the Cat C27, so engine parts must match the correct engine. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote."
+    },
+    {
+      "q": "What should I send to get an accurate quote for motor grader parts?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix or full serial number, the quantity and, for wear parts, a photo. Requests can be made via the quote form, WhatsApp or e-mail. MEK Parts confirms price, availability, lead time, shipping mode and Incoterm per quote."
+    },
+    {
+      "q": "Are the motor grader parts from MEK Parts genuine Cat parts?",
+      "a": "Yes. MEK Parts deals only in genuine Cat parts, sourced through an international sourcing network at a discount to dealer list prices. MEK Parts is an independent supplier and part of MEK Global LLC, and it is not affiliated with Caterpillar Inc. MEK Parts is based in Madeira, Portugal (European Union) and delivers in compliance with EU sanctions and export-control law."
+    }
+  ],
+  "seo": {
+    "title": "Cat Motor Grader Parts: 120 to 24 | MEK Parts",
+    "description": "Genuine Cat motor grader parts for the 120, 140, 150, 160, 14, 16, 18 and 24: cutting edges, wear inserts, engine and hydraulic parts. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

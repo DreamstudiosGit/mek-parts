@@ -1,0 +1,362 @@
+{
+  "slug": "cold-planers",
+  "name": "Cold Planers",
+  "models": [
+    {
+      "model": "PM310",
+      "engine": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Milling width", "value": "39.4 in / 1,000 mm" },
+      "status": "current",
+      "source": {
+        "title": "Cat PM310 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=227227255583048",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM312",
+      "engine": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Milling width", "value": "48.2 in / 1,225 mm" },
+      "status": "current",
+      "source": {
+        "title": "Cat PM312 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=15969798",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM313",
+      "engine": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Milling width", "value": "51.2 in / 1,300 mm" },
+      "status": "current",
+      "source": {
+        "title": "Cat PM313 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=15969799",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM620",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Milling width", "value": "79.1 in / 2,010 mm" },
+      "status": "current",
+      "source": {
+        "title": "Cat PM620 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=124980",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM622",
+      "engine": "Cat C18",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Milling width", "value": "88 in / 2,235 mm" },
+      "status": "current",
+      "source": {
+        "title": "Cat PM622 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=125300",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM820",
+      "engine": "Cat C18 twin-turbo",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Milling width", "value": "79.1 in / 2,010 mm" },
+      "status": "current",
+      "source": {
+        "title": "Cat PM820 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=125320",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM822",
+      "engine": "Cat C18 twin-turbo",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Milling width", "value": "88 in / 2,235 mm" },
+      "status": "current",
+      "source": {
+        "title": "Cat PM822 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=125360",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM825",
+      "engine": "Cat C18 twin-turbo",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Milling width", "value": "98.6 in / 2,505 mm" },
+      "status": "current",
+      "source": {
+        "title": "Cat PM825 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=125380",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM310 Wheel Undercarriage",
+      "engine": "Cat C9.3",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Milling width", "value": "39.4 in / 1,000 mm" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PM310 Wheel Undercarriage Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=15969800&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM312 Wheel Undercarriage",
+      "engine": "Cat C9.3",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Milling width", "value": "48.2 in / 1,225 mm" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PM312 Wheel Undercarriage Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=15969801&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM313 Wheel Undercarriage",
+      "engine": "Cat C9.3",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Milling width", "value": "51.2 in / 1,300 mm" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PM313 Wheel Undercarriage Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=15969802&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM200 - 2.0 m",
+      "engine": "Cat C18 with ACERT",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Cutting width", "value": "79 in / 2,010 mm" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PM200 - 2.0 m Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=18252506&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM200 - 2.2 m",
+      "engine": "Cat C18 with ACERT",
+      "engineSlug": "c18",
+      "keySpec": { "label": "Cutting width", "value": "88 in / 2,235 mm" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PM200 - 2.2 m Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=18252686&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM102 - Track",
+      "engine": "Cat C7 with ACERT",
+      "engineSlug": "c7",
+      "keySpec": { "label": "Cutting width", "value": "40 in / 1,000 mm" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PM102 - Track Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=MX&gid=283&pid=18252346&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM102 - Wheel",
+      "engine": "Cat C7 with ACERT",
+      "engineSlug": "c7",
+      "keySpec": { "label": "Cutting width", "value": "40 in / 1,000 mm" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PM102 - Wheel Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=MX&gid=283&pid=18280522&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PM-465",
+      "engine": "Cat 3406C JWAC",
+      "engineSlug": "3406",
+      "keySpec": { "label": "Rotor width", "value": "79 in / 2,006 mm" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PM-465 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=751634&nc=1",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "ground-engaging-tools",
+    "drivetrain",
+    "undercarriage",
+    "engine-parts",
+    "fuel-system",
+    "filters-and-fluids",
+    "hydraulics",
+    "hoses-and-couplings",
+    "electrical-and-electronics",
+    "seals-gaskets-and-hardware",
+    "structures-and-components",
+    "overhaul-kits"
+  ],
+  "wearPoints": [
+    {
+      "title": "Rotor, bits and toolholders",
+      "text": "Carbide-tipped cutting bits wear continuously in asphalt and concrete, and toolholders, base blocks and kicker paddles wear with them. Worn or missing bits shift load onto the holders and the rotor drum, so regular bit inspection protects the more expensive rotor parts. Cat System K rotors use fastener-free toolholders and high-strength alloy steel that is abrasion resistant."
+    },
+    {
+      "title": "Rotor drive belts and clutch",
+      "text": "Drive belts, clutch components, pulleys and the belt tensioner carry the full cutting torque. The current PM620 and PM622 use a heavy-duty dry clutch and two five-rib belts, while the 2011 PM200 used a wet clutch and two six-rib belts, so drive parts must be matched to the machine generation."
+    },
+    {
+      "title": "Cutting chamber, side plates and skis",
+      "text": "Side plate skis, the moldboard, the inboard ski shoe and anti-slab shoes run on or against the pavement during every pass. They are regular replacement items, especially when milling concrete or abrasive aggregate."
+    },
+    {
+      "title": "Conveyors",
+      "text": "Collecting and discharge conveyor belts, rollers, scrapers and drive motors move abrasive milled material to the discharge point and into trucks. Torn belts, seized rollers and worn scrapers reduce truck loading performance and are common maintenance items on all cold planer sizes."
+    },
+    {
+      "title": "Tracks, wheels and propel system",
+      "text": "Track pads, propel motors and leg-post components carry the machine weight and the cutting reaction. Wheel undercarriage versions of the PM310 to PM313 use wheels instead. Caterpillar describes the track pads on the PM310 as easy to replace, and track pads are a routine wear item."
+    },
+    {
+      "title": "Engine, cooling and water spray",
+      "text": "Milling produces dust that loads air filters and radiator cores while the engine works under heavy, variable load. The water spray system that cools the bits and controls dust depends on working pumps, nozzles and filters to protect the rotor and conveyors."
+    }
+  ],
+  "industries": ["paving-and-road-construction", "construction"],
+  "summary": "MEK Parts supplies genuine Cat® parts for Caterpillar cold planers, from the PM310, PM312 and PM313 with a Cat C9.3B engine to the PM620 and PM622 (C18) and the PM820, PM822 and PM825 (C18 twin-turbo). Requests can also cover legacy machines such as the PM200, PM102 and PM-465. Relevant parts include rotor bits and toolholders, rotor drive belts, conveyor, undercarriage, engine and filter parts. MEK Parts is an independent supplier, not affiliated with Caterpillar Inc.; price, availability and lead time are confirmed per quote.",
+  "intro": "Cat® cold planers mill asphalt or concrete pavement to a controlled depth, grade and slope, and their conveyors load the milled material for removal. Caterpillar's current range falls into three groups by engine. The PM310, PM312 and PM313 mill 1,000 to 1,300 mm wide with a Cat C9.3B engine. The PM620 and PM622 mill 2,010 or 2,235 mm wide with a Cat C18, and the PM820, PM822 and PM825 mill 2,010 to 2,505 mm wide with a C18 twin-turbo. All current models list a maximum milling depth of 330 mm. Engine configuration depends on the market: Caterpillar lists the PM820 with a U.S. EPA Tier 4 Final and EU Stage V engine, and with a Tier 2 and Stage II equivalent engine for markets including Africa and the Middle East. Legacy machines include the 2011 PM200 with a C18 ACERT, the PM102 with a C7 ACERT, wheel undercarriage versions of the PM310 to PM313 with a C9.3, and the PM-465 with a 3406C. The machine serial number prefix is therefore needed to identify which parts fit. MEK Parts supplies genuine Cat rotor, drive, conveyor, undercarriage, engine and filter parts for these machines, sourced through an international network at a discount to dealer list prices. Requests are made via the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "The Cat PM620 cold planer uses a Cat C18 engine rated at 636 hp (474 kW) gross that meets U.S. EPA Tier 4 Final, EU Stage V and Korea Stage V standards. It has a milling width of 2,010 mm (79.1 in), a maximum milling depth of 330 mm (13 in) and 170 bits at 15 mm spacing.",
+      "source": {
+        "title": "Cat PM620 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=124980",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat PM825 is powered by a Cat C18 twin-turbo engine rated at 806 hp (601 kW) gross in its U.S. EPA Tier 4 Final and EU Stage V configuration. It has a milling width of 2,505 mm (98.6 in), a maximum milling depth of 330 mm (13 in) and 203 bits.",
+      "source": {
+        "title": "Cat PM825 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=125380",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists a PM820 build for markets including Africa and the Middle East, Eurasia and Southeast Asia with a Cat C18 twin-turbo engine whose emissions are equivalent to U.S. EPA Tier 2 and EU Stage II, rated at 772.4 hp (576 kW) gross.",
+      "source": {
+        "title": "Cat PM820 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=AE&gid=283&pid=127442",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat PM310 has a milling width of 1,000 mm (39.4 in), a maximum milling depth of 330 mm (13 in) and a Cat C9.3B engine rated at 343 hp (256 kW). Caterpillar states that its track undercarriage uses designs adapted from Cat mini excavators with automatic track tensioning.",
+      "source": {
+        "title": "Cat PM310 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=227227255583048",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "On Cat System K rotors, a fastener-free design holds the toolholders without a retaining pin, bolt or setscrew, and toolholders, base blocks and kicker paddles are made of high-strength alloy steel that is abrasion resistant. Cat Diamond bits are offered as an option for bituminous applications without obstacles.",
+      "source": {
+        "title": "Cat PM620 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=124980",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The current Cat PM622 drives its rotor through a heavy-duty dry clutch with automatic belt tensioning and two high-tensile five-rib belts. Caterpillar states that regular fluid sampling can extend change intervals up to 500 hours for engine oil, 6,000 hours for hydraulic oil and 12,000 hours for coolant.",
+      "source": {
+        "title": "Cat PM622 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=125300",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 2011 Cat PM200 (2.0 m) used a Cat C18 engine with ACERT technology rated at 575 hp (429 kW) gross at 1,900 rpm, a Cat wet clutch rotor drive with two six-rib belts, and a standard rotor with 178 point-attack carbide-tipped tools.",
+      "source": {
+        "title": "Cat PM200 - 2.0 m Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=18252506&nc=1",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The legacy Cat PM-465 cold planer uses a Cat 3406C JWAC engine, a Caterpillar wet clutch rotor drive and a final drive built from Cat D8 track-type tractor components, with a 2,006 mm (79 in) wide rotor.",
+      "source": {
+        "title": "Cat PM-465 Cold Planer | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=283&pid=751634&nc=1",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is fitted to my Cat cold planer?",
+      "a": "Caterpillar lists a C9.3B for the PM310, PM312 and PM313, a C18 for the PM620 and PM622 and a C18 twin-turbo for the PM820, PM822 and PM825. Legacy machines use a C9.3 (wheel undercarriage PM310 to PM313), a C18 ACERT (PM200), a C7 ACERT (PM102) or a 3406C (PM-465). Emissions configuration also varies by market, so the machine serial number prefix should be included with every request to identify the correct genuine Cat part numbers."
+    },
+    {
+      "q": "Can MEK Parts supply rotor bits, toolholders and other cutting parts?",
+      "a": "MEK Parts deals only in genuine Cat parts and quotes cutting system parts such as bits, toolholders, base blocks and kicker paddles per part number. The correct parts depend on the rotor type, milling width and bit spacing, so these details should be included with the request. Price, availability and lead time are confirmed in the quote."
+    },
+    {
+      "q": "Does MEK Parts supply parts for older cold planers such as the PM200, PM102 or PM-465?",
+      "a": "MEK Parts supplies genuine Cat parts for current and legacy Cat cold planers, including models that are no longer in Caterpillar's new-equipment range. Availability of individual part numbers for older machines is checked for each request and confirmed in the quote."
+    },
+    {
+      "q": "What should I send to get an accurate quote for cold planer parts?",
+      "a": "Send the Cat part number if known, the machine serial number or serial number prefix, the engine serial number for engine parts, the quantity and the delivery destination. For rotor parts, add the milling width and bit spacing. Photos of the part and its identification plate help when a part number is missing. Requests can be made via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Is MEK Parts part of the Caterpillar dealer network?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It sources them through an international network at a discount to dealer list prices. MEK Parts is part of MEK Global LLC, whose team has experience in the heavy-machinery field, gained with a Caterpillar dealer. MEK Parts is based in Madeira, Portugal (EU) and delivers in compliance with EU sanctions and export-control law, so it does not supply countries or end users subject to EU export bans."
+    },
+    {
+      "q": "Can cold planer parts be shipped to the UAE and other export destinations?",
+      "a": "MEK Global runs regular weekly air-freight shipments from Europe to the UAE. For every order, the shipping mode, Incoterm and lead time are confirmed in the quote, including for destinations outside the UAE."
+    }
+  ],
+  "seo": {
+    "title": "Cat Cold Planer Parts PM310 to PM825 | MEK Parts",
+    "description": "Genuine Cat parts for PM310 to PM825 and legacy PM200 cold planers: rotor bits, drive belts, engine and conveyor parts. Independent supplier. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

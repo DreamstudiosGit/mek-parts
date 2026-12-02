@@ -1,0 +1,160 @@
+{
+  "slug": "ports-and-material-handling",
+  "name": "Ports & Material Handling",
+  "fleet": [
+    {
+      "machineType": "material-handlers",
+      "note": "Cat wheel material handlers MH3022 to MH3050 and track models MH3250, MH3260 and MH3295 work with a grapple, clamshell bucket or magnet. Caterpillar lists a 9.9 m barge boom as an option for the MH3040."
+    },
+    {
+      "machineType": "wheel-loaders",
+      "note": "Wheel loaders load trucks and hoppers and rehandle bulk stockpiles in terminals and yards. Buckets, cutting edges, tyres, axles and transmission parts are typical wear items in this work."
+    },
+    {
+      "machineType": "dozers",
+      "note": "Caterpillar lists coal and woodchip universal blades for the D10 dozer and a 44.8 m³ coal blade for the 854 wheel dozer, blade options for work with bulk material."
+    },
+    {
+      "machineType": "excavators",
+      "note": "Excavators fitted with grapples or clamshell buckets can rehandle bulk material. Seals, pins, bushings and hydraulic hoses are typical wear items."
+    }
+  ],
+  "engines": ["c4-4", "c7-1", "c9-3", "c13", "c18", "c27", "c32"],
+  "partCategories": [
+    "hydraulics",
+    "attachments",
+    "undercarriage",
+    "engine-parts",
+    "filters-and-fluids",
+    "drivetrain",
+    "hoses-and-couplings",
+    "ground-engaging-tools",
+    "electrical-and-electronics",
+    "cab-and-operator-station"
+  ],
+  "challenges": [
+    {
+      "title": "Abrasive and corrosive bulk cargo",
+      "text": "Coal, ore, fertilizer, salt and similar bulk cargoes create dust and corrosive residues. Air filters load quickly, and cylinder rods, pins, hoses and electrical connectors are exposed to material that accelerates wear and corrosion."
+    },
+    {
+      "title": "Vessel schedules and long shifts",
+      "text": "Loading and discharge follow vessel schedules, so material handlers and loaders often work long, continuous shifts. High operating hours bring service intervals, hydraulic components and drivetrain wear parts due quickly, and an unplanned stop can hold up a loading operation."
+    },
+    {
+      "title": "Constant slewing and attachment cycles",
+      "text": "Grapple, clamshell and magnet work means continuous slewing, lifting and opening and closing of the attachment. Swing drives, slewing rings, pins and bushings, hydraulic hoses and the attachments themselves are typical wear points."
+    },
+    {
+      "title": "Salt air at the quayside",
+      "text": "Machines working next to the water are exposed to salt-laden air and spray. This shortens the service life of exposed electrical connectors, sensors, radiators and coolers, hoses and unprotected hardware."
+    },
+    {
+      "title": "Stockpile work in loose material",
+      "text": "Dozers and wheel loaders that push, reclaim and load bulk stockpiles work in loose, often abrasive material, which wears undercarriage components, cutting edges, bucket and blade wear parts and tyres."
+    }
+  ],
+  "summary": "MEK Parts supplies genuine Cat® parts for the machines used in ports, bulk terminals and material-handling yards: Cat wheel and track material handlers, wheel loaders, dozers and excavators, and engines from the C4.4 and C7.1 to the C18, C27 and C32. Parts are sourced at a discount to dealer list prices, and price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "UNCTAD reports that seaborne trade grew by 2.2 per cent in volume in 2024 and that shipping moves over 80 per cent of the world's merchandise trade. For handling cargo ashore, Caterpillar's line of Cat® material handlers runs from the wheeled MH3022 to the 100,700 kg MH3295 on tracks; the machines work with a grapple, clamshell bucket or magnet and are powered by Cat C4.4, C7.1, C9.3B, C13 and C18 engines. For stockpile work, Caterpillar lists coal and woodchip universal blades for the D10 dozer and a coal blade for the 854 wheel dozer. Wheel loaders and excavators are also used to load trucks, feed hoppers and rehandle bulk material. In material-handling work the attachment, the swing system and the hydraulics cycle continuously, bulk cargo adds dust and corrosive residue, and salt air attacks exposed components, so hydraulic hoses, pins and bushings, filters, undercarriage and electrical parts are replaced regularly. MEK Parts is an independent supplier that deals only in genuine Cat parts, engines and components. It sources them through an international network at a discount to dealer list prices and quotes every request individually, including price, availability, lead time, shipping mode and Incoterm. MEK Parts is based in Madeira, Portugal (EU) and delivers in compliance with EU sanctions and export-control law.",
+  "facts": [
+    {
+      "statement": "UNCTAD's Review of Maritime Transport 2025 reports that seaborne trade grew by 2.2 per cent in volume and 5.9 per cent in ton-miles in 2024, and projects volume growth of 0.5 per cent in 2025.",
+      "source": {
+        "title": "Review of Maritime Transport 2025: Overview",
+        "publisher": "UNCTAD",
+        "url": "https://unctad.org/system/files/official-document/rmt2025overview_en.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "In its press release of 24 September 2025 on the Review of Maritime Transport, UNCTAD states that global shipping moves over 80 per cent of the world's merchandise trade.",
+      "source": {
+        "title": "Stormy seas for global shipping: UNCTAD warns of uncertainty, volatility and rising costs",
+        "publisher": "UNCTAD",
+        "url": "https://unctad.org/press-material/stormy-seas-global-shipping-unctad-warns-uncertainty-volatility-and-rising-costs",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's material handler line comprises the wheel models MH3022, MH3024, MH3026, MH3032, MH3040 and MH3050 and the track models MH3250, MH3260 and MH3295, described as working with a grapple, clamshell bucket or magnet. Caterpillar lists the C4.4 for the MH3022 and MH3024, the C7.1 for the MH3026, MH3032 and MH3040, the C9.3B for the MH3050 and MH3250, the C13 for the MH3260 and the C18 for the MH3295.",
+      "source": {
+        "title": "Material Handlers – Cat product catalogue",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=family&it=group&cid=406&lid=en&sc=US&gid=467",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the MH3295 track material handler at 100,700 kg operating weight and 17,590 mm maximum reach, with a Cat C18 engine rated at 404 kW net power (ISO 9249) and a variable gauge undercarriage.",
+      "source": {
+        "title": "Cat MH3295 Track Material Handler – product page",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=301&pid=129120",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "On the Cat MH3022 material handler page, Caterpillar describes clamshell grapples for bulk material handling, dredging and excavation of loose or semi-compacted material and calls them ideal for ports, recycling and heavy civil projects.",
+      "source": {
+        "title": "Cat MH3022 Wheel Material Handler – product page",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=302&pid=126801",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Optional booms listed for the Cat MH3040 wheel material handler include 10.4 m and 9.3 m material handler booms and a 9.9 m barge boom.",
+      "source": {
+        "title": "Cat MH3040 Wheel Material Handler – product page",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=302&pid=126823",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists coal universal blades of 52 m³ and 46.1 m³ and a woodchip universal blade of 72.6 m³ among the blade options for the Cat D10 dozer, which is powered by a Cat C27 engine.",
+      "source": {
+        "title": "Cat D10 Large Dozer – product page",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=322&pid=115080",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists a 44.8 m³ coal blade among the optional blades for the Cat 854 wheel dozer, which is powered by a Cat C32B engine, and describes the machine as an ideal match for large mining operations, power-generating utilities and the general contracting industry.",
+      "source": {
+        "title": "Cat 854 Wheel Dozer – product page",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=327&pid=120400",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does MEK Parts supply genuine Cat parts for port and material-handling machines?",
+      "a": "Yes. MEK Parts deals only in Caterpillar products and supplies genuine Cat parts, engines and components for Cat material handlers, wheel loaders, dozers and excavators, sourced at a discount to dealer list prices. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote."
+    },
+    {
+      "q": "Which engines does Caterpillar list for its material handlers?",
+      "a": "Caterpillar lists the Cat C4.4 for the MH3022 and MH3024, the C7.1 for the MH3026, MH3032 and MH3040, the C9.3B for the MH3050 and MH3250, the C13 for the MH3260 and the C18 for the MH3295. Older or regional versions can differ, so the machine serial number is the reliable reference."
+    },
+    {
+      "q": "What information speeds up a quote for material handler parts?",
+      "a": "Send the machine model and serial number, the Cat part numbers if known, the boom and stick configuration, the attachment type such as grapple, clamshell or magnet, quantities and photos of the part and the serial plate. This allows MEK Parts to identify the correct genuine Cat part before quoting."
+    },
+    {
+      "q": "Can MEK Parts quote parts for non-Cat port equipment?",
+      "a": "MEK Parts deals only in Caterpillar products, so parts for machines from other manufacturers are not supplied. Where such a machine is powered by a Cat engine, genuine Cat engine parts can be quoted against the engine serial number and arrangement number."
+    },
+    {
+      "q": "How can parts be requested and shipped to a port or terminal?",
+      "a": "Requests can be made through the quote form, WhatsApp or e-mail. MEK Parts is part of MEK Global LLC, which runs regular weekly air-freight shipments from Europe to the UAE; the shipping mode and Incoterm for each order are confirmed in the quote. MEK Parts is based in Madeira, Portugal (EU) and delivers in compliance with EU sanctions and export-control law, so countries and end users under EU export bans, such as Russia and Belarus, are not supplied."
+    }
+  ],
+  "seo": {
+    "title": "Cat Parts for Ports & Material Handling | MEK Parts",
+    "description": "Genuine Cat parts for material handlers, wheel loaders and dozers in ports and bulk terminals, below dealer list prices. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

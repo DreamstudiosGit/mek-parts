@@ -1,0 +1,243 @@
+{
+  "slug": "sweden",
+  "name": "Sweden",
+  "industries": [
+    {
+      "industry": "underground-mining",
+      "headline": "Underground iron ore and zinc-lead-silver mining",
+      "text": "LKAB mines iron ore underground at Kiruna and Malmberget/Gällivare by sub-level caving. The Kiruna mine has a current main haulage level 1,365 m below ground, and the Gällivare mine works around 10 of about 20 orebodies. Boliden's Garpenberg mine in Hedemora municipality is 1,500 m deep and processed around 3.6 Mt of ore in 2025, while the Renström, Kristineberg and Kankberg mines in the Skellefteå field processed around 1.8 Mt. Deep headings, abrasive blasted rock and continuous loading and haulage drive demand for engine, drivetrain, hydraulic and electrical parts on underground loaders and trucks.",
+      "regions": [
+        "Kiruna, Norrbotten",
+        "Malmberget/Gällivare, Norrbotten",
+        "Garpenberg, Hedemora municipality",
+        "Skellefteå field, Västerbotten"
+      ],
+      "commodities": [
+        "Iron ore",
+        "Zinc",
+        "Lead",
+        "Silver",
+        "Copper",
+        "Gold",
+        "Tellurium"
+      ]
+    },
+    {
+      "industry": "mining",
+      "headline": "Open-pit copper and iron ore mining in Norrbotten",
+      "text": "Boliden describes Aitik, just south of Gällivare, as Sweden's largest open-pit copper mine. The pit is 450 m deep, and in 2025 around 39.2 Mt of ore were processed into concentrates containing copper, gold and silver. In 2018 and 2019, four Cat 795 trucks at Aitik were adapted with current collectors for electrified haulage. LKAB mines iron ore in the Leveäniemi open pit at Svappavaara and processes it in a concentrating and pelletising plant there. Blasted rock, haul roads and long duty cycles wear ground engaging tools, undercarriage, filters and engine components on loading, haulage and support equipment.",
+      "regions": [
+        "Aitik, Gällivare",
+        "Svappavaara, Norrbotten"
+      ],
+      "commodities": [
+        "Copper",
+        "Gold",
+        "Silver",
+        "Iron ore"
+      ]
+    },
+    {
+      "industry": "quarry-and-aggregates",
+      "headline": "Crushed rock and gravel for roads, railways and concrete",
+      "text": "According to the Geological Survey of Sweden (SGU), more than 80 Mt of aggregate materials were supplied from Swedish quarries in the last few years before its 2020 review. Crushed rock made up more than 80% of production at that review, the reverse of 1984, when natural gravel accounted for about 80%. SGU also reports fewer but larger quarries and increasing amounts of rock extracted on site during road and tunnel construction. Wheel loaders, excavators and haul trucks at quarries wear bucket teeth, cutting edges, undercarriage, hydraulic hoses and filters.",
+      "regions": [],
+      "commodities": [
+        "Crushed rock",
+        "Sand and gravel"
+      ]
+    },
+    {
+      "industry": "construction",
+      "headline": "Rail and road megaprojects such as the North Bothnia Line and Stockholm Bypass",
+      "text": "The Swedish Transport Administration (Trafikverket) is building the North Bothnia Line, a new 270 km coastal railway between Umeå and Luleå, estimated at about SEK 62 billion at 2025 price levels; the project also includes 550 km of road and about 250 bridges. The E4 Stockholm Bypass is a 21 km link, just over 18 km of it in tunnels, with a construction cost of SEK 41.7 billion at 2021 prices. Earthmoving and tunnelling equipment on such projects needs undercarriage, hydraulic, engine and filter parts matched to each machine's serial number.",
+      "regions": [
+        "Umeå–Luleå coast",
+        "Stockholm"
+      ],
+      "commodities": []
+    },
+    {
+      "industry": "ports-and-material-handling",
+      "headline": "Bulk, container and RoRo handling at Gothenburg, Luleå and other ports",
+      "text": "Swedish ports handled 160 Mt of goods in 2025, according to Trafikanalys. Gothenburg, the largest goods port, handled 38.2 Mt and more than half of all container goods; Trelleborg, the largest RoRo port, handled 11.7 Mt, Helsingborg 8.0 Mt and Luleå, which mainly handles bulk, 7.7 Mt. LKAB carries iron ore products by rail on the Iron Ore Line and Ofotbanen to the ports of Luleå and Narvik in Norway. Wheel loaders and material handlers at bulk and general cargo terminals need hydraulic hoses, filters, electrical components and engine parts at regular service intervals.",
+      "regions": [
+        "Gothenburg",
+        "Trelleborg",
+        "Helsingborg",
+        "Luleå",
+        "Oxelösund"
+      ],
+      "commodities": [
+        "Iron ore products",
+        "Container cargo",
+        "RoRo cargo",
+        "Liquid bulk"
+      ]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Gothenburg (Göteborg), west coast",
+      "Trelleborg (RoRo, south coast)",
+      "Helsingborg (Öresund)",
+      "Luleå (Gulf of Bothnia, bulk)",
+      "Oxelösund (Baltic Sea)",
+      "Gävle (Gulf of Bothnia)"
+    ],
+    "airports": [
+      "Stockholm Arlanda Airport",
+      "Göteborg Landvetter Airport",
+      "Malmö Airport (Sturup)"
+    ],
+    "note": "Swedish ports handled 160 Mt of goods in 2025, according to Trafikanalys; Gothenburg, the largest goods port, handled 38.2 Mt, or 24%, and more than half of all container goods. Stockholm Arlanda handled 98,000 t of air freight in 2025, 68% of the total at Swedish airports, followed by Göteborg Landvetter and Malmö. LKAB ships iron ore products by rail to Luleå and Narvik in Norway. Shipping mode, Incoterm and lead time are confirmed in each MEK Parts quote.",
+    "sources": [
+      {
+        "title": "Sjötrafik 2025 (Shipping goods 2025)",
+        "publisher": "Trafikanalys (Transport Analysis, Sweden)",
+        "url": "https://www.trafa.se/globalassets/statistik/sjotrafik/sjotrafik/2026/sjotrafik-2025.pdf",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Luftfart 2025 (Civil aviation 2025)",
+        "publisher": "Trafikanalys (Transport Analysis, Sweden)",
+        "url": "https://www.trafa.se/globalassets/statistik/luftfart/2025/luftfart-2025.pdf",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "From mine to port",
+        "publisher": "LKAB",
+        "url": "https://lkab.com/en/what-we-do/from-mine-to-port/",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": [
+    "norway",
+    "finland",
+    "germany",
+    "poland"
+  ],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to customers in Sweden, sourced through an international network at a discount to dealer list prices. Relevant sectors include underground iron ore and base-metal mining, open-pit copper and iron ore mining, aggregates, rail and road construction, and port handling. In 2025, Swedish mines produced just under 80 Mt of ore, and LKAB produced 25.9 Mt of iron ore products. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "The Geological Survey of Sweden (SGU) describes Sweden as by far the largest iron ore producer in the EU. In 2025, Swedish mines produced just under 80 Mt of ore, and Sweden accounted for 36% of EU27 zinc, 42% of lead and 8% of copper production. LKAB mines iron ore underground at Kiruna and Malmberget/Gällivare and in the Leveäniemi open pit at Svappavaara, and produced 25.9 Mt of iron ore products in 2025. Boliden operates the Aitik open-pit copper mine near Gällivare and underground base-metal mines at Garpenberg and in the Skellefteå field. Trafikverket is building the 270 km North Bothnia Line and the E4 Stockholm Bypass, and Swedish ports handled 160 Mt of goods in 2025. Deep headings, blasted rock and long duty cycles wear undercarriage, ground engaging tools, filters, hydraulics and engine components on Cat® machines, and each replacement part has to match the machine's serial number prefix. MEK Parts, part of MEK Global LLC and based in Madeira, Portugal, deals only in genuine Cat parts, engines and components and is not affiliated with Caterpillar Inc. Requests can be sent through the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed in each quote.",
+  "facts": [
+    {
+      "statement": "According to the Geological Survey of Sweden (SGU), total ore production in Sweden amounted to just under 80 Mt in 2025, in line with the previous year. Sweden's share of EU27 production was 8% for copper, 42% for lead and 36% for zinc. Production of base metals and gold declined compared with 2024, while silver production increased.",
+      "source": {
+        "title": "Stable Swedish ore production in 2025 – despite an uncertain metals market (news, 22 June 2026)",
+        "publisher": "Geological Survey of Sweden (SGU)",
+        "url": "https://www.sgu.se/en/about-sgu/news-from-sgu/2026/juni/stable-swedish-ore-production-in-2025-despite-an-uncertain-metals-market/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "SGU describes Sweden as by far the largest iron ore producer in the EU, as one of the EU's leading ore and metal producers and as among the foremost producers of base and precious metals.",
+      "source": {
+        "title": "Swedish mines",
+        "publisher": "Geological Survey of Sweden (SGU)",
+        "url": "https://www.sgu.se/en/mineral-resources/swedish-mines/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "LKAB's Iron Ore business area mines and processes iron ore in Kiruna, Svappavaara and Malmberget/Gällivare. The Kiruna underground mine has a current main haulage level 1,365 m below ground, Svappavaara ore comes from the Leveäniemi open pit, and the Gällivare underground mine has around 20 orebodies, about 10 of them mined. LKAB produced 25.9 Mt of iron ore products in 2025, up from 22.7 Mt in 2024.",
+      "source": {
+        "title": "Year-end Report Q4 2025 (Iron Ore business area)",
+        "publisher": "LKAB",
+        "url": "https://lkab.com/wp-content/uploads/2026/02/LKAB_2025_Q4_Year-end-report.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "According to LKAB, Kiirunavaara and Malmberget are the world's two largest underground iron ore mines, and the ore is extracted by sub-level caving. Iron ore products travel on about 500 km of railway, the Iron Ore Line and Ofotbanen, to the ports of Luleå and Narvik (Norway); Narvik, with a capacity of around 30 Mt per year, accounts for two-thirds of those exports.",
+      "source": {
+        "title": "From mine to port",
+        "publisher": "LKAB",
+        "url": "https://lkab.com/en/what-we-do/from-mine-to-port/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Boliden describes Aitik, just south of Gällivare, as Sweden's largest open-pit copper mine. The mine is 450 m deep, and in 2025 around 39.2 Mt of ore were processed into concentrates containing copper, gold and silver. During 2018 and 2019, four Cat 795 trucks at Aitik were adapted with current collectors for electrified haulage, and in late 2019 Boliden decided to expand the project to 3 km of electrical lanes.",
+      "source": {
+        "title": "Boliden Aitik",
+        "publisher": "Boliden",
+        "url": "https://www.boliden.com/operations/mines/boliden-aitik",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Boliden's Garpenberg mine in Hedemora municipality is an underground mine with a depth of 1,500 m, which Boliden calls the world's most productive underground zinc mine. In 2025, around 3.6 Mt of ore were processed into concentrates containing zinc, lead, silver, copper and gold.",
+      "source": {
+        "title": "Boliden Garpenberg",
+        "publisher": "Boliden",
+        "url": "https://www.boliden.com/operations/mines/boliden-garpenberg/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Boliden Area in the Skellefteå field in Västerbotten, northern Sweden, comprises the Renström, Kristineberg and Kankberg underground mines. In 2025, around 1.8 Mt of ore were processed into concentrates containing zinc, copper, lead, gold, silver and tellurium.",
+      "source": {
+        "title": "The Boliden Area",
+        "publisher": "Boliden",
+        "url": "https://www.boliden.com/operations/mines/boliden-area/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "SGU, which has compiled aggregates statistics since 1984, states that more than 80 Mt of aggregate materials were supplied from quarries in the last few years (page last reviewed in 2020). Crushed rock made up more than 80% of production at that review, the reverse of 1984, when natural gravel accounted for about 80%. Over thirty years, the number of quarries has declined, leaving fewer but larger quarries.",
+      "source": {
+        "title": "Swedish aggregates production",
+        "publisher": "Geological Survey of Sweden (SGU)",
+        "url": "https://www.sgu.se/en/physical-planning/rock-materials-for-construction/swedish-aggregates-production/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Trafikverket is building the North Bothnia Line, a new 270 km coastal railway between Umeå and Luleå, at an estimated cost of about SEK 62 billion at 2025 price levels. The project also includes 550 km of road and about 250 bridges. Construction started in 2018, and the Umeå–Dåva section is planned to open for initial freight traffic in 2026.",
+      "source": {
+        "title": "North Bothnia Line",
+        "publisher": "Swedish Transport Administration (Trafikverket)",
+        "url": "https://bransch.trafikverket.se/en/startpage/projects/Railway-construction-projects/north-bothnia-line/",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The E4 Stockholm Bypass is a 21 km road link, just over 18 km of it in tunnels. Construction of the first main contracts started in 2015, the project is expected to take about 15 years, and its construction cost is given as SEK 41.7 billion at 2021 prices, according to Trafikverket.",
+      "source": {
+        "title": "The Stockholm Bypass",
+        "publisher": "Swedish Transport Administration (Trafikverket)",
+        "url": "https://bransch.trafikverket.se/en/startpage/projects/Road-construction-projects/the-stockholm-bypass/",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to Sweden?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for customers in Sweden on request. Price, availability, lead time, delivery mode and Incoterm are confirmed in each quote, because they depend on the part, the quantity and the delivery location. MEK Parts is based in Madeira, Portugal, and all deliveries are subject to EU sanctions and export-control law."
+    },
+    {
+      "q": "Through which ports and airports can Cat parts reach Sweden?",
+      "a": "Trafikanalys data show that Gothenburg handled 38.2 Mt, or 24%, of the 160 Mt of goods at Swedish ports in 2025, and Trelleborg, Helsingborg and Luleå handled 11.7, 8.0 and 7.7 Mt. For air freight, Stockholm Arlanda handled 68% of the almost 141,000 t at Swedish airports in 2025, followed by Göteborg Landvetter and Malmö. MEK Parts confirms the shipping mode and Incoterm in each quote."
+    },
+    {
+      "q": "Which mining operations shape parts demand in Sweden?",
+      "a": "LKAB mines iron ore underground at Kiruna and Malmberget/Gällivare and in the Leveäniemi open pit at Svappavaara. Boliden operates the Aitik open-pit copper mine near Gällivare, the Garpenberg underground mine and the Renström, Kristineberg and Kankberg underground mines in the Skellefteå field. This describes the sector only and does not indicate that any of these operations buys from MEK Parts."
+    },
+    {
+      "q": "What should I send to get a precise quote for Cat parts in Sweden?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the quantity and the delivery location. If the part number is unclear, add photos of the part and the machine's nameplate. For engine parts, the engine serial number helps to identify the correct arrangement."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is not affiliated with Caterpillar Inc., is based in Madeira, Portugal, and sources genuine parts through an international network at a discount to dealer list prices."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts in Sweden | MEK Parts",
+    "description": "Genuine Cat parts for mining, quarry, construction and port fleets in Sweden, sourced below dealer list prices. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

@@ -1,0 +1,192 @@
+{
+  "slug": "cab-and-operator-station",
+  "name": "Cab & Operator Station",
+  "groups": [
+    {
+      "name": "Seats & restraints",
+      "items": [
+        "Operator seats (complete)",
+        "Seat suspensions",
+        "Seat cushions & covers",
+        "Armrests",
+        "Retractable seat belts",
+        "Trainer seats"
+      ]
+    },
+    {
+      "name": "Glass & windows",
+      "items": [
+        "Front windshields (laminated)",
+        "Door glass",
+        "Side & rear windows",
+        "Window seals & rubber profiles",
+        "Sun visors & window blinds"
+      ]
+    },
+    {
+      "name": "HVAC & cab air",
+      "items": [
+        "Cab air filters",
+        "Recirculation filters",
+        "Cab precleaners",
+        "Blower motors",
+        "Air-conditioning compressors",
+        "Condensers & evaporators",
+        "Heater cores & valves",
+        "Climate control panels"
+      ]
+    },
+    {
+      "name": "Controls & instruments",
+      "items": [
+        "Joysticks & control pods",
+        "Switch panels & keypads",
+        "Pedals & throttle controls",
+        "Gauge clusters",
+        "Touchscreen monitors"
+      ]
+    },
+    {
+      "name": "Cab structure & access",
+      "items": [
+        "ROPS/FOPS cab structures",
+        "Doors, hinges & latches",
+        "Door gas struts",
+        "Cab mounts (incl. viscous mounts)",
+        "Steps, ladders & handrails",
+        "Floor mats & interior trim"
+      ]
+    },
+    {
+      "name": "Visibility",
+      "items": [
+        "Mirrors (incl. heated mirrors)",
+        "Wiper motors, arms & blades",
+        "Washer pumps & reservoirs",
+        "Rear-vision cameras"
+      ]
+    }
+  ],
+  "machineTypes": [
+    "excavators",
+    "wheel-loaders",
+    "dozers",
+    "off-highway-trucks",
+    "articulated-trucks",
+    "motor-graders",
+    "backhoe-loaders",
+    "compact-loaders"
+  ],
+  "engines": [],
+  "industries": ["mining", "construction", "quarry-and-aggregates", "paving-and-road-construction"],
+  "rfqTips": [
+    "Cat part number from the part label, the parts book or a previous invoice (seat, glass, filter, HVAC component or control panel).",
+    "Machine model and full serial number, because cab versions, seats and glass can change between serial number ranges and regional builds.",
+    "For glass: which pane (front, door, side or rear), laminated or toughened, tinted or clear, and photos showing the shape and any printed markings.",
+    "For air-conditioning parts: the refrigerant named on the machine label (R134a or R1234yf) and the part number on the compressor, valve or blower.",
+    "Photos of the part in place and of the machine serial plate, plus quantity, delivery country and preferred shipping mode."
+  ],
+  "summary": "MEK Parts supplies genuine Cat® cab and operator station parts: seats and seat belts, cab glass, HVAC components and air filters, joysticks and switch panels, displays, mirrors, wipers and door hardware. MEK Parts is an independent supplier based in Madeira, Portugal (EU), not affiliated with Caterpillar Inc. It sources genuine Cat parts at a discount to dealer list prices and delivers in compliance with EU sanctions and export-control law. Price, availability, lead time and shipping mode are confirmed per quote.",
+  "intro": "The cab of a Cat® machine is a protective structure, a workplace and a climate-controlled enclosure at the same time. Caterpillar states the protective standards in its specifications: on the 986 wheel loader and the 745 articulated truck the rollover protective structure (ROPS) meets ISO 3471:2008 and the falling object protective structure (FOPS) meets ISO 3449:2005 Level II. Operator sound is declared to ISO 6396:2008, for example 72 dB(A) for the 745, measured with doors and windows closed in a properly installed and maintained cab. Caterpillar lists pressurized cabs for machines such as the 950, 986 and 992 wheel loaders and a cab precleaner for the 986; cab air filters, seals and wiper blades are routine service and wear items. Seats and controls differ between models and generations: the 992 wheel loader uses a Next Gen Seat with active heating and cooling, the 950 wheel loader is listed with cloth, heated or heated and cooled seats, and the 140 to 160 motor graders use electro-hydraulic joysticks instead of levers. MEK Parts supplies genuine Cat cab parts for current and legacy machines, from filters, wiper blades and mirrors to seats, glass, HVAC components and control panels, sourced through an international network at a discount to dealer list prices.",
+  "facts": [
+    {
+      "statement": "Caterpillar states that the ROPS/FOPS of the Cat 986 wheel loader meets ISO 3471:2008 (ROPS) and ISO 3449:2005 Level II (FOPS). The 986 equipment list includes a sound-suppressed, pressurized cab, a cab precleaner and a six-way adjustable Cat Comfort cloth seat with air suspension.",
+      "source": {
+        "title": "Cat 986 Wheel Loader Technical Specifications (AEXQ3625-01, 05-2025)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/WLLG/986/986-11B_AEXQ3625-01_Tech_Spec_05-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar states that the air conditioning system of the Cat 986 wheel loader contains R134a or R1234yf refrigerant, identified on the label or in the instruction manual, and that a system with R134a contains 1.8 kg of refrigerant.",
+      "source": {
+        "title": "Cat 986 Wheel Loader Technical Specifications (AEXQ3625-01, 05-2025)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/WLLG/986/986-11B_AEXQ3625-01_Tech_Spec_05-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For the Cat 745 articulated truck, Caterpillar states a cab ROPS to ISO 3471:2008, a FOPS to ISO 3449:2005 Level II and a declared operator sound pressure level of 72 dB(A) to ISO 6396:2008, measured with doors and windows closed in a properly installed and maintained cab.",
+      "source": {
+        "title": "Cat 745 Articulated Truck Technical Specifications (AEXQ3096-03, 06-2025)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/Articulated_Trucks/745/745-04A_AEXQ3096-03_Tech_Spec_06-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The 2015 Cat D9T dozer specification states that the ROPS meets SAE J1040 May 94 and ISO 3471:1994 and the FOPS meets ISO 3449:2005 Level II, and describes a Cat Optimized Seat with six-way adjustment and an automatic climate control system.",
+      "source": {
+        "title": "D9T Dozer specifications (AEHQ7164-01, 12-2015)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-31176.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar states that the Cat 992 wheel loader has a pressurized cab with a Next Gen Seat offering 9-inch travel, active cooling and heating and adjustable lumbar support, 50% more leg room than the previous model and a taller windshield with 25% more glass surface area.",
+      "source": {
+        "title": "Cat 992 Wheel Loader key features and specifications (AEXQ3550, 07-2023)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/WLLG/992/992-12A_AEXQ3550-00_Key_Fiatures_07-2023.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "On the Cat 140, 150 and 160 motor graders, Caterpillar states that joystick controls replace levers and reduce hand and arm movement by 78%, and that the HVAC system dehumidifies and pressurizes the cab, seals out dust and helps keep windows clear.",
+      "source": {
+        "title": "140/150/160 Motor Graders brochure (AEHQ7144-05, 11-2022)",
+        "publisher": "Caterpillar (document hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111660.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's technical specifications for the Cat 374 hydraulic excavator list a sound-suppressed cab with viscous mounts, an automatic bi-level air conditioner, a 254 mm (10 in) LCD touchscreen monitor, rear and right-hand side-view cameras, and Deluxe and Premium cab options with a heated seat or a heated and cooled seat.",
+      "source": {
+        "title": "374 Hydraulic Excavator Technical Specifications (AEXQ4051-02, 12-2025)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241119-11316-bb7a2",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's specification for the Cat 950 wheel loader lists a pressurized, sound-suppressed cab with an operator sound pressure level of 70 dB(A) to ISO 6396:2008 (69 dB(A) in countries that adopt the EU and UK directives), a laminated front window, heated mirrors and three seats: cloth with air suspension, heated suede/cloth and heated and cooled leather/cloth.",
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications (AEXQ4425-00, 11-2025)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251119-08323-27647",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat seats, cab glass and HVAC parts?",
+      "a": "Yes. MEK Parts supplies genuine Cat cab and operator station parts, including seats and seat components, glass, HVAC components, cab air filters, mirrors and wipers. Seat and glass part numbers depend on the cab version and seat option, so the machine serial number or the existing part number should be included. Price, availability, lead time and shipping mode are confirmed per quote."
+    },
+    {
+      "q": "What should be sent to quote a Cat operator seat or seat parts?",
+      "a": "The seat part number, if it is visible on the seat label, the machine serial number and photos of the seat and its controls. Caterpillar lists different seats for the same model, for example a cloth air-suspension seat or a heated and cooled leather/cloth seat for the 950 wheel loader, so the model name alone is not enough to identify the correct part."
+    },
+    {
+      "q": "Which refrigerant does the air conditioning on a Cat machine use?",
+      "a": "For the 950 and 986 wheel loaders, Caterpillar states that the system contains R134a or R1234yf and that the label or the instruction manual identifies the gas. Parts and service procedures can differ between the two refrigerants, so the label information should be part of any request for HVAC parts."
+    },
+    {
+      "q": "What should be done if a ROPS or FOPS cab structure is damaged?",
+      "a": "ROPS and FOPS ratings, such as ISO 3471:2008 and ISO 3449:2005 Level II on the Cat 986 and 745, apply to the structure as designed and tested. A damaged protective structure should be assessed by a qualified technician using the manufacturer's service information, and replacement parts should be the part numbers specified for the machine serial number. MEK Parts quotes genuine Cat cab structures and related parts per request."
+    },
+    {
+      "q": "Does MEK Parts supply cab parts for older Cat machines?",
+      "a": "MEK Parts supplies genuine Cat parts for current and legacy Cat machines. Cab layouts, seats and glass can change between production ranges of the same model, so the serial number prefix is the key to the correct part. Availability of individual part numbers is checked per request and confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat Cab Parts: Seats, Glass, HVAC & Controls | MEK Parts",
+    "description": "Genuine Cat seats, cab glass, HVAC parts, cab air filters, joysticks, mirrors and wipers at a discount to dealer list prices. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

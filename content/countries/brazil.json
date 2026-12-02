@@ -1,0 +1,218 @@
+{
+  "slug": "brazil",
+  "name": "Brazil",
+  "industries": [
+    {
+      "industry": "mining",
+      "headline": "Iron ore, niobium, bauxite and gold; Minas Gerais and Pará lead mining revenue",
+      "text": "According to IBRAM, Brazil's mineral sector generated R$298.8 billion of revenue in 2025. Minas Gerais contributed 39.9%, Pará 34.5% and Bahia 4.5%, and iron ore alone accounted for 52.6%. USGS estimates that Brazil produced 420 million tonnes of usable iron ore in 2025, second only to Australia, and about 93% of the world's niobium. USGS data also place Brazil fourth in bauxite and third in alumina production in 2025 and put its 2025 gold mine output at about 80 tonnes.",
+      "regions": ["Minas Gerais", "Pará", "Bahia"],
+      "commodities": ["Iron ore", "Niobium", "Bauxite", "Gold"]
+    },
+    {
+      "industry": "construction",
+      "headline": "Novo PAC investment in highways, railways, ports and airports",
+      "text": "The federal Novo PAC programme plans R$1.9 trillion of investment across all Brazilian states, R$1.3 trillion of it by 2026. Its transport axis covers 822 projects with R$365.8 billion of planned funding. By March 2026, 227 km of highways had been duplicated and 394 km built. The programme provides for more than 1,200 km of new railways, and the Casa Civil reports works under way on 383 km of the FICO and 485 km of the FIOL 2, plus new work fronts on 370 km of the Transnordestina.",
+      "regions": ["Pará (BR-230)", "Bahia (BR-116, BR-135)", "Northeast (Transnordestina)", "Rio Grande do Sul (BR-116)"],
+      "commodities": []
+    },
+    {
+      "industry": "oil-and-gas",
+      "headline": "Offshore pre-salt oil production led by Petrobras",
+      "text": "The U.S. International Trade Administration describes Brazil as Latin America's top oil producer. Output averaged 3.4 million barrels per day in 2023, 95.1% of it offshore, and the deep-water pre-salt fields produced 76% of the total. Petrobras was involved in 88.4% of national oil and gas production in 2023, and its 2025–2029 Strategic Plan allocates US$76.4 billion of a US$98.2 billion budget to exploration and production.",
+      "regions": ["Offshore pre-salt fields"],
+      "commodities": ["Crude oil", "Natural gas"]
+    },
+    {
+      "industry": "ports-and-material-handling",
+      "headline": "Iron ore export terminals and the Port of Santos",
+      "text": "The Santos Port Authority describes the Port of Santos as Latin America's largest port complex, handling almost a third of Brazil's trade. Iron ore moves through dedicated terminals: Vale's Port of Tubarão shipped 71.9 million tonnes of ore in 2024, Ponta da Madeira in Maranhão was, according to Vale, the first port in the world to operate Valemax ships of up to 400,000 tonnes, and CSN's TECAR terminal at Itaguaí has an export capacity of more than 42 million tonnes a year.",
+      "regions": ["São Paulo (Santos)", "Espírito Santo (Tubarão)", "Maranhão (São Luís)", "Rio de Janeiro (Itaguaí, Açu)"],
+      "commodities": ["Iron ore", "Coal and coke", "Fertilizers"]
+    }
+  ],
+  "logistics": {
+    "landlocked": false,
+    "seaports": [
+      "Port of Santos (São Paulo)",
+      "Port of Tubarão (Espírito Santo)",
+      "Ponta da Madeira Maritime Terminal, São Luís (Maranhão)",
+      "Port of Itaguaí – TECAR terminal (Rio de Janeiro)",
+      "Port of Açu (Rio de Janeiro)"
+    ],
+    "airports": [
+      "São Paulo/Guarulhos International Airport (GRU)"
+    ],
+    "note": "The Santos Port Authority describes the Port of Santos as Latin America's largest port complex, handling almost a third of Brazil's trade. Iron ore leaves through dedicated terminals at Ponta da Madeira and Tubarão (Vale), Itaguaí (CSN) and Açu (Anglo American). Novo PAC plans R$78.1 billion of public and private port investment in 16 states through 2030. São Paulo/Guarulhos Airport operates a dedicated cargo terminal.",
+    "sources": [
+      {
+        "title": "Conheça o Porto – Porto de Santos",
+        "publisher": "Autoridade Portuária de Santos (APS)",
+        "url": "https://www.portodesantos.com.br/conheca-o-porto",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Vale in Maranhão – Ponta da Madeira Maritime Terminal",
+        "publisher": "Vale S.A.",
+        "url": "https://vale.com/maranhao",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Vale in Espírito Santo – Tubarão Complex and Vitória-Minas Railroad",
+        "publisher": "Vale S.A.",
+        "url": "https://vale.com/espirito-santo",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "CSN Mining – Casa de Pedra, MRS and Port of Itaguaí (TECAR)",
+        "publisher": "Companhia Siderúrgica Nacional (CSN)",
+        "url": "https://www.csn.com.br/en/about-us/csn-group/csn-mining/",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Premium iron ore – Minas-Rio",
+        "publisher": "Anglo American plc",
+        "url": "https://www.angloamerican.com/our-portfolio/our-products/premium-iron-ore",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Novo PAC – Transporte Eficiente e Sustentável",
+        "publisher": "Casa Civil da Presidência da República (Government of Brazil)",
+        "url": "https://www.gov.br/casacivil/pt-br/novopac/transporte-eficiente-e-sustentavel",
+        "accessed": "2026-11"
+      },
+      {
+        "title": "Terminal de Cargas – Mapa do aeroporto",
+        "publisher": "GRU Airport (Aeroporto Internacional de São Paulo/Guarulhos)",
+        "url": "https://www.gru.com.br/pt/passageiro/descubra-gru/mapa-do-aeroporto/terminal-de-cargas",
+        "accessed": "2026-11"
+      }
+    ]
+  },
+  "neighbors": ["peru", "colombia", "bolivia", "argentina", "guyana", "suriname"],
+  "summary": "MEK Parts supplies genuine Cat® parts, engines and components to buyers in Brazil. USGS estimates that in 2025 Brazil was the second-largest iron ore producer and supplied about 93% of the world's niobium, and IBRAM reports mineral-sector revenue of R$298.8 billion for 2025. MEK Parts is based in Madeira, Portugal, sources parts for mining, construction, oil and gas and port fleets at a discount to dealer list prices, and delivers in compliance with EU sanctions and export-control law. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "intro": "USGS estimates place Brazil second in iron ore, first in niobium and fourth in bauxite production in 2025. IBRAM reports that Minas Gerais and Pará generated 39.9% and 34.5% of mineral-sector revenue in 2025, with iron ore accounting for more than half of the total. Offshore, the deep-water pre-salt fields produced 76% of national oil output in 2023. The federal Novo PAC programme plans R$1.9 trillion of investment, including highway works, more than 1,200 km of new railways and port projects. Iron ore leaves through terminals such as Ponta da Madeira, Tubarão, Itaguaí and Açu, while the Port of Santos handles almost a third of Brazil's trade. MEK Parts, part of MEK Global LLC and based in Madeira, Portugal, deals only in genuine Cat® parts, engines and components and is not affiliated with Caterpillar Inc. It sources Cat parts through an international network at a discount to dealer list prices and delivers in compliance with EU sanctions and export-control law. Requests can be sent through the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "In 2025, Brazil produced an estimated 420 million tonnes of usable iron ore, second only to Australia's 980 million tonnes, out of world production of about 2.6 billion tonnes. USGS puts Brazil's reserves at 34 billion tonnes of crude ore containing 15 billion tonnes of iron.",
+      "source": {
+        "title": "Mineral Commodity Summaries 2026 – Iron Ore",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "USGS describes Brazil as the world's leading niobium producer, with about 93% of global production. Brazil mined an estimated 104,000 tonnes of niobium (contained) in 2025, out of a world total of 112,000 tonnes, and holds reserves of 14 million tonnes.",
+      "source": {
+        "title": "Mineral Commodity Summaries 2026 – Niobium (Columbium)",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-niobium.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Brazil mined an estimated 33 million tonnes of bauxite in 2025, behind Guinea, Australia and China, and produced 11 million tonnes of alumina, behind China and Australia. USGS estimates Brazil's bauxite reserves at 1.7 billion tonnes.",
+      "source": {
+        "title": "Mineral Commodity Summaries 2026 – Bauxite and Alumina",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "USGS estimates Brazil's 2025 gold mine production at 80 tonnes, out of world production of about 3,300 tonnes, and puts the country's gold reserves at 2,500 tonnes.",
+      "source": {
+        "title": "Mineral Commodity Summaries 2026 – Gold",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gold.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "IBRAM reports that Brazil's mineral sector generated revenue of R$298.8 billion in 2025, 10.3% more than in 2024. Minas Gerais accounted for 39.9% of the total, Pará for 34.5% and Bahia for 4.5%, and iron ore for 52.6% (R$157.2 billion).",
+      "source": {
+        "title": "Setor Mineral 2025 (IBRAM sector data, February 2026)",
+        "publisher": "Instituto Brasileiro de Mineração (IBRAM)",
+        "url": "https://ibram.org.br/wp-content/uploads/2026/02/02.02.2026-Setor-Mineral-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Brazil exported about 431 million tonnes of mineral products worth about US$46 billion in 2025, and iron ore accounted for 63.3% of mineral exports. IBRAM estimates mining investment of US$76.9 billion for 2026–2030, including US$21.3 billion for critical minerals such as niobium, copper, nickel, bauxite, lithium and graphite.",
+      "source": {
+        "title": "Setor Mineral 2025 (IBRAM sector data, February 2026)",
+        "publisher": "Instituto Brasileiro de Mineração (IBRAM)",
+        "url": "https://ibram.org.br/wp-content/uploads/2026/02/02.02.2026-Setor-Mineral-2025.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Brazil's oil production averaged 3.4 million barrels per day in 2023, 95.1% of it offshore, and the deep-water pre-salt fields accounted for 76% of national production. According to ANP, Petrobras was involved in 88.4% of Brazil's oil and gas production in 2023.",
+      "source": {
+        "title": "Brazil – Oil and Gas (Country Commercial Guide)",
+        "publisher": "International Trade Administration, U.S. Department of Commerce",
+        "url": "https://www.trade.gov/knowledge-product/brazil-energy",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The federal Novo PAC programme plans R$1.9 trillion of investment in all Brazilian states, R$1.3 trillion of it by 2026 and R$0.6 trillion after 2026.",
+      "source": {
+        "title": "Conheça o Novo PAC",
+        "publisher": "Casa Civil da Presidência da República (Government of Brazil)",
+        "url": "https://www.gov.br/casacivil/pt-br/novopac/conheca-o-programa",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Novo PAC's transport axis comprises 822 projects with R$365.8 billion of planned funding. By March 2026, 227 km of highways had been duplicated and 394 km built, and the programme provides for more than 1,200 km of new railways, including the FIOL, FICO and Transnordestina lines.",
+      "source": {
+        "title": "Novo PAC – Transporte Eficiente e Sustentável",
+        "publisher": "Casa Civil da Presidência da República (Government of Brazil)",
+        "url": "https://www.gov.br/casacivil/pt-br/novopac/transporte-eficiente-e-sustentavel",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's 986 wheel loader specification states that its Cat C15 engine is available in configurations meeting U.S. EPA Tier 4 Final, EU Stage V and Japan 2014 standards, or Brazil's MAR-1 standard, equivalent to U.S. EPA Tier 3 and EU Stage IIIA.",
+      "source": {
+        "title": "Cat 986 Wheel Loader Technical Specifications (AEXQ3625-01, 05-2025)",
+        "publisher": "Caterpillar (document hosted by Zeppelin CZ)",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/WLLG/986/986-11B_AEXQ3625-01_Tech_Spec_05-2025.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts to Brazil?",
+      "a": "Yes. MEK Parts quotes genuine Cat parts, engines and components for buyers in Brazil on request. Price, availability, delivery mode, Incoterm and lead time are confirmed in each quote. Requests can be sent through the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Is MEK Parts a Caterpillar dealer in Brazil?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts, engines and components and is part of MEK Global LLC. It is not affiliated with Caterpillar Inc. and sources genuine parts through an international network at a discount to dealer list prices."
+    },
+    {
+      "q": "Which Brazilian states generate most of the mineral-sector revenue?",
+      "a": "IBRAM reports that Minas Gerais generated 39.9% of Brazil's mineral-sector revenue in 2025, Pará 34.5% and Bahia 4.5%. Iron ore accounted for 52.6% of that revenue. USGS estimates for 2025 rank Brazil second in iron ore and first in niobium production."
+    },
+    {
+      "q": "Which ports handle Brazil's iron ore exports?",
+      "a": "Vale ships iron ore through the Ponta da Madeira Maritime Terminal in Maranhão and the Port of Tubarão in Espírito Santo; Vale reports that Tubarão shipped 71.9 million tonnes of ore in 2024. CSN exports through its TECAR terminal at Itaguaí, with an export capacity of more than 42 million tonnes a year, and Anglo American's Minas-Rio uses a dedicated export facility at the Port of Açu."
+    },
+    {
+      "q": "Do Cat machines in Brazil use different engine configurations?",
+      "a": "Some do. Caterpillar's 986 wheel loader specification lists the C15 engine in a Tier 4 Final/Stage V configuration or in a Brazil MAR-1 configuration equivalent to U.S. EPA Tier 3 and EU Stage IIIA. Aftertreatment parts only apply to builds that have them, so the serial number prefix is the reliable reference when ordering."
+    },
+    {
+      "q": "What should a buyer in Brazil send for an accurate Cat parts quote?",
+      "a": "Send the Cat part number if known, the machine model and serial number prefix, the quantity and the delivery location. Photos of the part help when the number is unclear. MEK Parts then confirms price, availability, lead time, shipping mode and Incoterm in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat Parts in Brazil | MEK Parts",
+    "description": "Genuine Cat parts for Brazilian mining, construction, oil and gas and port fleets, sourced below dealer list prices. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-11"
+}

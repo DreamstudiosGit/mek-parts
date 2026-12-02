@@ -1,0 +1,14 @@
+node_modules
+.next
+.research
+.git
+.claude
+.env
+.env.*
+!.env.example
+npm-debug.log*
+Dockerfile
+.dockerignore
+*.md
+!content/**
+docs

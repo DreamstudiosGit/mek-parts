@@ -1,0 +1,235 @@
+{
+  "slug": "c7-1",
+  "name": "Cat C7.1",
+  "fuel": "diesel",
+  "specs": [
+    {
+      "label": "Configuration",
+      "value": "In-line 6-cylinder, 4-stroke-cycle diesel",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial, Tier 4 Final/Stage IV (spec sheet MSS-IND-18279748-009)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-IND-18279748-009.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "label": "Bore × stroke",
+      "value": "105 mm × 135 mm (4.1 in × 5.3 in)",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial, Tier 4 Final/Stage IV (spec sheet MSS-IND-18279748-009)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-IND-18279748-009.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "label": "Displacement",
+      "value": "7.01 L (427.7 in³)",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial (spec sheet MSS-IND-18391626-007)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=MSS-IND-18391626-007.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "label": "Aspiration (Tier 4 Final/Stage IV)",
+      "value": "Turbocharged aftercooled (TA) or series turbocharged aftercooled (TTA)",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial, Tier 4 Final/Stage IV (spec sheet MSS-IND-18279748-009)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-IND-18279748-009.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "label": "Compression ratio (Tier 4 Final)",
+      "value": "16.5:1",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial, Tier 4 Final/Stage IV (spec sheet MSS-IND-18279748-009)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-IND-18279748-009.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "label": "Power, Tier 4 Final/Stage IV",
+      "value": "116–225 bkW (156–302 bhp) @ 2200 rpm",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial, Tier 4 Final/Stage IV (spec sheet MSS-IND-18279748-009)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-IND-18279748-009.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "label": "Power, Tier 3/Stage IIIA equivalent",
+      "value": "116.5–205 bkW (156.2–275 bhp) @ 2200 rpm",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial (spec sheet MSS-IND-18391626-007)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=MSS-IND-18391626-007.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "label": "Power, Tier 2/Stage II equivalent",
+      "value": "112–162 bkW (150–220 bhp) @ 1950–2200 rpm",
+      "source": {
+        "title": "Cat C7.1 Diesel Engine – Industrial (spec sheet MSS-IND-18392152-007)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=MSS-IND-18392152-007.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "label": "Fuel system (Tier 4 Final)",
+      "value": "Electronic high-pressure common rail",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial, Tier 4 Final/Stage IV (spec sheet MSS-IND-18279748-009)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-IND-18279748-009.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "label": "Marine E-rating (C7.1 DITA)",
+      "value": "373 bkW (500 bhp) @ 2900 rpm, EU RCD Stage II",
+      "source": {
+        "title": "Marine Performance Data Sheet C7.1 DITA, E-Rating (EM6001-01)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=PDS-EM6001-01-PE-MAR-9967183.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "applications": ["machines", "industrial", "generator-sets", "marine"],
+  "partGroups": [
+    "Fuel injectors",
+    "High-pressure fuel pump",
+    "Turbocharger",
+    "Cylinder head",
+    "Pistons, rings & bearings",
+    "Gasket sets",
+    "Water pump",
+    "Oil cooler",
+    "Oil pump",
+    "ECM & sensors",
+    "Aftertreatment components (DOC, DPF, SCR)",
+    "Filters (fuel, oil, air)",
+    "Belts & tensioners",
+    "Starter & alternator"
+  ],
+  "industries": [
+    "construction",
+    "agriculture",
+    "forestry",
+    "mining",
+    "underground-mining",
+    "quarry-and-aggregates",
+    "paving-and-road-construction",
+    "ports-and-material-handling",
+    "power-generation",
+    "marine"
+  ],
+  "summary": "MEK Parts supplies genuine Cat® C7.1 engine parts, including fuel injectors, turbochargers, gasket sets, water pumps, sensors and aftertreatment components, for machines, industrial equipment, generator sets and marine engines. Caterpillar lists the C7.1 as a 7.01 L in-line six-cylinder diesel with a 105 mm bore and 135 mm stroke. MEK Parts sources genuine Cat parts at a discount to dealer list prices and confirms price, availability and lead time in each quote.",
+  "intro": "The Cat® C7.1 is an in-line six-cylinder, 7.01-litre diesel engine with a 105 mm bore and 135 mm stroke. Caterpillar offers it at several emission levels: U.S. EPA Tier 4 Final and EU Stage IV industrial ratings of 116–225 bkW at 2200 rpm, plus U.S. EPA Tier 3 equivalent and Tier 2 equivalent industrial versions. Tier 4 Final engines use an electronic high-pressure common-rail fuel system and DOC/SCR or DOC/DPF/SCR aftertreatment.\n\nBeyond industrial equipment such as tractors, cranes, crushers and forklifts, Caterpillar uses the C7.1 in Cat machines such as the AP1000 wheel asphalt paver, in Cat diesel generator sets and in marine engines, including an E-rating of 373 bkW at 2900 rpm. The DE150E0 generator set, for example, lists an inline fuel injection system and a mechanical governor. Because fuel systems, aspiration and aftertreatment vary between these versions, parts must be matched to the engine serial number and arrangement number rather than to the model name alone.\n\nMEK Parts is an independent supplier of genuine Cat parts, part of MEK Global LLC and based in Madeira, Portugal (European Union). Deliveries comply with EU sanctions and export-control law. It sources C7.1 parts through an international sourcing network at a discount to dealer list prices. Requests can be sent via the quote form, WhatsApp or e-mail; price, availability, lead time, shipping mode and Incoterm are confirmed per quote.",
+  "facts": [
+    {
+      "statement": "Caterpillar's C7.1 ACERT industrial engine is offered with U.S. EPA Tier 4 Final and EU Stage IV ratings of 116–225 bkW (156–302 bhp) at 2200 rpm.",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial, Tier 4 Final/Stage IV (spec sheet MSS-IND-18279748-009)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-IND-18279748-009.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "For Tier 4 Final and Stage IV, Caterpillar fits the C7.1 with a modular DOC/SCR aftertreatment, with a DOC/DPF/SCR option for higher-power machines, and describes both systems as service-free for the emissions life of the engine.",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial, Tier 4 Final/Stage IV (spec sheet MSS-IND-18279748-009)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-IND-18279748-009.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar also offers the C7.1 industrial engine with ratings of 116.5–205 bkW (156.2–275 bhp) at 2200 rpm that meet U.S. EPA Tier 3 equivalent and EU Stage IIIA equivalent standards.",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial (spec sheet MSS-IND-18391626-007)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=MSS-IND-18391626-007.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists C7.1 industrial applications including ag tractors, combines and harvesters, compressors, cranes, crushers, forklifts, mobile sweepers, paving equipment and underground mining equipment.",
+      "source": {
+        "title": "Cat C7.1 ACERT Diesel Engine – Industrial (spec sheet MSS-IND-18391626-007)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=MSS-IND-18391626-007.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat C7.1 DE150E0 diesel generator set (spec sheet LEHE0791-08, July 2025) is rated 150 kVA (120 kW) standby and 135 kVA (108 kW) prime at 50 Hz, and 165 kVA (132 kW) standby at 60 Hz.",
+      "source": {
+        "title": "Cat C7.1 Diesel Generator Sets, Standby & Prime 50 Hz & 60 Hz (LEHE0791-08)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0791-08.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar's C7.1 DITA marine performance data sheet EM6001-01 lists an E-rating of 373 bkW (500 bhp) at 2900 rpm for government, inland waterway and pleasure craft, meeting EU Recreational Craft Directive Stage II.",
+      "source": {
+        "title": "Marine Performance Data Sheet C7.1 DITA, E-Rating (EM6001-01)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=PDS-EM6001-01-PE-MAR-9967183.pdf",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the Cat C7.1 as the engine of the AP1000 wheel asphalt paver, with an engine power of 168 kW (225 hp).",
+      "source": {
+        "title": "Cat AP1000 Wheel Asphalt Paver – specifications",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=US&gid=309&pid=131340",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the C7 ACERT, a separate engine model, with a 110 mm bore, 127 mm stroke and 7.2 L displacement.",
+      "source": {
+        "title": "Cat C7 ACERT Industrial Diesel Engine (spec sheet MSS-IND-18396308-006)",
+        "publisher": "Caterpillar Inc.",
+        "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=MSS-IND-18396308-006.pdf",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for the C7.1?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for C7.1 engines and sources them through an international sourcing network at a discount to dealer list prices. Price, availability, lead time, shipping mode and Incoterm are confirmed in each quote."
+    },
+    {
+      "q": "Why does the emission level matter when ordering C7.1 parts?",
+      "a": "Caterpillar builds the C7.1 to different emission levels, from Tier 2 equivalent to Tier 4 Final and Stage IV. Aspiration and aftertreatment hardware differ between these versions; Tier 4 Final engines, for example, use DOC/SCR or DOC/DPF/SCR aftertreatment. The engine serial number and arrangement number identify the exact configuration."
+    },
+    {
+      "q": "Is the C7.1 the same engine as the C7?",
+      "a": "No. Caterpillar lists the C7 ACERT with a 110 mm bore, 127 mm stroke and 7.2 L displacement, and the C7.1 with a 105 mm bore, 135 mm stroke and 7.01 L displacement. Parts should always be identified by the engine serial number."
+    },
+    {
+      "q": "Does MEK Parts supply parts for C7.1 generator sets and marine engines?",
+      "a": "MEK Parts supplies genuine Cat parts for C7.1 engines across applications, including Cat diesel generator sets and marine engines. Send the engine serial number and, for generator sets, the package model, so the request can be quoted accurately. Availability is confirmed per quote."
+    }
+  ],
+  "seo": {
+    "title": "Genuine Cat C7.1 Engine Parts | MEK Parts",
+    "description": "Genuine Cat C7.1 engine parts for machines, industrial engines, gensets and marine use: injectors, turbos, gaskets, sensors. Request a quote today."
+  },
+  "lastReviewed": "2026-11"
+}

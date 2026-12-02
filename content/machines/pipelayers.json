@@ -1,0 +1,336 @@
+{
+  "slug": "pipelayers",
+  "name": "Pipelayers",
+  "models": [
+    {
+      "model": "PL87",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Lift capacity", "value": "216,000 lb / 97,976 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat PL87 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=1000004495",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PL83",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Lift capacity", "value": "170,000 lb / 77,111 kg" },
+      "status": "current",
+      "source": {
+        "title": "Cat PL83 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=1000004496",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PL72",
+      "engine": "Cat C9.3",
+      "engineSlug": "c9-3",
+      "keySpec": { "label": "Lift capacity", "value": "90,000 lb / 40,823 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PL72 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=1000006003",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PL61 (2018)",
+      "engine": "Cat C4.4 (C7.1 for Tier 3-equivalent markets)",
+      "engineSlug": "c4-4",
+      "keySpec": { "label": "Lift capacity", "value": "40,000 lb / 18,144 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PL61 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=1000034599",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PL61 (2012, Tier 3)",
+      "engine": "Cat C6.6 ACERT",
+      "engineSlug": null,
+      "keySpec": { "label": "Lift capacity", "value": "40,000 lb / 18,145 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PL61 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=18371286",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PL87 (2011, Tier 3)",
+      "engine": "Cat C15 ACERT",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Lift capacity", "value": "214,000 lb / 97,069 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PL87 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=18244006",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "PL83 (2011, Tier 3)",
+      "engine": "Cat C15 ACERT",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Lift capacity", "value": "160,000 lb / 72,575 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat PL83 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=18244008",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "587T",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Lift capacity", "value": "202,000 lb / 91,625 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 587T Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=13969536",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "583T",
+      "engine": "Cat C15",
+      "engineSlug": "c15",
+      "keySpec": { "label": "Lift capacity", "value": "140,000 lb / 63,504 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 583T Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=13924366",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "583R",
+      "engine": "Cat 3406C",
+      "engineSlug": "3406",
+      "keySpec": { "label": "Lift capacity", "value": "140,000 lb / 63,504 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 583R Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=752484",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "589",
+      "engine": "Cat 3408 TA",
+      "engineSlug": "3408",
+      "keySpec": { "label": "Lift capacity", "value": "230,000 lb / 104,330 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 589 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=752485",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "572R Series 2",
+      "engine": "Cat 3176C",
+      "engineSlug": null,
+      "keySpec": { "label": "Lift capacity", "value": "90,000 lb / 40,800 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 572R Series 2 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=13235031",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "572R",
+      "engine": "Cat 3306",
+      "engineSlug": "3306",
+      "keySpec": { "label": "Lift capacity", "value": "90,000 lb / 40,800 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 572R Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=752488",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "model": "561M",
+      "engine": "Cat 3116",
+      "engineSlug": null,
+      "keySpec": { "label": "Lift capacity", "value": "40,000 lb / 18,145 kg" },
+      "status": "legacy",
+      "source": {
+        "title": "Cat 561M Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=752489",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "partCategories": [
+    "undercarriage",
+    "engine-parts",
+    "fuel-system",
+    "drivetrain",
+    "hydraulics",
+    "hoses-and-couplings",
+    "filters-and-fluids",
+    "electrical-and-electronics",
+    "cab-and-operator-station",
+    "structures-and-components",
+    "seals-gaskets-and-hardware",
+    "overhaul-kits"
+  ],
+  "wearPoints": [
+    {
+      "title": "Undercarriage",
+      "text": "Track chains, pins and bushings, shoes, rollers, idlers and sprocket segments wear as the machine travels along the route and works on side slopes with a suspended load. The PL83 and PL87 come with sealed and lubricated track, lifetime lubricated rollers and idlers and replaceable sprocket rim segments."
+    },
+    {
+      "title": "Winches, load line and hook block",
+      "text": "The hook and boom winches, wire ropes, sheaves and the hook block work on every lift. Wire ropes and sheave bearings are regular inspection and replacement items, and on the PL61 (2018) Caterpillar simplified cable replacement so the cable no longer has to be threaded through the hood."
+    },
+    {
+      "title": "Boom, counterweight and frame",
+      "text": "Boom pins and bushings, boom-mount bearings and the extendible counterweight carry the side load of each lift. On the PL61 (2012), Caterpillar fitted replaceable boom-mount bearings to aid serviceability, so worn bearings are a parts item rather than a structural repair."
+    },
+    {
+      "title": "Power train and steering",
+      "text": "The current PL83 and PL87 combine a torque divider, an electronically controlled 3-speed powershift transmission, electronically controlled power differential steering and double reduction planetary final drives, while the PL61 uses a hydrostatic transmission. Clutch packs, final drive bearings and seals, and steering components wear with slope work and turning under load."
+    },
+    {
+      "title": "Engine, filtration and cooling",
+      "text": "Pipeline work is often dusty and remote, so air filters, precleaners, fuel filters and water separators are regular consumables. Injectors, turbochargers, aftercoolers and the reversing hydraulic fan circuit are typical engine-side service items, and Tier 4 Final machines add aftertreatment components that use diesel exhaust fluid."
+    },
+    {
+      "title": "Hydraulics and machine electronics",
+      "text": "On the current PL83 and PL87 the winches are hydraulically actuated and electronically controlled. Hydraulic pumps, hoses, valve seals and electronic parts such as the Load Moment Indicator, boom and counterweight limit switches, sensors and harnesses need regular inspection to keep lifting functions reliable."
+    }
+  ],
+  "industries": ["oil-and-gas", "construction"],
+  "summary": "MEK Parts supplies genuine Cat® parts for Caterpillar pipelayers, from the current PL83 and PL87 with the Cat C15 engine to legacy models such as the PL72 (C9.3), PL61, 587T, 583T, 583R, 589, 572R and 561M. Parts covered include undercarriage, winch and boom components, power train, hydraulic and engine parts. MEK Parts is an independent supplier, not affiliated with Caterpillar Inc.; price, availability, lead time and shipping mode are confirmed per quote.",
+  "intro": "Cat® pipelayers are track-type machines with a side boom, hook block, hydraulic winches and an extendible counterweight, built to lift and lower pipe along pipeline routes. Caterpillar's current product listing shows two models, the PL83 and PL87. Both use a Cat C15 engine rated at 319 hp (238 kW) flywheel power, with lift capacities of 170,000 lb (77,111 kg) and 216,000 lb (97,976 kg). Caterpillar lists earlier models as non-current, among them the PL72 with a Cat C9.3, the PL61 with a C4.4 or C7.1 (2018) or a C6.6 (2012), the 587T and 583T with the C15, and older machines with 3406C, 3408, 3306, 3176C and 3116 engines. The same model name can carry different engines across generations: the 2012 PL61 uses a C6.6 ACERT, the 2018 PL61 a C4.4 or C7.1, and the 2011 Tier 3 versions of the PL83 and PL87 use the C15 ACERT. The serial number prefix therefore decides which parts fit. MEK Parts supplies genuine Cat undercarriage, power train, hydraulic, engine and electrical parts for these machines, sourced through an international sourcing network at a discount to dealer list prices. Requests are made via the quote form, WhatsApp or e-mail.",
+  "facts": [
+    {
+      "statement": "In November 2026, Caterpillar's pipelayer product listing showed two models, the PL83 and PL87. Both use a Cat C15 engine rated at 319 hp (238 kW) flywheel power, with lift capacities of 170,000 lb (77,111 kg) and 216,000 lb (97,976 kg).",
+      "source": {
+        "title": "Pipelayers | H-CPC",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=family&it=group&cid=406&lid=en&sc=US&gid=472",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat PL87 power train lists a C15 engine with electronic unit injection and aftertreatment, meeting U.S. EPA Tier 4 Final/EU Stage V or UN ECE R96 Stage IIIA equivalent standards depending on region of sale, together with a torque divider, an electronically controlled 3-speed powershift transmission and four double reduction planetary final drives.",
+      "source": {
+        "title": "Cat PL87 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=1000004495",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Standard undercarriage on the Cat PL87 includes sealed and lubricated track with 48 sections, medium service grouser shoes, lifetime lubricated rollers and idlers, replaceable sprocket rim segments and hydraulic track adjusters.",
+      "source": {
+        "title": "Cat PL87 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=1000004495",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat PL87 has an operating weight of 121,795 lb (55,246 kg) and a total removable counterweight of 23,908 lb (10,844 kg) in 14 plates. A Load Moment Indicator and a rear vision camera are standard, and booms of 6.1 m, 7.3 m and 8.5 m are offered.",
+      "source": {
+        "title": "Cat PL87 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=1000004495",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "Caterpillar lists the PL72 (2015) as non-current. It uses a Cat C9.3 engine rated at 211 hp (158 kW) flywheel power, has a lift capacity of 90,000 lb (40,823 kg) and an operating weight of 68,945 lb (31,278 kg).",
+      "source": {
+        "title": "Cat PL72 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=1000006003",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat PL61 (2018) uses a C4.4 engine with engine-mounted aftertreatment for U.S. EPA Tier 4 Final and EU Stage IV markets, or a C7.1 engine for standards such as China Nonroad Stage III and India Bharat III. It has a 40,000 lb (18,144 kg) lift capacity and a hydrostatic transmission.",
+      "source": {
+        "title": "Cat PL61 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=1000034599",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The legacy Cat 589 pipelayer uses a 3408 TA engine rated at 420 hp (313 kW) flywheel power and is listed with a lift capacity of 230,000 lb (104,330 kg).",
+      "source": {
+        "title": "Cat 589 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=752485",
+        "accessed": "2026-11"
+      }
+    },
+    {
+      "statement": "The Cat 572R Series 2 (2007) uses a 3176C engine rated at 253 hp (189 kW) and has a lift capacity of 90,000 lb (40,800 kg). Caterpillar states that its cylinder liners are fully honed and induction hardened and that the engine uses oil-cooled pistons.",
+      "source": {
+        "title": "Cat 572R Series 2 Pipelayers | Caterpillar",
+        "publisher": "Caterpillar",
+        "url": "https://h-cpc.cat.com/cmms/v2?f=product&it=product&cid=406&lid=en&sc=US&gid=311&pid=13235031",
+        "accessed": "2026-11"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which engine is fitted to my Cat pipelayer?",
+      "a": "It depends on the model and its generation. The current PL83 and PL87 use a Cat C15, the 2011 Tier 3 versions a C15 ACERT, the PL72 a C9.3, the 2012 PL61 a C6.6 ACERT and the 2018 PL61 a C4.4 or C7.1, while older models use engines such as the 3406C, 3408, 3306, 3176C or 3116. The serial number prefix identifies the exact configuration, so include it with every parts request."
+    },
+    {
+      "q": "Can MEK Parts supply parts for older pipelayers such as the 572R, 583R or 589?",
+      "a": "MEK Parts supplies genuine Cat parts for current and legacy Cat pipelayers, including models that are no longer in Caterpillar's new-equipment range. Availability of individual part numbers for older machines is checked for each request. Price, availability, lead time and shipping mode are confirmed in the quote."
+    },
+    {
+      "q": "What should I send to get an accurate quote for pipelayer parts?",
+      "a": "Send the Cat part number if known, the machine serial number or serial number prefix, the engine serial number for engine parts, the quantity and the delivery destination. For winch, boom or undercarriage parts, photos of the part and its identification plate help when a part number is missing. Requests can be made via the quote form, WhatsApp or e-mail."
+    },
+    {
+      "q": "Does MEK Parts supply undercarriage parts for the PL83 and PL87?",
+      "a": "Yes, genuine Cat undercarriage parts for these models are quoted per part number. Caterpillar lists sealed and lubricated track, lifetime lubricated rollers and idlers and replaceable sprocket rim segments as standard on the PL87, so the machine serial number helps confirm the exact track and roller configuration. Availability and lead time are confirmed in each quote."
+    },
+    {
+      "q": "Is MEK Parts part of the Caterpillar dealer network?",
+      "a": "No. MEK Parts is an independent supplier of genuine Cat parts and is not affiliated with Caterpillar Inc. It is based in Madeira, Portugal (European Union), and sources genuine Cat parts through an international sourcing network at a discount to dealer list prices. MEK Parts is part of MEK Global LLC, whose team has experience in the heavy-machinery field, gained with a Caterpillar dealer."
+    },
+    {
+      "q": "Can pipelayer parts be shipped to the UAE and other export destinations?",
+      "a": "MEK Parts supplies customers worldwide, and MEK Global runs regular weekly air-freight shipments from Europe to the UAE. For every order, the shipping mode, Incoterm and lead time are confirmed in the quote, including for destinations outside the UAE. Deliveries are made in compliance with EU sanctions and export-control law, and MEK Parts does not supply countries or end users subject to EU export bans, such as Russia and Belarus."
+    }
+  ],
+  "seo": {
+    "title": "Cat Pipelayer Parts PL83, PL87, PL72 | MEK Parts",
+    "description": "Genuine Cat parts for PL83, PL87, PL72, PL61 and legacy 583, 587 and 572R pipelayers: undercarriage, engine, winch and hydraulic parts. Request a quote."
+  },
+  "lastReviewed": "2026-11"
+}

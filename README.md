@@ -1,0 +1,122 @@
+# MEK Parts – Website
+
+Website von **MEK Parts**: unabhängiger Lieferant von Original-Cat®-Ersatzteilen, Motoren und Komponenten, Teil der MEK Global LLC.
+
+- **Stack:** Next.js 16 (App Router, statisch vorgerendert), React 19, Tailwind CSS 4, TypeScript, zod
+- **Hosting:** Docker-Image (Next.js `standalone`) für Coolify oder jeden anderen Docker-Host
+- **Inhalte:** JSON-Dateien in `content/`, jede Aussage mit Quelle, beim Build gegen Schemas geprüft
+- **DSGVO:** keine Cookies, kein Tracking, Schriften selbst gehostet, keine Drittanbieter-Skripte, WhatsApp nur als Link
+
+---
+
+## Lokal starten
+
+```bash
+npm install
+cp .env.example .env.local      # Werte eintragen (SMTP optional – ohne SMTP wird die Anfrage im Dev-Log ausgegeben)
+npm run dev                     # http://localhost:3000
+```
+
+Qualitätsprüfungen:
+
+```bash
+npm run validate:content   # alle Inhaltsdateien gegen die Schemas prüfen
+npm run typecheck
+npm run lint
+npm run build
+npm run check:site         # nach dem Build: H1, Title/Description, JSON-LD, Markenhinweis, interne Links, verwaiste Seiten
+```
+
+---
+
+## Deployment mit Coolify
+
+1. Repository in ein Git-Repo pushen (GitHub, GitLab, Gitea …).
+2. In Coolify: **New Resource → Application → (Repo wählen) → Build Pack: Dockerfile**.
+3. **Port:** `3000` (Ports Exposes).
+4. **Domain** eintragen, z. B. `https://mek-parts.com` (Coolify erzeugt das Let's-Encrypt-Zertifikat).
+5. **Environment Variables** aus `.env.example` anlegen:
+   - `NEXT_PUBLIC_*` als **Build Variable** markieren (werden beim Build in die statischen Seiten geschrieben).
+   - `SMTP_*`, `RFQ_TO`, `RFQ_SEND_CONFIRMATION`, `INDEXNOW_KEY` sind Laufzeitvariablen.
+6. **Health Check:** Pfad `/robots.txt` (ist zusätzlich im Dockerfile hinterlegt).
+7. Optional **Post-deployment command:** `node scripts/indexnow.mjs` – meldet alle URLs an IndexNow (Bing/ChatGPT-Suche, Copilot, Yandex).
+8. Deploy. Der Build bricht ab, wenn eine Inhaltsdatei ungültig ist – so geht nie fehlerhafter Inhalt live.
+
+**E-Mail-Versand:** Für das Anfrageformular wird ein SMTP-Konto benötigt (z. B. vom E-Mail-Anbieter der Domain). Für gute Zustellbarkeit SPF, DKIM und DMARC der Absenderdomain setzen. Ohne SMTP antwortet das Formular in Produktion mit einem Hinweis auf WhatsApp/E-Mail.
+
+**Analytics (optional):** Umami selbst auf Coolify installieren (One-Click-Service), dann `NEXT_PUBLIC_UMAMI_SRC` (z. B. `https://stats.mek-parts.com/script.js`) und `NEXT_PUBLIC_UMAMI_WEBSITE_ID` setzen. Umami arbeitet ohne Cookies; die Datenschutzerklärung ergänzt den Abschnitt automatisch. Erfasste Ereignisse: `cta_quote`, `whatsapp_click`, `rfq_submit` u. a.
+
+---
+
+## Projektstruktur
+
+```
+content/                 Inhalte als JSON (eine Datei pro Seite)
+  engines/  machines/  categories/  industries/
+  continents/  countries/  combos/  guides/
+src/
+  app/                   Seiten und Routen (App Router)
+    regions/[continent]/[country]/[industry]   Kontinent → Land → Land × Branche
+    api/rfq/             Formular-Endpunkt (SMTP, Upload, Spam-Schutz, Rate-Limit)
+    og/[...path]/        Social-Preview-Bilder je Seite (beim Build erzeugt)
+    llms.txt, llms-full.txt, search-index.json, sitemap.ts, robots.ts
+  components/            UI-Bausteine
+  config/site.ts         ZENTRALE FIRMENDATEN (Impressum, Kontakt, MEK Global)
+  lib/content/
+    taxonomy.ts          Liste aller Länder, Branchen, Motoren, Maschinentypen, Kategorien
+    schema.ts            zod-Schemas inkl. Wortgrenzen und Verbotsliste („authorized dealer“ …)
+    load.ts              Lader + Querverweise
+scripts/
+  validate-content.ts    Schema-Prüfung der Inhalte
+  check-site.mjs         Post-Build-Qualitätsprüfung
+  indexnow.mjs           URL-Meldung an IndexNow
+docs/research-brief.md   Regeln für Recherche und Texte (Quellenpflicht, Rechtliches, Stil)
+```
+
+---
+
+## Bilder, Video und Effekte
+
+- **Interaktiver 3D-Globus im Hero** (`src/components/globe/`): three.js-Szene mit Landpunkten, Lichtwelle vom VAE-Hub, Routen zu allen Länderseiten, Hover-Karten (Motion) und Klick zur Länderseite. Daten entstehen beim Build (`/globe-points.bin`, `/globe-meta.json`) – neue Länderseiten erscheinen automatisch. three.js wird erst nach dem Seitenaufbau geladen; nur ab 1024 px, mit WebGL und ohne „reduzierte Bewegung“. Sonst wird das Hero-Video bzw. sein Standbild gezeigt.
+- **Hero-Video** (`public/media/hero-routes.*`), Rückfall für den Globus: wird aus Code gerendert – Weltkarte, Drehkreuz VAE, Luftfracht-Lane Europa→VAE, Routen zu allen Länderseiten. Nach neuen Länderseiten neu erzeugen:
+  `npm run render:video` (nutzt das mitinstallierte ffmpeg; ~1 Minute). Es startet nur, wenn der Besucher keine reduzierte Bewegung eingestellt hat und nicht im Datensparmodus ist; sonst erscheint das Standbild.
+- **Keine technischen Zeichnungen:** Die erzeugten Konstruktionszeichnungen haben die strenge Abnahme (drei unabhängige Prüfer, ≥ 8/10) nicht bestanden und wurden auf Wunsch verworfen. Sie liegen unveröffentlicht in `.research/archive-illustrations/` (nicht in Git, nicht im Docker-Image).
+- **Scroll-Effekte**: reines CSS (scroll-driven animations) – Einblenden, Zähler, Hero-Parallaxe, Header-Schatten, Fortschrittslinie. Browser ohne Unterstützung zeigen alles sofort statisch; bei `prefers-reduced-motion` ist jede Bewegung aus.
+
+---
+
+## Inhalte pflegen
+
+### Neues Land anlegen
+1. In `src/lib/content/taxonomy.ts` in `COUNTRIES` eintragen (`slug`, `name`, `iso2`, `continent`).
+2. In `src/components/world-map.tsx` den ISO-Zahlencode in `ISO_NUMERIC` ergänzen (für die Karte).
+3. `content/countries/<slug>.json` nach dem Schema `CountrySchema` anlegen – Regeln in `docs/research-brief.md`.
+4. `npm run validate:content` → Build → fertig. Seite, Sitemap, Suche, llms.txt, Karte und Verlinkung entstehen automatisch.
+
+### Neue Land-×-Branche-Seite
+In `COMBOS` (taxonomy.ts) eintragen und `content/combos/<land>--<branche>.json` anlegen.
+
+### Neue Branche / Motor / Maschinentyp / Kategorie / Ratgeber
+Analog: Taxonomie ergänzen, JSON-Datei anlegen, validieren.
+
+### Grundregeln für Inhalte
+- Jede Zahl, jeder Name, jede Modell-Motor-Zuordnung braucht eine Quelle (`source`), die man selbst geöffnet hat. Keine Wikipedia.
+- Über MEK Parts nur die freigegebenen Aussagen (siehe `docs/research-brief.md`, Abschnitt 1).
+- Niemals „authorized/official dealer“ – der Validator lehnt solche Formulierungen ab.
+- `lastReviewed` beim Überarbeiten aktualisieren; das Datum erscheint auf der Seite.
+
+### Neue Sprache (Phase 2)
+Empfohlen: Unterverzeichnisse (`/es/`, `/fr/`, `/ar/`, `/pt/`) mit einem `[locale]`-Segment, übersetzten JSON-Dateien je Sprache und `alternates.languages` (hreflang) in `src/lib/seo.ts`. Länderseiten sind keine Sprachvarianten voneinander.
+
+---
+
+## Was die Seite für SEO und GEO tut
+
+- **Statisch vorgerendert**, schnell, vollständig ohne JavaScript lesbar.
+- **Eindeutige Title/Description** je Seite, Canonical, Breadcrumbs, Social-Preview-Bild je Seite.
+- **Strukturierte Daten:** Organization (mit `parentOrganization` MEK Global), WebSite, BreadcrumbList, Service (mit `areaServed` je Land), FAQPage, Article.
+- **Antwort-zuerst-Absätze** und Fakten mit nummerierten Quellenangaben – zitierfähig für ChatGPT, Perplexity, Gemini, Claude, Copilot.
+- **`/llms.txt` und `/llms-full.txt`** – Kurzüberblick und Volltext aller Fakten mit Quellen für KI-Systeme.
+- **robots.txt** erlaubt Such- und KI-Crawler ausdrücklich.
+- **Interne Verlinkung als Matrix:** Land ↔ Branche ↔ Maschinentyp ↔ Motor ↔ Teilekategorie.
+- **Suche** (Strg+K) nach Teilenummer, Modell, Motor, Land – Teilenummern führen direkt in eine vorausgefüllte Anfrage.
