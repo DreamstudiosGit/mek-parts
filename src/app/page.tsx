@@ -29,9 +29,9 @@ import heroMedia from '@/lib/hero-media.json'
 import { pageMetadata } from '@/lib/seo'
 
 export const metadata = pageMetadata({
-  title: 'Genuine Cat® Parts & Engines Below Dealer List | MEK Parts',
+  title: 'Genuine Cat® Parts Below OEM List Price | MEK Parts',
   description:
-    'Independent supplier of genuine Cat® parts, engines and components, sourced through an international network below dealer list price. Request a quote.',
+    'Independent supplier of genuine Cat® parts, engines and components, sourced through an international network below OEM list price. Request a quote.',
   path: '/',
 })
 
@@ -82,7 +82,7 @@ export default function HomePage() {
                 </span>
               </span>{' '}
               <span className="line" style={{ ['--i' as string]: 1 }}>
-                <span className="text-accent-bright">Below dealer list.</span>
+                <span className="text-accent-bright">Below OEM list price.</span>
               </span>
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/85 sm:text-xl">

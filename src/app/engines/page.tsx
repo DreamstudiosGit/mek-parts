@@ -30,7 +30,7 @@ export default function EnginesHub() {
         lead={
           <p>
             MEK Parts supplies genuine parts for Cat engines from the C4.4 to the C175 and the G3500 and G3600 gas engines —
-            individual parts, overhaul kits, major components and complete engines, quoted below dealer list price.
+            individual parts, overhaul kits, major components and complete engines, quoted below OEM list price.
           </p>
         }
       >

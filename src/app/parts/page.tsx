@@ -11,7 +11,7 @@ import { pageMetadata } from '@/lib/seo'
 export const metadata = pageMetadata({
   title: 'Genuine Cat® Parts by Category | MEK Parts',
   description:
-    'Genuine Cat® engine parts, undercarriage, GET, hydraulics, drivetrain, filters, electrical and more — sourced worldwide below dealer list. Request a quote.',
+    'Genuine Cat® engine parts, undercarriage, GET, hydraulics, drivetrain, filters, electrical and more — sourced worldwide below OEM list price. Request a quote.',
   path: '/parts/',
 })
 
@@ -26,7 +26,7 @@ export default function PartsHub() {
         lead={
           <p>
             MEK Parts supplies genuine Cat parts for engines, undercarriage, hydraulics, drivetrain, electrics and the cab —
-            identified by Cat part number and quoted below dealer list price.
+            identified by Cat part number and quoted below OEM list price.
           </p>
         }
       >

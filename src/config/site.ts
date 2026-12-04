@@ -9,7 +9,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://mek-parts.
 
 export const site = {
   name: 'MEK Parts',
-  tagline: 'Genuine Cat® parts. Sourced internationally. Below dealer list price.',
+  tagline: 'Genuine Cat® parts. Sourced internationally. Below OEM list price.',
   description:
     'MEK Parts, based in Madeira, Portugal, is an independent supplier of genuine Cat® parts, engines and components, sourced through an international network at a discount to dealer list prices. Part of MEK Global.',
   url: SITE_URL,

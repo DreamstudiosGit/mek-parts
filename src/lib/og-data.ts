@@ -15,7 +15,7 @@ import {
 export const ogPath = (pagePath: string) => `/og/${pagePath.replace(/^\/|\/$/g, '') || 'home'}.png`
 
 const STATIC: Record<string, { eyebrow: string; title: string }> = {
-  '': { eyebrow: 'Independent supplier', title: 'Genuine Cat® parts. Below dealer list.' },
+  '': { eyebrow: 'Independent supplier', title: 'Genuine Cat® parts. Below OEM list price.' },
   'request-a-quote': { eyebrow: 'Request for quotation', title: 'Request a quote for genuine Cat® parts' },
   parts: { eyebrow: 'Parts', title: 'Genuine Cat® parts, by system' },
   engines: { eyebrow: 'Engines', title: 'Cat® engine parts, components and complete engines' },

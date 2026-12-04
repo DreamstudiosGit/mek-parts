@@ -83,7 +83,7 @@ export function SideCta({ ctx, heading }: { ctx?: QuoteContext; heading: string 
           <span className="text-accent">—</span> Genuine Cat parts only
         </li>
         <li className="flex gap-2">
-          <span className="text-accent">—</span> Priced below dealer list
+          <span className="text-accent">—</span> Priced below OEM list price
         </li>
         <li className="flex gap-2">
           <span className="text-accent">—</span> Lead time and Incoterm stated in the quote
