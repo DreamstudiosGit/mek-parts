@@ -36,9 +36,9 @@ export const metadata = pageMetadata({
 })
 
 const ENTRY_POINTS = [
-  { title: 'Parts', href: '/parts/', links: [{ label: 'By category', href: '/parts/' }, { label: 'Send part numbers', href: '/request-a-quote/' }] },
-  { title: 'Engines', href: '/engines/', links: [{ label: 'Engine parts', href: '/parts/engine-parts/' }, { label: 'Overhaul kits', href: '/parts/overhaul-kits/' }] },
-  { title: 'Machines', href: '/machines/', links: [{ label: 'Mining trucks', href: '/machines/off-highway-trucks/' }, { label: 'Excavators', href: '/machines/excavators/' }] },
+  { title: 'Parts', href: '/parts/', links: [{ label: 'Undercarriage', href: '/parts/undercarriage/' }, { label: 'Ground engaging tools', href: '/parts/ground-engaging-tools/' }, { label: 'Filters', href: '/parts/filters-and-fluids/' }] },
+  { title: 'Engine parts', href: '/engines/', links: [{ label: 'C15 · C18 · C32', href: '/engines/' }, { label: 'Overhaul kits', href: '/parts/overhaul-kits/' }] },
+  { title: 'Get a quote', href: '/request-a-quote/', links: [{ label: 'Upload a parts list', href: '/request-a-quote/' }, { label: 'By machine model', href: '/machines/' }] },
 ]
 
 const TRUST = [
@@ -85,8 +85,8 @@ export default function HomePage() {
                 <span className="text-accent-bright">Below OEM list price.</span>
               </span>
             </h1>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/85 sm:text-xl">
-              Sourced through an international network. Price, lead time and Incoterm in a written quote.
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/85 sm:text-xl">
+              MEK Parts supplies genuine Cat® parts, engine parts and Cat Reman components worldwide from Madeira, Portugal (EU). Send a part number and get a written quote with price, lead time and Incoterm.
             </p>
             <div className="mt-8 max-w-2xl">
               <HeroSearch />

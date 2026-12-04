@@ -9,6 +9,7 @@ import { NAV, type NavSection } from './nav-data'
 import { NavItem } from './nav-item'
 import { SearchDialog } from './search'
 import { HeaderChrome } from './header-chrome'
+import { HomeLink } from './home-link'
 import { Container } from './ui'
 
 /** Navigation filtered to pages that actually exist (content present). */
@@ -59,10 +60,10 @@ export function Header() {
     >
       <header className="header-bar border-b border-line bg-paper/92 backdrop-blur-md">
         <Container className="flex h-[4.5rem] items-center gap-4">
-          <Link href="/" className="mr-2 shrink-0" aria-label="MEK Parts — home">
+          <HomeLink className="mr-2 shrink-0" label="MEK Parts — home">
             <Logo className="logo-on-light" />
             <Logo dark className="logo-on-dark" />
-          </Link>
+          </HomeLink>
           <nav aria-label="Main" className="hidden flex-1 lg:block">
             <ul className="flex items-center gap-0.5">
               {nav.map((s) => (

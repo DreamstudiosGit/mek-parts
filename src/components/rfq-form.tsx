@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { CountryOption } from '@/lib/iso-countries'
 import { previousPath } from '@/lib/nav-history'
+import { normalizePartNumbers } from '@/lib/search'
 import { CONTACT_PREF, INCOTERMS, LIMITS, parsePartLines, REQUEST_TYPES, UPLOAD, URGENCY } from '@/lib/rfq-options'
 import { ArrowRight, Check, FileText, Upload, WhatsAppIcon } from './icons'
 import { cx } from './ui'
@@ -70,7 +71,7 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
     }
     const next: Partial<typeof v> = { page }
     const parts = p.get('parts')
-    if (parts) next.parts = parts.split(/[,;]\s*/).join('\n')
+    if (parts) next.parts = normalizePartNumbers(parts).split(/,\s*/).join('\n')
     const engine = p.get('engine')
     if (engine) {
       next.engine = labels.engines[engine] ?? engine

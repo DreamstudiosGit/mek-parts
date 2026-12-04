@@ -51,10 +51,38 @@ export function CtaBand({
             {title}
           </h2>
           <p style={{ ['--i' as string]: 2 }} className="ri mt-5 max-w-2xl text-lg leading-relaxed text-white/75">{lead}</p>
-          <div style={{ ['--i' as string]: 3 }} className="ri mt-8">
-            <QuoteButtons ctx={ctx} dark size="lg" />
+          {/* part-number quick request: a plain GET form, works without JavaScript */}
+          <form action="/request-a-quote/" method="get" style={{ ['--i' as string]: 3 }} className="ri mt-8 max-w-2xl">
+            <label htmlFor="cta-parts" className="eyebrow mb-2 block text-fog">
+              Cat part number(s)
+            </label>
+            <div className="flex flex-col gap-3 sm:flex-row">
+              <input
+                id="cta-parts"
+                name="parts"
+                required
+                autoComplete="off"
+                spellCheck={false}
+                placeholder="e.g. 1R-0750, 326-1644"
+                className="h-[3.4rem] min-w-0 flex-1 border border-white/25 bg-white/[0.06] px-4 font-mono text-lg tracking-wide text-white uppercase outline-none placeholder:font-sans placeholder:tracking-normal placeholder:text-white/55 placeholder:normal-case focus:border-accent-bright"
+              />
+              {ctx?.topic && <input type="hidden" name="topic" value={ctx.topic} />}
+              {ctx?.country && <input type="hidden" name="country" value={ctx.country} />}
+              <button type="submit" className="btn btn-primary min-h-[3.4rem] px-6 text-base" data-umami-event="cta_partnumber">
+                Get quote <ArrowRight size={18} />
+              </button>
+            </div>
+          </form>
+          <div style={{ ['--i' as string]: 4 }} className="ri mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-fog">
+            <span>No part number?</span>
+            <Link href={quoteHref(ctx)} className="link font-semibold text-white">
+              Describe the part or upload a list
+            </Link>
+            <a href={whatsappFor(ctx)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-semibold text-white hover:underline" data-umami-event="whatsapp_click">
+              <WhatsAppIcon size={16} className="text-whatsapp" /> WhatsApp
+            </a>
           </div>
-          <div style={{ ['--i' as string]: 4 }} className="ri mt-9 border-t border-white/15 pt-7">
+          <div style={{ ['--i' as string]: 5 }} className="ri mt-9 border-t border-white/15 pt-7">
             <ContactPerson dark size="lg" links ctx={ctx} />
           </div>
         </div>

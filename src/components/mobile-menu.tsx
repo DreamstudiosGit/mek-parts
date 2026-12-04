@@ -54,7 +54,14 @@ export function MobileMenu({ nav, whatsapp }: { nav: NavSection[]; whatsapp: str
         className="m-0 h-dvh max-h-none w-full max-w-none overflow-y-auto overscroll-contain bg-paper p-0 text-ink backdrop:bg-night/40 lg:hidden"
       >
         <div className="sticky top-0 z-10 flex h-[4.5rem] items-center justify-between border-b border-line bg-paper px-4">
-          <Link href="/" aria-label="MEK Parts — home" onClick={() => setOpen(false)}>
+          <Link
+            href="/"
+            aria-label="MEK Parts — home"
+            onClick={() => {
+              setOpen(false)
+              if (window.location.pathname === '/') window.scrollTo({ top: 0 })
+            }}
+          >
             <Logo />
           </Link>
           <button

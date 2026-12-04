@@ -24,7 +24,7 @@ export const NAV: NavSection[] = [
     links: ENGINES.map((e) => ({ label: e.name.replace(/^Cat /, ''), href: `/engines/${e.slug}/` })),
   },
   {
-    label: 'Machines',
+    label: 'Machine parts',
     href: '/machines/',
     intro: 'Parts for Cat machines, sorted by machine type and model.',
     columns: 2,

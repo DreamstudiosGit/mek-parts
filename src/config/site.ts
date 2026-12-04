@@ -47,7 +47,7 @@ export const site = {
   contactPerson: {
     name: 'Michael Warmers',
     role: 'International Sales Manager',
-    photo: '/images/team/michael-warmers.webp',
+    photo: '/images/team/michael-warmers.webp?v=2',
     email: (process.env.NEXT_PUBLIC_CONTACT_PERSON_EMAIL || null) as string | null,
     /** International format without + or spaces, for wa.me links. */
     whatsapp: (process.env.NEXT_PUBLIC_CONTACT_PERSON_WHATSAPP || null) as string | null,
@@ -55,17 +55,28 @@ export const site = {
 
   /** Legal entity behind mek-parts.com — required for imprint and privacy policy. */
   legal: {
-    companyName: null as string | null, // e.g. 'MEK Parts FZ-LLC'
-    street: null as string | null,
-    postalCode: null as string | null,
-    city: null as string | null,
-    /** Seat of the company (confirmed by MEK Parts): Madeira, Portugal. Street and city still to be added. */
+    companyName: 'MEK PARTS, UNIPESSOAL LDA' as string | null,
+    /** shown under the company name */
+    zone: 'Zona Franca da Madeira' as string | null,
+    legalForm: 'Sociedade Unipessoal por Quotas (private limited company)' as string | null,
+    street: 'Rua Nova de São Pedro, nº 54, 2º andar, sala D' as string | null,
+    postalCode: '9000-048' as string | null,
+    city: 'Funchal' as string | null,
     region: 'Madeira' as string | null,
     country: 'Portugal' as string | null,
     countryCode: 'PT',
-    registry: null as string | null, // commercial register / trade licence no.
-    vatId: null as string | null,
-    representedBy: null as string | null, // managing director(s)
+    /** registry authority — still to be confirmed by MEK Parts */
+    registryAuthority: null as string | null,
+    registry: '519594525' as string | null, // registration number (= NIPC)
+    nipc: '519594525' as string | null,
+    vatId: 'PT519594525' as string | null,
+    shareCapital: 'EUR 5,000.00' as string | null,
+    cae: '46630-R4' as string | null,
+    activity:
+      'International wholesale, import, export and distribution of construction machinery, industrial equipment, engines, spare parts, components and accessories.' as
+        | string
+        | null,
+    representedBy: null as string | null, // managing director (gerente) — still to be confirmed
     privacyContactEmail: null as string | null,
     hostingProvider: null as string | null, // server/hosting provider running Coolify
   },

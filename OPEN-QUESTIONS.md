@@ -8,13 +8,13 @@ Diese Angaben konnten nicht belegt werden und wurden deshalb **nicht erfunden**.
 
 - **Ansprechpartner:** Michael Warmers, International Sales Manager — mit kleinem Porträt (176 px, nicht vergrößerbar) auf Startseite, im Anfrage-Band, auf Detailseiten und der Kontaktseite.
 
+- **Firmendaten im Impressum:** MEK PARTS, UNIPESSOAL LDA (Zona Franca da Madeira), Rua Nova de São Pedro 54, 9000-048 Funchal; NIPC/NIF 519594525, USt-ID PT519594525, Stammkapital 5.000 EUR, CAE 46630-R4.
+
 ## Noch offen
 | # | Punkt | Wo eintragen |
 |---|---|---|
-| 1 | **Firmenname und Rechtsform** (z. B. „MEK Parts, Lda.“ / „… Unipessoal, Lda.“) | `site.legal.companyName` |
-| 2 | **Anschrift auf Madeira** (Straße, Código Postal, Ort) | `site.legal.street`, `postalCode`, `city` |
-| 3 | **NIPC** (Registo Comercial) und **NIF/USt-Nr.** (PT…) | `site.legal.registry`, `site.legal.vatId` |
-| 4 | **Vertretungsberechtigte** (Gerente/Administrador) | `site.legal.representedBy` |
+| 3 | **Registerbehörde** (z. B. Conservatória do Registo Comercial Privativa da Zona Franca da Madeira) | `site.legal.registryAuthority` |
+| 4 | **Geschäftsführung** (Gerente) für Impressum und „Responsible for content“ | `site.legal.representedBy` |
 | 5 | **Seit wann gehört MEK Parts zu MEK Global?** | `site.parent.since` (aktuell 2022) |
 | 6 | **WhatsApp-Nummer und E-Mail** von MEK Parts bestätigen (aktuell MEK-Global-Nummer +971 50 850 7179, info@mek-parts.com) | `.env` / `site.contact` |
 | 7 | **Domain** | `NEXT_PUBLIC_SITE_URL` |

@@ -39,7 +39,7 @@ export function GET() {
       k: `${p.compact} ${p.name} ${p.fits} ${p.kind === 'Reman' ? 'reman' : ''}`,
     })
   for (const m of getMachineTypes()) {
-    e.push({ t: 'Machines', title: `Cat ${m.name}`, sub: m.models.slice(0, 6).map((x) => x.model).join(' · '), href: href.machine(m.slug), k: m.models.map((x) => `${x.model} ${x.engine}`).join(' ') })
+    e.push({ t: 'Machine parts', title: `Cat ${m.name}`, sub: m.models.slice(0, 6).map((x) => x.model).join(' · '), href: href.machine(m.slug), k: m.models.map((x) => `${x.model} ${x.engine}`).join(' ') })
     for (const x of m.models)
       e.push({ t: 'Model', title: `Cat ${x.model}`, sub: `${m.name} · ${x.engine}`, href: href.machine(m.slug), k: `${x.model} ${x.engine} ${m.name}` })
   }

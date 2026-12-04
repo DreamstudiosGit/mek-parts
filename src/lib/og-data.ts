@@ -19,7 +19,7 @@ const STATIC: Record<string, { eyebrow: string; title: string }> = {
   'request-a-quote': { eyebrow: 'Request for quotation', title: 'Request a quote for genuine Cat® parts' },
   parts: { eyebrow: 'Parts', title: 'Genuine Cat® parts, by system' },
   engines: { eyebrow: 'Engines', title: 'Cat® engine parts, components and complete engines' },
-  machines: { eyebrow: 'Machines', title: 'Genuine parts for Cat® machines' },
+  machines: { eyebrow: 'Machine parts', title: 'Genuine parts for Cat® machines' },
   industries: { eyebrow: 'Industries', title: 'Parts for the fleet your industry runs' },
   regions: { eyebrow: 'Regions', title: 'Genuine Cat® parts, wherever the machines work' },
   guides: { eyebrow: 'Guides', title: 'Know-how for Cat® parts buyers' },
@@ -38,7 +38,7 @@ export function ogFor(p: string): { eyebrow: string; title: string } {
   }
   if (s[0] === 'machines' && s[1]) {
     const m = getMachineType(s[1])
-    if (m) return { eyebrow: 'Machines', title: `Genuine parts for Cat® ${m.name.toLowerCase()}` }
+    if (m) return { eyebrow: 'Machine parts', title: `Genuine parts for Cat® ${m.name.toLowerCase()}` }
   }
   if (s[0] === 'parts' && s[1]) {
     const c = getCategory(s[1])

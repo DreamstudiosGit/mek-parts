@@ -4,19 +4,24 @@ import { pageMetadata } from '@/lib/seo'
 
 export const metadata = pageMetadata({
   title: 'Imprint | MEK Parts',
-  description: 'Legal information about the operator of mek-parts.com: company, address, representatives, registration and contact.',
+  description: 'Legal notice for mek-parts.com: MEK PARTS, UNIPESSOAL LDA, Funchal, Madeira, Portugal — registration, VAT ID, share capital and contact.',
   path: '/legal/imprint/',
 })
 
 export default function ImprintPage() {
   const l = site.legal
   return (
-    <LegalPage title="Imprint" path="/legal/imprint/" updated="24 November 2026">
-      <h2>Operator of this website</h2>
+    <LegalPage title="Imprint" path="/legal/imprint/" updated="4 December 2026">
+      <h2>Company information</h2>
       <p>
         <strong>
           <V v={l.companyName} />
         </strong>
+        {l.zone && (
+          <>
+            <br />({l.zone})
+          </>
+        )}
         <br />
         <V v={l.street} />
         <br />
@@ -24,25 +29,56 @@ export default function ImprintPage() {
         <br />
         {l.region}, {l.country}
       </p>
+
+      <h2>Legal form</h2>
       <p>
-        Represented by: <V v={l.representedBy} />
-        <br />
-        Commercial registry (Conservatória do Registo Comercial) / NIPC: <V v={l.registry} />
-        <br />
-        VAT number (NIF): <V v={l.vatId} />
+        <V v={l.legalForm} />
+      </p>
+
+      <h2>Managing director</h2>
+      <p>
+        <V v={l.representedBy} />
       </p>
 
       <h2>Contact</h2>
       <p>
         E-mail: <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
-        <br />
-        WhatsApp: {site.contact.whatsappDisplay}
         {site.contact.phone && (
           <>
             <br />
             Phone: {site.contact.phoneDisplay ?? site.contact.phone}
           </>
         )}
+        <br />
+        WhatsApp: {site.contact.whatsappDisplay}
+        <br />
+        Website: <a href={site.url}>{site.url.replace(/^https?:\/\//, '')}</a>
+      </p>
+
+      <h2>Commercial register</h2>
+      <p>
+        Registry authority: <V v={l.registryAuthority} />
+        <br />
+        Registration number: <V v={l.registry} />
+      </p>
+
+      <h2>Tax identification</h2>
+      <p>
+        NIF / NIPC: <V v={l.nipc} />
+        <br />
+        VAT ID: <V v={l.vatId} />
+      </p>
+
+      <h2>Share capital</h2>
+      <p>
+        <V v={l.shareCapital} />
+      </p>
+
+      <h2>Economic activity</h2>
+      <p>
+        CAE: <V v={l.cae} />
+        <br />
+        <V v={l.activity} />
       </p>
 
       <h2>Group</h2>

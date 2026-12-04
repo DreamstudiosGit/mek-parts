@@ -36,7 +36,7 @@ export default async function GuidePage({ params }: Props) {
   const related = [
     ...g.related.engines.map((e) => ({ href: href.engine(e), label: engineMeta(e)?.name ?? e, meta: 'Engine' })),
     ...g.related.partCategories.map((c) => ({ href: href.category(c), label: categoryMeta(c)?.name ?? c, meta: 'Parts' })),
-    ...g.related.machineTypes.map((m) => ({ href: href.machine(m), label: machineMeta(m)?.name ?? m, meta: 'Machines' })),
+    ...g.related.machineTypes.map((m) => ({ href: href.machine(m), label: machineMeta(m)?.name ?? m, meta: 'Machine parts' })),
     ...g.related.industries.map((i) => ({ href: href.industry(i), label: industryMeta(i)?.name ?? i, meta: 'Industry' })),
   ]
 

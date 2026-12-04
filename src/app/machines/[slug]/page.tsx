@@ -89,7 +89,7 @@ export default async function MachineTypePage({ params }: Props) {
 
   return (
     <>
-      <Breadcrumbs items={[{ name: 'Machines', path: '/machines/' }, { name: m.name, path }]} />
+      <Breadcrumbs items={[{ name: 'Machine parts', path: '/machines/' }, { name: m.name, path }]} />
       <PageHeader
         eyebrow={`Machine type · ${m.models.length} Cat models`}
         title={`Genuine parts for Cat® ${m.name.toLowerCase()}`}

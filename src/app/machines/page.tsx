@@ -18,9 +18,9 @@ export default function MachinesHub() {
   const types = getMachineTypes()
   return (
     <>
-      <Breadcrumbs items={[{ name: 'Machines', path: '/machines/' }]} />
+      <Breadcrumbs items={[{ name: 'Machine parts', path: '/machines/' }]} />
       <PageHeader
-        eyebrow="Machines"
+        eyebrow="Machine parts"
         title="Genuine parts for Cat® machines."
         lead={
           <p>
