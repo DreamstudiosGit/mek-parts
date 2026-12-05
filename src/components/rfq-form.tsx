@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { site } from '@/config/site'
 import type { CountryOption } from '@/lib/iso-countries'
 import { previousPath } from '@/lib/nav-history'
 import { normalizePartNumbers } from '@/lib/search'
@@ -515,8 +516,10 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
             <textarea id="rfq-msg" name="message" rows={3} value={v.message} onChange={set('message')} className="field" maxLength={LIMITS.message} {...invalid('message')} />
           </Field>
           <p id="rfq-privacy" className="text-sm leading-relaxed text-muted">
-            MEK Parts uses your details only to prepare and send the quote and to follow up on it. Details:{' '}
-            <Link href="/legal/privacy/" className="link text-ink" target="_blank">
+            Fields marked * are required. MEK Parts uses your details to prepare and send the quote and to follow up on it
+            (Art. 6(1)(b) and (f) GDPR); your request may be handled together with {site.parent.legalName} in the United Arab
+            Emirates. Details, including your right to object:{' '}
+            <Link href="/legal/privacy/#quote-form" className="link text-ink" target="_blank">
               privacy policy
             </Link>
             .
@@ -574,6 +577,12 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
               {email}
             </a>
           </div>
+          <p className="mt-3 text-xs text-muted">
+            WhatsApp is a third-party service.{' '}
+            <Link href="/legal/privacy/#whatsapp" className="link text-ink" target="_blank">
+              How your data is handled
+            </Link>
+          </p>
         </div>
       </aside>
     </div>

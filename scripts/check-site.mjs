@@ -3,7 +3,8 @@
  *   node scripts/check-site.mjs
  * Checks every prerendered HTML page for: exactly one <h1>, <title> and meta description
  * length, canonical URL, valid JSON-LD, trademark notice, forbidden dealer claims,
- * and that every internal link points to an existing page.
+ * that no third-party resource is loaded, and that every internal link points to an existing page.
+ * Checks src/ for cookie and browser-storage APIs.
  */
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs'
 import { join, relative, sep } from 'node:path'
@@ -71,6 +72,32 @@ for (const { file, route } of pages) {
     const norm = href.endsWith('/') ? href : `${href}/`
     if (!routes.has(norm) && !extra.has(href) && !extra.has(norm)) warn(route, `broken internal link ${href}`)
   }
+}
+
+// privacy guard: the site works without cookies, browser storage or third-party resources, and the privacy
+// policy says so. Whoever adds one of these has to decide on consent and update the policy first.
+const ownOrigins = new Set(
+  [process.env.NEXT_PUBLIC_SITE_URL || 'https://mek-parts.com', process.env.NEXT_PUBLIC_UMAMI_SRC]
+    .filter(Boolean)
+    .map((u) => new URL(u).origin),
+)
+const LOADING_RELS = /\brel="[^"]*\b(stylesheet|preload|modulepreload|prefetch|preconnect|dns-prefetch|icon|manifest)\b/
+for (const { file, route } of pages) {
+  const markup = readFileSync(file, 'utf8').replace(/(<script\b[^>]*>)[\s\S]*?<\/script>/g, '$1</script>')
+  for (const [tag, name] of markup.matchAll(/<(script|img|iframe|video|audio|source|embed|object|link)\b[^>]*>/g)) {
+    if (name === 'link' && !LOADING_RELS.test(tag)) continue
+    for (const m of tag.matchAll(/\s(?:src|srcset|href|data|poster)="((?:https?:)?\/\/[^"\s]+)/gi)) {
+      const { origin } = new URL(m[1], 'https://relative.invalid')
+      if (!ownOrigins.has(origin)) warn(route, `loads a third-party resource from ${origin}`)
+    }
+  }
+}
+const STORAGE_API = /\bdocument\.cookie\b|\b(localStorage|sessionStorage|indexedDB|cookieStore)\b|\bcookies\(\)|\.cookies\.set\b|['"][Ss]et-[Cc]ookie['"]/
+const SRC = join(ROOT, 'src')
+for (const f of readdirSync(SRC, { recursive: true })) {
+  if (!/\.(ts|tsx)$/.test(f)) continue
+  const hit = STORAGE_API.exec(readFileSync(join(SRC, f), 'utf8'))
+  if (hit) warn(`src/${f.split(sep).join('/')}`, `uses cookies or browser storage ("${hit[0]}")`)
 }
 
 // orphan check: every page should be linked from at least one other page

@@ -5,7 +5,7 @@ Website von **MEK Parts**: unabhängiger Lieferant von Original-Cat®-Ersatzteil
 - **Stack:** Next.js 16 (App Router, statisch vorgerendert), React 19, Tailwind CSS 4, TypeScript, zod
 - **Hosting:** Docker-Image (Next.js `standalone`) für Coolify oder jeden anderen Docker-Host
 - **Inhalte:** JSON-Dateien in `content/`, jede Aussage mit Quelle, beim Build gegen Schemas geprüft
-- **DSGVO:** keine Cookies, kein Tracking, Schriften selbst gehostet, keine Drittanbieter-Skripte, WhatsApp nur als Link
+- **DSGVO:** keine eigenen Cookies (nur technisch notwendige Cloudflare-Sicherheitscookies, ohne Banner), kein Tracking, Schriften selbst gehostet, keine Drittanbieter-Skripte, WhatsApp nur als Link. Anforderungen und Regeln: `docs/datenschutz-cookies.md`
 
 ---
 
@@ -24,7 +24,7 @@ npm run validate:content   # alle Inhaltsdateien gegen die Schemas prüfen
 npm run typecheck
 npm run lint
 npm run build
-npm run check:site         # nach dem Build: H1, Title/Description, JSON-LD, Markenhinweis, interne Links, verwaiste Seiten
+npm run check:site         # nach dem Build: H1, Title/Description, JSON-LD, Markenhinweis, interne Links, verwaiste Seiten, keine Cookies/Fremdressourcen
 ```
 
 ---

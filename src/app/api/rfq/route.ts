@@ -283,7 +283,7 @@ export async function POST(req: NextRequest) {
           to: d.email,
           replyTo: process.env.RFQ_TO || site.contact.email,
           subject: `Your quote request ${ref} — MEK Parts`,
-          text: `Hello,\n\nthank you for your request. Your reference is ${ref}.\nMEK Parts will reply with a written quote stating price, availability, lead time and delivery terms.\n\nIf you did not send this request, please ignore this e-mail.\n\nMEK Parts — independent supplier of genuine Cat® parts\n${site.url}`,
+          text: `Hello,\n\nthank you for your request. Your reference is ${ref}.\nMEK Parts will reply with a written quote stating price, availability, lead time and delivery terms.\n\nIf you did not send this request, please ignore this e-mail.\n\nMEK Parts — independent supplier of genuine Cat® parts\n${site.url}\nPrivacy policy: ${site.url}/legal/privacy/`,
         })
         .catch((e) => console.warn('[rfq] confirmation mail failed', e))
     }

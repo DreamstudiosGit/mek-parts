@@ -10,6 +10,8 @@ Diese Angaben konnten nicht belegt werden und wurden deshalb **nicht erfunden**.
 
 - **Firmendaten im Impressum:** MEK PARTS, UNIPESSOAL LDA (Zona Franca da Madeira), Rua Nova de São Pedro 54, 9000-048 Funchal; NIPC/NIF 519594525, USt-ID PT519594525, Stammkapital 5.000 EUR, CAE 46630-R4.
 
+- **Hosting:** Server bei Hostinger in Deutschland — eingetragen. Vertragsgesellschaft für EU-Kunden laut Hostinger-AGB (Abschnitt 2): Hostinger International Ltd., Larnaka (Zypern); der AV-Vertrag (DPA) ist per Verweis Teil der AGB. Quellen in `docs/datenschutz-cookies.md`.
+
 ## Noch offen
 | # | Punkt | Wo eintragen |
 |---|---|---|
@@ -18,8 +20,8 @@ Diese Angaben konnten nicht belegt werden und wurden deshalb **nicht erfunden**.
 | 5 | **Seit wann gehört MEK Parts zu MEK Global?** | `site.parent.since` (aktuell 2022) |
 | 6 | **WhatsApp-Nummer und E-Mail** von MEK Parts bestätigen (aktuell MEK-Global-Nummer +971 50 850 7179, info@mek-parts.com) | `.env` / `site.contact` |
 | 7 | **Domain** | `NEXT_PUBLIC_SITE_URL` |
-| 8 | **Hosting-Anbieter** des Coolify-Servers (für Datenschutzerklärung, AV-Vertrag Art. 28 DSGVO) | `site.legal.hostingProvider` |
-| 9 | **Datenübermittlung an MEK Global (VAE)**: Werden Anfragen gemeinsam bearbeitet? Dann Standardvertragsklauseln (Art. 46 DSGVO) abschließen — die VAE haben keinen Angemessenheitsbeschluss. | Vertrag |
+| 8 | **Hostinger-Konto prüfen**: Läuft der Vertrag auf MEK PARTS, UNIPESSOAL LDA (sonst gilt der AV-Vertrag nicht für MEK Parts)? Nennt die Rechnung Hostinger International Ltd.? DPA als PDF ablegen. | Hostinger hPanel |
+| 9 | **Datenübermittlung an MEK Global (VAE)**: Werden Anfragen gemeinsam bearbeitet? Dann Standardvertragsklauseln (Art. 46 DSGVO) abschließen — die VAE haben keinen Angemessenheitsbeschluss. Bis dahin stützt sich die Datenschutzerklärung auf Art. 49 Abs. 1 b/c; diese Ausnahmen tragen eine regelmäßige Zusammenarbeit in der Regel nicht. | Vertrag, danach `site.legal.parentSccSigned: true` |
 | 10 | **Livro de Reclamações**: Link ist gesetzt. Prüfen, ob MEK Parts registrierungspflichtig ist (bei reinem B2B ggf. nicht). | Rechtsprüfung |
 | 11 | **Server-Log-Aufbewahrung** max. 14 Tage einstellen (so in der Datenschutzerklärung) | Coolify/Traefik |
 | 12 | **Rabattaussage**: „below dealer list price“ ohne Prozentzahl — belegbare Zahl vorhanden? | Startseite, FAQ |
@@ -27,6 +29,14 @@ Diese Angaben konnten nicht belegt werden und wurden deshalb **nicht erfunden**.
 | 15 | **Persönliche Kontaktdaten des Ansprechpartners** (Michael Warmers, International Sales Manager): E-Mail und WhatsApp-Nummer. Bis dahin zeigt der Kontaktblock die allgemeine Adresse und Nummer. | `.env`: `NEXT_PUBLIC_CONTACT_PERSON_EMAIL`, `NEXT_PUBLIC_CONTACT_PERSON_WHATSAPP` (nur Ziffern, z. B. 351…) |
 | 16 | **FAQ-Annahmen prüfen**: 11 Antworten auf /faq/ beruhen auf Annahmen (Garantie, Rückgabe, Zahlung, Sprachen, Rabatte, Express, Rahmenverträge) | `docs/faq-annahmen.md` |
 | 14 | **Rechtliche Prüfung** von Impressum, Datenschutz, Nutzungsbedingungen durch eine portugiesische Fachperson | — |
+| 17 | **Kapitalangaben** (Art. 171 CSC): Ist das Stammkapital von 5.000 EUR voll eingezahlt? Abweichendes eingezahltes Kapital bzw. Eigenkapital laut letzter Bilanz, falls höchstens halb so hoch wie das Stammkapital, gehören ins Impressum. Vor Aktivieren von `RFQ_SEND_CONFIRMATION` auch die Firmenangaben in die Bestätigungsmail aufnehmen. | Impressum, `api/rfq/route.ts` |
+| 18 | **E-Mail-/SMTP-Anbieter** (auch Hostinger?): AV-Vertrag (Art. 28 DSGVO); bei Verarbeitung außerhalb des EWR Garantien prüfen | Vertrag |
+| 19 | **WhatsApp**: Wer nutzt die VAE-Nummer, mit welcher App? Zugriff auf das Adressbuch des Geräts abschalten bzw. prüfen. | Prozess |
+| 20 | **Löschroutine** passend zur Datenschutzerklärung: Anfragen ohne Auftrag nach 24 Monaten, Buchhaltungsunterlagen nach 10 Jahren | Postfach / Prozess |
+| 21 | **Intern**: Verzeichnis der Verarbeitungstätigkeiten (Art. 30 DSGVO) anlegen; prüfen, ob ein Datenschutzbeauftragter nötig ist (Art. 37) — falls benannt, Kontakt in die Datenschutzerklärung | Prozess |
+| 22 | **Nach dem Deployment**: Welche Cookies setzt die Live-Seite hinter Cloudflare tatsächlich? Mit der Liste in der Datenschutzerklärung abgleichen. | Browser-Entwicklertools |
+| 23 | **Cloudflare-Einstellungen**: Email Address Obfuscation aus, Web Analytics aus, Rocket Loader aus, SSL/TLS „Full (strict)“, Challenge Passage 30 Minuten; Bot Fight Mode bewusst entscheiden. Details in `docs/datenschutz-cookies.md`. | Cloudflare-Dashboard |
+| 24 | **Anfrage-Limit hinter Cloudflare**: Der Server sieht vermutlich nur die Cloudflare-Adresse, dann teilen sich Besucher das Limit (6 Anfragen je 10 Minuten). Besucheradresse aus `CF-Connecting-IP` auswerten, aber nur bei Anfragen aus Cloudflare-Netzen. | `src/app/api/rfq/route.ts` |
 
 ## Hinweis zu MEK Global
 Auf mek-global.com sollte im Gegenzug ein Link auf MEK Parts gesetzt werden (Header/Footer „MEK Parts – genuine Cat parts“).

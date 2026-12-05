@@ -130,6 +130,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/legal/privacy/#cookies" className="hover:text-white">
+                  Cookies
+                </Link>
+              </li>
+              <li>
                 <Link href="/legal/terms/" className="hover:text-white">
                   Terms of use
                 </Link>

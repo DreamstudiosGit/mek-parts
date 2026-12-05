@@ -78,7 +78,13 @@ export const site = {
         | null,
     representedBy: null as string | null, // managing director (gerente) — still to be confirmed
     privacyContactEmail: null as string | null,
-    hostingProvider: null as string | null, // server/hosting provider running Coolify
+    /** Server running Coolify. Contracting entity for EU customers per Hostinger's terms of service, section 2. */
+    hostingProvider: 'Hostinger International Ltd., 61 Lordou Vironos str., 6023 Larnaca, Cyprus' as string | null,
+    hostingLocation: 'Germany' as string | null,
+    /** Hostinger's data processing addendum, incorporated into its terms of service by reference. */
+    hostingDpaUrl: 'https://www.hostinger.com/legal/dpa' as string | null,
+    /** Set to true only once EU Standard Contractual Clauses with MEK Global (UAE) are signed — the privacy policy then says so. */
+    parentSccSigned: false as boolean,
   },
 
   social: {

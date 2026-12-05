@@ -69,6 +69,13 @@ export default function ContactPage() {
               </li>
             ))}
           </ul>
+          <p className="mt-4 text-sm text-muted">
+            How your data is processed when you use these channels, including WhatsApp, is explained in the{' '}
+            <Link href="/legal/privacy/#contact" className="link text-ink">
+              privacy policy
+            </Link>
+            .
+          </p>
           <div className="crop mt-10 border border-line bg-card p-6 sm:p-8">
             <ContactPerson size="lg" links />
             <p className="mt-4 max-w-2xl leading-relaxed text-muted">
