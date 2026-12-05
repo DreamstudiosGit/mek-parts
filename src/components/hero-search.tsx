@@ -75,7 +75,7 @@ export function HeroSearch() {
           aria-autocomplete="list"
           autoComplete="off"
           spellCheck={false}
-          placeholder="e.g. 1R-0750, 326-1644 or C15"
+          placeholder="e.g. 1R-0750 or C15"
           className="h-16 min-w-0 flex-1 bg-transparent pr-3 pl-13 font-mono text-lg tracking-wide text-white uppercase outline-none placeholder:font-sans placeholder:tracking-normal placeholder:text-white/60 placeholder:normal-case sm:h-[4.5rem] sm:text-xl"
         />
         <button type="submit" className="btn btn-primary m-2 min-h-0 px-4 sm:px-6">

@@ -68,7 +68,7 @@ export default function HomePage() {
             </p>
             <h1
               id="hero-title"
-              className="hero-lines mt-5 font-display text-[clamp(2.5rem,5.4vw,5.25rem)] leading-[0.92] font-extrabold tracking-[-0.025em] uppercase"
+              className="hero-lines mt-5 font-display text-[min(5.25rem,calc((100vw-3rem)/9.2))] leading-[0.92] whitespace-nowrap font-extrabold tracking-[-0.025em] uppercase"
             >
               <span className="line">
                 <span>
@@ -82,7 +82,8 @@ export default function HomePage() {
                 </span>
               </span>{' '}
               <span className="line" style={{ ['--i' as string]: 1 }}>
-                <span className="text-accent-bright">Below OEM list price.</span>
+                {/* 1.067em: measured so this line ends flush with the full stop of the line above (both scale with the font size) */}
+                <span className="text-accent-bright text-[1.067em]">Below OEM price.</span>
               </span>
             </h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/85 sm:text-xl">
