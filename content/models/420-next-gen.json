@@ -1,0 +1,1596 @@
+{
+  "slug": "420-next-gen",
+  "family": "cat-420",
+  "machineType": "backhoe-loaders",
+  "designation": "420",
+  "fullName": "Cat 420 Backhoe Loader (2020)",
+  "generation": "Current unlettered series",
+  "order": 50,
+  "aliases": [
+    "Cat 420",
+    "420 XE",
+    "420XE",
+    "Cat 420 XE",
+    "CAT 420 backhoe",
+    "420 07A",
+    "Caterpillar 420",
+    "New Cat 420"
+  ],
+  "status": "current",
+  "production": {
+    "from": 2020,
+    "to": null,
+    "ongoing": true,
+    "certainty": "third-party",
+    "basis": "North America FarmQuip Magazine reported the new 420 and 420 XE on 14 April 2020, citing a Caterpillar release; North American specalog AEHQ8243-01 of June 2020 replaces an earlier edition. A South American specalog of March 2025 shows the model still offered.",
+    "sources": [
+      {
+        "title": "Caterpillar presents new Backhoe Loaders (14 April 2020)",
+        "publisher": "North America FarmQuip Magazine",
+        "url": "https://www.americafem.com/2020/04/14/caterpillar-presents-new-backhoe-loaders/",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Cat 420 (07A) Backhoe Loader specalog AEHQ8334-04 (03-2025), South America excluding Brazil",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210322-0f3ab-b1d13",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "420F2",
+    "slug": "420f2"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "420 XE",
+      "text": "Single-tilt loader arms with electronic loader controls and selectable parallel lift, seat-mounted controls that swivel with the operator and a touchscreen display.",
+      "region": null,
+      "source": {
+        "title": "Caterpillar presents new Backhoe Loaders (14 April 2020)",
+        "publisher": "North America FarmQuip Magazine",
+        "url": "https://www.americafem.com/2020/04/14/caterpillar-presents-new-backhoe-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "420 (South America)",
+      "text": "Built with a Cat 3054C (Tier 2 equivalent) or optional Cat C4.4 (Tier 3 equivalent) instead of the C3.6, per specalog AEHQ8334.",
+      "region": "South America excluding Brazil",
+      "source": {
+        "title": "Cat 420 (07A) Backhoe Loader specalog AEHQ8334-04 (03-2025), South America excluding Brazil",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210322-0f3ab-b1d13",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C3.6",
+      "engineSlug": null,
+      "power": "68 kW (92 hp) net, SAE J1349; 74.5 kW (100 hp) engine rating",
+      "displacement": "3.6 L (220 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage V",
+      "appliesTo": "420 and 420 XE, North American specalogs AEHQ8243-01 and AEHQ8244-01",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3054C",
+      "engineSlug": null,
+      "power": "70 kW (94 hp) rated net, SAE J1349:2011",
+      "displacement": "4.4 L (268 in³)",
+      "emissions": "Equivalent to U.S. EPA Tier 2 / EU Stage II",
+      "appliesTo": "Standard engine, South America excluding Brazil (AEHQ8334-04)",
+      "source": {
+        "title": "Cat 420 (07A) Backhoe Loader specalog AEHQ8334-04 (03-2025), South America excluding Brazil",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210322-0f3ab-b1d13",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "power": "69 kW (93 hp) rated net, SAE J1349:2011",
+      "displacement": "4.4 L (268 in³)",
+      "emissions": "Equivalent to U.S. EPA Tier 3 / EU Stage IIIA",
+      "appliesTo": "Optional engine, South America excluding Brazil (AEHQ8334-04)",
+      "source": {
+        "title": "Cat 420 (07A) Backhoe Loader specalog AEHQ8334-04 (03-2025), South America excluding Brazil",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210322-0f3ab-b1d13",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "H8T",
+      "appliesTo": "420 / 420XE",
+      "engine": null,
+      "note": "Listed together with H9X for \"420 / 420XE\" in the North American guide; engine assembly 541-2952, engine model not named",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "H9X",
+      "appliesTo": "420 / 420XE",
+      "engine": null,
+      "note": "Listed together with H8T for \"420 / 420XE\" in the North American guide; engine assembly 541-2952, engine model not named",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "L8T",
+      "appliesTo": "420",
+      "engine": null,
+      "note": "South American guide; secondary fuel filter differs from L9T",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "L9T",
+      "appliesTo": "420",
+      "engine": null,
+      "note": "South American guide; secondary fuel filter differs from L8T",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "7834 kg (17,271 lb), estimated",
+      "si": 7834,
+      "appliesTo": "Standard stick, OROPS canopy, AWD power shift, 0.96 m³ GP bucket, 610 mm hoe bucket, 240 kg counterweight (North America)",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "7726 kg (17,033 lb), minimum",
+      "si": 7726,
+      "appliesTo": "South American specalog: single tilt loader, ROPS, 2WD, standard stick, 0.96 m³ GP bucket",
+      "source": {
+        "title": "Cat 420 (07A) Backhoe Loader specalog AEHQ8334-04 (03-2025), South America excluding Brazil",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210322-0f3ab-b1d13",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "68 kW (92 hp), SAE J1349",
+      "si": 68,
+      "appliesTo": "Cat C3.6 at 2200 rpm (North America)",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "70 kW (94 hp), SAE J1349:2011",
+      "si": 70,
+      "appliesTo": "Cat 3054C at 2200 rpm (South America)",
+      "source": {
+        "title": "Cat 420 (07A) Backhoe Loader specalog AEHQ8334-04 (03-2025), South America excluding Brazil",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210322-0f3ab-b1d13",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "76 kW (102 hp), SAE J1995",
+      "si": 76,
+      "appliesTo": "Cat C3.6",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "3.6 L (220 in³)",
+      "si": 3.6,
+      "appliesTo": "Cat C3.6",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "4278 mm (14'0\")",
+      "si": 4278,
+      "appliesTo": "Backhoe, standard stick, SAE maximum (North America)",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "4360 mm (14'4\")",
+      "si": 4360,
+      "appliesTo": "Backhoe, standard stick, SAE maximum (South America)",
+      "source": {
+        "title": "Cat 420 (07A) Backhoe Loader specalog AEHQ8334-04 (03-2025), South America excluding Brazil",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210322-0f3ab-b1d13",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "0.96 m³ (1.25 yd³)",
+      "si": 0.96,
+      "appliesTo": "GP loader bucket of the specalog machine configuration",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "64 193 N (14,431 lbf)",
+      "si": 64.193,
+      "appliesTo": "Backhoe bucket dig force, standard stick",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "41 km/h (25 mph)",
+      "si": 41,
+      "appliesTo": "Power shift transmission (standard), forward 4th, 2WD with 500/70-24 rear tyres",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "187 L/min (49.4 gal/min)",
+      "si": 187,
+      "appliesTo": "At 2200 rpm",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "25 000 kPa (3,626 psi)",
+      "si": 25000,
+      "appliesTo": "Backhoe and loader",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "160.0 L (42.3 gal)",
+      "si": 160,
+      "appliesTo": null,
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "95.0 L (25.1 gal)",
+      "si": 95,
+      "appliesTo": null,
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "98 mm × 120 mm",
+      "appliesTo": "Cat C3.6",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net peak power at 1800 rpm, SAE J1349",
+      "value": "79 kW (105 hp)",
+      "appliesTo": "Cat C3.6",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Torque, SAE J1349 net at 1400 rpm",
+      "value": "436 N·m (322 lb-ft)",
+      "appliesTo": "Cat C3.6",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "No de-rating required up to",
+      "value": "3048 m (10,000 ft)",
+      "appliesTo": "Cat C3.6",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, minimum",
+      "value": "7384 kg (16,279 lb)",
+      "appliesTo": "North America",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, maximum (ROPS capacity)",
+      "value": "11 000 kg (24,251 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, estimated",
+      "value": "7834 kg (17,271 lb)",
+      "appliesTo": "420 XE",
+      "source": {
+        "title": "420 XE Backhoe Loader specalog AEHQ8244-01 (06-2020)",
+        "publisher": "Caterpillar specalog, hosted by McDowell Equipment",
+        "url": "https://mcdowellequipment.com/wp-content/uploads/2024/08/CAT-420-XE.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Digging depth, E-stick extended (SAE)",
+      "value": "5372 mm (17'7\")",
+      "appliesTo": "North America",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Reach from swing pivot at ground line, standard stick",
+      "value": "5600 mm (18'4\")",
+      "appliesTo": "North America",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick dig force, standard stick",
+      "value": "43 529 N (9,786 lbf)",
+      "appliesTo": null,
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Bucket dig force, standard stick",
+      "value": "64 193 N (14,431 lbf)",
+      "appliesTo": "420 XE",
+      "source": {
+        "title": "420 XE Backhoe Loader specalog AEHQ8244-01 (06-2020)",
+        "publisher": "Caterpillar specalog, hosted by McDowell Equipment",
+        "url": "https://mcdowellequipment.com/wp-content/uploads/2024/08/CAT-420-XE.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Power shift with LTC (optional), 6th LTC",
+      "value": "40 km/h (25 mph), limited by engine speed",
+      "appliesTo": null,
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid",
+      "value": "19.0 L (5.0 gal)",
+      "appliesTo": "Cat C3.6",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil with filter",
+      "value": "9.0 L (2.4 gal)",
+      "appliesTo": "Cat C3.6",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "42.0 L (11.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system with air conditioning",
+      "value": "18.0 L (4.8 gal)",
+      "appliesTo": "North America",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission, power shift AWD",
+      "value": "19.0 L (5.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Cat C3.6 replaces the C4.4",
+      "text": "Trade press reported in 2020 that the C3.6 meets Tier 4 Final and gives up to 10 percent better fuel economy than the F2 Series engine.",
+      "source": {
+        "title": "Caterpillar presents new Backhoe Loaders (14 April 2020)",
+        "publisher": "North America FarmQuip Magazine",
+        "url": "https://www.americafem.com/2020/04/14/caterpillar-presents-new-backhoe-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Powershift transmission standard",
+      "text": "The 420 to 430 models come with a powershift transmission as standard, according to the April 2020 report.",
+      "source": {
+        "title": "Caterpillar presents new Backhoe Loaders (14 April 2020)",
+        "publisher": "North America FarmQuip Magazine",
+        "url": "https://www.americafem.com/2020/04/14/caterpillar-presents-new-backhoe-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "More boom lift",
+      "text": "New boom cylinders on the 420 and 420 XE give up to 15 percent more boom lift capability.",
+      "source": {
+        "title": "Caterpillar presents new Backhoe Loaders (14 April 2020)",
+        "publisher": "North America FarmQuip Magazine",
+        "url": "https://www.americafem.com/2020/04/14/caterpillar-presents-new-backhoe-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "SAHR parking brake",
+      "text": "The 2020 specalog lists a spring-applied, hydraulically released parking brake operated by a push button.",
+      "source": {
+        "title": "420 Backhoe Loader specalog AEHQ8243-01 (06-2020), North America",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-82891.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "F2 attachments still fit",
+      "text": "The new backhoe loaders are reported to be compatible with F2 Series attachments.",
+      "source": {
+        "title": "Caterpillar presents new Backhoe Loaders (14 April 2020)",
+        "publisher": "North America FarmQuip Magazine",
+        "url": "https://www.americafem.com/2020/04/14/caterpillar-presents-new-backhoe-loaders/",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "569-8036",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": "Listed with 9 L (2.4 US gal) of DEO-ULS engine oil.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7W-2326",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": "Listed with 8.8 L (2.3 US gal) of DEO engine oil.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "528-0585",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "528-0585",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-6688",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-6688",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "540-5119",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": "No secondary fuel filter is listed for these prefixes in the North American guide.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1804",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "441-5111",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420, prefix L8T (South America)",
+      "prefixes": [
+        "L8T"
+      ],
+      "supersession": [],
+      "note": "The guide gives this number for L8T and 460-0310 for L9T.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "460-0310",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420, prefix L9T (South America)",
+      "prefixes": [
+        "L9T"
+      ],
+      "supersession": [],
+      "note": "The guide gives this number for L9T and 441-5111 for L8T.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "417-8134",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "417-8134",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "211-2660",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "211-2660",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "471-7003",
+      "name": "Transmission filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "471-7003",
+      "name": "Transmission filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (kit A)",
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "362-1163",
+      "name": "Hydraulic filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (kit B)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": "Listed with housing seal 526-0891 and plug seal 2M-9780.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "362-1163",
+      "name": "Hydraulic filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (kit B)",
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": "Listed with housing seal 526-0891 and plug seal 2M-9780.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-3251",
+      "name": "Transmission breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (kit B)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": "Listed for powershift / lock-up transmissions with seal 5P-6718.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "378-3187",
+      "name": "Diesel exhaust fluid filter element",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours (kit D)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "515-2093",
+      "name": "Serpentine belt (no A/C)",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours (kit D)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "566-8499",
+      "name": "Serpentine belt (with A/C)",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours (kit D)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-0532",
+      "name": "Serpentine belt (no A/C)",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours (kit D)",
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-0536",
+      "name": "Serpentine belt (with A/C)",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours (kit D)",
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9R-9925",
+      "name": "Hydraulic tank breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours (kit D)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": "Listed with the hydraulic oil change.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9R-9925",
+      "name": "Hydraulic tank breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours (kit D)",
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": "Listed with the hydraulic oil change.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "529-7539",
+      "name": "DEF injector",
+      "position": "DEF injector",
+      "category": "fuel-system",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 6000 service hours (kit E)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": "Listed with gasket 418-2073.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "418-2073",
+      "name": "DEF injector gasket",
+      "position": "DEF injector gasket",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 6000 service hours (kit E)",
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "541-2952",
+      "name": "Engine",
+      "position": "Engine assembly",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X, engine parts table (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": "The same engine number is listed for the 416 and 430.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "515-4364",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X, engine parts table (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "553-8167",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X, engine parts table (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "553-8165",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X, engine parts table (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "542-1071",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X, engine parts table (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "321-8965",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X, engine parts table (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-4255 is listed for it.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "572-6424",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X, engine parts table (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "230-6368",
+      "name": "Battery, standard",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420 / 420XE, prefixes H8T and H9X (North America)",
+      "prefixes": [
+        "H8T",
+        "H9X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "230-6368",
+      "name": "Battery, standard",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420, prefixes L8T and L9T (South America)",
+      "prefixes": [
+        "L8T",
+        "L9T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 416, 420, 430 (AEXQ3351-00, June 2021, South America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210726-6c1f3-ae489",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8215",
+      "name": "Cutting edge (loader, 2262 mm edge group)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common GET table of the North American guide; no model, prefix or bucket size is given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2 in bolt-on edge group 9R-5321 (2262 mm).",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "135-8203",
+      "name": "Unitooth tip (loader)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common GET table of the North American guide; no model, prefix or bucket size is given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 8 in tooth group 9R-5866.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5235",
+      "name": "Tip, penetration (hoe, DRS230)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common GET table of the North American guide; no model, prefix or bucket size is given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Diagonal Retention System DRS230; listed with retainer 201-1239 and pin 500-0269.",
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-1239",
+      "name": "Retainer (hoe, DRS230)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common GET table of the North American guide; no model, prefix or bucket size is given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0269",
+      "name": "Pin, GET (hoe, DRS230)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common GET table of the North American guide; no model, prefix or bucket size is given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Backhoe Loader Center Pivot Models Parts Reference Guide 415/415IL, 416, 420/420XE, 430, 440, 450 (PEDJ0782-01, November 2021, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210512-ff24d-a88a8",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "The North American guide lists H8T and H9X together for \"420 / 420XE\" and does not say which prefix belongs to the 420 XE.",
+    "South American machines (L8T, L9T) use different engine oil, fuel filters and belts from H8T and H9X, and their engine is a 3054C or C4.4 rather than the C3.6. Confirm the prefix before ordering.",
+    "Engine parts listed here are for H8T and H9X only. The South American guide splits L8T and L9T engine parts by Tier 2 and Tier 3 engine; those are not reproduced here.",
+    "The common GET table is not tied to a model or bucket width; check the bucket before ordering edges and tips."
+  ],
+  "summary": "The Cat® 420 is the current center-pivot backhoe loader that replaced the 420F2 in 2020, sold alongside the 420 XE. In North America it uses the Cat C3.6 engine rated 68 kW (92 hp) net for Tier 4 Final/Stage V; South American machines use a 3054C or C4.4. MEK Parts supplies genuine Cat parts for the 420 and 420 XE, matched by serial number prefix.",
+  "intro": "The Cat® 420 dropped the series letter. Trade press reported on 14 April 2020 that the 415, 416, 420, 420 XE and 430 replace the 415F2, 416F2, 420F2, 420F2 IT and 430F2. According to the report, all of them have the Cat C3.6 engine for U.S. EPA Tier 4 Final, with up to 10 percent better fuel economy than the F2 engine, a standard powershift transmission on the 420 to 430 and new boom cylinders with up to 15 percent more lift. The 420 XE adds electronic loader controls with selectable parallel lift, seat-mounted controls and a touchscreen display. The North American specalog of June 2020 lists 7834 kg estimated operating weight, 4278 mm standard dig depth and a 187 L/min pump. Caterpillar's Parts Reference Guide lists the 420 / 420XE under prefixes H8T and H9X. In South America the 420 is built with a Cat 3054C or optional C4.4 engine; the South American Parts Reference Guide lists prefixes L8T and L9T with partly different filters.",
+  "faqs": [
+    {
+      "q": "What engine is in the new Cat 420 backhoe loader?",
+      "a": "In North America the 420 and 420 XE use the Cat C3.6, 3.6 L, rated 68 kW (92 hp) net and meeting Tier 4 Final/Stage V. Caterpillar's South American specalog lists a Cat 3054C as standard and a Cat C4.4 as option instead."
+    },
+    {
+      "q": "Which engine oil filter fits a Cat 420 or 420 XE?",
+      "a": "For prefixes H8T and H9X the North American Parts Reference Guide lists 569-8036, changed every 500 hours in kit A. The South American guide lists 7W-2326 for prefixes L8T and L9T."
+    },
+    {
+      "q": "What is the difference between the Cat 420 and 420 XE?",
+      "a": "The 420 XE has single-tilt loader arms with electronic loader controls and selectable parallel lift, seat-mounted controls and a touchscreen display. Both share the C3.6 engine, and the Parts Reference Guide lists them together under prefixes H8T and H9X."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 420 have?",
+      "a": "Caterpillar's North American guide lists H8T and H9X for the 420 / 420XE. The South American guide lists L8T and L9T for the 420."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 420 or 420 XE?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 420 and 420 XE, quoted per request. Send the serial number, because filters and engine parts differ between the North American and South American prefixes. Price, availability and lead time are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 420 & 420 XE Backhoe Loader: Specs, Prefixes, Parts",
+    "description": "Cat 420 and 420 XE backhoe loader since 2020: C3.6 engine, specs, serial prefixes and genuine Cat filter numbers by PM kit. Request a quote."
+  },
+  "lastReviewed": "2026-12"
+}

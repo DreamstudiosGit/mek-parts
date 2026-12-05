@@ -1,8 +1,10 @@
 import { Breadcrumbs } from '@/components/content-blocks'
 import { CtaBand, QuoteButtons } from '@/components/cta'
+import { FamilyIndex } from '@/components/kb/reference-links'
 import { MediaCard } from '@/components/media-card'
-import { Container, PageHeader, Section } from '@/components/ui'
-import { getMachineTypes, href } from '@/lib/content/load'
+import { Container, PageHeader, Section, SectionHeading, TextLink } from '@/components/ui'
+import { getFamilies, kbHref, kbStats } from '@/lib/content/kb'
+import { getMachineTypes, href, machineMeta } from '@/lib/content/load'
 import { imageFor, teaser } from '@/lib/images'
 import { quoteHref } from '@/lib/quote'
 import { pageMetadata } from '@/lib/seo'
@@ -16,6 +18,8 @@ export const metadata = pageMetadata({
 
 export default function MachinesHub() {
   const types = getMachineTypes()
+  const families = getFamilies()
+  const stats = kbStats()
   return (
     <>
       <Breadcrumbs items={[{ name: 'Machine parts', path: '/machines/' }]} />
@@ -53,6 +57,26 @@ export default function MachinesHub() {
           </ul>
         </Container>
       </Section>
+      {families.length > 0 && (
+        <Section id="model-histories" tone="paper-2" className="border-t border-line" labelledBy="model-histories-title">
+          <Container>
+            <SectionHeading
+              id="model-histories-title"
+              eyebrow="Model reference"
+              title="Model histories by generation."
+              lead={`Production years, engines, serial number prefixes and documented genuine Cat part numbers for ${stats.models} model ${stats.models === 1 ? 'generation' : 'generations'} in ${stats.families} model ${stats.families === 1 ? 'family' : 'families'}. Every figure links to its source.`}
+              action={
+                <div className="flex flex-col gap-2">
+                  <TextLink href={kbHref.prefixes}>Serial number prefix lookup</TextLink>
+                  <TextLink href={kbHref.parts}>Part number register</TextLink>
+                  <TextLink href={kbHref.method}>Sources and method</TextLink>
+                </div>
+              }
+            />
+            <FamilyIndex families={families} showType typeName={(slug) => machineMeta(slug)?.name ?? slug} />
+          </Container>
+        </Section>
+      )}
       <CtaBand ctx={{ topic: 'Cat machine parts' }} />
     </>
   )

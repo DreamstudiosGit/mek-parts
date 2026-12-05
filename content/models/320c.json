@@ -1,0 +1,1093 @@
+{
+  "slug": "320c",
+  "family": "cat-320",
+  "machineType": "excavators",
+  "designation": "320C",
+  "fullName": "Cat 320C Hydraulic Excavator",
+  "generation": "C Series",
+  "order": 30,
+  "aliases": [
+    "320CL",
+    "320C L",
+    "CAT 320 C",
+    "320 C",
+    "E320C",
+    "CAT320C",
+    "320C U",
+    "320C LU",
+    "320C LN",
+    "320C S"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2000,
+    "to": 2007,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "No launch statement was found. 2000 is the date of the oldest 320C parts manual found (SEBP3144, first edition, June 2000); the Construction Equipment Guide database starts its 320C data in 2001. 2007 is the year Construction Equipment Guide reported the 320D L replacing the 320C L (North American edition); Caterpillar states no end year.",
+    "sources": [
+      {
+        "title": "Parts Manual SEBP3144, 320C & 320C L Excavators, Powered By 3066 Engine (June 2000), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3144.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Caterpillar 320C Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320c/3560",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Cat's Hydraulic Excavators Showcase Unique Strengths (3 July 2007)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cats-hydraulic-excavators-showcase-unique-strengths/9093",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), back cover p. 24",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "320B",
+    "slug": "320b"
+  },
+  "successor": {
+    "designation": "320D",
+    "slug": "320d"
+  },
+  "variants": [
+    {
+      "name": "320C L",
+      "text": "Listed separately in O&M manual SEBU7342-11 with prefixes ANB, PAB, SBN and BER.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual 320C Excavator, SEBU7342-11 (May 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7342.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320C LN and 320C S",
+      "text": "Named with 320C and 320C L on parts manual SEBP2901 for prefixes BBL, BCN, BDE and BEA; parts manual SEBP4414 covers a 320C S with prefix BMZ.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual SEBP2901-03, 320C, 320C L, 320C LN, 320C S Excavators, Powered By 3066 Engine (December 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2901.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320C U and 320C LU",
+      "text": "Arrangements with their own parts manuals, all naming the 3066 engine; the oldest found, SEBP3257 of January 2001, covers prefixes CLM and CLZ.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual SEBP3257, 320C U, 320C LU Excavators, Powered By 3066 Engine (January 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3257.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Long reach arrangement",
+      "text": "Optional arrangement with an 8.85 m boom, 6.28 m stick and a 25 percent heavier counterweight.",
+      "region": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), optional equipment p. 22",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat 3066 T",
+      "engineSlug": null,
+      "power": "103 kW (138 hp) net, ISO 9249 / SAE J1349 / EEC 80/1269",
+      "displacement": "6.37 L (389 in³)",
+      "emissions": "US Tier 2 / EU Stage II",
+      "appliesTo": "320C and 320C L (North and Latin American specalog)",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3066",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "Every 320C, 320C L, LN, S, U and LU parts manual cover checked names the 3066 engine (engine serials 7JK and MAE)",
+      "source": {
+        "title": "Parts Manual SEBP3144, 320C & 320C L Excavators, Powered By 3066 Engine (June 2000), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3144.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "MAB",
+      "appliesTo": "320C",
+      "engine": "3066",
+      "note": "MAB 1-Up for 320C on O&M manual SEBU7342-11; parts manual SEBP3593-17 (320C & 320C L) names the 3066 engine, MAB1-Up",
+      "source": {
+        "title": "Parts Manual SEBP3593-17, 320C & 320C L Excavators, Powered By 3066 Engine (January 2009), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3593.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AMC",
+      "appliesTo": "320C",
+      "engine": null,
+      "note": "AMC 1-Up on O&M manual SEBU7342-11; no parts manual cover naming the engine was checked",
+      "source": {
+        "title": "Operation and Maintenance Manual 320C Excavator, SEBU7342-11 (May 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7342.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BDC",
+      "appliesTo": "320C",
+      "engine": "3066",
+      "note": "BDC 1-Up for 320C on O&M manual SEBU7342-11; parts manual SEBP3143 (320C & 320C L, September 2000) names the 3066 engine",
+      "source": {
+        "title": "Parts Manual SEBP3143, 320C & 320C L Excavators, Powered By 3066 Engine (September 2000), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3143.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "CCD",
+      "appliesTo": "320C",
+      "engine": null,
+      "note": "CCD 1-Up on O&M manual SEBU7342-11; no parts manual cover naming the engine was checked",
+      "source": {
+        "title": "Operation and Maintenance Manual 320C Excavator, SEBU7342-11 (May 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7342.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RAW",
+      "appliesTo": "320C",
+      "engine": "3066",
+      "note": "RAW 1-Up for 320C on O&M manual SEBU7342-11; parts manual SEBP3884-10 (320C & 320C L) names the 3066 engine",
+      "source": {
+        "title": "Parts Manual SEBP3884-10, 320C & 320C L Excavators, Powered By 3066 Engine (March 2009), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3884.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ANB",
+      "appliesTo": "320C L",
+      "engine": null,
+      "note": "ANB 1-Up on O&M manual SEBU7342-11; no parts manual cover naming the engine was checked",
+      "source": {
+        "title": "Operation and Maintenance Manual 320C Excavator, SEBU7342-11 (May 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7342.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PAB",
+      "appliesTo": "320C L",
+      "engine": "3066",
+      "note": "PAB 1-Up for 320C L on O&M manual SEBU7342-11; parts manual SEBP3593-17 names the 3066 engine, PAB1-Up",
+      "source": {
+        "title": "Parts Manual SEBP3593-17, 320C & 320C L Excavators, Powered By 3066 Engine (January 2009), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3593.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "SBN",
+      "appliesTo": "320C L",
+      "engine": "3066",
+      "note": "SBN 1-Up for 320C L on O&M manual SEBU7342-11; parts manual SEBP3884-10 names the 3066 engine",
+      "source": {
+        "title": "Parts Manual SEBP3884-10, 320C & 320C L Excavators, Powered By 3066 Engine (March 2009), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3884.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BER",
+      "appliesTo": "320C L",
+      "engine": "3066",
+      "note": "BER 1-Up for 320C L on O&M manual SEBU7342-11; parts manual SEBP3143 (September 2000) names the 3066 engine",
+      "source": {
+        "title": "Parts Manual SEBP3143, 320C & 320C L Excavators, Powered By 3066 Engine (September 2000), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3143.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BPR",
+      "appliesTo": "320C & 320C L",
+      "engine": "3066",
+      "note": "BPR1-Up (Machine); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual SEBP3144, 320C & 320C L Excavators, Powered By 3066 Engine (June 2000), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3144.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BRX",
+      "appliesTo": "320C & 320C L",
+      "engine": "3066",
+      "note": "BRX1-Up (Machine); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual SEBP3144, 320C & 320C L Excavators, Powered By 3066 Engine (June 2000), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3144.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BBL",
+      "appliesTo": "320C, 320C L, 320C LN, 320C S",
+      "engine": "3066",
+      "note": "BBL1-Up (Machine); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual SEBP2901-03, 320C, 320C L, 320C LN, 320C S Excavators, Powered By 3066 Engine (December 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2901.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BCN",
+      "appliesTo": "320C, 320C L, 320C LN, 320C S",
+      "engine": "3066",
+      "note": "BCN1-Up (Machine); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual SEBP2901-03, 320C, 320C L, 320C LN, 320C S Excavators, Powered By 3066 Engine (December 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2901.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BDE",
+      "appliesTo": "320C, 320C L, 320C LN, 320C S",
+      "engine": "3066",
+      "note": "BDE1-Up (Machine); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual SEBP2901-03, 320C, 320C L, 320C LN, 320C S Excavators, Powered By 3066 Engine (December 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2901.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BEA",
+      "appliesTo": "320C, 320C L, 320C LN, 320C S",
+      "engine": "3066",
+      "note": "BEA1-Up (Machine); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual SEBP2901-03, 320C, 320C L, 320C LN, 320C S Excavators, Powered By 3066 Engine (December 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2901.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "CLM",
+      "appliesTo": "320C U, 320C LU",
+      "engine": "3066",
+      "note": "CLM1-Up (Machine); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual SEBP3257, 320C U, 320C LU Excavators, Powered By 3066 Engine (January 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3257.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "CLZ",
+      "appliesTo": "320C U, 320C LU",
+      "engine": "3066",
+      "note": "CLZ1-Up (Machine); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual SEBP3257, 320C U, 320C LU Excavators, Powered By 3066 Engine (January 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3257.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "HBC",
+      "appliesTo": "320C",
+      "engine": "3066",
+      "note": "HBC1-Up (Machine)",
+      "source": {
+        "title": "Parts Manual SEBP3364-19, 320C Excavators, Powered By 3066 Engine (October 2008), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3364.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GNG",
+      "appliesTo": "320C & 320C L",
+      "engine": "3066",
+      "note": "GNG1-Up (Machine); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual SEBP4313, 320C & 320C L Excavators, Powered By 3066 Engine (January 2005), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP4313.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "HKT",
+      "appliesTo": "320C & 320C L",
+      "engine": "3066",
+      "note": "HKT1-Up (Machine); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual SEBP4313, 320C & 320C L Excavators, Powered By 3066 Engine (January 2005), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP4313.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BMZ",
+      "appliesTo": "320C S",
+      "engine": "3066",
+      "note": "BMZ1-Up (Machine)",
+      "source": {
+        "title": "Parts Manual SEBP4414, 320C S Hydraulic Excavator, Powered By 3066 Engine (May 2005), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP4414.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AKH",
+      "appliesTo": "320C 320C L",
+      "engine": "3066",
+      "note": "AKH1-99999 (Vehicle); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual XEBP7843-02, 320C 320C L Track-Type Excavators, Powered by 3066 Engine (April 2004), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XEBP7843.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ALF",
+      "appliesTo": "320C 320C L",
+      "engine": "3066",
+      "note": "ALF1-99999 (Vehicle); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual XEBP7843-02, 320C 320C L Track-Type Excavators, Powered by 3066 Engine (April 2004), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XEBP7843.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BCB",
+      "appliesTo": "320C 320C L",
+      "engine": "3066",
+      "note": "BCB1-99999 (Vehicle); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual XEBP7843-02, 320C 320C L Track-Type Excavators, Powered by 3066 Engine (April 2004), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XEBP7843.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BDB",
+      "appliesTo": "320C 320C L",
+      "engine": "3066",
+      "note": "BDB1-99999 (Vehicle); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual XEBP7843-02, 320C 320C L Track-Type Excavators, Powered by 3066 Engine (April 2004), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XEBP7843.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FBA",
+      "appliesTo": "320C 320C L",
+      "engine": "3066",
+      "note": "FBA1 to last built (Vehicle); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual XEBP7956-04, 320C 320C L Track-Type Excavators, Powered by 3066 Engine (November 2006), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XEBP7956.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GAA",
+      "appliesTo": "320C 320C L",
+      "engine": "3066",
+      "note": "GAA1 to last built (Vehicle); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual XEBP7956-04, 320C 320C L Track-Type Excavators, Powered by 3066 Engine (November 2006), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XEBP7956.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MAA",
+      "appliesTo": "320C 320C L",
+      "engine": "3066",
+      "note": "MAA1 to last built (Vehicle); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual XEBP7956-04, 320C 320C L Track-Type Excavators, Powered by 3066 Engine (November 2006), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XEBP7956.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PAA",
+      "appliesTo": "320C 320C L",
+      "engine": "3066",
+      "note": "PAA1 to last built (Vehicle); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual XEBP7956-04, 320C 320C L Track-Type Excavators, Powered by 3066 Engine (November 2006), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XEBP7956.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FBB",
+      "appliesTo": "320C U 320C LU",
+      "engine": "3066",
+      "note": "FBB1 to last built (Vehicle); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual XEBP7957-04, 320C U 320C LU Track-Type Excavators, Powered by 3066 Engine (May 2008), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XEBP7957.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GAB",
+      "appliesTo": "320C U 320C LU",
+      "engine": "3066",
+      "note": "GAB1 to last built (Vehicle); the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts Manual XEBP7957-04, 320C U 320C LU Track-Type Excavators, Powered by 3066 Engine (May 2008), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XEBP7957.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "APA",
+      "appliesTo": "320C U 320C LU",
+      "engine": "3066",
+      "note": "APA1-99999 (machine) on a Japanese-language parts catalogue; the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts catalogue XJBP7856-02 (Japanese), 320C U 320C LU hydraulic excavators, 3066 engine (April 2004), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XJBP7856.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ALX",
+      "appliesTo": "320C U 320C LU",
+      "engine": "3066",
+      "note": "ALX1-99999 (machine) on a Japanese-language parts catalogue; the cover does not assign the prefix to one arrangement",
+      "source": {
+        "title": "Parts catalogue XJBP7856-02 (Japanese), 320C U 320C LU hydraulic excavators, 3066 engine (April 2004), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/XJBP7856.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "19 700 kg (43,400 lb)",
+      "si": 19700,
+      "appliesTo": "320C: reach boom, 2.9 m stick, 600 mm shoes",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), dimensions and weights p. 12",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "21 000 kg (46,300 lb)",
+      "si": 21000,
+      "appliesTo": "320C L: reach boom, 2.9 m stick, 800 mm shoes",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), dimensions and weights p. 12",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "103 kW (138 hp), ISO 9249",
+      "si": 103,
+      "appliesTo": "Cat 3066 T",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "107 kW (143 hp)",
+      "si": 107,
+      "appliesTo": "Cat 3066 T",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "6.37 L (389 in³)",
+      "si": 6.37,
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "6.72 m (22'0\")",
+      "si": 6720,
+      "appliesTo": "5.68 m reach boom, R2.9B stick, 1 m³ bucket",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), reach excavator working ranges p. 13",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "9.86 m (32'4\")",
+      "si": 9860,
+      "appliesTo": "5.68 m reach boom, R2.9B stick, 1 m³ bucket",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), reach excavator working ranges p. 13",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5.5 km/h (3.4 mph)",
+      "si": 5.5,
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "205 L/min (54.2 gal/min), maximum flow (2x)",
+      "si": 410,
+      "appliesTo": "Main implement system, two pumps; si is the total of both (2 x 205 L/min)",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "34 300 kPa (4,980 psi)",
+      "si": 34300,
+      "appliesTo": "Implements (full time) and travel",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "400 L (106 gal)",
+      "si": 400,
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "200 L (53 gal)",
+      "si": 200,
+      "appliesTo": "Hydraulic system including tank",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "102 mm (4.02 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "130 mm (5.12 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No engine derating required below 2300 m (7,500 ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing radius",
+      "value": "2750 mm (9'0\")",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), dimensions and weights p. 12",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Track gauge",
+      "value": "2200 mm (7'3\")",
+      "appliesTo": "Standard undercarriage",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), dimensions and weights p. 12",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Track gauge",
+      "value": "2380 mm (7'10\")",
+      "appliesTo": "Long undercarriage",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), dimensions and weights p. 12",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, long reach front",
+      "value": "22 680 kg (49,900 lb) total",
+      "appliesTo": "Long reach arrangement, total weight as printed; the specalog lists the long reach front for the 320C L with 800 mm shoes only",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), dimensions and weights p. 12",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum cutting height",
+      "value": "9.49 m (31'1\")",
+      "appliesTo": "5.68 m reach boom, R2.9B stick, 1 m³ bucket",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), reach excavator working ranges p. 13",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum digging depth, long stick",
+      "value": "7.66 m (25'1\")",
+      "appliesTo": "5.68 m reach boom, R3.9B stick, 1 m³ bucket",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), reach excavator working ranges p. 13",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum reach at ground level, long stick",
+      "value": "10.71 m (35'2\")",
+      "appliesTo": "5.68 m reach boom, R3.9B stick, 1 m³ bucket",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), reach excavator working ranges p. 13",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Maximum drawbar pull",
+      "value": "196 kN (44,040 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, swing",
+      "value": "25 000 kPa (3,625 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system maximum flow",
+      "value": "41 L/min (10.8 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system maximum pressure",
+      "value": "4120 kPa (600 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Boom cylinder bore × stroke",
+      "value": "120 mm × 1260 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Stick cylinder bore × stroke",
+      "value": "140 mm × 1430 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Bucket cylinder bore × stroke, B family",
+      "value": "120 mm × 1030 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Bucket cylinder bore × stroke, C family",
+      "value": "130 mm × 1150 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed",
+      "value": "11.5 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing torque",
+      "value": "61.8 kN·m (45,611 lb ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard track shoe, standard undercarriage",
+      "value": "600 mm (24 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard track shoe, long undercarriage",
+      "value": "800 mm (32 in) triple grouser",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "30 L (7.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "30 L (7.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Swing drive",
+      "value": "8 L (2.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drive (each)",
+      "value": "10 L (2.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "120 L (32 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), specifications p. 11",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Redesigned cab layout",
+      "text": "The specalog marks the operator station as a new feature, with redesigned consoles, automatic climate control and a sliding upper door window.",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), operator station p. 8",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Automatic boom and swing priority",
+      "text": "Work mode and power mode switches were eliminated; an automatic boom and swing priority function selects the mode from joystick movement.",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), operator station p. 8",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New compact monitor",
+      "text": "A new compact monitor displays language-based machine information to the operator.",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), operator station p. 8",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Extended service intervals",
+      "text": "Caterpillar states that 320C service and maintenance intervals were extended, and lists the hydraulic return filter as a capsule filter outside the tank.",
+      "source": {
+        "title": "320C/320C L Hydraulic Excavator specalog AEHQ9051 (2-03), serviceability p. 9",
+        "publisher": "Caterpillar specalog, hosted by MacAllister Rentals (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20240617091844/https://www.macallisterrentals.com/files/320C-320CL-Series-Spec-Sheet.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No genuine Cat part numbers are listed: no Caterpillar or Cat dealer parts list for 320C serial number prefixes was found. Confirm parts with the full serial number.",
+    "Caterpillar states no production years. The years shown rest on the oldest 320C parts manual found (June 2000) and a July 2007 trade report of the 320D L replacing the 320C L in North America; other markets may differ.",
+    "Many parts manual covers name several arrangements (320C, 320C L, LN, S, U, LU) for one prefix without saying which prefix is which arrangement.",
+    "The engine for prefixes AMC, CCD and ANB is not named on any cover checked, although every 320C parts manual found names the 3066.",
+    "Specifications come from the 2003 North and Latin American specalog; machines for other markets, and the U, LU, LN and S arrangements, may differ.",
+    "The prefix list is built from the manual covers checked and may be incomplete."
+  ],
+  "summary": "The Cat® 320C is the C Series 20-tonne hydraulic excavator, built from about 2000 to 2007 and sold as 320C, 320C L, LN, S, U and LU. Caterpillar's specalog lists a six-cylinder Cat 3066 T engine rated 103 kW (138 hp) net, meeting US Tier 2 and EU Stage II. MEK Parts supplies genuine Cat parts for the 320C, matched to the machine's serial number.",
+  "intro": "The Cat® 320C followed the 320B. The oldest 320C parts manual found is dated June 2000, and every 320C parts manual cover checked names the Cat 3066 engine. Specalog AEHQ9051 of February 2003 lists the turbocharged six-cylinder 3066 T with air-to-air aftercooler, 103 kW (138 hp) net, US Tier 2 and EU Stage II, and operating weights of 19 700 kg for the 320C on 600 mm shoes and 21 000 kg for the 320C L on 800 mm shoes, both with reach boom and 2.9 m stick. The specalog marks the operator station as new and describes automatic boom and swing priority in place of work and power mode switches, a compact monitor and extended service intervals. Caterpillar literature names 320C L, LN, S, U and LU arrangements besides the base machine, with over 30 serial number prefixes. Construction Equipment Guide reported on 3 July 2007 that the 320D L, with the Cat C6.4 ACERT engine, replaces the 320C L and the 320D LRR replaces the 320C LU.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 320C?",
+      "a": "The 320C and 320C L use the Cat 3066 T, a turbocharged six-cylinder diesel with 102 mm bore, 130 mm stroke and 6.37 L displacement. The specalog rates it 103 kW (138 hp) net and 107 kW (143 hp) gross, and states that the machine meets US Tier 2 and EU Stage II."
+    },
+    {
+      "q": "Which serial number prefixes does the 320C have?",
+      "a": "The Operation and Maintenance Manual SEBU7342-11 lists MAB, AMC, BDC, CCD and RAW for the 320C, and ANB, PAB, SBN and BER for the 320C L. Caterpillar parts manuals add further prefixes such as BPR, BRX, BBL, BCN, BDE, BEA, HBC, GNG, HKT, AKH, ALF, BCB, BDB, FBA, GAA, MAA and PAA for 320C and 320C L machines, BMZ for the 320C S, and CLM, CLZ, FBB, GAB, APA and ALX for the 320C U and 320C LU. Most of those covers do not say which arrangement each prefix belongs to."
+    },
+    {
+      "q": "When was the Cat 320C built?",
+      "a": "Caterpillar does not state production years. The oldest 320C parts manual found is dated June 2000, and the Construction Equipment Guide database starts its 320C data in 2001. In July 2007 that publication reported the 320D L replacing the 320C L in North America."
+    },
+    {
+      "q": "How heavy is a Cat 320C?",
+      "a": "The specalog AEHQ9051 gives 19 700 kg (43,400 lb) for the 320C with 600 mm shoes and 21 000 kg (46,300 lb) for the 320C L with 800 mm shoes, both with reach boom and 2.9 m stick. With a 3.9 m stick the figures are 20 000 kg and 21 200 kg; the long reach front of the 320C L weighs 22 680 kg in total."
+    },
+    {
+      "q": "What replaced the Cat 320C?",
+      "a": "The D Series. Construction Equipment Guide reported on 3 July 2007 that the 320D L replaces the 320C L and the 320D LRR replaces the 320C LU, both with the Cat C6.4 ACERT engine."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 320C?",
+      "a": "Yes, quoted per request. This reference does not yet list verified part numbers for the 320C, so send the full serial number or the part number. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 320C Excavator: Specs, Serial Prefixes, Parts",
+    "description": "Cat 320C and 320C L: 3066 T engine, specs, weights and serial number prefixes from Caterpillar literature. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

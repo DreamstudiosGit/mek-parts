@@ -99,6 +99,25 @@ In `COMBOS` (taxonomy.ts) eintragen und `content/combos/<land>--<branche>.json` 
 ### Neue Branche / Motor / Maschinentyp / Kategorie / Ratgeber
 Analog: Taxonomie ergänzen, JSON-Datei anlegen, validieren.
 
+### Maschinen-Referenz: Modellfamilie, Modellgeneration, Teilenummern
+Die Referenz („Model histories“, Teilenummern-Register, Seriennummern-Präfix-Suche) braucht **keinen** Eintrag in der Taxonomie – eine neue Datei ist eine neue Seite.
+
+| Datei | Seite | Inhalt |
+|---|---|---|
+| `content/families/cat-320.json` | `/machines/excavators/cat-320/` | Modellreihe: Meilensteine, Fakten, FAQ, offene Punkte |
+| `content/models/320d.json` | `/machines/excavators/cat-320/320d/` | Generation: Baujahre, Motoren, Seriennummern-Präfixe, technische Daten, Änderungen zum Vorgänger, belegte Teilenummern |
+| – (wird abgeleitet) | `/part-numbers/1r-1808/` | Teilenummer mit allen Generationen, für die sie belegt ist |
+| – (wird abgeleitet) | `/serial-number-prefixes/` | alle belegten Präfixe mit Modellgeneration |
+
+- Schema mit Kommentar zu jedem Feld: `src/lib/content/kb-schema.ts`. Lader und abgeleitete Indizes: `src/lib/content/kb.ts`.
+- Eine Teilezuordnung steht **einmal**, in der Modelldatei unter `parts`, mit ihrer Quelle. Das Register, die Präfix-Suche, der Generationenvergleich und die Teile-Matrix der Familie entstehen daraus beim Build.
+- Recherche-Regeln: `docs/kb-research-brief.md`. Kurz: keine Zahl, kein Präfix und keine Teilenummer ohne geöffnete Quelle; fehlt ein Beleg, bleibt das Feld leer und der Punkt kommt in `dataGaps` (wird auf der Seite als „What could not be verified“ gezeigt).
+- `demand` trennt belegte Nachfrage von Erfahrungswissen: `scheduled` (Wartungsplan/PM-Kit), `documented` (Quelle belegt die Nachfrage), `typical` (typisches Verschleiß- oder Reparaturteil – Nummer belegt, Häufigkeit angenommen).
+- Prüfen: `npm run validate:content` (Schema plus Querprüfungen: Familie vorhanden, Vorgänger/Nachfolger auflösbar, Präfixe der Teile auf der Modellseite belegt).
+- Stand Dezember 2026: zehn Modellfamilien (320, 336, 305 CR, 950, 966, D6, D8, 420, 777, 140). Jede wurde nach der Recherche von einem zweiten Prüfer gegen die geöffneten Quellen kontrolliert; die dabei verschärften Regeln stehen in Abschnitt 7 des Recherche-Briefings (Baujahre nur mit Beleg, Vorgänger/Nachfolger nur, wenn eine Quelle das Paar nennt, verschobene Tabellenzeilen werden weggelassen).
+- PDF-Tabellen lesen: `python -I scripts/pdfpage.py info|text|png …` (braucht `pypdfium2`). Tabellen mit Teilenummern immer als Bild rendern und ansehen, nicht nur den extrahierten Text verwenden.
+- `KB_SKIP_INVALID=1 npm run build` überspringt ungültige Referenz-Dateien für eine Vorschau. Für die Veröffentlichung immer ohne diese Variable bauen.
+
 ### Grundregeln für Inhalte
 - Jede Zahl, jeder Name, jede Modell-Motor-Zuordnung braucht eine Quelle (`source`), die man selbst geöffnet hat. Keine Wikipedia.
 - Über MEK Parts nur die freigegebenen Aussagen (siehe `docs/research-brief.md`, Abschnitt 1).
@@ -120,3 +139,4 @@ Empfohlen: Unterverzeichnisse (`/es/`, `/fr/`, `/ar/`, `/pt/`) mit einem `[local
 - **robots.txt** erlaubt Such- und KI-Crawler ausdrücklich.
 - **Interne Verlinkung als Matrix:** Land ↔ Branche ↔ Maschinentyp ↔ Motor ↔ Teilekategorie.
 - **Suche** (Strg+K) nach Teilenummer, Modell, Motor, Land – Teilenummern führen direkt in eine vorausgefüllte Anfrage.
+- **Maschinen-Referenz:** Modellgenerationen als `ProductModel` (mit Vorgänger/Nachfolger und Kenndaten als `PropertyValue`), Teilenummern als `Product` mit `mpn` und `isAccessoryOrSparePartFor`, dazu `TechArticle` mit Quellenliste. Schreibweisen wie „320DL“, Seriennummern-Präfixe und Teilenummern ohne Bindestrich sind in Suche und Text auffindbar. Eigene Sitemap `part-numbers.xml`.

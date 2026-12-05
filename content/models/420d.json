@@ -1,0 +1,548 @@
+{
+  "slug": "420d",
+  "family": "cat-420",
+  "machineType": "backhoe-loaders",
+  "designation": "420D",
+  "fullName": "Cat 420D Backhoe Loader",
+  "generation": "D Series",
+  "order": 10,
+  "aliases": [
+    "420D IT",
+    "420 D",
+    "CAT 420 D",
+    "Cat 420D",
+    "420DIT",
+    "Caterpillar 420D"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2001,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Rental Equipment Register reported the new D Series with the 420D on 1 January 2001. Caterpillar publishes no production years, and no source dates the changeover to the 420E.",
+    "sources": [
+      {
+        "title": "Cat Breaks New Ground with D-Series Backhoes (1 January 2001)",
+        "publisher": "Rental Equipment Register",
+        "url": "https://www.rermag.com/mag/article/20943574/cat-breaks-new-ground-with-d-series-backhoes",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": {
+    "designation": "420E",
+    "slug": "420e"
+  },
+  "variants": [
+    {
+      "name": "420D IT",
+      "text": "Integrated toolcarrier loader version, covered by the same specalog AEHQ5577-01 as the single-tilt 420D.",
+      "region": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat 3054C DIT",
+      "engineSlug": null,
+      "power": "66 kW (89 hp) net, SAE J1349; 67 kW (90 hp) ISO 9249",
+      "displacement": "4.4 L (268 in³)",
+      "emissions": "U.S. EPA Tier 2 / EU Stage II",
+      "appliesTo": "420D/420D IT specalog AEHQ5577-01 (2004)",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3054",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "Prefix BLN in parts manuals SEBP3204 and SEBP3510 (engine prefix 7BJ)",
+      "source": {
+        "title": "Parts Manual 420D Backhoe Loader, SEBP3510-73 (January 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP3510.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "MBH",
+      "appliesTo": "420D",
+      "engine": null,
+      "note": "MBH 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 416D, 420D, 424D, 428D, 430D, 432D, 442D Backhoe Loaders, SEBU7821-08 (January 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7821.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FDP",
+      "appliesTo": "420D",
+      "engine": null,
+      "note": "FDP 18400-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 416D, 420D, 424D, 428D, 430D, 432D, 442D Backhoe Loaders, SEBU7821-08 (January 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7821.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BKC",
+      "appliesTo": "420D",
+      "engine": null,
+      "note": "BKC 920-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 416D, 420D, 424D, 428D, 430D, 432D, 442D Backhoe Loaders, SEBU7821-08 (January 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7821.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BLN",
+      "appliesTo": "420D",
+      "engine": "Cat 3054 (engine prefix 7BJ)",
+      "note": "BLN 10300-UP in the Operation and Maintenance Manual; parts manuals SEBP3204 (BLN1-4543) and SEBP3510 (BLN4544-10299) cover the earlier serials",
+      "source": {
+        "title": "Operation and Maintenance Manual 416D, 420D, 424D, 428D, 430D, 432D, 442D Backhoe Loaders, SEBU7821-08 (January 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7821.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BMC",
+      "appliesTo": "420D",
+      "engine": null,
+      "note": "BMC 1060-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 416D, 420D, 424D, 428D, 430D, 432D, 442D Backhoe Loaders, SEBU7821-08 (January 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7821.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "7150 kg (15,772 lb), nominal",
+      "si": 7150,
+      "appliesTo": "420D/420D IT specalog, nominal configuration",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "66 kW (89 hp), SAE J1349",
+      "si": 66,
+      "appliesTo": "Cat 3054C DIT at 2200 rpm",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "69 kW (93 hp), SAE J1995",
+      "si": 69,
+      "appliesTo": "Cat 3054C DIT",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "4.4 L (268 in³)",
+      "si": 4.4,
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "4390 mm (14 ft 5 in)",
+      "si": 4390,
+      "appliesTo": "Backhoe, standard stick",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "0.96 m³ (1.25 yd³)",
+      "si": 0.96,
+      "appliesTo": "Loader bucket, general purpose",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "65.4 kN (14,712 lb)",
+      "si": 65.4,
+      "appliesTo": "Backhoe bucket dig force, standard stick",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "32.8 kph (20.4 mph)",
+      "si": 32.8,
+      "appliesTo": "Power shuttle, forward 4th, 2WD with 19.5 x 24 rear tyres",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "163 L/min (43 gal/min)",
+      "si": 163,
+      "appliesTo": "At 2200 rpm",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "22 754 kPa (3,300 psi)",
+      "si": 22754,
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "128.7 L (34 gal)",
+      "si": 128.7,
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "79 L (21 gal)",
+      "si": 79,
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 127 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net peak torque at 1400 rpm",
+      "value": "381 N·m (281 lb ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, maximum",
+      "value": "9800 kg (21,605 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Dig depth, E-stick extended",
+      "value": "5510 mm (18 ft 1 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Reach from swing pivot, standard stick",
+      "value": "5650 mm (18 ft 6 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Bucket rotation",
+      "value": "205°",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick dig force, standard stick",
+      "value": "38.2 kN (8,593 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Loader bucket breakout force",
+      "value": "45.1 kN (10,131 lb)",
+      "appliesTo": "Single-tilt loader",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Loader bucket breakout force",
+      "value": "47 kN (10,564 lb)",
+      "appliesTo": "IT loader with quick coupler",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Loader lift capacity at full height",
+      "value": "2896 kg (6,385 lb)",
+      "appliesTo": "Single-tilt loader",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Loader bucket width, general purpose",
+      "value": "2262 mm (89 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Auto-Shift (optional), forward 5th",
+      "value": "32 kph (20 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil with filter",
+      "value": "7.6 L (2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "38 L (10 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Rear axle",
+      "value": "24.2 L (6.4 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission, AWD power shuttle",
+      "value": "18.2 L (4.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), specifications pp. 16-17",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Pilot joystick controls on the 420D",
+      "text": "Rental Equipment Register reported in 2001 that the 420D and 430D have standard pilot-operated excavator-style joystick controls, with a pattern changer available.",
+      "source": {
+        "title": "Cat Breaks New Ground with D-Series Backhoes (1 January 2001)",
+        "publisher": "Rental Equipment Register",
+        "url": "https://www.rermag.com/mag/article/20943574/cat-breaks-new-ground-with-d-series-backhoes",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Bucket rotation of 205 degrees",
+      "text": "The D Series backhoe bucket rotates 205 degrees, which the same report gives as 40 degrees more than the C Series predecessor.",
+      "source": {
+        "title": "Cat Breaks New Ground with D-Series Backhoes (1 January 2001)",
+        "publisher": "Rental Equipment Register",
+        "url": "https://www.rermag.com/mag/article/20943574/cat-breaks-new-ground-with-d-series-backhoes",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Cat 3054C DIT for Tier 2",
+      "text": "The 2004 specalog describes the 3054C DIT as new and states that it meets U.S. EPA Tier 2 and EU Stage II.",
+      "source": {
+        "title": "420D/420D IT Backhoe Loader specalog AEHQ5577-01 (3-04), 3054C DIT engine p. 10",
+        "publisher": "Caterpillar specalog, hosted by aspendigger.com",
+        "url": "https://aspendigger.com/wp-content/uploads/2017/02/420D-IT-Backhoe-Loader.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No Caterpillar Parts Reference Guide for the 420D is available, so no genuine part numbers are listed for this generation.",
+    "The specalog of 2004 names the Cat 3054C DIT, while parts manuals for prefix BLN name the Cat 3054. Which engine a machine has depends on the serial number.",
+    "The Operation and Maintenance Manual SEBU7821 lists BKC, BLN, BMC and FDP only from a mid-range serial number upward; earlier serials of these prefixes are covered by other manuals.",
+    "Caterpillar does not publish production years for the 420D, and no source dates the changeover to the 420E.",
+    "No source names the model the 420D replaced. The 2001 trade report only compares the D Series with its unnamed C Series predecessor."
+  ],
+  "summary": "The Cat® 420D is the D Series center-pivot backhoe loader that trade press reported as new in January 2001. Caterpillar's 2004 specalog lists a Cat 3054C DIT engine rated 66 kW (89 hp) net and meeting U.S. EPA Tier 2, with 7150 kg nominal operating weight. MEK Parts supplies genuine Cat parts for the 420D and 420D IT, matched by serial number prefix.",
+  "intro": "The Cat® 420D came with Caterpillar's D Series backhoe loaders, reported by Rental Equipment Register in January 2001. The report highlights standard pilot-operated joystick controls on the 420D and 430D and a backhoe bucket rotation of 205 degrees, 40 degrees more than the C Series it followed. The specalog AEHQ5577-01 of 2004 covers the 420D and the 420D IT with integrated toolcarrier loader. It lists the Cat 3054C DIT engine, which Caterpillar describes as new and Tier 2 compliant, with 66 kW (89 hp) net power, a 4390 mm standard dig depth, a 0.96 m³ general purpose loader bucket and a 163 L/min load-sensing pump. Caterpillar parts manuals for the early prefix BLN name the Cat 3054 instead, so the engine depends on the serial number. The Operation and Maintenance Manual SEBU7821 lists five 420D prefixes: MBH, FDP, BKC, BLN and BMC. The 420E followed as the next generation.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 420D backhoe loader?",
+      "a": "The 2004 specalog AEHQ5577-01 lists the Cat 3054C DIT, a 4.4 L engine rated 66 kW (89 hp) net and meeting U.S. EPA Tier 2. Parts manuals for the early prefix BLN name the Cat 3054, so check the serial number before ordering engine parts."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 420D have?",
+      "a": "Operation and Maintenance Manual SEBU7821-08 lists MBH 1-UP, FDP 18400-UP, BKC 920-UP, BLN 10300-UP and BMC 1060-UP for the 420D. Parts manuals add the earlier BLN serial ranges 1-4543 and 4544-10299."
+    },
+    {
+      "q": "How deep does a Cat 420D dig?",
+      "a": "Caterpillar's specalog gives 4390 mm (14 ft 5 in) with the standard stick and 5510 mm (18 ft 1 in) with the E-stick extended."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 420D?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 420D and 420D IT, quoted per request. Because the engine and many parts depend on the serial prefix, send the full serial number with the request. Price, availability and lead time are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 420D Backhoe Loader: Specs, Serial Prefixes, Parts",
+    "description": "Cat 420D and 420D IT backhoe loader: 3054C engine, specs from the Caterpillar specalog and serial prefixes. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

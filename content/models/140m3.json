@@ -1,0 +1,579 @@
+{
+  "slug": "140m3",
+  "family": "cat-140",
+  "machineType": "motor-graders",
+  "designation": "140M3",
+  "fullName": "Cat 140M3 Motor Grader",
+  "generation": "M Series 3",
+  "order": 60,
+  "aliases": [
+    "140M Series 3",
+    "140 M3",
+    "140M3 AWD",
+    "CAT 140M3",
+    "140M III",
+    "140-M3"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2014,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "The start year is the date of the earliest Caterpillar M Series 3 brochure available, AEHQ7144 of January 2014. Caterpillar publishes no production years, and no end year is known.",
+    "sources": [
+      {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "140M3 AWD",
+      "text": "All-wheel-drive version with 156-203 kW net AWD power range and 20 827 kg typically equipped operating weight.",
+      "region": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9.3 ACERT",
+      "engineSlug": "c9-3",
+      "power": "149 kW (200 hp) net base power, 1st gear; VHP Plus 149-188 kW",
+      "displacement": "9.3 L (567.5 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage IV",
+      "appliesTo": "140M3 and 140M3 AWD",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "N9M",
+      "appliesTo": "140M3",
+      "engine": null,
+      "note": "N9M 1-UP (140M3)",
+      "source": {
+        "title": "Operation and Maintenance Manual 140, 150, 160, 12M Series 3, 140M Series 3, 160M Series 3 Motor Graders, SEBU9017-21 (April 2025), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9017.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "N9D",
+      "appliesTo": "140M3",
+      "engine": null,
+      "note": "N9D 1-UP (140M3)",
+      "source": {
+        "title": "Operation and Maintenance Manual 140, 150, 160, 12M Series 3, 140M Series 3, 160M Series 3 Motor Graders, SEBU9017-21 (April 2025), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9017.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "N9G",
+      "appliesTo": "140M3",
+      "engine": null,
+      "note": "N9G 1-UP (140M3)",
+      "source": {
+        "title": "Operation and Maintenance Manual 140, 150, 160, 12M Series 3, 140M Series 3, 160M Series 3 Motor Graders, SEBU9017-21 (April 2025), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9017.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "N9J",
+      "appliesTo": "140M3",
+      "engine": null,
+      "note": "N9J 1-UP (140M3)",
+      "source": {
+        "title": "Operation and Maintenance Manual 140, 150, 160, 12M Series 3, 140M Series 3, 160M Series 3 Motor Graders, SEBU9017-21 (April 2025), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9017.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "19 935 kg (43,950 lb)",
+      "si": 19935,
+      "appliesTo": "140M3, typically equipped: push block, transmission guard, rear ripper/scarifier, 14.0R24 tires",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "20 827 kg (45,917 lb)",
+      "si": 20827,
+      "appliesTo": "140M3 AWD, typically equipped",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "149 kW (200 hp), base power 1st gear",
+      "si": 149,
+      "appliesTo": "C9.3 ACERT, ISO 9249",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "9.3 L (567.5 in³)",
+      "si": 9.3,
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3.7 m (12 ft)",
+      "si": 3700,
+      "appliesTo": "Standard moldboard",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "46.6 km/h (29.0 mph) forward",
+      "si": 46.6,
+      "appliesTo": "14.0R24 tires, no slip",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "210 L/min (55.7 gal/min)",
+      "si": 210,
+      "appliesTo": "Measured at 2,150 rpm",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "24 150 kPa (3,500 psi)",
+      "si": 24150,
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "394 L (104 gal)",
+      "si": 394,
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "100 L (26.4 gal)",
+      "si": 100,
+      "appliesTo": "Hydraulic system total",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "VHP Plus range, net",
+      "value": "149-188 kW (200-252 hp)",
+      "appliesTo": "VHP Plus is standard",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "AWD range, net",
+      "value": "156-203 kW (210-272 hp)",
+      "appliesTo": "140M3 AWD",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "115 mm × 149 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum torque (VHP Plus)",
+      "value": "1247 N·m (920 lb-ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum torque (AWD on)",
+      "value": "1355 N·m (1,000 lb-ft)",
+      "appliesTo": "140M3 AWD",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Rated speed",
+      "value": "2,000 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Derating altitude",
+      "value": "3050 m (10,000 ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Gross vehicle weight, base",
+      "value": "17 323 kg (38,191 lb)",
+      "appliesTo": "140M3",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Gross vehicle weight, base",
+      "value": "18 316 kg (40,380 lb)",
+      "appliesTo": "140M3 AWD",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Gross vehicle weight, maximum",
+      "value": "25 013 kg (55,144 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "APECS, direct drive, powershift, 8 forward / 6 reverse",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Service brakes",
+      "value": "Multiple oil disc, 23 000 cm² surface area",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Circuit / pump type",
+      "value": "Parallel circuit, variable piston pump",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Cutting edge",
+      "value": "152 mm wide × 16 mm thick",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "End bit",
+      "value": "152 mm wide × 16 mm thick",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Ripping depth, maximum",
+      "value": "426 mm (16.8 in)",
+      "appliesTo": "Rear ripper, 5 shank holders",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum depth of cut",
+      "value": "715 mm (28.1 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "30.0 L (7.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "57.0 L (15.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "64.0 L (16.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission / differential / final drives",
+      "value": "70.0 L (18.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Tandem housing (each)",
+      "value": "76.0 L (20.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid",
+      "value": "22.0 L (5.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), 140M3 specifications pp. 23-26",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Tier 4 Final with SCR",
+      "text": "Caterpillar added Selective Catalytic Reduction to the existing aftertreatment to meet U.S. EPA Tier 4 Final and EU Stage IV; it uses diesel exhaust fluid filled from ground level.",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), p. 7",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Economy Mode",
+      "text": "A standard Economy Mode was introduced to run the engine in its most efficient speed range and reduce fuel use.",
+      "source": {
+        "title": "M Series 3 Motor Graders 12M3/140M3/160M3 brochure, AEHQ7144 (01-2014), p. 8 and 18",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10081651",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Base power against the 140M2",
+      "text": "Base net power in first gear is 149 kW, against 144 kW in the Tier 4 Interim 140M2 specalog AEHQ6111-04.",
+      "source": {
+        "title": "140M2/140M2 AWD Motor Graders specalog, AEHQ6111-04 (05-2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20130824-40060-35056",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No Caterpillar Parts Reference Guide for the 140M3 is available, so no part numbers are listed yet.",
+    "Caterpillar does not publish production years; the start year rests on the January 2014 brochure date and no end year is known.",
+    "The Operation and Maintenance Manual cover lists four 140M3 prefixes without saying which belong to the AWD version.",
+    "Caterpillar later sold an unlettered 140 with a C9.3 engine, listed in the same manual; no source states that it replaced the 140M3.",
+    "No source states that the 140M3 replaced the 140M2. The available 140M2 specalog is dated May 2018, after the January 2014 M Series 3 brochure."
+  ],
+  "summary": "The Cat® 140M3 is the M Series 3 motor grader that Caterpillar documented from 2014. It is powered by a Cat C9.3 ACERT engine meeting U.S. EPA Tier 4 Final and EU Stage IV, rated 149 kW (200 hp) net in first gear with VHP Plus up to 188 kW. An AWD version was offered. MEK Parts supplies genuine Cat parts for the 140M3 and 140M3 AWD, quoted per request.",
+  "intro": "The Cat® 140M3 is the M Series 3 version of the 140 motor grader. Caterpillar's M Series 3 brochure of January 2014 lists the C9.3 ACERT engine with Selective Catalytic Reduction added to the existing aftertreatment, so the machine meets U.S. EPA Tier 4 Final and EU Stage IV and carries a 22 L diesel exhaust fluid tank. Base net power is 149 kW (200 hp), against 144 kW in the Tier 4 Interim 140M2 specalog, with VHP Plus standard up to 188 kW and an AWD range of 156 to 203 kW. The brochure gives a 3.7 m (12 ft) moldboard, a top speed of 46.6 km/h, a 394 L fuel tank and 19 935 kg typically equipped operating weight (20 827 kg for the AWD). The Operation and Maintenance Manual SEBU9017 lists the 140M3 with serial prefixes N9M, N9D, N9G and N9J, in the same manual as the later unlettered 140, 150 and 160.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 140M3?",
+      "a": "The 140M3 uses the Cat C9.3 ACERT, a 9.3 L six-cylinder engine with 115 mm bore and 149 mm stroke. Caterpillar rates it 149 kW (200 hp) net in first gear and up to 188 kW with the standard VHP Plus, meeting U.S. EPA Tier 4 Final and EU Stage IV."
+    },
+    {
+      "q": "Which serial number prefixes does the 140M3 have?",
+      "a": "Operation and Maintenance Manual SEBU9017-21 (April 2025) lists N9M, N9D, N9G and N9J for the 140M3. The cover does not say which of them are AWD machines."
+    },
+    {
+      "q": "Does the 140M3 need diesel exhaust fluid?",
+      "a": "Yes. The M Series 3 adds Selective Catalytic Reduction to meet Tier 4 Final and Stage IV, so it needs diesel exhaust fluid meeting ISO 22241-1. The brochure lists a 22 L DEF tank."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 140M3?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 140M3 and 140M3 AWD, quoted per request. No part numbers are listed on this page yet, so send the part number or full serial number. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 140M3 Motor Grader: Specs, Serial Prefixes",
+    "description": "Cat 140M3 and 140M3 AWD motor grader: C9.3 ACERT Tier 4 Final engine, specs and serial prefixes N9M, N9D, N9G, N9J. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

@@ -1,0 +1,744 @@
+{
+  "slug": "d6t",
+  "family": "cat-d6",
+  "machineType": "dozers",
+  "designation": "D6T",
+  "fullName": "Cat D6T Track-Type Tractor",
+  "generation": "T Series",
+  "order": 30,
+  "aliases": [
+    "D6T XL",
+    "D6T XW",
+    "D6T LGP",
+    "D6T VPAT",
+    "D6T WH",
+    "CAT D6 T",
+    "D6T XL VPAT",
+    "D6T LGP VPAT"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": 2019,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "No launch year is documented. The end year rests on trade press of January 2019, which reported that the new D6 replaces the D6T; Caterpillar's D6T specalog AEHQ7968 is dated November 2016.",
+    "sources": [
+      {
+        "title": "New CAT D6 debuts world's first high drive electric drive dozer (29 January 2019)",
+        "publisher": "Canadian Mining & Energy",
+        "url": "https://www.miningandenergy.ca/read/new-cat-d6-debuts-worlds-first-high-drive-electric-drive-dozer",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": {
+    "designation": "D6",
+    "slug": "d6-next-gen"
+  },
+  "variants": [
+    {
+      "name": "D6T XL",
+      "text": "Extra-long track arrangement; 21 382 kg with SU blade in Build 19.",
+      "region": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6T XW",
+      "text": "Wide-gauge arrangement (2032 mm track gauge); 22 185 kg with SU blade in Build 19.",
+      "region": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6T LGP",
+      "text": "Low ground pressure arrangement; 23 299 kg with S blade in Build 19.",
+      "region": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6T VPAT",
+      "text": "Variable pitch angle tilt blade offered on XL, XW and LGP; 24 060 kg as XL VPAT.",
+      "region": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6T WH",
+      "text": "Waste Handler arrangement with guarding, waste undercarriage and landfill blades; 23 429 kg as XL SU.",
+      "region": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9.3 ACERT",
+      "engineSlug": "c9-3",
+      "power": "161 kW (215 hp) net, ISO 9249/SAE J1349 at 2,200 rpm",
+      "displacement": "9.3 L (567 in³)",
+      "emissions": "U.S. EPA Tier 4 Final",
+      "appliesTo": "D6T Build Number 19, North America (specalog AEHQ7968)",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C9",
+      "engineSlug": "c9",
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "D6T XL, XW, LGP prefixes TSM, WLM, JRW (parts manual SEBP5814)",
+      "source": {
+        "title": "Parts Manual D6T Track-Type Tractor XL, XW, LGP, SEBP5814-16 (June 2016), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5814.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "GMK",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "GMK 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TSM",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "TSM 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "SLJ",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "SLJ 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "WLM",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "WLM 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ZJB",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "ZJB 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JRW",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "JRW 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "DTD",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "DTD 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JZC",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "JZC 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RCW",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "RCW 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RRK",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "RRK 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "KSB",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "KSB 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "EJJ",
+      "appliesTo": "D6T",
+      "engine": null,
+      "note": "EJJ 1-UP (D6T)",
+      "source": {
+        "title": "Operation and Maintenance Manual D6T Track-Type Tractor, SEBU8548-15 (March 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TSM",
+      "appliesTo": "D6T XL, XW, LGP",
+      "engine": "C9 (engine prefixes MME, MYE)",
+      "note": "TSM1-UP (Machine); parts manual SEBP5814-16, 'Powered by C9 engine'",
+      "source": {
+        "title": "Parts Manual D6T Track-Type Tractor XL, XW, LGP, SEBP5814-16 (June 2016), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5814.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "WLM",
+      "appliesTo": "D6T XL, XW, LGP",
+      "engine": "C9 (engine prefixes MME, MYE)",
+      "note": "WLM1-UP (Machine); parts manual SEBP5814-16, 'Powered by C9 engine'",
+      "source": {
+        "title": "Parts Manual D6T Track-Type Tractor XL, XW, LGP, SEBP5814-16 (June 2016), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5814.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JRW",
+      "appliesTo": "D6T XL, XW, LGP",
+      "engine": "C9 (engine prefixes MME, MYE)",
+      "note": "JRW1-UP (Machine); parts manual SEBP5814-16, 'Powered by C9 engine'",
+      "source": {
+        "title": "Parts Manual D6T Track-Type Tractor XL, XW, LGP, SEBP5814-16 (June 2016), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5814.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "21 382 kg (47,138 lb)",
+      "si": 21382,
+      "appliesTo": "D6T XL with SU blade, Build 19",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "22 185 kg (48,909 lb)",
+      "si": 22185,
+      "appliesTo": "D6T XW with SU blade, Build 19",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "23 299 kg (51,385 lb)",
+      "si": 23299,
+      "appliesTo": "D6T LGP with S blade, Build 19",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "161 kW (215 hp), ISO 9249/SAE J1349 at 2,200 rpm",
+      "si": 161,
+      "appliesTo": "C9.3 ACERT, Build 19",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "189 kW (253 hp), SAE J1995 at 1,200 rpm",
+      "si": 189,
+      "appliesTo": "C9.3 ACERT, Build 19",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "9.3 L (567 in³)",
+      "si": 9.3,
+      "appliesTo": "C9.3 ACERT",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "5.55 m³ (7.26 yd³)",
+      "si": 5.55,
+      "appliesTo": "6 SU blade, XL",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3261 mm (10.7 ft)",
+      "si": 3261,
+      "appliesTo": "6 SU blade, XL",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "11.61 km/h (7.21 mph) forward, 3.0",
+      "si": 11.61,
+      "appliesTo": "D6T Build 19",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "368 L (97.2 gal)",
+      "si": 368,
+      "appliesTo": "D6T Build 19",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "115 mm × 149 mm (4.5 in × 5.9 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine power, ISO 14396",
+      "value": "187 kW (251 hp) at 1,200 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, XL VPAT",
+      "value": "24 060 kg (53,042 lb)",
+      "appliesTo": "D6T XL VPAT",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, XW VPAT",
+      "value": "24 515 kg (54,045 lb)",
+      "appliesTo": "D6T XW VPAT",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, LGP VPAT",
+      "value": "24 733 kg (54,526 lb)",
+      "appliesTo": "D6T LGP VPAT",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "6 SU blade, XW: capacity / width",
+      "value": "5.64 m³ (7.38 yd³) / 3562 mm",
+      "appliesTo": "D6T XW",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "6 VPAT blade, XL: capacity / width",
+      "value": "4.64 m³ (6.07 yd³) / 3880 mm",
+      "appliesTo": "D6T XL VPAT",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "6S blade, LGP: capacity / width",
+      "value": "3.79 m³ (4.96 yd³) / 4063 mm",
+      "appliesTo": "D6T LGP",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Drawbar pull, 1.0 forward",
+      "value": "447 kN (100,489 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Ripper maximum penetration",
+      "value": "579 mm (22.8 in), fixed parallelogram, 3 pockets",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Implement pump output",
+      "value": "205 L/min (54 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum operating pressure",
+      "value": "19 300 kPa non-VPAT; 21 550 kPa VPAT",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Steering maximum operating pressure",
+      "value": "40 000 kPa (5,800 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "1880 mm XL; 2032 mm XW",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "17.1 L (4.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "46 L (12.2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "24.6 L (6.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Power train",
+      "value": "148 L (39.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drives (each)",
+      "value": "13.5 L (3.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "62.5 L (16.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Four-speed automatic transmission (Build 19)",
+      "text": "The 2016 specalog describes a new fully automatic four-speed transmission with lock-up clutch torque divider and full-time Auto Shift.",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Tier 4 Final C9.3 ACERT",
+      "text": "Build 19 uses a Cat C9.3 ACERT meeting U.S. EPA Tier 4 Final, with a 17.1 L DEF tank for selective catalytic reduction.",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Cat GRADE technology",
+      "text": "The 2016 specalog lists Cat GRADE with Slope Assist as standard and GRADE with 3D and AccuGrade as options.",
+      "source": {
+        "title": "D6T Track-Type Tractor specalog AEHQ7968 (11-2016), Build Number 19, North America",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-58217-32233",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No Caterpillar Parts Reference Guide for the D6T is documented in the sources used, so no part numbers are listed yet.",
+    "The D6T launch year is not documented in the sources used; trade-press and database dates disagree.",
+    "Specifications are from the 2016 Build 19 Tier 4 Final specalog; earlier D6T builds with the C9 engine differ in power and equipment.",
+    "The Operation and Maintenance Manual cover lists 12 prefixes without arrangement; only TSM, WLM and JRW are tied to XL, XW and LGP by a parts manual.",
+    "None of the sources used here states which model the D6T replaced, so no predecessor is named."
+  ],
+  "summary": "The Cat® D6T is the T Series medium track-type tractor of the D6 line, replaced by the current D6 from 2019 according to trade press. It was built in XL, XW and LGP arrangements; the 2016 Build 19 version has a Cat C9.3 ACERT engine rated 161 kW (215 hp) net for U.S. EPA Tier 4 Final. MEK Parts supplies genuine Cat parts for the D6T on request by serial number.",
+  "intro": "The Cat® D6T is the T Series D6. Caterpillar's Operation and Maintenance Manual SEBU8548 covers it under 12 serial number prefixes, and the parts manual SEBP5814 for the XL, XW and LGP names a C9 engine for prefixes TSM, WLM and JRW. The 2016 specalog AEHQ7968 describes Build 19 for North America: a C9.3 ACERT engine meeting U.S. EPA Tier 4 Final, 161 kW (215 hp) net, a new fully automatic four-speed transmission with lock-up clutch torque divider, and operating weights from 21 382 kg (XL SU) to 24 733 kg (LGP VPAT). VPAT blades and a Waste Handler arrangement were offered. In January 2019 trade press reported that the new D6, with a C9.3B engine and the same 161 kW net rating, replaces the D6T.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat D6T?",
+      "a": "The 2016 Build 19 specalog lists a Cat C9.3 ACERT, 9.3 L, rated 161 kW (215 hp) net and meeting U.S. EPA Tier 4 Final. The parts manual SEBP5814 for prefixes TSM, WLM and JRW names a C9 engine, so the engine depends on the build and serial number prefix."
+    },
+    {
+      "q": "Which serial number prefixes does the D6T have?",
+      "a": "Operation and Maintenance Manual SEBU8548-15 lists GMK, TSM, SLJ, WLM, ZJB, JRW, DTD, JZC, RCW, RRK, KSB and EJJ for the D6T. Parts manual SEBP5814 ties TSM, WLM and JRW to the XL, XW and LGP with C9 engine."
+    },
+    {
+      "q": "What replaced the Cat D6T?",
+      "a": "Trade press in January 2019 reported that the new Cat D6, with a C9.3B engine and four-speed automatic transmission, replaces the D6T, together with the electric-drive D6 XE."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a D6T?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the D6T, quoted per request. No part numbers are listed here yet, so send the part number or the full serial number for an exact match. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat D6T Dozer: Specs, Serial Prefixes, Parts",
+    "description": "Cat D6T XL, XW and LGP: C9.3 ACERT engine, specs, serial number prefixes and what replaced it. Genuine Cat parts on request from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

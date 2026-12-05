@@ -1,0 +1,711 @@
+{
+  "slug": "320e",
+  "family": "cat-320",
+  "machineType": "excavators",
+  "designation": "320E",
+  "fullName": "Cat 320E Hydraulic Excavator",
+  "generation": "E Series",
+  "order": 50,
+  "aliases": [
+    "320EL",
+    "320E L",
+    "CAT 320 E",
+    "Cat 320E",
+    "320E RR",
+    "320E LRR",
+    "320ELRR",
+    "320E L RR"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2011,
+    "to": 2015,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Start: Caterpillar's publication catalogue files the 320E under model year 2011 (Tier 4 Interim, North America); the European launch was reported in July 2012. End: no source states when production stopped; 2015 is the launch year of the successor 320F (specalog dated 10-2015, trade report 2 December 2015), an inference, not a Caterpillar statement.",
+    "sources": [
+      {
+        "title": "Cat Publications Online: search results for \"320E\" (parts manual SEBP5668 and related listings)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/en-US/Search?category=Equipment&prodFamily=Excavators",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "E-Series Mid-Weight Crawler Excavators (26 July 2012)",
+        "publisher": "Government Fleet",
+        "url": "https://www.government-fleet.com/297617/e-series-mid-weight-crawler-excavators",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 32",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Caterpillar 320F Hydraulic Excavator Called \"Low-Cost-Per-Hour\" Machine (2 December 2015)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/crawler-excavators/product/10751043/caterpillar-inc-caterpillar-320f-hydraulic-excavator-called-low-cost-per-hour-machine",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "320D",
+    "slug": "320d"
+  },
+  "successor": {
+    "designation": "320F",
+    "slug": "320f"
+  },
+  "variants": [
+    {
+      "name": "320E",
+      "text": "Standard-undercarriage arrangement. Caterpillar covers it in one parts manual together with the 320E L (serial number prefixes SXE, KLT, LAK, AWS).",
+      "region": null,
+      "source": {
+        "title": "Parts Manual SEBP5668-17, 320E & 320E L Excavators (preview cover)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/previews/SEBP5668.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320E L",
+      "text": "Long-undercarriage arrangement with 49 shoes, 8 track rollers and 2 carrier rollers per side. The Americas specalog AEHQ6441-02 is written for this version.",
+      "region": null,
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320E RR",
+      "text": "Reduced-radius arrangement. Caterpillar lists it in one parts manual with the 320E LRR (serial number prefixes LHN, MEW).",
+      "region": null,
+      "source": {
+        "title": "Parts Manual SEBP5671-09, 320E RR & 320E LRR Excavators (preview cover)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/previews/SEBP5671.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320E LRR",
+      "text": "Long-undercarriage reduced-radius version: 2080 mm tail swing radius against 2830 mm on the 320E, extra counterweight, 290 L fuel tank.",
+      "region": "North America (specalog AEHQ6443-02)",
+      "source": {
+        "title": "Cat 320E LRR Hydraulic Excavator specalog AEHQ6443-02 (05-2013), pp. 5 and 17",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1677263629/production/66fbafdc-ddb6-4f4c-a594-b020cc5c31ec/documents/ejbyro8o9cdivgis5o8h.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C6.6 ACERT",
+      "engineSlug": null,
+      "power": "114 kW (153 hp) net, SAE J1349; 122 kW (164 hp) gross, SAE J1995",
+      "displacement": "6.6 L (403 in³)",
+      "emissions": "U.S. EPA Tier 4 Interim (with Cat Clean Emissions Module)",
+      "appliesTo": "320E L, Americas specalog AEHQ6441-02",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), pp. 14-15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C6.6 ACERT",
+      "engineSlug": null,
+      "power": "152 hp rated (as reported for the 320E models)",
+      "displacement": null,
+      "emissions": "EU Stage IIIB",
+      "appliesTo": "320E and 320E RR, European launch 2012",
+      "source": {
+        "title": "E-Series Mid-Weight Crawler Excavators (26 July 2012)",
+        "publisher": "Government Fleet",
+        "url": "https://www.government-fleet.com/297617/e-series-mid-weight-crawler-excavators",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "SXE",
+      "appliesTo": "320E & 320E L",
+      "engine": "C6.6 (engine prefix C8N)",
+      "note": "SXE1-UP (Machine); engine C8N1-UP. The manual covers both 320E and 320E L without splitting the prefixes.",
+      "source": {
+        "title": "Parts Manual SEBP5668-17 (May 2017), 320E & 320E L Excavators (preview cover)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/previews/SEBP5668.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "KLT",
+      "appliesTo": "320E & 320E L",
+      "engine": "C6.6 (engine prefix C8N)",
+      "note": "KLT1-UP (Machine); engine C8N1-UP. The manual covers both 320E and 320E L without splitting the prefixes.",
+      "source": {
+        "title": "Parts Manual SEBP5668-17 (May 2017), 320E & 320E L Excavators (preview cover)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/previews/SEBP5668.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LAK",
+      "appliesTo": "320E & 320E L",
+      "engine": "C6.6 (engine prefix C8N)",
+      "note": "LAK1-UP (Machine) in SEBP5668. Separate Caterpillar listings (e.g. XJBP0476) title LAK manuals \"320E L Hydraulic Excavator\".",
+      "source": {
+        "title": "Parts Manual SEBP5668-17 (May 2017), 320E & 320E L Excavators (preview cover)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/previews/SEBP5668.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AWS",
+      "appliesTo": "320E & 320E L",
+      "engine": "C6.6 (engine prefix C8N)",
+      "note": "AWS1-UP (Machine); engine C8N1-UP. The manual covers both 320E and 320E L without splitting the prefixes.",
+      "source": {
+        "title": "Parts Manual SEBP5668-17 (May 2017), 320E & 320E L Excavators (preview cover)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/previews/SEBP5668.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LHN",
+      "appliesTo": "320E RR & 320E LRR",
+      "engine": "C6.6 (engine prefix C8N)",
+      "note": "LHN1-Up (Machine); engine C8N1-Up.",
+      "source": {
+        "title": "Parts Manual SEBP5671-09 (January 2014), 320E RR & 320E LRR Excavators (preview cover)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/previews/SEBP5671.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MEW",
+      "appliesTo": "320E RR & 320E LRR",
+      "engine": "C6.6 (engine prefix C8N)",
+      "note": "MEW1-Up (Machine); engine C8N1-Up.",
+      "source": {
+        "title": "Parts Manual SEBP5671-09 (January 2014), 320E RR & 320E LRR Excavators (preview cover)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/previews/SEBP5671.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PNL",
+      "appliesTo": "320E LRR",
+      "engine": "C6.6 (engine prefix C8N)",
+      "note": "PNL1-Up (Machine); engine C8N1-Up. Catalogue tag: Tier 4 Interim, North America.",
+      "source": {
+        "title": "Parts Manual SEBP5646-01 (April 2012), 320E LRR Excavator (preview cover)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/previews/SEBP5646.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TFX",
+      "appliesTo": "320E LRR",
+      "engine": "C6.6 (engine prefix C8N)",
+      "note": "TFX1-Up (Machine); engine C8N1-Up. Catalogue tag: Tier 4 Interim, North America.",
+      "source": {
+        "title": "Parts Manual SEBP5647-01 (April 2012), 320E LRR Excavator (preview cover)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/previews/SEBP5647.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FH8",
+      "appliesTo": "320E L OEM",
+      "engine": null,
+      "note": "FH81-UP, listed with C8N1-Up for parts manual M0079462 \"320E L OEM\", tagged 2013, Tier 4, Australia/New Zealand. OEM is not explained.",
+      "source": {
+        "title": "Cat Publications Online: search results for \"320E\" (listing M0079462-0, 320E L OEM - Parts Manual)",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/en-US/Search?category=Equipment&prodFamily=Excavators",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "21 500 kg (47,400 lb) minimum",
+      "si": 21500,
+      "appliesTo": "320E L, HD 5.7 m boom, HD 3.9 m stick, 3.55 t counterweight, 1.19 m³ bucket, 600 mm shoes",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "114 kW (153 hp), SAE J1349",
+      "si": 114,
+      "appliesTo": "320E L, Tier 4 Interim",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "122 kW (164 hp), SAE J1995",
+      "si": 122,
+      "appliesTo": "320E L, Tier 4 Interim",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "6.6 L (403 in³)",
+      "si": 6.6,
+      "appliesTo": "Cat C6.6 ACERT",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "7580 mm (24'10\")",
+      "si": 7580,
+      "appliesTo": "320E L, HD/ES 5.7 m boom, 3.9B1 stick, 0.81 m³ GD bucket",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 17",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "10 680 mm (35'0\")",
+      "si": 10680,
+      "appliesTo": "320E L, HD/ES 5.7 m boom, 3.9B1 stick, 0.81 m³ GD bucket",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 17",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5.6 km/h (3.5 mph)",
+      "si": 5.6,
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "428 L/min (113.1 gal/min), main system maximum flow (total)",
+      "si": 428,
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "35 000 kPa (5,076 psi), equipment, normal",
+      "si": 35000,
+      "appliesTo": "320E L; heavy lift mode 38 000 kPa",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "410 L (108.3 gal)",
+      "si": 410,
+      "appliesTo": "320E L (320E LRR: 290 L)",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "260 L (68.7 gal), including tank",
+      "si": 260,
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore x stroke",
+      "value": "105 mm x 127 mm (4.1 in x 5.0 in)",
+      "appliesTo": "Cat C6.6 ACERT",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Maximum operating weight",
+      "value": "24 730 kg (54,450 lb)",
+      "appliesTo": "320E L, HD 5.7 m boom, ES 2.9 m stick, 5.4 t counterweight, 1.19 m³ bucket, 790 mm shoes",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight range",
+      "value": "23 700 kg (52,250 lb) minimum to 25 600 kg (56,440 lb) maximum",
+      "appliesTo": "320E LRR, North America specalog",
+      "source": {
+        "title": "Cat 320E LRR Hydraulic Excavator specalog AEHQ6443-02 (05-2013), p. 17",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1677263629/production/66fbafdc-ddb6-4f4c-a594-b020cc5c31ec/documents/ejbyro8o9cdivgis5o8h.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum digging depth",
+      "value": "6720 mm (22'1\")",
+      "appliesTo": "320E L, HD/ES 5.7 m boom, 2.9B1 stick, 1.19 m³ HD bucket",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 17",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum digging depth",
+      "value": "11 690 mm (38'4\")",
+      "appliesTo": "320E L, Super Long Reach 8.85 m boom, 6.28 m stick",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 17",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing radius",
+      "value": "2080 mm (6'10\"); 2830 mm (9'3\") on the 320E",
+      "appliesTo": "320E LRR",
+      "source": {
+        "title": "Cat 320E LRR Hydraulic Excavator specalog AEHQ6443-02 (05-2013), p. 5",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1677263629/production/66fbafdc-ddb6-4f4c-a594-b020cc5c31ec/documents/ejbyro8o9cdivgis5o8h.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, equipment, heavy lift",
+      "value": "38 000 kPa (5,511 psi)",
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, travel / swing",
+      "value": "35 000 kPa (5,076 psi) / 25 000 kPa (3,626 psi)",
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system, maximum flow / pressure",
+      "value": "24.3 L/min (6.4 gal/min) / 3920 kPa (569 psi)",
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Boom / stick / B1 bucket cylinder, bore x stroke",
+      "value": "120 x 1260 mm / 140 x 1504 mm / 120 x 1104 mm",
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed / swing torque",
+      "value": "11.2 rpm / 61.8 kN·m (45,581 lb-ft)",
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum drawbar pull",
+      "value": "205 kN (46,086 lbf)",
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoes / track rollers / carrier rollers per side",
+      "value": "49 / 8 / 2",
+      "appliesTo": "320E L, long undercarriage",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil (with filter)",
+      "value": "23 L (6.1 gal)",
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "30 L (7.9 gal)",
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "143 L (37.8 gal)",
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Swing drive / final drive (each)",
+      "value": "8 L (2.1 gal) / 8 L (2.1 gal)",
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Fuel tank",
+      "value": "290 L (76.6 gal)",
+      "appliesTo": "320E LRR",
+      "source": {
+        "title": "Cat 320E LRR Hydraulic Excavator specalog AEHQ6443-02 (05-2013), p. 17",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1677263629/production/66fbafdc-ddb6-4f4c-a594-b020cc5c31ec/documents/ejbyro8o9cdivgis5o8h.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Operator noise (closed cab), ISO 6396",
+      "value": "71 dB(A)",
+      "appliesTo": "320E L",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), p. 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C6.6 ACERT engine with aftertreatment",
+      "text": "The 320E uses the Cat C6.6 ACERT with the Cat Clean Emissions Module to meet U.S. EPA Tier 4 Interim. Regeneration of the filter starts automatically without operator intervention.",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), pp. 3 and 14",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Lower fuel use than the D Series",
+      "text": "For the European E Series launch, Caterpillar quoted fuel savings of up to 11% against comparable D Series models.",
+      "source": {
+        "title": "E-Series Mid-Weight Crawler Excavators (26 July 2012)",
+        "publisher": "Government Fleet",
+        "url": "https://www.government-fleet.com/297617/e-series-mid-weight-crawler-excavators",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Engine speed management",
+      "text": "Automatic idle shutdown and a 100 rpm engine speed reduction after more than five seconds without load were introduced with the E Series.",
+      "source": {
+        "title": "E-Series Mid-Weight Crawler Excavators (26 July 2012)",
+        "publisher": "Government Fleet",
+        "url": "https://www.government-fleet.com/297617/e-series-mid-weight-crawler-excavators",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Electric boom regeneration valve and heavy lift mode",
+      "text": "An electric boom regeneration valve reduces pump flow while the boom lowers; a heavy lift mode raises system pressure to 38 000 kPa.",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), pp. 5 and 15",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Fuel system service",
+      "text": "An electric priming pump replaces hand priming; the water separator with primary fuel filter sits in the pump compartment near ground level. The fuel system accepts biodiesel up to B20.",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), pp. 3 and 11",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Engine oil filter and valve train",
+      "text": "The engine oil filter is a cartridge-style spin-on housing with a replaceable internal element, and hydraulic lash adjusters remove the need for valve lash adjustment.",
+      "source": {
+        "title": "Cat 320E L Hydraulic Excavator specalog AEHQ6441-02 (05-2013), pp. 11 and 14",
+        "publisher": "Caterpillar (specalog, hosted by Boom & Bucket)",
+        "url": "https://res.cloudinary.com/boom-and-bucket/raw/upload/v1683299495/production/784959a8-8c5b-4762-81ff-5bb075dbe712/documents/nkfigqyavrdamosx2yrc.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No Caterpillar Parts Reference Guide or dealer maintenance-parts list for the 320E was found, so this page lists no part numbers. Filters and wear parts must be confirmed by serial number.",
+    "Caterpillar's parts manual SEBP5668 lists prefixes SXE, KLT, LAK and AWS for the 320E and 320E L together; it does not say which prefix belongs to which arrangement.",
+    "Specifications on this page come from the Americas 320E L and North American 320E LRR specalogs (Tier 4 Interim). European Stage IIIB and Australian versions may differ in detail.",
+    "Caterpillar does not state when 320E production ended. The end year 2015 shown here is the launch year of the 320F, not a production record.",
+    "The prefix FH8 is listed for a \"320E L OEM\" parts manual for Australia and New Zealand without explanation of that designation.",
+    "Only prefixes shown in Caterpillar's publication listings are given here; machines built for other markets may carry prefixes not listed on this page."
+  ],
+  "summary": "The Cat® 320E is the E Series generation of Caterpillar's 20-tonne hydraulic excavator, catalogued by Caterpillar from model year 2011. It is powered by the Cat C6.6 ACERT engine, rated 114 kW (153 hp) net and certified to U.S. EPA Tier 4 Interim or EU Stage IIIB depending on market. Arrangements include 320E, 320E L, 320E RR and 320E LRR. MEK Parts supplies genuine Cat parts for the 320E, quoted per serial number.",
+  "intro": "The Cat® 320E followed the 320D in Caterpillar's 20-tonne excavator line. Caterpillar's publication catalogue files the North American Tier 4 Interim machine under 2011, and the European Stage IIIB versions of the 320E, 323E and reduced-radius 320E RR were reported in July 2012. The main change was the Cat C6.6 ACERT engine with the Cat Clean Emissions Module, whose filter regenerates without operator action. For Europe Caterpillar quoted fuel savings of up to 11% against comparable D Series models, helped by automatic idle shutdown and an engine speed reduction when the machine is unloaded. Hydraulically the 320E uses a back-to-back main control valve, an electric boom regeneration valve and a heavy lift mode at 38 000 kPa. Service changes include an electric fuel priming pump, a ground-level water separator with primary fuel filter and a cartridge-type engine oil filter. Caterpillar documented the 320E, 320E L, 320E RR and 320E LRR in separate parts manuals by serial number prefix. The 320F, introduced at the end of 2015, was compared by Caterpillar directly with the 320E.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 320E?",
+      "a": "The 320E uses the Cat C6.6 ACERT, a 6.6 litre engine with 105 mm bore and 127 mm stroke. The Americas 320E L specalog rates it at 114 kW (153 hp) net to SAE J1349 and 122 kW (164 hp) gross. It meets U.S. EPA Tier 4 Interim; European machines were reported with EU Stage IIIB certification. Caterpillar's parts manuals list the engine serial number prefix as C8N."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 320E have?",
+      "a": "Caterpillar parts manual covers list SXE, KLT, LAK and AWS for the 320E and 320E L, LHN and MEW for the 320E RR and 320E LRR, and PNL and TFX for the 320E LRR. A further prefix, FH8, appears for a \"320E L OEM\" parts manual for Australia and New Zealand. The manuals do not assign SXE, KLT, LAK and AWS individually to the 320E or the 320E L."
+    },
+    {
+      "q": "What is the operating weight of a Cat 320E L?",
+      "a": "The Americas specalog AEHQ6441-02 gives 21 500 kg (47,400 lb) minimum, with HD boom, 3.9 m stick, 3.55 t counterweight and 600 mm shoes, and 24 730 kg (54,450 lb) maximum with 2.9 m stick, 5.4 t counterweight and 790 mm shoes. The 320E LRR weighs 23 700 to 25 600 kg."
+    },
+    {
+      "q": "What replaced the Cat 320E?",
+      "a": "The 320F followed the 320E. Trade reports from December 2015 describe the 320F with a Cat C4.4 ACERT Tier 4 Final engine and state that Caterpillar rated it at up to 8.5% less fuel than the 320E in standard mode."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat filters and wear parts for a 320E?",
+      "a": "Yes. Part numbers can change with the serial number prefix and arrangement, so send the full serial number with your request. MEK Parts confirms price, availability, lead time and shipping in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 320E Excavator: Specs, Serial Prefixes, Engine",
+    "description": "Cat 320E, 320E L and 320E LRR: C6.6 ACERT engine, specs, serial number prefixes SXE, KLT, LAK, AWS, LHN. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

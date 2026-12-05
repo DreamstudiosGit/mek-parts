@@ -1,0 +1,445 @@
+{
+  "slug": "966k",
+  "family": "cat-966",
+  "machineType": "wheel-loaders",
+  "designation": "966K",
+  "fullName": "Cat 966K Wheel Loader",
+  "generation": "K Series",
+  "order": 60,
+  "aliases": [
+    "966 K",
+    "CAT 966K",
+    "CAT 966 K",
+    "966K XE",
+    "966-K"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2011,
+    "to": 2013,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar does not publish 966K production years. The start year is the date of the first-edition specalog AEHQ6309 (July 2011); the end year is the launch of the 966M, reported on 19 November 2013.",
+    "sources": [
+      {
+        "title": "966K Wheel Loader specalog AEHQ6309 (07-2011), Europe",
+        "publisher": "Caterpillar specalog, hosted by Hather Plant Hire",
+        "url": "https://hatherplanthire.com/pdf/cat966.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Caterpillar Introduces M Series 966, 972 Wheel Loaders (19 November 2013)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/caterpillar-introduces-m-series-966-972-wheel-loaders/21589",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "966H",
+    "slug": "966h"
+  },
+  "successor": {
+    "designation": "966M",
+    "slug": "966m"
+  },
+  "variants": [
+    {
+      "name": "966K XE",
+      "text": "Version with a Cat continuously variable transmission (CVT) and C9.3 ACERT engine, reported for North American availability in the first quarter of 2013.",
+      "region": null,
+      "source": {
+        "title": "966K XE Wheel Loader (4 January 2013)",
+        "publisher": "Government Fleet",
+        "url": "https://www.government-fleet.com/297734/966k-xe-wheel-loader",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9.3 ACERT",
+      "engineSlug": "c9-3",
+      "power": "199 kW (267 hp) net at 1,800 rpm, ISO 9249 / SAE J1349 / EEC 80/1269",
+      "displacement": "9.3 L (568 in³)",
+      "emissions": "Tier 4 Interim / EU Stage IIIB",
+      "appliesTo": "Specalog AEHQ6211-01",
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "PBG",
+      "appliesTo": "966K",
+      "engine": null,
+      "note": "PBG 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966K and 972K Wheel Loaders, SEBU8551-13 (March 2020), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8551.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TFS",
+      "appliesTo": "966K",
+      "engine": null,
+      "note": "TFS 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966K and 972K Wheel Loaders, SEBU8551-13 (March 2020), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8551.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "24 189 kg (53,311 lb)",
+      "si": 24189,
+      "appliesTo": "4.2 m³ (5.5 yd³) general purpose bucket with bolt-on cutting edges",
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "199 kW (267 hp) at 1,800 rpm, ISO 9249",
+      "si": 199,
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "222 kW (296 hp) at 1,800 rpm, SAE J1995",
+      "si": 222,
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "9.3 L (568 in³)",
+      "si": 9.3,
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "2.50-9.20 m³ (3.25-12.00 yd³)",
+      "si": 9.2,
+      "appliesTo": "Bucket range; si is the largest bucket",
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "14 636 kg (32,259 lb), full 37° turn, ISO 14397-1",
+      "si": 14636,
+      "appliesTo": "4.2 m³ general purpose bucket with bolt-on cutting edges",
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "173 kN (38,984 lb)",
+      "si": 173,
+      "appliesTo": "4.2 m³ general purpose bucket with bolt-on cutting edges",
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "37.4 km/h (23.2 mph), forward 4",
+      "si": 37.4,
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "381 L (101 gal), standard",
+      "si": 381,
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "115 mm (4.5 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "149 mm (5.9 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Peak gross torque at 1,400 rpm, SAE J1995",
+      "value": "1364 N·m (1,006 ft-lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Peak net torque at 1,400 rpm, SAE J1349",
+      "value": "1274 N·m (940 ft-lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, full 37° turn, rigid tires",
+      "value": "15 828 kg (34,886 lb)",
+      "appliesTo": "4.2 m³ general purpose bucket with bolt-on cutting edges",
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Forward speeds, gears 1 / 2 / 3",
+      "value": "6.7 / 12.6 / 22.4 km/h",
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse speeds, gears 1 / 2 / 3 / 4",
+      "value": "7.8 / 13.7 / 23.5 / 38.5 km/h",
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "65 L (17.2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "24.5 L (6.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "50 L (13.2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, front / rear",
+      "value": "64 / 64 L (16.9 / 16.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "198 L (52.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C9.3 ACERT engine",
+      "text": "The 966K specalog lists a 9.3 L six-cylinder Cat C9.3 ACERT engine, turbocharged and aftercooled, with 115 mm bore and 149 mm stroke.",
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Tier 4 Interim / Stage IIIB aftertreatment",
+      "text": "A Cat Clean Emissions Module with diesel oxidation catalyst, diesel particulate filter and automatic regeneration is mounted above the engine.",
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Load-sensing hydraulics",
+      "text": "The specalog describes load-sensing hydraulics that supply implement flow and pressure only as needed.",
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New cab with joystick steering",
+      "text": "A new four-post ROPS cab brought electro-hydraulic joystick steering with speed-sensitive force feedback and automatic climate control.",
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Service access",
+      "text": "The tilting one-piece hood is retained, and a new rear clamshell hood gives access to the oil dipstick, fuel fill and cooler cores.",
+      "source": {
+        "title": "966K Wheel Loader specalog AEHQ6211-01 (07-2011)",
+        "publisher": "Caterpillar specalog, hosted on catallday.s3.amazonaws.com",
+        "url": "https://catallday.s3.amazonaws.com/cad/pdf/966K%20NA%20AEHQ6211-01.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "This reference has no Caterpillar Parts Reference Guide for the 966K, so no part numbers are listed on this page.",
+    "Serial prefixes for the 966K XE are not confirmed by any Caterpillar source used here; Operation and Maintenance Manual SEBU8551-13 lists only PBG and TFS for the 966K.",
+    "Production years are inferred from specalog dates and the 966M launch report; Caterpillar does not publish them.",
+    "Specifications come from the North American specalog AEHQ6211-01 of July 2011; other markets and later builds may differ."
+  ],
+  "summary": "The Cat® 966K is the K Series medium wheel loader that came after the 966H, documented from 2011 until the 966M arrived in late 2013. It is powered by a Cat C9.3 ACERT engine rated 199 kW net for Tier 4 Interim and EU Stage IIIB. MEK Parts supplies genuine Cat parts for the 966K, quoted by serial number.",
+  "intro": "The Cat® 966K followed the 966H; its first-edition specalogs are dated July 2011. The engine changed from the 11.1 L C11 to the 9.3 L Cat C9.3 ACERT, rated 199 kW net, with a Cat Clean Emissions Module containing a diesel oxidation catalyst and a diesel particulate filter to meet Tier 4 Interim and EU Stage IIIB. Caterpillar also introduced load-sensing hydraulics, a new four-post ROPS cab and electro-hydraulic joystick steering with force feedback. The North American specalog lists 24 189 kg operating weight with a 4.2 m³ bucket, 14 636 kg static tipping load at full turn and 173 kN breakout force. The 966K XE with a continuously variable transmission followed, with North American availability reported for early 2013. Operation and Maintenance Manual SEBU8551-13 lists prefixes PBG and TFS for the 966K. The 966M followed from November 2013, with launch coverage stating 10 percent lower fuel consumption than the 966K.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 966K?",
+      "a": "The 966K uses a Cat C9.3 ACERT, a 9.3 L six-cylinder engine with 115 mm bore and 149 mm stroke. The specalog rates it 199 kW (267 hp) net at 1,800 rpm and states that it meets Tier 4 Interim and EU Stage IIIB."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 966K have?",
+      "a": "Operation and Maintenance Manual SEBU8551-13 lists PBG and TFS for the 966K. Prefixes of the 966K XE are not confirmed in the Caterpillar sources used here, so check the machine plate."
+    },
+    {
+      "q": "What is the difference between the 966K and the 966K XE?",
+      "a": "The 966K XE uses a Cat continuously variable transmission instead of a powershift transmission. Trade press in January 2013 reported up to 25 percent better fuel efficiency and North American availability in the first quarter of 2013."
+    },
+    {
+      "q": "What replaced the Cat 966K?",
+      "a": "The 966M, reported in November 2013 with a Tier 4 Final C9.3 ACERT engine and a lock-up clutch torque converter. It has its own page in this reference."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 966K?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 966K, quoted per request. No part numbers are listed on this page, so send the part number or the full serial number for a precise quote. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 966K Wheel Loader: Specs, Serial Prefixes, Engine",
+    "description": "Cat 966K and 966K XE wheel loader: C9.3 ACERT engine, specifications and serial prefixes PBG and TFS. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

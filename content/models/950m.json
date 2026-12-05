@@ -1,0 +1,1266 @@
+{
+  "slug": "950m",
+  "family": "cat-950",
+  "machineType": "wheel-loaders",
+  "designation": "950M",
+  "fullName": "Cat 950M Wheel Loader",
+  "generation": "M Series",
+  "order": 50,
+  "aliases": [
+    "950 M",
+    "CAT 950M",
+    "CAT 950 M",
+    "950-M",
+    "950M Z"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2014,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Construction Equipment Guide reported the new 950M on 14 November 2014. No source gives an end year or names the 950M's successor.",
+    "sources": [
+      {
+        "title": "Cat 950M, 962M Wheel Loaders Boost Performance (14 November 2014)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-950m-962m-wheel-loaders-boost-performance/23961",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "950K",
+    "slug": "950k"
+  },
+  "successor": null,
+  "variants": [],
+  "engines": [
+    {
+      "name": "Cat C7.1 ACERT",
+      "engineSlug": "c7-1",
+      "power": "171 kW (232 hp metric) net at 2,100 rpm, ISO 9249",
+      "displacement": "7.01 L",
+      "emissions": "EU Stage IV",
+      "appliesTo": "950M specalog AEHQ7757 (EU, 2016)",
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "EMB",
+      "appliesTo": "950M",
+      "engine": null,
+      "note": "Listed on the cover of the 950M/962M Parts Reference Guide",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "KSA",
+      "appliesTo": "950M",
+      "engine": null,
+      "note": "Listed on the cover of the 950M/962M Parts Reference Guide",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FTR",
+      "appliesTo": "950M",
+      "engine": null,
+      "note": "Listed on the cover of the 950M/962M Parts Reference Guide",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "NHL",
+      "appliesTo": "950M",
+      "engine": null,
+      "note": "Listed on the cover of the 950M/962M Parts Reference Guide",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "J1S",
+      "appliesTo": "950M",
+      "engine": null,
+      "note": "Listed on the cover of the 950M/962M Parts Reference Guide",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "XCJ",
+      "appliesTo": "950M",
+      "engine": null,
+      "note": "Listed on the cover of the 950M/962M Parts Reference Guide",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LCR",
+      "appliesTo": "950M",
+      "engine": "C7.1 (engine prefix E7A1-UP)",
+      "note": "LCR1-UP (Machine); parts manual M0066052-19",
+      "source": {
+        "title": "Parts Manual 950M Wheel Loader, M0066052-19 (April 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0066052EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "19 269 kg",
+      "si": 19269,
+      "appliesTo": "Michelin 23.5R25 XHA2 L3 tires, standard counterweight, 3.3 m³ material handling bucket with BOCE",
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "171 kW (232 hp metric) at 2,100 rpm, ISO 9249",
+      "si": 171,
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "187 kW (254 hp metric), SAE J1995",
+      "si": 187,
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.01 L",
+      "si": 7.01,
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "3.3 m³",
+      "si": 3.3,
+      "appliesTo": "Material handling pin-on bucket with BOCE used for the published weight; range 2.5-9.2 m³",
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "10 791 kg",
+      "si": 10791,
+      "appliesTo": "Articulated (full turn), ISO, 3.3 m³ material handling bucket with BOCE, standard linkage",
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "174 kN",
+      "si": 174,
+      "appliesTo": "3.3 m³ material handling bucket with BOCE, standard linkage",
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "39.5 km/h",
+      "si": 39.5,
+      "appliesTo": "Forward 5, empty bucket, L3 tires with 787 mm roll radius",
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "286 L/min at 2,150 rpm",
+      "si": 286,
+      "appliesTo": "Implement system",
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "29 300 kPa",
+      "si": 29300,
+      "appliesTo": "Implement system",
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "275 L",
+      "si": 275,
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 135 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum net torque, ISO 9249",
+      "value": "1163 N·m at 1,300 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum gross power, ISO 14396",
+      "value": "186 kW (253 hp metric)",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, straight, ISO",
+      "value": "12 533 kg",
+      "appliesTo": "3.3 m³ material handling bucket with BOCE",
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Bucket capacity range",
+      "value": "2.5-9.2 m³",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "5-speed powershift with lock-up clutch torque converter",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Optional 3rd/4th function maximum flow",
+      "value": "240 L/min",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Total hydraulic cycle time",
+      "value": "8.9 seconds",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "16 L",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "59 L",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "22 L",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "43 L",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, front",
+      "value": "43 L",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, rear",
+      "value": "43 L",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "125 L",
+      "appliesTo": null,
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "More power than the 950K",
+      "text": "Construction Equipment Guide reported that the 950M produces 9 percent more power than its K Series counterpart.",
+      "source": {
+        "title": "Cat 950M, 962M Wheel Loaders Boost Performance (14 November 2014)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-950m-962m-wheel-loaders-boost-performance/23961",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Tier 4 Final engine",
+      "text": "A Cat C7.1 ACERT engine meeting Tier 4 Final emissions standards, as reported by Construction Equipment Guide.",
+      "source": {
+        "title": "Cat 950M, 962M Wheel Loaders Boost Performance (14 November 2014)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-950m-962m-wheel-loaders-boost-performance/23961",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Five-speed transmission with lock-up",
+      "text": "The same report describes a new five-speed powershift transmission with a lock-up clutch torque converter and lock-to-lock shifting.",
+      "source": {
+        "title": "Cat 950M, 962M Wheel Loaders Boost Performance (14 November 2014)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-950m-962m-wheel-loaders-boost-performance/23961",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Mono-block main valve",
+      "text": "The main hydraulic valve became a mono-block with an integrated ride control section.",
+      "source": {
+        "title": "Cat 950M, 962M Wheel Loaders Boost Performance (14 November 2014)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-950m-962m-wheel-loaders-boost-performance/23961",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "On-the-go differential locks",
+      "text": "Redesigned axles gained disc-type differential locks that can be engaged on the move.",
+      "source": {
+        "title": "Cat 950M, 962M Wheel Loaders Boost Performance (14 November 2014)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-950m-962m-wheel-loaders-boost-performance/23961",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Fuel efficiency",
+      "text": "Caterpillar's specalog states the 950M is 10 percent more fuel efficient than the K Series and up to 25 percent more than the H Series.",
+      "source": {
+        "title": "950M/962M Wheel Loaders specalog AEHQ7757 (01-2016), specifications pp. 18-19 and 25",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin-cat.com/application/files/9315/3716/5707/Brochure_950M-962M_2016.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "462-1171",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": "The guide lists 22 L (5.8 gal) of DEO-ULS engine oil with the filter change.",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-4131",
+      "name": "Primary fuel filter, water separator",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8958",
+      "name": "Secondary fuel filter element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "525-6206",
+      "name": "In-line fuel system filter element",
+      "position": "Fuel filter (in-line)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-1079",
+      "name": "Transmission oil filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 500 h, then every 1000 h",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "376-1288",
+      "name": "Hydraulic tank return filter",
+      "position": "Hydraulic return filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "436-3443",
+      "name": "Hydraulic service center filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": "Listed in the guide under 'Hydraulic Service Center'.",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-7735",
+      "name": "Fuel tank cap filter",
+      "position": "Fuel tank cap filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-8340",
+      "name": "Hydraulic tank breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "378-3187",
+      "name": "Diesel exhaust fluid (DEF) filter",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "460-9257",
+      "name": "DEF injector",
+      "position": "DEF injector",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "355-1793",
+      "name": "A/C receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "584-8135",
+      "name": "DEF manifold filter",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 10000 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "290-2287",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Clean or replace every 50 service hours",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": "Listed in the guide as 'Cab Air Filter' without saying whether it is the fresh-air or recirculation filter.",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "577-1433",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "337-0790",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "153-5710",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": "2",
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "528-7195",
+      "name": "Seat belt",
+      "position": "Seat belt",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3 years",
+      "quantity": null,
+      "scope": "950M prefixes EMB, KSA, FTR, NHL, J1S and XCJ",
+      "prefixes": [
+        "EMB",
+        "KSA",
+        "FTR",
+        "NHL",
+        "J1S",
+        "XCJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-5682",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 950M/962M in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "556-7935",
+      "name": "Turbocharger (smaller)",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 950M/962M in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "457-3636",
+      "name": "Turbocharger (larger)",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 950M/962M in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "368-9041",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 950M/962M in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-4782 alongside it.",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "352-4700",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 950M/962M in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-0959 alongside it.",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "354-5671",
+      "name": "Starter",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 950M/962M in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-4877 alongside it.",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "506-3700",
+      "name": "Implement piston pump",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 950M/962M in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 11R-0186 alongside it.",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "455-1846",
+      "name": "Steering piston pump",
+      "position": "Steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 950M/962M in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-8885 alongside it.",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "357-1577",
+      "name": "Transmission",
+      "position": "Transmission",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 950M/962M in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "591-2386",
+      "name": "Diesel exhaust fluid (DEF) pump",
+      "position": "DEF pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 950M/962M in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-9603 alongside it.",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3984",
+      "name": "Cat Advansys tip, general purpose",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed under common ground engaging tools for the 950M/962M; no prefix or bucket named",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The same guide lists heavy duty 505-3982, heavy abrasion 505-3981 and heavy penetration 505-3980 tips.",
+      "source": {
+        "title": "950M/962M Medium Wheel Loader Parts Reference Guide (PEBJ0919, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220214-e3852-481b5",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "No source gives the last production year of the 950M.",
+    "The Parts Reference Guide gives one maintenance table for all 950M and 962M prefixes; prefix LCR from parts manual M0066052 is not in that guide, so its filters are not confirmed here.",
+    "The guide lists 119-3075 as Cat ELC extender, a number the 950H guide lists as a thermostat; it is left out until clarified.",
+    "Spec values come from the EU specalog AEHQ7757 of 2016; North American and later versions may differ.",
+    "The February 2023 launch report of the next-generation 950 compares it with \"previous models\" without naming the 950M, so no successor is linked here."
+  ],
+  "summary": "The Cat® 950M is the M Series medium wheel loader that followed the 950K and was reported in November 2014. It is powered by a Cat C7.1 ACERT engine rated 171 kW net and, in the 2016 EU specalog, weighs 19 269 kg. MEK Parts supplies genuine Cat parts for the 950M, including the filters, DEF parts and engine components listed here by serial prefix.",
+  "intro": "The Cat® 950M followed the 950K. Construction Equipment Guide reported it in November 2014 with 9 percent more power than the K Series machine, a C7.1 ACERT engine meeting Tier 4 Final, a new five-speed powershift transmission with lock-up clutch torque converter, a mono-block main valve with integrated ride control and axles with on-the-go differential locks. Caterpillar's 2016 EU specalog lists 171 kW net, 19 269 kg operating weight with a 3.3 m³ material handling bucket, 10 791 kg static tipping load at full turn and a 286 L/min implement pump, and claims 10 percent better fuel efficiency than the K Series. The 950M is the first 950 in this reference with DEF aftertreatment: the Parts Reference Guide lists a DEF filter, injector and manifold filter, and engine oil and hydraulic filters on a 1000-hour interval. The guide covers prefixes EMB, KSA, FTR, NHL, J1S and XCJ; parts manual M0066052 adds LCR. Trade press reported the next-generation 950 in February 2023.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 950M?",
+      "a": "The 950M uses the Cat C7.1 ACERT with 7.01 L displacement, 105 mm bore and 135 mm stroke. Caterpillar's 2016 EU specalog rates it 171 kW (232 hp metric) net at 2,100 rpm and states EU Stage IV."
+    },
+    {
+      "q": "Which serial number prefixes does the 950M have?",
+      "a": "Caterpillar's 950M/962M Parts Reference Guide lists EMB, KSA, FTR, NHL, J1S and XCJ for the 950M. Parts manual M0066052-19 covers 950M prefix LCR with engine prefix E7A."
+    },
+    {
+      "q": "What is the engine oil filter for a Cat 950M?",
+      "a": "The Parts Reference Guide lists 462-1171, changed every 1000 service hours with 22 L of DEO-ULS oil, for prefixes EMB, KSA, FTR, NHL, J1S and XCJ."
+    },
+    {
+      "q": "Which hydraulic filters does the 950M use?",
+      "a": "The guide lists hydraulic tank return filter 376-1288 and hydraulic service center filter 436-3443, both every 1000 hours, and hydraulic tank breather 346-8340 every 2000 hours."
+    },
+    {
+      "q": "Which Cat 950 came after the 950M?",
+      "a": "No source names a successor of the 950M. Trade press reported the next-generation Cat 950, without a letter suffix, in February 2023, with a C7.1 engine and optional joystick steering; the report compares it with \"previous models\" but does not name the 950M."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 950M?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 950M, quoted per request. Send the part number or the full serial number so the prefix can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 950M Wheel Loader: Specs, Serial Prefixes, Parts",
+    "description": "Cat 950M wheel loader: C7.1 ACERT engine, key specs, serial prefixes and genuine Cat filter and DEF part numbers. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

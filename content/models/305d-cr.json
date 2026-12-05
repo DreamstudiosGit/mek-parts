@@ -1,0 +1,452 @@
+{
+  "slug": "305d-cr",
+  "family": "cat-305",
+  "machineType": "excavators",
+  "designation": "305D CR",
+  "fullName": "Cat 305D CR Mini Hydraulic Excavator",
+  "generation": "D Series",
+  "order": 30,
+  "aliases": [
+    "305D",
+    "305 D",
+    "305DCR",
+    "CAT 305 D CR",
+    "305D CR mini excavator",
+    "305.5D CR",
+    "305.5D"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2010,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar publishes no production years. The start year is the date of spec sheet AEHQ6146 (August 2010), which carries no revision suffix; no end date is known.",
+    "sources": [
+      {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "305.5D CR",
+      "text": "Sister model covered by the same Operation and Maintenance Manual SEBU8574 with serial prefix FLZ.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5D CR, 304D CR, 305D CR, 305.5D CR Mini Hydraulic Excavators, SEBU8574-04 (April 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8574.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Mitsubishi S4Q2",
+      "engineSlug": null,
+      "power": "31 kW (42 hp) net, ISO 9249",
+      "displacement": "2.5 L (153 in³)",
+      "emissions": null,
+      "appliesTo": "305D CR spec sheet AEHQ6146",
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "XER",
+      "appliesTo": "305D CR",
+      "engine": null,
+      "note": "XER 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5D CR, 304D CR, 305D CR, 305.5D CR Mini Hydraulic Excavators, SEBU8574-04 (April 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8574.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FLZ",
+      "appliesTo": "305.5D CR",
+      "engine": null,
+      "note": "FLZ 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5D CR, 304D CR, 305D CR, 305.5D CR Mini Hydraulic Excavators, SEBU8574-04 (April 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8574.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "4995 kg (11,012 lb)",
+      "si": 4995,
+      "appliesTo": "Canopy; incl. rubber tracks, bucket, operator, full fuel and auxiliary lines",
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "5155 kg (11,365 lb)",
+      "si": 5155,
+      "appliesTo": "Cab; incl. rubber tracks, bucket, operator, full fuel and auxiliary lines",
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "31 kW (42 hp), ISO 9249",
+      "si": 31,
+      "appliesTo": "Mitsubishi S4Q2",
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "32.2 kW (43 hp)",
+      "si": 32.2,
+      "appliesTo": "Mitsubishi S4Q2",
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "2.5 L (153 in³)",
+      "si": 2.5,
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "4.6 km/h (2.8 mph)",
+      "si": 4.6,
+      "appliesTo": "High speed",
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "120 L/min (31.7 gal/min) at 2,400 rpm",
+      "si": 120,
+      "appliesTo": "Load-sensing variable displacement piston pump",
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "245 bar (3,553 psi)",
+      "si": 24500,
+      "appliesTo": "Operating pressure, equipment and travel",
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "70 L (18.5 gal)",
+      "si": 70,
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "78 L (20.6 gal)",
+      "si": 78,
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "88 mm (3.5 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "103 mm (4.1 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Digging force, bucket",
+      "value": "44.7 kN (10,050 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Digging force, stick (standard)",
+      "value": "24.7 kN (5,550 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Digging force, stick (long)",
+      "value": "21.3 kN (4,788 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Operating pressure, swing",
+      "value": "185 bar (2,690 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Auxiliary circuit, primary",
+      "value": "70 L/min (18.5 gal/min) at 186 bar",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Auxiliary circuit, secondary",
+      "value": "35 L/min (9.3 gal/min) at 174 bar",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Travel speed, low",
+      "value": "2.7 km/h (1.7 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum traction force, low speed",
+      "value": "45.2 kN (10,161 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Machine swing speed",
+      "value": "9 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Boom swing left / right",
+      "value": "80° (60° with stop) / 50°",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure",
+      "value": "28.5 kPa (4.1 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Blade width × height",
+      "value": "1980 mm × 375 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "10.7 L (2.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "8.2 L (2.2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "48 L (12.7 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305D CR Mini Hydraulic Excavator, specifications AEHQ6146 (08-10)",
+        "publisher": "Caterpillar spec sheet, hosted by AllUsed (allused.com.au)",
+        "url": "https://admin.allused.com.au/api/equipmentcatalogues//FOR_SALE/12432/files/Cat%20305D%20CR%20Mini%20Hydraulic%20Excavator%20AEHQ6146.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [],
+  "dataGaps": [
+    "No part numbers are listed, because no Caterpillar Parts Reference Guide covering the 305D CR is available.",
+    "The spec sheet does not state the emission standard of the Mitsubishi S4Q2 engine.",
+    "The spec sheet's dimension table is numbered against a drawing without a legend in the text, so dig depth and reach are not given here.",
+    "No publication states which model the 305D CR replaced or which replaced it, what changed against the 305C CR, or when production ended."
+  ],
+  "summary": "The Cat® 305D CR is the D Series 5-tonne mini hydraulic excavator with compact radius design, documented by a Caterpillar spec sheet of August 2010. It is powered by a Mitsubishi S4Q2 engine rated 31 kW (42 hp) net and weighs 4995 to 5155 kg. MEK Parts supplies genuine Cat parts for the 305D CR on request, identified by serial number.",
+  "intro": "The Cat® 305D CR is the D Series 5-tonne mini excavator with compact radius design. Caterpillar's spec sheet AEHQ6146, dated August 2010, lists a 2.5 L Mitsubishi S4Q2 engine rated 31 kW (42 hp) net, operating weights of 4995 kg with canopy and 5155 kg with cab, a load-sensing variable displacement piston pump delivering 120 L/min, 245 bar working pressure and a 70 L fuel tank. The spec sheet describes a compact radius design that keeps the upper body within 100 mm of the undercarriage, automatic two-speed travel and an optional angle blade. Caterpillar's Operation and Maintenance Manual SEBU8574 lists prefix XER for the 305D CR and FLZ for the sister model 305.5D CR. The 305E CR spec sheet of January 2012 lists a Cat C2.4 engine instead; no publication used here states that it replaced the 305D CR.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 305D CR?",
+      "a": "Caterpillar's spec sheet AEHQ6146 lists a Mitsubishi S4Q2 with 2.5 L displacement, 88 mm bore and 103 mm stroke, rated 31 kW (42 hp) net under ISO 9249. The spec sheet does not name the emission standard."
+    },
+    {
+      "q": "Which serial number prefix does the 305D CR have?",
+      "a": "The Operation and Maintenance Manual SEBU8574 lists XER 1-UP for the 305D CR and FLZ 1-UP for the 305.5D CR. Other prefixes may exist for other markets; none are listed in the sources used here."
+    },
+    {
+      "q": "How heavy is a Cat 305D CR?",
+      "a": "The spec sheet lists 4995 kg (11,012 lb) with canopy and 5155 kg (11,365 lb) with cab, including rubber tracks, bucket, operator, full fuel and auxiliary lines."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 305D CR?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 305D CR, quoted per request. Send the part number or the full serial number so that the correct parts can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 305D CR Mini Excavator: Specs and Serial Prefix",
+    "description": "Cat 305D CR mini excavator: Mitsubishi S4Q2 engine, weights, hydraulics, capacities and serial prefix XER. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

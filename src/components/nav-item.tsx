@@ -120,6 +120,20 @@ export function NavItem({ section }: { section: NavSection }) {
                   </li>
                 ))}
               </ul>
+              {s.tools && s.tools.length > 0 && (
+                <div className="mt-3 border-t border-line pt-3">
+                  <p className="eyebrow text-[0.64rem] text-muted">Look up</p>
+                  <ul className="mt-1.5 flex flex-wrap gap-x-6">
+                    {s.tools.map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} prefetch={false} className="inline-flex items-center gap-1.5 py-1.5 text-[0.92rem] font-medium text-ink hover:text-accent-2">
+                          {l.label} <ArrowRight size={13} aria-hidden className="text-line-2" />
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
               <Link href={s.href} className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-accent-2">
                 All {s.label.toLowerCase()} <ArrowRight size={15} />
               </Link>

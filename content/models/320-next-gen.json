@@ -1,0 +1,2476 @@
+{
+  "slug": "320-next-gen",
+  "family": "cat-320",
+  "machineType": "excavators",
+  "designation": "320",
+  "fullName": "Cat 320 Hydraulic Excavator (Next Generation)",
+  "generation": "Next Generation",
+  "order": 80,
+  "aliases": [
+    "Cat 320 Next Gen",
+    "320 Next Generation",
+    "320 NextGen",
+    "320 NG",
+    "CAT 320 2017",
+    "New Cat 320",
+    "320 NGH"
+  ],
+  "status": "current",
+  "production": {
+    "from": 2017,
+    "to": null,
+    "ongoing": true,
+    "certainty": "manufacturer",
+    "basis": "Caterpillar's 320 brochure AEXQ2329 carries a 2017 copyright, and Construction Equipment Guide reported the introduction of the 320, 320 GC and 323 on 20 November 2017. The model is still offered.",
+    "sources": [
+      {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329, 2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1454677692-33586.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Next Generation Cat Excavators Deliver More Choices, Increased Efficiency, Lower Operating Costs (20 November 2017)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/next-generation-cat-excavators-deliver-more-choices-increased-efficiency-lower-operating-costs/37522",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "320F",
+    "slug": "320f"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "Tier 4 Final / Stage V (C4.4)",
+      "text": "C4.4 twin-turbo version rated 128.5 kW net, meeting U.S. EPA Tier 4 Final, EU Stage V and Japan 2014 standards.",
+      "region": "Brochure listed by Peterson Cat for Australia-New Zealand, Europe, North America and Türkiye",
+      "source": {
+        "title": "320 - Tier 4 / Stage V specifications",
+        "publisher": "Peterson Cat (Cat dealer)",
+        "url": "https://www.petersoncat.com/products/new/medium-excavators/320-tier-4-stage-v",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Tier 3 / Stage IIIA equivalent (C7.1)",
+      "text": "Version with a Cat C7.1 rated 117 kW net, meeting Brazil MAR-1, equivalent to U.S. EPA Tier 3 and EU Stage IIIA.",
+      "region": "Listed by WesTrac (Australia)",
+      "source": {
+        "title": "Cat 320 Excavator specifications",
+        "publisher": "WesTrac (Cat dealer)",
+        "url": "https://www.westrac.com.au/products/equipment/excavators/medium-excavators/320-126534",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320 Forestry",
+      "text": "Forestry configuration of the C7.1 Tier 3 machine, documented in its own section of the Caterpillar technical specifications.",
+      "region": null,
+      "source": {
+        "title": "320 Hydraulic Excavator Technical Specifications incl. 320 Forestry Configuration (AEXQ3761-02, 12-2025)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241008-6ea9a-55386",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Super Long Reach (SLR)",
+      "text": "Optional 8.85 m super long reach boom with 6.28 m SLR stick and 4700 kg counterweight; Grade with Advanced 2D and 3D not available on SLR.",
+      "region": null,
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329, 2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1454677692-33586.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Grade with Advanced 2D / 3D",
+      "text": "Optional upgrades to the standard Grade with 2D: Advanced 2D adds a second 10-inch touchscreen for in-field design, 3D adds GPS and GLONASS positioning.",
+      "region": null,
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329, 2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1454677692-33586.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "power": "121 kW (162 hp) net, ISO 9249/SAE J1349",
+      "displacement": "4.4 L (269 in³)",
+      "emissions": "U.S. EPA Tier 4 Final and EU Stage IV",
+      "appliesTo": "2017 launch version (brochure AEXQ2329)",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329, 2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1454677692-33586.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C4.4 (twin turbo)",
+      "engineSlug": "c4-4",
+      "power": "128.5 kW (172 hp) net, ISO 9249",
+      "displacement": "4.4 L (269 in³)",
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V and Japan 2014",
+      "appliesTo": "Brochure AEXQ2329-07 (2022, Build 07F)",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "117 kW (157 hp) net, ISO 9249",
+      "displacement": "7.01 L (428 in³)",
+      "emissions": "Brazil MAR-1, equivalent to U.S. EPA Tier 3 and EU Stage IIIA",
+      "appliesTo": "Tier 3 version (spec sheet AEXQ2219-07, 2023)",
+      "source": {
+        "title": "Technical Specifications 320 Hydraulic Excavator (AEXQ2219-07, 09-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190206-39522-19411",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "ZBN",
+      "appliesTo": "320",
+      "engine": null,
+      "note": "Listed in Parts Reference Guide PEBJ0138-01 (Global, February 2022)",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "HEX",
+      "appliesTo": "320",
+      "engine": null,
+      "note": "Guide PEDJ0917 splits fuel filters between HEX00001-HEX10000 and HEX10001-HEX99999",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MYK",
+      "appliesTo": "320",
+      "engine": null,
+      "note": "Listed in Parts Reference Guide PEDJ0917 (Global, except China)",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "22 500 kg (49,600 lb)",
+      "si": 22500,
+      "appliesTo": "Tier 4 Final / Stage V; reach boom, R2.9 stick, HD 1.19 m³ bucket, 790 mm shoes, 4.2 t counterweight",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "128.5 kW (172 hp), ISO 9249",
+      "si": 128.5,
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "129.4 kW (174 hp), ISO 14396",
+      "si": 129.4,
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "4.4 L (269 in³)",
+      "si": 4.4,
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "HD 1.19 m³ (1.56 yd³)",
+      "si": 1.19,
+      "appliesTo": "Reference configuration, reach boom, R2.9 stick",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "6720 mm (22'1\")",
+      "si": 6720,
+      "appliesTo": "5.7 m reach boom, 2.9 m stick",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "9860 mm (32'4\")",
+      "si": 9860,
+      "appliesTo": "5.7 m reach boom, 2.9 m stick",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "150 kN bucket digging force (ISO)",
+      "si": 150,
+      "appliesTo": "5.7 m reach boom, 2.9 m stick, HD 1.19 m³ bucket",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "429 L/min (113 gal/min)",
+      "si": 429,
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "35 000 kPa (5,075 psi), equipment normal",
+      "si": 35000,
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "345 L (86.6 gal)",
+      "si": 345,
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "234 L (61.8 gal)",
+      "si": 234,
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5.7 km/h (3.5 mph)",
+      "si": 5.7,
+      "appliesTo": "Tier 3 C7.1 version",
+      "source": {
+        "title": "Technical Specifications 320 Hydraulic Excavator (AEXQ2219-07, 09-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190206-39522-19411",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Engine speed (rated)",
+      "value": "1,800 rpm",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 127 mm",
+      "appliesTo": "C4.4 versions",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, 2017 launch version",
+      "value": "121 kW (162 hp), ISO 9249/SAE J1349",
+      "appliesTo": "C4.4 ACERT, Tier 4 Final / Stage IV",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329, 2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1454677692-33586.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, Tier 3 version",
+      "value": "117 kW (157 hp), ISO 9249",
+      "appliesTo": "C7.1, Brazil MAR-1 / Tier 3 / Stage IIIA equivalent",
+      "source": {
+        "title": "Technical Specifications 320 Hydraulic Excavator (AEXQ2219-07, 09-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190206-39522-19411",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, 600 mm shoes",
+      "value": "21 800 kg (48,100 lb)",
+      "appliesTo": "Tier 4 Final / Stage V; reach boom, R2.9 stick, HD 1.19 m³ bucket, 4.2 t counterweight",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, 2017 launch version",
+      "value": "22 700 kg (50,100 lb)",
+      "appliesTo": "Reach boom, 2.9 m stick, HD 1.19 m³ bucket, 790 mm shoes, 4.2 t counterweight",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329, 2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1454677692-33586.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, Tier 3 version",
+      "value": "22 000 kg (48,500 lb)",
+      "appliesTo": "HD reach boom, HD R2.9 stick, HD 1.19 m³ bucket, 790 mm shoes, 3.7 t counterweight",
+      "source": {
+        "title": "Technical Specifications 320 Hydraulic Excavator (AEXQ2219-07, 09-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190206-39522-19411",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum cutting height",
+      "value": "9370 mm (30'9\")",
+      "appliesTo": "5.7 m reach boom, 2.9 m stick",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum loading height",
+      "value": "6490 mm (21'4\")",
+      "appliesTo": "5.7 m reach boom, 2.9 m stick",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum vertical wall digging depth",
+      "value": "5190 mm (17'0\")",
+      "appliesTo": "5.7 m reach boom, 2.9 m stick",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Shipping length",
+      "value": "9530 mm (31'3\")",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing radius",
+      "value": "2830 mm (9'3\")",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Track gauge",
+      "value": "2380 mm (7'9\")",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Transport width, 790 mm shoes",
+      "value": "3170 mm (10'5\")",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick digging force (ISO)",
+      "value": "106 kN",
+      "appliesTo": "5.7 m reach boom, 2.9 m stick",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Bucket digging force (ISO), Auto Dig Boost",
+      "value": "163 kN",
+      "appliesTo": "R2.9 stick",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, heavy lift mode",
+      "value": "38 000 kPa (5,510 psi)",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, travel",
+      "value": "34 300 kPa (4,974 psi)",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, swing",
+      "value": "27 500 kPa (3,988 psi)",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed",
+      "value": "11.25 rpm",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum swing torque",
+      "value": "82 kN·m (60,300 lbf-ft)",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum drawbar pull",
+      "value": "205 kN (45,996 lbf)",
+      "appliesTo": "Tier 3 C7.1 version",
+      "source": {
+        "title": "Technical Specifications 320 Hydraulic Excavator (AEXQ2219-07, 09-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190206-39522-19411",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track shoes / rollers per side",
+      "value": "49 shoes, 8 track rollers, 2 carrier rollers",
+      "appliesTo": "Tier 3 C7.1 version",
+      "source": {
+        "title": "Technical Specifications 320 Hydraulic Excavator (AEXQ2219-07, 09-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190206-39522-19411",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "15 L (4.0 gal)",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil, Tier 3 version",
+      "value": "25 L (6.6 gal)",
+      "appliesTo": "C7.1 Tier 3 version",
+      "source": {
+        "title": "Technical Specifications 320 Hydraulic Excavator (AEXQ2219-07, 09-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190206-39522-19411",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "25 L (6.6 gal)",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Swing drive (each)",
+      "value": "12 L (3.2 gal)",
+      "appliesTo": "Brochure AEXQ2329-07",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drive (each)",
+      "value": "5 L (1.3 gal)",
+      "appliesTo": "Brochure AEXQ2329-07",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "115 L (30.4 gal)",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "39 L (10.3 gal)",
+      "appliesTo": "Tier 4 Final / Stage V C4.4 version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Fuel tank, 2017 launch version",
+      "value": "364 L (96.2 gal)",
+      "appliesTo": "2017 C4.4 ACERT version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329, 2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1454677692-33586.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank, 2017 launch version",
+      "value": "30 L (7.9 gal)",
+      "appliesTo": "2017 C4.4 ACERT version",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329, 2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1454677692-33586.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Fuel consumption",
+      "text": "Caterpillar's 2017 brochure states up to 25 percent lower fuel consumption compared with the 320F, from lower engine speed combined with a large hydraulic pump.",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329, 2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1454677692-33586.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Main control valve without pilot lines",
+      "text": "A new main control valve eliminates the pilot lines, reduces pressure losses and lowers fuel consumption, according to the 2017 launch coverage.",
+      "source": {
+        "title": "Next Generation Cat Excavators Deliver More Choices, Increased Efficiency, Lower Operating Costs (20 November 2017)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/next-generation-cat-excavators-deliver-more-choices-increased-efficiency-lower-operating-costs/37522",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Hydraulic return filter interval",
+      "text": "The hydraulic return filter has higher dirt capacity and a 3,000-hour service life, according to the 2017 launch coverage.",
+      "source": {
+        "title": "Next Generation Cat Excavators Deliver More Choices, Increased Efficiency, Lower Operating Costs (20 November 2017)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/next-generation-cat-excavators-deliver-more-choices-increased-efficiency-lower-operating-costs/37522",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Air filter life",
+      "text": "The new air filter extends service life to 1,000 hours, which the launch coverage describes as a 100 percent increase over previous designs.",
+      "source": {
+        "title": "Next Generation Cat Excavators Deliver More Choices, Increased Efficiency, Lower Operating Costs (20 November 2017)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/next-generation-cat-excavators-deliver-more-choices-increased-efficiency-lower-operating-costs/37522",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Fuel filter intervals",
+      "text": "Caterpillar's 2022 parts guide lists the first fuel filter and engine oil service at 500 or 1,000 hours and states 1,000 hours for most 320 machines built from around 2019.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Engine oil interval",
+      "text": "With Cat oil and filters and S·O·S fluid analysis, the dealer specification states the engine oil service interval extends to 1,000 hours.",
+      "source": {
+        "title": "320 - Tier 4 / Stage V specifications",
+        "publisher": "Peterson Cat (Cat dealer)",
+        "url": "https://www.petersoncat.com/products/new/medium-excavators/320-tier-4-stage-v",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Maintenance cost",
+      "text": "The 2017 brochure states up to 15 percent lower maintenance costs than the 320F, based on 12,000 hours of operation.",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329, 2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1454677692-33586.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Standard factory technology",
+      "text": "Cat Grade with 2D, Grade with Assist, Cat Payload and 2D E-fence are standard; Grade with Advanced 2D and Grade with 3D are optional upgrades.",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329, 2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1454677692-33586.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Electric cooling fans",
+      "text": "The new cooling system uses multiple electric fans, which the launch coverage describes as more efficient than single-fan systems.",
+      "source": {
+        "title": "Next Generation Cat Excavators Deliver More Choices, Increased Efficiency, Lower Operating Costs (20 November 2017)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/next-generation-cat-excavators-deliver-more-choices-increased-efficiency-lower-operating-costs/37522",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Engine update to Stage V",
+      "text": "The 2022 brochure lists a twin-turbo C4.4 rated 128.5 kW net and meeting U.S. EPA Tier 4 Final, EU Stage V and Japan 2014 standards.",
+      "source": {
+        "title": "320 Hydraulic Excavator brochure (AEXQ2329-07, Build 07F, 2022)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/-111293.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "322-3155",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 hours",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": "Also listed at the 1,000 and 2,000 hour services; 15 L (4 gal) DEO-ULS per change.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "322-3155",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 500 h, then 500 or 1,000 h",
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Guide footnote: engine oil and fuel filter intervals are 1,000 hours for most 320 and 320 GC machines built from around 2019; check the O&M manual.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-9625",
+      "name": "Fuel filter in-line element",
+      "position": "Fuel filter (in-line)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 hours",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8960",
+      "name": "Fuel filter element",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 hours",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": "PEBJ0138-01 labels it primary element at 500 and 2,000 hours and secondary element at 1,000 hours.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "438-5386",
+      "name": "Water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 hours",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "525-6206",
+      "name": "Fuel in-line element / strainer",
+      "position": "Fuel filter (in-line)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 500 or 1,000 hours",
+      "quantity": null,
+      "scope": "320, serial HEX00001-HEX99999; not listed for prefix MYK",
+      "prefixes": [
+        "HEX"
+      ],
+      "supersession": [],
+      "note": "Guide footnote: engine oil and fuel filter intervals are 1,000 hours for most 320 and 320 GC machines built from around 2019; check the O&M manual.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-4131",
+      "name": "Fuel filter primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 500 or 1,000 hours",
+      "quantity": null,
+      "scope": "320, serial HEX00001-HEX10000",
+      "prefixes": [
+        "HEX"
+      ],
+      "supersession": [],
+      "note": "Guide footnote: engine oil and fuel filter intervals are 1,000 hours for most 320 and 320 GC machines built from around 2019; check the O&M manual.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8960",
+      "name": "Fuel filter secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 500 or 1,000 hours",
+      "quantity": null,
+      "scope": "320, serial HEX00001-HEX10000",
+      "prefixes": [
+        "HEX"
+      ],
+      "supersession": [],
+      "note": "Guide footnote: engine oil and fuel filter intervals are 1,000 hours for most 320 and 320 GC machines built from around 2019; check the O&M manual.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "523-4987",
+      "name": "Fuel filter primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 500 or 1,000 hours",
+      "quantity": null,
+      "scope": "320, serial HEX10001-HEX99999 and prefix MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Guide footnote: engine oil and fuel filter intervals are 1,000 hours for most 320 and 320 GC machines built from around 2019; check the O&M manual.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "509-5694",
+      "name": "Fuel filter secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 500 or 1,000 hours",
+      "quantity": null,
+      "scope": "320, serial HEX10001-HEX99999 and prefix MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Guide footnote: engine oil and fuel filter intervals are 1,000 hours for most 320 and 320 GC machines built from around 2019; check the O&M manual.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-8989",
+      "name": "Engine air filter primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2,000 hours",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": "Also listed under when-needed service.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-8991",
+      "name": "Engine air filter secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2,000 hours",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": "Also listed under when-needed service.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-8989",
+      "name": "Engine air filter primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed",
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-8991",
+      "name": "Engine air filter secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed",
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "488-6446",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When needed",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "580-5439",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed",
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0957",
+      "name": "Cab recirculating air filter element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When needed",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0957",
+      "name": "AC/recirculating air filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed",
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "491-5241",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When needed (hydraulic oil/filter change)",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": "Guide lists housing seal 145-3576, plug seal 175-6176 and 240 L (63 gal) Cat Hydo Advanced 10 for this service.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "590-9787",
+      "name": "Hydraulic return filter",
+      "position": "Hydraulic return filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3,000 hours",
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "522-1451",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When needed",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "522-1451",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed",
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "339-1048",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When needed",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": "PEBJ0138-01 also lists 339-1048 as hydraulic tank breather element at 500 hours and as fumes disposal filter at 2,000 hours.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "339-1048",
+      "name": "Engine crankcase breather kit",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2,000 hours",
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-7735",
+      "name": "Fuel tank cap",
+      "position": "Fuel tank cap",
+      "category": "fuel-system",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2,000 hours",
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "495-1507",
+      "name": "DEF pump filter",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1,500 hours",
+      "quantity": null,
+      "scope": "320, prefix HEX; not applicable to MYK",
+      "prefixes": [
+        "HEX"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "379-3187",
+      "name": "DEF filter",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5,000 hours",
+      "quantity": null,
+      "scope": "320, prefix MYK; not applicable to HEX",
+      "prefixes": [
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "529-7539",
+      "name": "DEF injector",
+      "position": "DEF injector",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5,000 hours",
+      "quantity": null,
+      "scope": "320, prefix MYK; not applicable to HEX",
+      "prefixes": [
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "418-2073",
+      "name": "DEF injector gasket",
+      "position": "DEF injector",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5,000 hours",
+      "quantity": null,
+      "scope": "320, prefix MYK; not applicable to HEX",
+      "prefixes": [
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "289-2358",
+      "name": "Serpentine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1,000 hours",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "176-1902",
+      "name": "AC receiver dryer (accumulator group)",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When needed",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "488-2807",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320, regions with lesser emissions regulations; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts Reference Guide PEBJ0138-01 lists engine parts by sales model and emissions region, not by serial number prefix.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "432-1691",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320, regions with higher emissions regulations; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts Reference Guide PEBJ0138-01 lists engine parts by sales model and emissions region, not by serial number prefix.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5081",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320, both emissions regions; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts Reference Guide PEBJ0138-01 lists engine parts by sales model and emissions region, not by serial number prefix.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-5684",
+      "name": "Water pump kit",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320, both emissions regions; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts Reference Guide PEBJ0138-01 lists engine parts by sales model and emissions region, not by serial number prefix.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "375-2647",
+      "name": "Fuel pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320, regions with lesser emissions regulations; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts Reference Guide PEBJ0138-01 lists engine parts by sales model and emissions region, not by serial number prefix. Guide PEDJ0917 lists 370-8364 as fuel injector pump.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "370-8364",
+      "name": "Fuel pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320, regions with higher emissions regulations; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts Reference Guide PEBJ0138-01 lists engine parts by sales model and emissions region, not by serial number prefix. Guide PEDJ0917 lists 370-8364 as fuel injector pump.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "371-3974",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320, regions with lesser emissions regulations; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts Reference Guide PEBJ0138-01 lists engine parts by sales model and emissions region, not by serial number prefix.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "370-7280",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320, regions with higher emissions regulations; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts Reference Guide PEBJ0138-01 lists engine parts by sales model and emissions region, not by serial number prefix.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "315-9810",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320, regions with lesser emissions regulations; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts Reference Guide PEBJ0138-01 lists engine parts by sales model and emissions region, not by serial number prefix.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-3007",
+      "name": "Turbocharger (low pressure)",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320, regions with higher emissions regulations; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts Reference Guide PEBJ0138-01 lists engine parts by sales model and emissions region, not by serial number prefix.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "443-0314",
+      "name": "Turbocharger (high pressure)",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320, regions with higher emissions regulations; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts Reference Guide PEBJ0138-01 lists engine parts by sales model and emissions region, not by serial number prefix.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "115-2422",
+      "name": "Battery, 12 V, 1000 CCA, 90 Ah",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the 320/320 GC/323 guide PEBJ0138-01 without model or prefix breakdown",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "339-1048",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 hours",
+      "quantity": null,
+      "scope": "320, prefix ZBN, as hydraulic tank breather element",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": "The when-needed column of the same guide lists 522-1451 as hydraulic tank breather element.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "145-3576",
+      "name": "Seal (housing), hydraulic oil filter",
+      "position": "Hydraulic oil filter housing seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When needed (hydraulic oil/filter change)",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": "Listed with hydraulic oil filter element 491-5241.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "175-6176",
+      "name": "Seal (plug), hydraulic oil/filter change",
+      "position": "Hydraulic oil filter plug seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When needed (hydraulic oil/filter change)",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": "Listed with hydraulic oil filter element 491-5241.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Grease cartridge, Cat Prime Application Grease (390 g)",
+      "position": "Machine lubrication (grease)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 hours",
+      "quantity": null,
+      "scope": "320, prefix ZBN",
+      "prefixes": [
+        "ZBN"
+      ],
+      "supersession": [],
+      "note": "Also listed at 1,000 hours and when needed. The guide's grease table gives 452-6006 as the 390 g cartridge, previously Cat Advanced 3 Moly.",
+      "source": {
+        "title": "Medium Hydraulic Excavator 320, 320 GC, 323 Parts Reference Guide (PEBJ0138-01, February 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220210-03e3d-d7311",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "119-5152",
+      "name": "Cat ELC Coolant Extender",
+      "position": "Coolant extender",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed / high interval",
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Listed under engine coolant in the as-needed and high-interval table.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-5600",
+      "name": "Track carrier roller",
+      "position": "Carrier roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Undercarriage table of PEDJ0917; replacement depends on measured wear.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "461-7552",
+      "name": "Track roller, single flange",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefix HEX",
+      "prefixes": [
+        "HEX"
+      ],
+      "supersession": [],
+      "note": "Undercarriage table of PEDJ0917; replacement depends on measured wear.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "508-9458",
+      "name": "Track roller, single flange",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefix MYK",
+      "prefixes": [
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Undercarriage table of PEDJ0917; replacement depends on measured wear.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-9805",
+      "name": "Sprocket",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Undercarriage table of PEDJ0917; replacement depends on measured wear.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "359-3119",
+      "name": "Steel track assembly, 790 mm triple grouser, grease lubricated",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Undercarriage table of PEDJ0917; replacement depends on measured wear.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "341-6797",
+      "name": "Track link assembly",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Listed with shoe 332-8903, bolt 9W-3619 and nut 9W-3361 for the 790 mm triple grouser track.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "332-8903",
+      "name": "Track shoe, 790 mm triple grouser",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Undercarriage table of PEDJ0917; replacement depends on measured wear.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3619",
+      "name": "Track shoe bolt",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Undercarriage table of PEDJ0917; replacement depends on measured wear.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3361",
+      "name": "Track shoe nut",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Undercarriage table of PEDJ0917; replacement depends on measured wear.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "432-1691",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-4881. The guide prints quantity 2 in this column; confirm in the parts manual.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "263-9574",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "352-4700",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320, prefix MYK",
+      "prefixes": [
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-0959.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5081",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320, prefix HEX",
+      "prefixes": [
+        "HEX"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-0958.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "380-1659",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "526-3470",
+      "name": "Fuel injector pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320, prefix MYK",
+      "prefixes": [
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "370-8364",
+      "name": "Fuel injector pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320, prefix HEX",
+      "prefixes": [
+        "HEX"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-4784.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "556-7921",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefix MYK",
+      "prefixes": [
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "The guide lists 556-7921, 574-4249 and 566-8180 together in one cell for MYK, quantity 1; check by serial number which applies.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "574-4249",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefix MYK",
+      "prefixes": [
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "The guide lists 556-7921, 574-4249 and 566-8180 together in one cell for MYK, quantity 1; check by serial number which applies.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "566-8180",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefix MYK",
+      "prefixes": [
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "The guide lists 556-7921, 574-4249 and 566-8180 together in one cell for MYK, quantity 1; check by serial number which applies.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-3007",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefix HEX",
+      "prefixes": [
+        "HEX"
+      ],
+      "supersession": [],
+      "note": "Listed together with 587-3239 for HEX, quantity 1. Guide PEBJ0138-01 names 421-3007 the low-pressure turbocharger.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "587-3239",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320, prefix HEX",
+      "prefixes": [
+        "HEX"
+      ],
+      "supersession": [],
+      "note": "Listed together with 421-3007 for HEX, quantity 1; the guide does not say which stage it is.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "571-0940",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "4",
+      "scope": "320, prefix MYK",
+      "prefixes": [
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Listed together with 571-0939 in one cell for MYK; check by serial number which applies.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "571-0939",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "4",
+      "scope": "320, prefix MYK",
+      "prefixes": [
+        "MYK"
+      ],
+      "supersession": [],
+      "note": "Listed together with 571-0940 in one cell for MYK; check by serial number which applies.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "370-7280",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "4",
+      "scope": "320, prefix HEX",
+      "prefixes": [
+        "HEX"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-2476.",
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-2238",
+      "name": "Glow plug",
+      "position": "Glow plug",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "4",
+      "scope": "320, prefixes HEX and MYK",
+      "prefixes": [
+        "HEX",
+        "MYK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320/320 GC Medium Hydraulic Excavators Parts Reference Guide (PEDJ0917, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220222-ae214-7492d",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar's Parts Reference Guides list the prefixes ZBN, HEX and MYK without naming the engine or market of each, so this page does not assign prefixes to the C4.4 or C7.1 versions.",
+    "Guide PEBJ0138-01 lists engine parts by emissions region, not by serial number prefix; guide PEDJ0917 lists them by prefix. The serial number decides which applies.",
+    "The two 2022 guides give different numbers for some positions: hydraulic filter 491-5241 (ZBN) against 590-9787 (HEX, MYK), water pump kit 397-5684 against water pump 380-1659, battery 115-2422 against 263-9574. No replacement is documented.",
+    "For MYK the guide lists three turbocharger numbers and two injector numbers in single cells without saying which applies to which machines.",
+    "Refill capacities differ by source: the 2022 brochure gives 12 L per swing drive and 5 L per final drive, the dealer page 6 L and 4 L, and the Parts Reference Guide 5 L for both.",
+    "The year the C4.4 rating changed from 121 kW to 128.5 kW and the switch from Stage IV to Stage V are not dated in the sources found.",
+    "Guide PEDJ0917 also lists bucket teeth, linkage pins, bushings, seals and shims by configuration; these are not listed on this page yet.",
+    "Further serial number prefixes, for example for China, are not covered by the guides found and are not listed."
+  ],
+  "summary": "The Cat® 320 Next Generation is a 20-tonne class hydraulic excavator introduced by Caterpillar in 2017 and still in production. Depending on market it is powered by a Cat C4.4 meeting Tier 4 Final and Stage V or by a Cat C7.1 meeting Tier 3 / Stage IIIA equivalent standards. MEK Parts supplies genuine Cat parts for it, including the filters, undercarriage and engine parts listed below.",
+  "intro": "The Cat® 320 Next Generation replaced the 320F and was announced in November 2017 together with the 320 GC and 323. Caterpillar's launch brochure states up to 25 percent lower fuel consumption and up to 15 percent lower maintenance costs than the 320F. The machine introduced a main control valve without pilot lines, electric reversing cooling fans and standard factory technology: Cat Grade with 2D, Grade with Assist, Payload and E-fence. Service intervals were extended: 3,000 hours for the hydraulic return filter, 1,000 hours for the air filter and, on most machines built from about 2019, 1,000 hours for engine oil and fuel filters. The launch version used a C4.4 ACERT rated 121 kW for Tier 4 Final and Stage IV; the 2022 brochure lists 128.5 kW and EU Stage V. Markets with lesser emissions regulations receive a version with a Cat C7.1 rated 117 kW. Caterpillar's Parts Reference Guides list the serial number prefixes ZBN, HEX and MYK, with fuel filter changes inside the HEX range.",
+  "faqs": [
+    {
+      "q": "What engine is in the Cat 320 Next Generation?",
+      "a": "It depends on the market. The Tier 4 Final and Stage V version uses a Cat C4.4, rated 121 kW at launch in 2017 and 128.5 kW in the 2022 brochure. Markets with lesser emissions rules receive a Cat C7.1 rated 117 kW, equivalent to Tier 3 and Stage IIIA."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 320 Next Generation have?",
+      "a": "Caterpillar's Parts Reference Guides from 2022 list ZBN, HEX and MYK for the 320. The guides do not say which engine or market each prefix belongs to, and further prefixes may exist for markets they do not cover."
+    },
+    {
+      "q": "What is the engine oil filter number for the Cat 320 (2017 onwards)?",
+      "a": "Both 2022 Caterpillar Parts Reference Guides list 322-3155 for the 320 with prefixes ZBN, HEX and MYK, with 15 L of oil per change. Caterpillar notes a 1,000-hour interval for most machines built from around 2019; the machine's O&M manual is the final reference."
+    },
+    {
+      "q": "Which fuel filters fit a Cat 320 with prefix HEX?",
+      "a": "It depends on the serial number. For HEX00001-HEX10000 the guide lists 479-4131 primary and 360-8960 secondary; for HEX10001-HEX99999 and MYK it lists 523-4987 and 509-5694. HEX machines also use in-line element 525-6206."
+    },
+    {
+      "q": "What replaced the Cat 320F?",
+      "a": "The Next Generation Cat 320, introduced in 2017; Caterpillar's brochures compare it directly with the 320F. It is still current, so there is no successor yet."
+    }
+  ],
+  "seo": {
+    "title": "Cat 320 Next Gen Excavator: Specs, Prefixes, Parts",
+    "description": "Cat 320 Next Generation (2017-): C4.4 and C7.1 engine versions, serial number prefixes ZBN, HEX, MYK and genuine Cat filter numbers. Request a quote."
+  },
+  "lastReviewed": "2026-12"
+}

@@ -1,0 +1,625 @@
+{
+  "slug": "320f",
+  "family": "cat-320",
+  "machineType": "excavators",
+  "designation": "320F",
+  "fullName": "Cat 320F Hydraulic Excavator",
+  "generation": "F Series",
+  "order": 70,
+  "aliases": [
+    "320FL",
+    "320F L",
+    "CAT 320 F",
+    "Cat 320F",
+    "320 F L",
+    "320F L excavator"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2015,
+    "to": 2017,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Start: Caterpillar's specalog AEHQ7644 is dated 10-2015 and trade press reported the machine as new on 2 December 2015. End: no source states when production stopped; 2017 is when Construction Equipment Guide reported the Next Generation 320 launch (20 November 2017), an inference. The EU specalog AEHQ7832 is marked 2017.",
+    "sources": [
+      {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 32",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Caterpillar 320F Hydraulic Excavator Called \"Low-Cost-Per-Hour\" Machine (2 December 2015)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/crawler-excavators/product/10751043/caterpillar-inc-caterpillar-320f-hydraulic-excavator-called-low-cost-per-hour-machine",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Next Generation Cat Excavators Deliver More Choices, Increased Efficiency, Lower Operating Costs (20 November 2017)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/next-generation-cat-excavators-deliver-more-choices-increased-efficiency-lower-operating-costs/37522",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Cat 320F L Hydraulic Excavator 2017 specalog AEHQ7832, p. 1",
+        "publisher": "Caterpillar (specalog, hosted by Zeppelin CZ)",
+        "url": "https://zeppelin.cz/fileadmin/helios_files/PDF/Cat/Rypadla_12_az_40_tun/320F_AEHQ7832-00.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "320E",
+    "slug": "320e"
+  },
+  "successor": {
+    "designation": "320",
+    "slug": "320-next-gen"
+  },
+  "variants": [
+    {
+      "name": "320F L (Tier 4 Final)",
+      "text": "Long-undercarriage version with the C4.4 ACERT certified to U.S. EPA Tier 4 Final; 115 L hydraulic tank and 61.8 kN·m swing torque in specalog AEHQ7644.",
+      "region": null,
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320F L (Stage IV)",
+      "text": "European version with the C4.4 ACERT certified to EU Stage IV, rated by ISO 9249; the EU specalog lists a 159 L hydraulic tank and 74 kN·m swing torque.",
+      "region": "EU (specalog AEHQ7832, marked EU)",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator 2017 specalog AEHQ7832, p. 19",
+        "publisher": "Caterpillar (specalog, hosted by Zeppelin CZ)",
+        "url": "https://zeppelin.cz/fileadmin/helios_files/PDF/Cat/Rypadla_12_az_40_tun/320F_AEHQ7832-00.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "power": "120 kW (161 hp) net, SAE J1349; 122 kW (164 hp) engine power, ISO 14396",
+      "displacement": "4.4 L (269 in³)",
+      "emissions": "U.S. EPA Tier 4 Final",
+      "appliesTo": "320F L, specalog AEHQ7644 (10-2015)",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "power": "120 kW (163 PS) net, ISO 9249; 122 kW (166 PS) engine power, ISO 14396",
+      "displacement": "4.4 L",
+      "emissions": "EU Stage IV",
+      "appliesTo": "320F L 2017, EU specalog AEHQ7832",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator 2017 specalog AEHQ7832, p. 19",
+        "publisher": "Caterpillar (specalog, hosted by Zeppelin CZ)",
+        "url": "https://zeppelin.cz/fileadmin/helios_files/PDF/Cat/Rypadla_12_az_40_tun/320F_AEHQ7832-00.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "YBM",
+      "appliesTo": "320F L",
+      "engine": "C4.4 (engine prefix W7N)",
+      "note": "YBM1-UP (Machine); W7N1-UP (Engine). Catalogue tag: 320F, 320F L, 2015, Tier 4 Final.",
+      "source": {
+        "title": "Parts Manual SEBP7590-04 (October 2016), 320F L Excavator (preview cover)",
+        "publisher": "Caterpillar (Cat Publications preview)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP7590.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "NHD",
+      "appliesTo": "320F L",
+      "engine": "C4.4 (engine prefix W7N)",
+      "note": "NHD1-UP (Machine); W7N1-UP (Engine). Catalogue tag: 320F L, 2016, Stage IV, EU.",
+      "source": {
+        "title": "Parts Manual M0066281-07 (April 2017), 320F L Excavator (preview cover)",
+        "publisher": "Caterpillar (Cat Publications preview)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/M0066281EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "22 300 kg (49,200 lb)",
+      "si": 22300,
+      "appliesTo": "320F L, reach boom, R2.9 m stick, GD 1.19 m³ bucket, 790 mm TG shoes",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "120 kW (161 hp), SAE J1349",
+      "si": 120,
+      "appliesTo": "320F L, Tier 4 Final",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "122 kW (164 hp), engine power ISO 14396",
+      "si": 122,
+      "appliesTo": "320F L, Tier 4 Final",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "4.4 L (269 in³)",
+      "si": 4.4,
+      "appliesTo": "Cat C4.4 ACERT",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "6720 mm (22'1\")",
+      "si": 6720,
+      "appliesTo": "320F L, reach boom 5.7 m, R2.9 m stick, HD 1.19 m³ bucket",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 21",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "9860 mm (32'4\") at ground line",
+      "si": 9860,
+      "appliesTo": "320F L, reach boom 5.7 m, R2.9 m stick, HD 1.19 m³ bucket",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 21",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "150 kN (33,810 lbf), bucket digging force ISO",
+      "si": 150,
+      "appliesTo": "320F L, reach boom 5.7 m, R2.9 m stick, HD 1.19 m³ bucket",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 21",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5.6 km/h (3.5 mph), high",
+      "si": 5.6,
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "428 L/min (113.1 gal/min), main system maximum flow (total)",
+      "si": 428,
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "35 000 kPa (5,076 psi), equipment, normal",
+      "si": 35000,
+      "appliesTo": "320F L; heavy lift 38 000 kPa",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "410 L (108.3 gal)",
+      "si": 410,
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "260 L (68.7 gal), including tank",
+      "si": 260,
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore x stroke",
+      "value": "105 mm x 127 mm (4.13 in x 5.00 in)",
+      "appliesTo": "Cat C4.4 ACERT",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Rated speed",
+      "value": "1,800 rpm; no derating below 3000 m (9,800 ft)",
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, ISO 9249",
+      "value": "120 kW (163 PS)",
+      "appliesTo": "320F L 2017, EU Stage IV",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator 2017 specalog AEHQ7832, p. 19",
+        "publisher": "Caterpillar (specalog, hosted by Zeppelin CZ)",
+        "url": "https://zeppelin.cz/fileadmin/helios_files/PDF/Cat/Rypadla_12_az_40_tun/320F_AEHQ7832-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum cutting height / maximum loading height",
+      "value": "9370 mm (30'9\") / 6490 mm (21'4\")",
+      "appliesTo": "320F L, reach boom 5.7 m, R2.9 m stick, HD 1.19 m³ bucket",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 21",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick digging force (ISO)",
+      "value": "106 kN (23,920 lbf)",
+      "appliesTo": "320F L, reach boom 5.7 m, R2.9 m stick",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 21",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, equipment, heavy lift",
+      "value": "38 000 kPa (5,511 psi)",
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, travel / swing",
+      "value": "35 000 kPa (5,076 psi) / 25 000 kPa (3,626 psi)",
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system, maximum flow / pressure",
+      "value": "24.3 L/min (6.4 gal/min) / 3920 kPa (569 psi)",
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Boom / stick / bucket cylinder, bore x stroke",
+      "value": "120 x 1260 mm / 140 x 1504 mm / 120 x 1104 mm",
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed / swing torque",
+      "value": "11.2 rpm / 61.8 kN·m (45,581 lbf-ft)",
+      "appliesTo": "320F L, specalog AEHQ7644",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum swing torque",
+      "value": "74 kN·m",
+      "appliesTo": "320F L 2017, EU specalog AEHQ7832",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator 2017 specalog AEHQ7832, p. 19",
+        "publisher": "Caterpillar (specalog, hosted by Zeppelin CZ)",
+        "url": "https://zeppelin.cz/fileadmin/helios_files/PDF/Cat/Rypadla_12_az_40_tun/320F_AEHQ7832-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum drawbar pull",
+      "value": "205 kN (46,086 lbf)",
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoes / track rollers / carrier rollers per side",
+      "value": "49 / 8 / 2",
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "21 L (5.5 gal)",
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "25 L (6.6 gal)",
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "30 L (7.9 gal)",
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Swing drive / final drive",
+      "value": "8 L (2.1 gal) / 8 L (2.1 gal)",
+      "appliesTo": "320F L",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "115 L (30.4 gal)",
+      "appliesTo": "320F L, specalog AEHQ7644",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank oil",
+      "value": "159 L",
+      "appliesTo": "320F L 2017, EU specalog AEHQ7832",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator 2017 specalog AEHQ7832, p. 19",
+        "publisher": "Caterpillar (specalog, hosted by Zeppelin CZ)",
+        "url": "https://zeppelin.cz/fileadmin/helios_files/PDF/Cat/Rypadla_12_az_40_tun/320F_AEHQ7832-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Sound, ISO 6396 (inside cab) / ISO 6395 (external)",
+      "value": "68 dB(A) / 97 dB(A)",
+      "appliesTo": "320F L, specalog AEHQ7644",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Smaller engine: C4.4 ACERT replaces C6.6 ACERT",
+      "text": "The 320F uses the 4.4 L Cat C4.4 ACERT, certified to U.S. EPA Tier 4 Final, where the 320E used the 6.6 L C6.6 ACERT for Tier 4 Interim.",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Net power 120 kW",
+      "text": "Net power rose to 120 kW (161 hp) SAE J1349, against 114 kW (153 hp) in the 320E L specalog.",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Diesel exhaust fluid",
+      "text": "The Tier 4 Final machine carries a 21 L DEF tank; Caterpillar states up to 5% better fluid efficiency, including DEF, than Tier 4 Interim products.",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), pp. 6 and 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Fuel consumption",
+      "text": "Caterpillar rated the 320F at up to 8.5% less fuel than the 320E in standard mode with the same lifting and digging capability.",
+      "source": {
+        "title": "Caterpillar 320F Hydraulic Excavator Called \"Low-Cost-Per-Hour\" Machine (2 December 2015)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/crawler-excavators/product/10751043/caterpillar-inc-caterpillar-320f-hydraulic-excavator-called-low-cost-per-hour-machine",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Boom and stick recirculation valves",
+      "text": "Boom and stick recirculation valves were cited as reducing fuel consumption and speeding up cycle times.",
+      "source": {
+        "title": "Caterpillar 320F Hydraulic Excavator Called \"Low-Cost-Per-Hour\" Machine (2 December 2015)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/crawler-excavators/product/10751043/caterpillar-inc-caterpillar-320f-hydraulic-excavator-called-low-cost-per-hour-machine",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Service refill capacities",
+      "text": "Engine oil capacity is 25 L against 23 L on the 320E L; the hydraulic tank in the Tier 4 Final specalog holds 115 L against 143 L.",
+      "source": {
+        "title": "Cat 320F L Hydraulic Excavator specalog AEHQ7644 (10-2015), p. 19",
+        "publisher": "Caterpillar (specalog, hosted by ForConstructionPros.com)",
+        "url": "https://cdn.base.parameter1.com/files/base/acbm/fcp/document/2015/11/Cat_320F_L_HEX_specalog_-_AEHQ7644-00.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No Caterpillar Parts Reference Guide or dealer maintenance-parts list for the 320F was found, so this page lists no part numbers. Filters and wear parts must be confirmed by serial number.",
+    "No serial number prefixes were found for a standard-undercarriage 320F, a reduced-radius 320F or 320F versions for markets outside North America and the EU.",
+    "The Tier 4 Final and EU Stage IV specalogs differ: hydraulic tank 115 L against 159 L, swing torque 61.8 against 74 kN·m. Check the plate and literature of the actual machine.",
+    "Caterpillar does not state when 320F production ended. The end year 2017 shown here is the launch year of the Next Generation 320, not a production record, and may differ by market."
+  ],
+  "summary": "The Cat® 320F is the F Series generation of Caterpillar's 20-tonne hydraulic excavator, introduced in 2015 and documented mainly as the long-undercarriage 320F L. It is powered by the 4.4 L Cat C4.4 ACERT engine rated 120 kW (161 hp) net, certified to U.S. EPA Tier 4 Final or EU Stage IV. MEK Parts supplies genuine Cat parts for the 320F, quoted per serial number.",
+  "intro": "The Cat® 320F followed the 320E in Caterpillar's 20-tonne excavator line. Caterpillar's specalog AEHQ7644 for the 320F L is dated October 2015, and trade press reported the machine as new on 2 December 2015. The largest change was the engine: the 6.6 L C6.6 ACERT of the 320E gave way to the 4.4 L Cat C4.4 ACERT, rated 120 kW (161 hp) net and certified to U.S. EPA Tier 4 Final, with a 21 L tank for diesel exhaust fluid. A European version certified to EU Stage IV is documented in the 2017 specalog AEHQ7832. Caterpillar rated the 320F at up to 8.5% less fuel than the 320E in standard mode, with the same lifting and digging capability, and cited boom and stick recirculation valves for lower fuel use and faster cycles. Main pump flow of 428 L/min, system pressure of 35 000 kPa (38 000 kPa in heavy lift) and the 410 L fuel tank are unchanged from the 320E L. Caterpillar's 320F L parts manuals cover serial number prefixes YBM (Tier 4 Final) and NHD (EU Stage IV), both with engine prefix W7N.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 320F?",
+      "a": "The 320F uses the Cat C4.4 ACERT, a 4.4 litre engine with 105 mm bore and 127 mm stroke, rated at 1,800 rpm. The specalog gives 120 kW (161 hp) net to SAE J1349 and 122 kW (164 hp) to ISO 14396. It meets U.S. EPA Tier 4 Final; the European version meets EU Stage IV."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 320F L have?",
+      "a": "The covers of Caterpillar's 320F L parts manuals list YBM1-UP (SEBP7590, catalogued as Tier 4 Final, 2015) and NHD1-UP (M0066281, catalogued as EU Stage IV, 2016), both with C4.4 engine prefix W7N. Prefixes for other 320F arrangements or markets were not found."
+    },
+    {
+      "q": "What is the difference between the Cat 320E and the 320F?",
+      "a": "The 320F replaced the 6.6 L C6.6 ACERT with the 4.4 L C4.4 ACERT, moved from Tier 4 Interim to Tier 4 Final and added a 21 L DEF tank. Net power rose from 114 to 120 kW. Caterpillar rated the 320F at up to 8.5% less fuel than the 320E in standard mode. Pump flow, system pressure and fuel tank size stayed the same."
+    },
+    {
+      "q": "Does the Cat 320F need diesel exhaust fluid (DEF)?",
+      "a": "Yes. The Tier 4 Final 320F L specalog lists a 21 L DEF tank, and the EU Stage IV specalog lists the same 21 L capacity."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 320F?",
+      "a": "Yes. Send the full serial number with your request: Caterpillar documents the Tier 4 Final and Stage IV machines under different serial number prefixes and parts manuals. MEK Parts confirms price, availability, lead time and shipping in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 320F Excavator: Specs, Serial Prefixes, Engine",
+    "description": "Cat 320F L: C4.4 ACERT Tier 4 Final / Stage IV engine, specs, prefixes YBM and NHD, changes from the 320E. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

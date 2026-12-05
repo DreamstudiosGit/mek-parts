@@ -1,0 +1,1683 @@
+{
+  "slug": "336-next-gen",
+  "family": "cat-336",
+  "machineType": "excavators",
+  "designation": "336",
+  "fullName": "Cat 336 Hydraulic Excavator (Next Generation)",
+  "generation": "Next Generation",
+  "order": 50,
+  "aliases": [
+    "Cat 336 Next Gen",
+    "336 Next Generation",
+    "336 NextGen",
+    "336 NG",
+    "New Cat 336",
+    "CAT 336 2018"
+  ],
+  "status": "current",
+  "production": {
+    "from": 2018,
+    "to": null,
+    "ongoing": true,
+    "certainty": "third-party",
+    "basis": "KHL reported on 13 June 2018 that Caterpillar had introduced the Next Generation 336 and 336 GC; Construction Equipment Guide covered the launch in November 2018. No Caterpillar press release is cited. A December 2025 Caterpillar specification shows the model still offered.",
+    "sources": [
+      {
+        "title": "More choice with next Cat generation (13 June 2018)",
+        "publisher": "KHL Group",
+        "url": "https://www.khl.com/news/more-choice-with-next-cat-generation/1133495.article",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Next Generation Cat Excavators Deliver More Choices in 36-Ton Size Class (15 November 2018)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/next-generation-cat-excavators-deliver-more-choices-36-ton-size-class/42761",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "336F",
+    "slug": "336f"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "C9.3B version",
+      "text": "Launch engine: C9.3B rated 232 kW under ISO 9249, meeting U.S. EPA Tier 4 Final, EU Stage V and Japan 2014.",
+      "region": "Build 07C brochure for Aus-NZ, Europe, Japan and North America",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "C7.1 TTA version",
+      "text": "Later engine: C7.1 TTA rated 223.5 kW net under ISO 9249, for Tier 4 Final, Stage V and Japan 2014.",
+      "region": "Build 08D specification for North America",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "336 GC",
+      "text": "Introduced together with the 336 as the second Next Generation 36 t model; it has its own page in this reference.",
+      "region": null,
+      "source": {
+        "title": "More choice with next Cat generation (13 June 2018)",
+        "publisher": "KHL Group",
+        "url": "https://www.khl.com/news/more-choice-with-next-cat-generation/1133495.article",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "power": "232 kW (311 hp), ISO 9249; 234 kW (314 hp), ISO 14396",
+      "displacement": "9.3 L (568 in³)",
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V and Japan 2014",
+      "appliesTo": "Brochure AEXQ2358-04 (Build 07C)",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C7.1 TTA",
+      "engineSlug": "c7-1",
+      "power": "223.5 kW (300 hp) net, ISO 9249; 225 kW (302 hp), ISO 14396",
+      "displacement": "7.01 L (428 in³)",
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V and Japan 2014",
+      "appliesTo": "Specification AEXQ4077-01 (12-2025, Build 08D N Am)",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "DKS",
+      "appliesTo": "336",
+      "engine": null,
+      "note": "North America models; Parts Reference Guide PEDJ0122",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GDY",
+      "appliesTo": "336",
+      "engine": null,
+      "note": "China models; hydraulic return filter changes at GDY10545",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "SP9",
+      "appliesTo": "336",
+      "engine": null,
+      "note": "South America models; Parts Reference Guide PEDJ0122",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "37 200 kg (81,900 lb)",
+      "si": 37200,
+      "appliesTo": "C9.3B; long undercarriage, reach boom, R3.9DB stick, 2.27 m³ GD bucket, 850 mm TG shoes, 6.8 t counterweight",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "36 800 kg (81,100 lb)",
+      "si": 36800,
+      "appliesTo": "C7.1 TTA; long wide undercarriage, reach boom, R3.9DB stick, 2.12 m³ HD bucket, 850 mm TG shoes, 6.8 t counterweight",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "232 kW (311 hp), ISO 9249",
+      "si": 232,
+      "appliesTo": "C9.3B; printed as \"Engine Power – ISO 9249\"",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "223.5 kW (300 hp), ISO 9249",
+      "si": 223.5,
+      "appliesTo": "C7.1 TTA",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "234 kW (314 hp), ISO 14396",
+      "si": 234,
+      "appliesTo": "C9.3B",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "9.3 L (568 in³)",
+      "si": 9.3,
+      "appliesTo": "C9.3B",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "8200 mm (26'10\")",
+      "si": 8200,
+      "appliesTo": "6.5 m reach boom, 3.9 m reach stick, 2.27 m³ GDC bucket",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "11 730 mm (38'5\")",
+      "si": 11730,
+      "appliesTo": "6.5 m reach boom, 3.9 m reach stick, 2.27 m³ GDC bucket",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "210 kN (47,160 lbf), bucket digging force ISO",
+      "si": 210,
+      "appliesTo": "6.5 m reach boom, 3.9 m reach stick",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "4.7 km/h (2.9 mph)",
+      "si": 4.7,
+      "appliesTo": "C7.1 TTA specification",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "558 L/min (279 × 2 pumps)",
+      "si": 558,
+      "appliesTo": "C9.3B; main system, implement",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "35 000 kPa (5,076 psi)",
+      "si": 35000,
+      "appliesTo": "Equipment, implement; 38 000 kPa in lift mode",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "600 L (158.5 gal)",
+      "si": 600,
+      "appliesTo": null,
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "373 L (98.5 gal)",
+      "si": 373,
+      "appliesTo": "Hydraulic system including tank",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke, C9.3B",
+      "value": "115 mm × 149 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore × stroke, C7.1 TTA",
+      "value": "105 mm × 135 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude, C7.1 TTA",
+      "value": "Up to 4500 m with derate above 3000 m",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum cutting height",
+      "value": "10 740 mm (35'2\")",
+      "appliesTo": "6.5 m reach boom, 3.9 m reach stick",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing radius",
+      "value": "3530 mm (11'6\")",
+      "appliesTo": null,
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Track gauge, long undercarriage",
+      "value": "2590 mm (8'5\")",
+      "appliesTo": null,
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Shipping length",
+      "value": "11 200 mm (36'8\")",
+      "appliesTo": "Reach boom, 3.9 m reach stick",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick digging force (ISO)",
+      "value": "144 kN (32,440 lbf)",
+      "appliesTo": "6.5 m reach boom, 3.9 m reach stick",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Maximum drawbar pull",
+      "value": "302.5 kN (68,005 lbf)",
+      "appliesTo": "C7.1 TTA specification",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Maximum gradeability",
+      "value": "35°/70%",
+      "appliesTo": "C7.1 TTA specification",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, lift mode",
+      "value": "38 000 kPa (5,511 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, swing",
+      "value": "29 400 kPa (4,264 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Main system flow, C7.1 TTA",
+      "value": "560 L/min (280 × 2 pumps)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed",
+      "value": "8.75 rpm",
+      "appliesTo": "C9.3B",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum swing torque",
+      "value": "144 kN·m (106,228 lbf-ft)",
+      "appliesTo": "C9.3B",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum swing torque",
+      "value": "143 kN·m (105,250 lbf·ft)",
+      "appliesTo": "C7.1 TTA",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoes / track rollers / carrier rollers per side",
+      "value": "49 / 8 / 2",
+      "appliesTo": "C7.1 TTA specification",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "40 L (10.5 gal)",
+      "appliesTo": "C9.3B",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil (with filter)",
+      "value": "32 L (8.5 gal)",
+      "appliesTo": "C9.3B",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil (with filter)",
+      "value": "25 L (6.6 gal)",
+      "appliesTo": "C7.1 TTA",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Swing drive (each)",
+      "value": "18 L (4.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drive (each)",
+      "value": "8 L (2.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "161 L (42.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "80 L (21.1 gal)",
+      "appliesTo": "C9.3B",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), technical specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "50 L (13.2 gal)",
+      "appliesTo": "C7.1 TTA",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Fuel efficiency against the 336F",
+      "text": "Caterpillar claims up to 15% higher fuel efficiency than the 336F, from lower engine speed and higher pump pressure and flow.",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), pp. 1-3 and 12",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Lower maintenance cost",
+      "text": "Caterpillar claims up to 20% lower maintenance cost than the 336F over 12,000 hours, with consolidated filter locations.",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), pp. 1-3 and 12",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Longer filter intervals",
+      "text": "The hydraulic return filter has a 3,000 hour service life and the fuel filters are synchronised at 1,000 hours, according to launch coverage.",
+      "source": {
+        "title": "Next Generation Cat Excavators Deliver More Choices in 36-Ton Size Class (15 November 2018)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/next-generation-cat-excavators-deliver-more-choices-36-ton-size-class/42761",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Air filter capacity",
+      "text": "The advanced air filter has double the dust holding capacity of the previous filter, according to Caterpillar.",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), pp. 1-3 and 12",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Standard grade technology",
+      "text": "Cat GRADE with 2D, GRADE with Assist and PAYLOAD are standard factory-fitted technology, per the brochure.",
+      "source": {
+        "title": "336 Hydraulic Excavator brochure AEXQ2358-04 (2020, Build 07C), pp. 1-3 and 12",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180618-61163-16206",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Engine change to C7.1 TTA",
+      "text": "The December 2025 specification lists a 7.01 L C7.1 TTA rated 223.5 kW net in place of the 9.3 L C9.3B.",
+      "source": {
+        "title": "Technical Specifications 336 Hydraulic Excavator AEXQ4077-01 (12-2025, Build 08D N Am), p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241125-75321-104a1",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "500-0483",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (also at initial 500 hours)",
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": "The guide lists 32 L (8.5 gal) of DEO-ULS engine oil.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "523-4987",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "434-3928",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-7735",
+      "name": "Fuel tank cap filter",
+      "position": "Fuel tank cap filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "590-9787",
+      "name": "Hydraulic return filter",
+      "position": "Hydraulic return filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours",
+      "quantity": null,
+      "scope": "336 prefixes DKS, SP9 and GDY10545-GDY99999",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": "GDY00001-GDY10544 take 491-5241.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "491-5241",
+      "name": "Hydraulic return filter",
+      "position": "Hydraulic return filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours",
+      "quantity": null,
+      "scope": "336 GDY00001-GDY10544",
+      "prefixes": [
+        "GDY"
+      ],
+      "supersession": [],
+      "note": "Later GDY serial numbers take 590-9787.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "485-9751",
+      "name": "DEF injector",
+      "position": "DEF injector",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "336 prefix DKS (North America models)",
+      "prefixes": [
+        "DKS"
+      ],
+      "supersession": [],
+      "note": "The guide marks the DEF system parts not applicable to GDY and SP9.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "418-2073",
+      "name": "DEF injector gasket",
+      "position": "DEF injector gasket",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "336 prefix DKS (North America models)",
+      "prefixes": [
+        "DKS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "378-3187",
+      "name": "DEF pump filter",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "336 prefix DKS (North America models)",
+      "prefixes": [
+        "DKS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "584-8137",
+      "name": "DEF tank filter (standard)",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 10,000 service hours",
+      "quantity": null,
+      "scope": "336 prefix DKS (North America models)",
+      "prefixes": [
+        "DKS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "584-8142",
+      "name": "DEF tank filter (high debris)",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 10,000 service hours",
+      "quantity": null,
+      "scope": "336 prefix DKS (North America models)",
+      "prefixes": [
+        "DKS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "506-5818",
+      "name": "DEF manifold filter",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 10,000 service hours",
+      "quantity": null,
+      "scope": "336 prefix DKS (North America models)",
+      "prefixes": [
+        "DKS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "496-9841",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "496-9842",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "580-5439",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0957",
+      "name": "Cab A/C recirculating air filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "522-1451",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": "The guide gives 161 L (42.5 gal) of HYDO Advanced for the hydraulic system.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "582-6323",
+      "name": "Engine crankcase breather",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "300-4545",
+      "name": "Track carrier roller",
+      "position": "Carrier roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "428-8691",
+      "name": "Track roller, single flange",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336 prefix DKS (North America models)",
+      "prefixes": [
+        "DKS"
+      ],
+      "supersession": [],
+      "note": "Listed with the 600 mm track arrangements; the 700 and 850 mm arrangements take 487-8695.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "487-8695",
+      "name": "Track roller, single flange",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": "For DKS and SP9 the guide lists it with some track arrangements only.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "491-3844",
+      "name": "Track roller, single flange",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336 prefix SP9 (South America models), with some track arrangements",
+      "prefixes": [
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6Y-5685",
+      "name": "Sprocket",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "524-3181",
+      "name": "Track link assembly",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": "Listed for every 336 track arrangement in the guide.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "301-2299",
+      "name": "Track shoe bolt",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "150-4742",
+      "name": "Track shoe nut",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "349-6554",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefixes DKS and SP9",
+      "prefixes": [
+        "DKS",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "349-6555",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefix GDY",
+      "prefixes": [
+        "GDY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5081",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-0958.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "557-9567",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "490-5709",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-9482.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "575-9942",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefix SP9",
+      "prefixes": [
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "528-1450",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefix GDY",
+      "prefixes": [
+        "GDY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "528-1451",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefix DKS (North America models)",
+      "prefixes": [
+        "DKS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "510-1695",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "336 prefixes SP9 and GDY",
+      "prefixes": [
+        "SP9",
+        "GDY"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-9485.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "527-5384",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "336 prefix DKS (North America models)",
+      "prefixes": [
+        "DKS"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-9486.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "568-3007",
+      "name": "Main hydraulic pump (includes head pumps)",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "551-1135",
+      "name": "Hydraulic head pump (driven)",
+      "position": "Hydraulic head pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "551-1136",
+      "name": "Hydraulic head pump (drive)",
+      "position": "Hydraulic head pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "560-4745",
+      "name": "Swing motor",
+      "position": "Swing motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-9953.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "591-8316",
+      "name": "Travel motor",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336 prefixes DKS, GDY and SP9",
+      "prefixes": [
+        "DKS",
+        "GDY",
+        "SP9"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 11R-1021.",
+      "source": {
+        "title": "336/336 GC Large Hydraulic Excavator Parts Reference Guide (PEDJ0122, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220707-c4932-34441",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Parts listed here come from the 2022 Parts Reference Guide for prefixes DKS, GDY and SP9, which predates the C7.1 TTA engine. No prefix or parts data is available for C7.1 TTA machines.",
+    "DEF system parts are listed for DKS only; the guide marks them not applicable to GDY and SP9.",
+    "Turbocharger, injector and starter numbers differ between DKS, GDY and SP9. Confirm the prefix before ordering.",
+    "The guide does not say which track roller applies to which DKS or SP9 track arrangement in every case; check the track assembly number.",
+    "The launch is documented through trade press (June and November 2018); no Caterpillar press release is cited."
+  ],
+  "summary": "The Cat® 336 is the Next Generation 36-tonne class hydraulic excavator, introduced by Caterpillar in 2018 and still offered. It launched with a Cat C9.3B rated 232 kW under ISO 9249; a 2025 specification lists a C7.1 TTA rated 223.5 kW net. Both meet U.S. EPA Tier 4 Final and EU Stage V. MEK Parts supplies genuine Cat parts for the 336, including the filters and components listed here by serial prefix.",
+  "intro": "Caterpillar introduced the Next Generation 336 together with the 336 GC in 2018. It followed the 336F, against which Caterpillar claims up to 15% better fuel efficiency and up to 20% lower maintenance cost. The launch engine was a 9.3 L C9.3B rated 232 kW under ISO 9249, meeting U.S. EPA Tier 4 Final, EU Stage V and Japan 2014; the brochure lists 37 200 kg operating weight and 558 L/min main pump flow. Service intervals were extended: launch coverage reports a 3,000 hour hydraulic return filter and fuel filters at 1,000 hours, which matches Caterpillar's Parts Reference Guide. GRADE with 2D, GRADE with Assist and PAYLOAD are standard. A December 2025 specification lists a 7.01 L C7.1 TTA rated 223.5 kW net instead. Prefixes DKS, GDY and SP9 are North American, Chinese and South American builds; only DKS carries the DEF parts in the guide.",
+  "faqs": [
+    {
+      "q": "What engine is in the Next Generation Cat 336?",
+      "a": "It launched with a Cat C9.3B of 9.3 L, rated 232 kW (311 hp) under ISO 9249 and meeting U.S. EPA Tier 4 Final, EU Stage V and Japan 2014. Specification AEXQ4077-01 of December 2025 lists a 7.01 L C7.1 TTA rated 223.5 kW net instead."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 336 have?",
+      "a": "The 2022 Parts Reference Guide lists DKS (North America models), GDY (China models) and SP9 (South America models). No prefix is listed for machines with the C7.1 TTA engine."
+    },
+    {
+      "q": "What are the filter intervals on a Cat 336?",
+      "a": "Per Caterpillar's Parts Reference Guide: engine oil filter 500-0483 at the first 500 hours and then every 1000 hours; fuel filters 523-4987 and 434-3928 every 1000 hours; fuel tank cap filter every 2000 hours; hydraulic return filter every 3000 hours; DEF filters on DKS at 5000 and 10,000 hours."
+    },
+    {
+      "q": "Which hydraulic return filter fits a Cat 336?",
+      "a": "590-9787 for DKS, SP9 and GDY from serial GDY10545; 491-5241 for GDY00001 to GDY10544. Both are changed every 3000 service hours."
+    },
+    {
+      "q": "What did the Next Generation 336 replace?",
+      "a": "The 336F. Caterpillar's brochure compares the two directly, claiming up to 15% better fuel efficiency and up to 20% lower maintenance cost over 12,000 hours for the new 336."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a Cat 336?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the Next Generation 336, quoted per request. Send the part number or the full serial number, because turbochargers, injectors and DEF parts differ by prefix. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 336 Next Gen Excavator: Specs, Prefixes, Parts",
+    "description": "Next Generation Cat 336: C9.3B and C7.1 TTA engines, specs, serial prefixes and genuine Cat part numbers by prefix. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

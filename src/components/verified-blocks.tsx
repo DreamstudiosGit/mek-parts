@@ -12,7 +12,7 @@ export function PartNumberTable({ items, ctx, title, showFits = true }: { items:
   if (!items.length) return null
   return (
     <>
-      <div className="overflow-x-auto border border-line bg-card">
+      <div className="relative overflow-x-auto border border-line bg-card">
         <table className="table-spec min-w-[36rem]">
           <thead>
             <tr>
@@ -88,7 +88,7 @@ export function PartNumberTable({ items, ctx, title, showFits = true }: { items:
 export function FleetTable({ items }: { items: Fleet[] }) {
   return (
     <>
-      <div className="overflow-x-auto border border-line bg-card">
+      <div className="relative overflow-x-auto border border-line bg-card">
         <table className="table-spec min-w-[34rem]">
           <thead>
             <tr>

@@ -14,6 +14,7 @@ import {
   industryMeta,
   modelsForEngine,
 } from './content/load'
+import { getFamilies, getModels, getParts, getPrefixes, kbHref, kbStats, modelsOfFamily, productionLabel } from './content/kb'
 import type { Fact, Source } from './content/schema'
 
 const INDEPENDENCE =
@@ -40,6 +41,25 @@ export function llmsTxt() {
   for (const e of getEngines()) L.push(`- [${e.name}](${absoluteUrl(href.engine(e.slug))}): ${e.specs.slice(0, 2).map((s) => `${s.label} ${s.value}`).join('; ')}`)
   L.push('', '## Machine types', '')
   for (const m of getMachineTypes()) L.push(`- [Cat ${m.name}](${absoluteUrl(href.machine(m.slug))}): models ${m.models.map((x) => x.model).join(', ')}`)
+  if (getFamilies().length) {
+    const st = kbStats()
+    L.push('', '## Equipment reference: model histories', '')
+    L.push(
+      `Independent, source-cited reference to Cat model generations: production years, engines, specifications, serial number prefixes and documented genuine Cat part numbers. ${st.families} model families, ${st.models} generations, ${st.parts} part numbers, ${st.prefixes} serial number prefixes. Method: ${absoluteUrl(kbHref.method)}`,
+      '',
+    )
+    for (const f of getFamilies()) {
+      L.push(`- [${f.name} — model generations](${absoluteUrl(kbHref.family(f))}): ${f.sizeClass}`)
+      for (const m of modelsOfFamily(f.slug))
+        L.push(
+          `  - [Cat ${m.designation}](${absoluteUrl(kbHref.model(m))}): ${productionLabel(m)}; ${[...new Set(m.engines.map((x) => x.name))].join(' / ')}${m.serialPrefixes.length ? `; serial number prefixes ${[...new Set(m.serialPrefixes.map((p) => p.prefix))].join(', ')}` : ''}`,
+        )
+    }
+    L.push('', '## Equipment reference: lookup tools', '')
+    L.push(`- [Part number register](${absoluteUrl(kbHref.parts)}): genuine Cat part numbers with the model generations and serial number prefixes they are documented for`)
+    L.push(`- [Serial number prefix lookup](${absoluteUrl(kbHref.prefixes)}): model generation behind a Cat serial number prefix`)
+    L.push(`- [Sources and method](${absoluteUrl(kbHref.method)}): how the reference is researched and what its labels mean`)
+  }
   L.push('', '## Industries', '')
   for (const i of getIndustries()) L.push(`- [${i.name}](${absoluteUrl(href.industry(i.slug))})`)
   L.push('', '## Regions and countries', '')
@@ -70,6 +90,42 @@ export function llmsFullTxt() {
     L.push(`## Cat ${m.name} — ${absoluteUrl(href.machine(m.slug))}`, '', m.summary, '', m.intro, '')
     L.push('Models and engines:', ...m.models.map((x) => `- Cat ${x.model}: ${x.engine}${x.keySpec ? `; ${x.keySpec.label} ${x.keySpec.value}` : ''} (${x.status}) [Source: ${src(x.source)}]`), '')
     L.push('Facts:', ...facts(m.facts), '')
+  }
+  for (const f of getFamilies()) {
+    L.push(`## ${f.name} model history — ${absoluteUrl(kbHref.family(f))}`, '', f.summary, '', f.intro, '')
+    L.push('Milestones:', ...f.milestones.map((x) => `- ${x.year}: ${x.title}. ${x.text} [Source: ${src(x.source)}]`), '')
+    L.push('Facts:', ...facts(f.facts), '')
+    if (f.dataGaps.length) L.push('Not verified:', ...f.dataGaps.map((g) => `- ${g}`), '')
+  }
+  for (const m of getModels()) {
+    const p = m.production
+    L.push(`## Cat ${m.designation} (${m.generation}) — ${absoluteUrl(kbHref.model(m))}`, '', m.summary, '', m.intro, '')
+    L.push(`Production: ${productionLabel(m)} (${p.certainty === 'manufacturer' ? 'Caterpillar data' : p.certainty === 'third-party' ? 'third-party data' : p.certainty === 'conflicting' ? 'sources disagree' : 'not documented'}). ${p.basis}${p.sources[0] ? ` [Source: ${src(p.sources[0])}]` : ''}`)
+    if (m.predecessor) L.push(`Predecessor: Cat ${m.predecessor.designation}`)
+    if (m.successor) L.push(`Successor: Cat ${m.successor.designation}`)
+    L.push('', 'Engines:', ...m.engines.map((x) => `- ${x.name}${x.power ? `, ${x.power}` : ''}${x.emissions ? `, ${x.emissions}` : ''}${x.appliesTo ? ` (${x.appliesTo})` : ''} [Source: ${src(x.source)}]`), '')
+    L.push('Key figures:', ...m.keyFigures.map((k) => `- ${k.key}: ${k.value}${k.appliesTo ? ` (${k.appliesTo})` : ''} [Source: ${src(k.source)}]`), '')
+    if (m.serialPrefixes.length)
+      L.push('Serial number prefixes:', ...m.serialPrefixes.map((x) => `- ${x.prefix}: ${x.appliesTo}${x.engine ? `, ${x.engine}` : ''}${x.note ? ` — ${x.note}` : ''} [Source: ${src(x.source)}]`), '')
+    if (m.changes.length) L.push('Changes against the predecessor:', ...m.changes.map((c) => `- ${c.title}: ${c.text} [Source: ${src(c.source)}]`), '')
+    if (m.parts.length)
+      L.push(
+        'Documented genuine Cat part numbers:',
+        ...m.parts.map((x) => `- ${x.number} ${x.name} (${x.position}; ${x.demand} demand): ${x.scope}${x.interval ? `; ${x.interval}` : ''} [Source: ${src(x.source)}]`),
+        '',
+      )
+    if (m.dataGaps.length) L.push('Not verified:', ...m.dataGaps.map((g) => `- ${g}`), '')
+  }
+  if (getParts().length) {
+    L.push(`## Part number register — ${absoluteUrl(kbHref.parts)}`, '')
+    for (const p of getParts())
+      L.push(`- ${p.number} (${p.compact}) ${p.name}: documented for ${[...new Set(p.fitments.map((f) => `Cat ${f.model.designation}`))].join(', ')} — ${absoluteUrl(kbHref.part(p.number))}`)
+    L.push('')
+  }
+  if (getPrefixes().length) {
+    L.push(`## Serial number prefixes — ${absoluteUrl(kbHref.prefixes)}`, '')
+    for (const x of getPrefixes()) L.push(`- ${x.prefix}: Cat ${x.model.designation} (${x.appliesTo})${x.engine ? `, ${x.engine}` : ''}`)
+    L.push('')
   }
   for (const c of getCategories()) L.push(`## ${c.name} — ${absoluteUrl(href.category(c.slug))}`, '', c.summary, '', ...facts(c.facts), '')
   for (const i of getIndustries()) L.push(`## ${i.name} — ${absoluteUrl(href.industry(i.slug))}`, '', i.summary, '', ...facts(i.facts), '')

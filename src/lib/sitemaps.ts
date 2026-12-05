@@ -9,6 +9,7 @@ export const SITEMAP_GROUPS: { id: string; match: (path: string) => boolean }[] 
   { id: 'industries', match: (p) => p.startsWith('/industries/') },
   { id: 'regions', match: (p) => p.startsWith('/regions/') },
   { id: 'guides', match: (p) => p.startsWith('/guides/') },
+  { id: 'part-numbers', match: (p) => p.startsWith('/part-numbers/') },
 ]
 
 export function routesForGroup(id: string): RouteEntry[] {

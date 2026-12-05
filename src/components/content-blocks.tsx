@@ -190,7 +190,7 @@ export function SpecTable({
   caption?: string
 }) {
   return (
-    <div className="overflow-x-auto border border-line bg-card">
+    <div className="relative overflow-x-auto border border-line bg-card">
       <table className="table-spec">
         {caption && <caption className="sr-only">{caption}</caption>}
         <tbody>

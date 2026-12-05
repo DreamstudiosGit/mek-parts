@@ -1,0 +1,752 @@
+{
+  "slug": "336e",
+  "family": "cat-336",
+  "machineType": "excavators",
+  "designation": "336E",
+  "fullName": "Cat 336E Hydraulic Excavator",
+  "generation": "E Series",
+  "order": 30,
+  "aliases": [
+    "336EL",
+    "336E L",
+    "336E LN",
+    "336ELN",
+    "CAT 336 E",
+    "336 E",
+    "336E H"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "Caterpillar does not publish production years. The specalog AEHQ6153-02 of April 2013 replaces an earlier edition, so it does not date the launch, and no other publication used here gives years.",
+    "sources": [
+      {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "336D",
+    "slug": "336d"
+  },
+  "successor": {
+    "designation": "336F",
+    "slug": "336f"
+  },
+  "variants": [
+    {
+      "name": "336E L",
+      "text": "Long undercarriage version; Operation and Maintenance Manual SEBU8559-16 lists eight prefixes for it.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "336E LN",
+      "text": "Long narrow undercarriage version, listed in Operation and Maintenance Manual SEBU8559-16 with prefix TMZ.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9.3 ACERT (ATAAC)",
+      "engineSlug": "c9-3",
+      "power": "224 kW (300 hp) net, SAE J1349; 241 kW (323 hp) gross, SAE J1995",
+      "displacement": "9.3 L (568 in³)",
+      "emissions": "U.S. EPA Tier 4 Interim",
+      "appliesTo": "336E L specalog AEHQ6153-02 (04-2013)",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "CMR",
+      "appliesTo": "336E",
+      "engine": null,
+      "note": "CMR 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TEG",
+      "appliesTo": "336E",
+      "engine": null,
+      "note": "TEG 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "KED",
+      "appliesTo": "336E",
+      "engine": null,
+      "note": "KED 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TMZ",
+      "appliesTo": "336E LN",
+      "engine": null,
+      "note": "TMZ 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GTJ",
+      "appliesTo": "336E L",
+      "engine": null,
+      "note": "GTJ 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BZY",
+      "appliesTo": "336E L",
+      "engine": null,
+      "note": "BZY 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "YEP",
+      "appliesTo": "336E L",
+      "engine": null,
+      "note": "YEP 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "YCE",
+      "appliesTo": "336E L",
+      "engine": null,
+      "note": "YCE 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FJH",
+      "appliesTo": "336E L",
+      "engine": null,
+      "note": "FJH 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JRJ",
+      "appliesTo": "336E L",
+      "engine": null,
+      "note": "JRJ 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BMH",
+      "appliesTo": "336E L",
+      "engine": null,
+      "note": "BMH 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "DPX",
+      "appliesTo": "336E L",
+      "engine": null,
+      "note": "DPX 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 336E Excavator, SEBU8559-16 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "36 100 kg (79,600 lb), minimum",
+      "si": 36100,
+      "appliesTo": "HD reach boom, R3.2DB stick, 2.28 m³ GP bucket, 700 mm TG shoes",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "39 100 kg (86,200 lb), maximum",
+      "si": 39100,
+      "appliesTo": "ES reach boom, R3.9DB ES stick, 2.28 m³ GP bucket, 850 mm TG shoes",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "224 kW (300 hp), SAE J1349",
+      "si": 224,
+      "appliesTo": "Cat C9.3 (ATAAC)",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "241 kW (323 hp), SAE J1995",
+      "si": 241,
+      "appliesTo": "Cat C9.3 (ATAAC)",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "9.3 L (568 in³)",
+      "si": 9.3,
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "7490 mm (24'7\")",
+      "si": 7490,
+      "appliesTo": "6.50 m HD/ES reach boom, R3.2DB stick",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), working ranges p. 17",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "11 020 mm (36'2\")",
+      "si": 11020,
+      "appliesTo": "6.50 m HD/ES reach boom, R3.2DB stick",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), working ranges p. 17",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "4.9 km/h (3 mph)",
+      "si": 4.9,
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "578 L/min (153 gal/min), total",
+      "si": 578,
+      "appliesTo": "Main system, both pumps",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "35 000 kPa (5,076 psi), normal",
+      "si": 35000,
+      "appliesTo": "Equipment, normal; 38 000 kPa in heavy lift",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "620 L (163.8 gal)",
+      "si": 620,
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "380 L (100.4 gal)",
+      "si": 380,
+      "appliesTo": "Hydraulic system including tank",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "115 mm (4.53 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "149 mm (5.87 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Fuel system",
+      "value": "High-pressure common rail with electric priming pump; biodiesel up to B20",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), introduction, engine and sustainability pp. 2-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum digging depth, long stick",
+      "value": "8190 mm (26'10\")",
+      "appliesTo": "6.50 m reach boom, R3.9DB stick",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), working ranges p. 17",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum reach at ground level, long stick",
+      "value": "11 720 mm (38'5\")",
+      "appliesTo": "6.50 m reach boom, R3.9DB stick",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), working ranges p. 17",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum cutting height",
+      "value": "10 320 mm (33'10\")",
+      "appliesTo": "6.50 m reach boom, R3.2DB stick",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), working ranges p. 17",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Maximum drawbar pull",
+      "value": "295 kN (66,300 lbf)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, heavy lift",
+      "value": "38 000 kPa (5,511 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, swing",
+      "value": "28 000 kPa (4,061 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Swing system maximum flow",
+      "value": "275 L/min (73 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system maximum flow",
+      "value": "26 L/min (6.9 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system maximum pressure",
+      "value": "4100 kPa (595 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Boom cylinder bore × stroke",
+      "value": "150 mm × 1440 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Stick cylinder bore × stroke",
+      "value": "170 mm × 1738 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Bucket cylinder bore × stroke, DB family",
+      "value": "150 mm × 1151 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Bucket cylinder bore × stroke, TB family",
+      "value": "160 mm × 1356 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed",
+      "value": "9.2 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing torque",
+      "value": "109 kN·m (80,400 lb ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoes / track rollers / carrier rollers per side",
+      "value": "49 / 9 / 2",
+      "appliesTo": "Long undercarriage",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "56 L (14.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil (with filter)",
+      "value": "30.5 L (8.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Swing drive (each)",
+      "value": "19 L (5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drive (each)",
+      "value": "8 L (2.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "175 L (46.2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), specifications p. 15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C9.3 ACERT for Tier 4 Interim",
+      "text": "The C9.3 ACERT engine with the Cat Clean Emissions Module meets U.S. EPA Tier 4 Interim, with automatic or manual regeneration.",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), introduction, engine and sustainability pp. 2-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "More power, less fuel than the D Series",
+      "text": "Caterpillar states that the 336E has 11% more horsepower, moves 5% more material and burns 2% less fuel than the D Series machine.",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), introduction, engine and sustainability pp. 2-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Isochronous speed control and three power modes",
+      "text": "Isochronous speed control holds engine speed constant under load; high, standard and economy power modes are offered.",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), introduction, engine and sustainability pp. 2-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New main control valve",
+      "text": "The specalog describes a new one-piece cast-block main control valve, with stackable auxiliary valves mounted on top of it.",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), introduction, engine and sustainability pp. 2-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Electric boom regeneration valve",
+      "text": "An electric boom regeneration valve reduces pump flow when the boom lowers; swing priority uses a new electric valve.",
+      "source": {
+        "title": "336E L Hydraulic Excavator specalog AEHQ6153-02 (04-2013), introduction, engine and sustainability pp. 2-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C823865",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No part numbers are listed for this generation, because no Caterpillar Parts Reference Guide for the 336E is available.",
+    "No production years are given: Caterpillar does not publish them, and none of the publications used here dates the 336E.",
+    "The 336E H hybrid version is not described here, because none of the publications used documents it.",
+    "Weights and working ranges come from the 336E L specalog; values for the 336E and 336E LN are not given."
+  ],
+  "summary": "The Cat® 336E is the E Series 36-tonne class hydraulic excavator, documented by a Caterpillar specalog of April 2013. It is powered by a Cat C9.3 ACERT rated 224 kW (300 hp) net and meeting U.S. EPA Tier 4 Interim. It was sold as 336E, 336E L and 336E LN under twelve serial prefixes. MEK Parts supplies genuine Cat parts for the 336E on request.",
+  "intro": "Caterpillar's 336E L specalog calls the 336E the first model of the new E Series. It followed the D Series 336D and has a 9.3 L C9.3 ACERT engine and Clean Emissions Module for U.S. EPA Tier 4 Interim, rated 224 kW (300 hp) net. Caterpillar states that the 336E has 11% more horsepower, moves 5% more material and burns 2% less fuel than the D Series machine. Hydraulic changes include a new one-piece main control valve, an electric boom regeneration valve and an electric swing priority valve; total main pump flow is 578 L/min. The specalog lists 36 100 to 39 100 kg operating weight. Operation and Maintenance Manual SEBU8559-16 covers twelve prefixes across 336E, 336E L and 336E LN. The 336F followed with a C9.3 engine for U.S. EPA Tier 4 Final.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 336E?",
+      "a": "A Cat C9.3 ACERT (ATAAC) of 9.3 L with 115 mm bore and 149 mm stroke. The 336E L specalog AEHQ6153-02 rates it 224 kW (300 hp) net and 241 kW (323 hp) gross, meeting U.S. EPA Tier 4 Interim with the Cat Clean Emissions Module."
+    },
+    {
+      "q": "Which serial number prefixes does the 336E have?",
+      "a": "Operation and Maintenance Manual SEBU8559-16 lists CMR, TEG and KED for the 336E, TMZ for the 336E LN, and GTJ, BZY, YEP, YCE, FJH, JRJ, BMH and DPX for the 336E L."
+    },
+    {
+      "q": "What changed from the 336D to the 336E?",
+      "a": "The 336E moved from the C9 to the C9.3 ACERT for Tier 4 Interim and added isochronous speed control, a new main control valve and electric boom regeneration. Caterpillar claims 11% more horsepower and 2% less fuel than the D Series machine."
+    },
+    {
+      "q": "Which filters fit a Cat 336E?",
+      "a": "This page lists no filter numbers for the 336E, because no Caterpillar Parts Reference Guide for it is available. Send the full serial number with a quote request so that the correct filter numbers can be confirmed."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 336E?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 336E, quoted per request. Send the part number or the full serial number. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 336E Excavator: Specs, Engine, Serial Prefixes",
+    "description": "Cat 336E, 336E L and 336E LN: C9.3 ACERT engine, specifications and all twelve serial prefixes. Request a quote for genuine Cat parts from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

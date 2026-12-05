@@ -9,6 +9,7 @@ import {
   getMachineTypes,
   href,
 } from './content/load'
+import { getFamilies, getModels, getParts, kbHref } from './content/kb'
 
 let liveSet: Set<string> | null = null
 /** True if an internal path is a page that is actually generated (external links always pass). */
@@ -35,6 +36,9 @@ export function allRoutes(): RouteEntry[] {
     { path: '/industries/', priority: 0.8, changeFrequency: 'monthly' },
     { path: '/regions/', priority: 0.8, changeFrequency: 'monthly' },
     { path: '/guides/', priority: 0.7, changeFrequency: 'monthly' },
+    { path: kbHref.parts, priority: 0.8, changeFrequency: 'monthly' },
+    { path: kbHref.prefixes, priority: 0.7, changeFrequency: 'monthly' },
+    { path: kbHref.method, priority: 0.5, changeFrequency: 'yearly' },
     { path: '/about/', priority: 0.6, changeFrequency: 'yearly' },
     { path: '/contact/', priority: 0.6, changeFrequency: 'yearly' },
     { path: '/faq/', priority: 0.6, changeFrequency: 'monthly' },
@@ -47,6 +51,12 @@ export function allRoutes(): RouteEntry[] {
   for (const x of getCategories()) r.push({ path: href.category(x.slug), lastModified: ym(x.lastReviewed), priority: 0.8, changeFrequency: 'monthly' })
   for (const x of getEngines()) r.push({ path: href.engine(x.slug), lastModified: ym(x.lastReviewed), priority: 0.8, changeFrequency: 'monthly' })
   for (const x of getMachineTypes()) r.push({ path: href.machine(x.slug), lastModified: ym(x.lastReviewed), priority: 0.7, changeFrequency: 'monthly' })
+  for (const x of getFamilies()) r.push({ path: kbHref.family(x), lastModified: ym(x.lastReviewed), priority: 0.8, changeFrequency: 'monthly' })
+  for (const x of getModels()) r.push({ path: kbHref.model(x), lastModified: ym(x.lastReviewed), priority: 0.8, changeFrequency: 'monthly' })
+  for (const x of getParts()) {
+    const last = x.fitments.map((f) => f.model.lastReviewed).sort().pop()
+    r.push({ path: kbHref.part(x.number), lastModified: last ? ym(last) : undefined, priority: 0.6, changeFrequency: 'monthly' })
+  }
   for (const x of getIndustries()) r.push({ path: href.industry(x.slug), lastModified: ym(x.lastReviewed), priority: 0.7, changeFrequency: 'monthly' })
   for (const x of getContinents()) r.push({ path: href.continent(x.slug), lastModified: ym(x.lastReviewed), priority: 0.6, changeFrequency: 'monthly' })
   for (const x of getCountries()) r.push({ path: href.country(x.slug), lastModified: ym(x.lastReviewed), priority: 0.7, changeFrequency: 'monthly' })

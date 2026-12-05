@@ -32,7 +32,7 @@ const FORBIDDEN = [
 ]
 
 /** Prose that will be rendered on the site. Checks guardrail phrases. */
-const prose = (min: number, max: number) =>
+export const prose = (min: number, max: number) =>
   wordRange(min, max).superRefine((s, ctx) => {
     for (const re of FORBIDDEN) {
       if (re.test(s)) {
@@ -45,7 +45,7 @@ const prose = (min: number, max: number) =>
   })
 
 export const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'kebab-case slug')
-const yearMonth = z.string().regex(/^\d{4}-\d{2}$/, 'YYYY-MM')
+export const yearMonth = z.string().regex(/^\d{4}-\d{2}$/, 'YYYY-MM')
 
 export const continentSlug = z.enum(slugsOf(CONTINENTS))
 export const countrySlug = z.enum(slugsOf(COUNTRIES))

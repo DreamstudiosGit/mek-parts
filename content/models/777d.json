@@ -1,0 +1,1412 @@
+{
+  "slug": "777d",
+  "family": "cat-777",
+  "machineType": "off-highway-trucks",
+  "designation": "777D",
+  "fullName": "Cat 777D Off-Highway Truck",
+  "generation": "D Series",
+  "order": 40,
+  "aliases": [
+    "777 D",
+    "CAT 777D",
+    "CAT 777 D",
+    "777D HAA",
+    "777D OHT",
+    "777D truck"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 1996,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar does not publish production years. The start year is the earlier of the two copyright years printed on the 2000 edition of specalog AEHQ5140 (\"© 1996, 2000\"); the first edition has not been seen. No end year is documented.",
+    "sources": [
+      {
+        "title": "777D Off-Highway Truck specalog AEHQ5140-02 (12-00), back cover p. 24",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20251216065221/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777d.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "777E Off-Highway Truck product sheet AEXQ1950 (10-2016), 777E and 777D comparison p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161202-48806-22360",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": {
+    "designation": "777F",
+    "slug": "777f"
+  },
+  "variants": [
+    {
+      "name": "777D HAA",
+      "text": "Separate arrangement with its own parts manual, SEBP2724, machine prefix 2YW and engine prefix 8BR.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual 777D HAA Off-Highway Truck, SEBP2724-19 (April 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2724.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "777D converted to 777E",
+      "text": "Caterpillar publishes one parts manual, SEBP4975, for the 777D with prefix FKR and its conversion to 777E; its cover lists engine prefixes C8T, JDM and LJW.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual 777D and Conversion to 777E Off-Highway Truck, SEBP4975-133 (April 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP4975.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat 3508B EUI",
+      "engineSlug": "3508",
+      "power": "699 kW (938 hp) net, SAE J1349; 746 kW (1,000 hp) gross, SAE J1995",
+      "displacement": "34.5 L (2,105 in³)",
+      "emissions": "U.S. EPA Tier 1",
+      "appliesTo": "777D specalog AEHQ5855 (2007)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "FKR",
+      "appliesTo": "777D and conversion to 777E",
+      "engine": "3508B on cover; engine prefixes C8T, JDM, LJW listed",
+      "note": "FKR1-UP (Machine); parts manual SEBP4975-133 (April 2022). Engine prefixes C8T1-UP, JDM100-UP and LJW1-UP.",
+      "source": {
+        "title": "Parts Manual 777D and Conversion to 777E Off-Highway Truck, SEBP4975-133 (April 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP4975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "3PR",
+      "appliesTo": "777D",
+      "engine": null,
+      "note": "3PR 1-UP; the same Operation and Maintenance Manual covers the 776D tractor with prefix 5ER",
+      "source": {
+        "title": "Operation and Maintenance Manual 776D and 777D Off-Highway Truck/Tractor, SEBU6757-08 (August 2020), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6757.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AGY",
+      "appliesTo": "777D",
+      "engine": "engine prefix 8BR (8BR578-Up)",
+      "note": "AGY1-Up (Machine); parts manual SEBP3017 (April 2000). Its cover states \"Powered By 3512B Engine\".",
+      "source": {
+        "title": "Parts Manual 777D Truck, SEBP3017 (April 2000), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP3017.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "2YW",
+      "appliesTo": "777D HAA",
+      "engine": "engine prefix 8BR (8BR1-Up)",
+      "note": "2YW1-Up (Machine); parts manual SEBP2724-19 (April 2001). Its cover states \"Powered By 3512B Engine\".",
+      "source": {
+        "title": "Parts Manual 777D HAA Off-Highway Truck, SEBP2724-19 (April 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2724.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AGC",
+      "appliesTo": "777D",
+      "engine": null,
+      "note": "AGC1-UP, listed under 777D in the 2015 Filter and Fluid Application Guide; no manual cover has been seen",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "rated-payload",
+      "value": "90.4 tonnes (100 tons)",
+      "si": 90.4,
+      "appliesTo": "Nominal payload capacity, specalog AEHQ5855 (2007)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "90.9 mt (100 tons)",
+      "si": 90.9,
+      "appliesTo": "Payload capacity, specalog AEHQ5140-02 (2000)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5140-02 (12-00), specifications pp. 17–18",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20251216065221/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "163 360 kg (360,143 lb)",
+      "si": 163360,
+      "appliesTo": "Target gross machine operating weight (loaded), specalog AEHQ5855",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "161 000 kg (355,000 lbs.)",
+      "si": 161000,
+      "appliesTo": "Maximum gross machine weight, specalog AEHQ5140-02 (2000)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5140-02 (12-00), specifications pp. 17–18",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20251216065221/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "699 kW (938 hp), SAE J1349",
+      "si": 699,
+      "appliesTo": "3508B EUI at 1750 rpm",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "746 kW (1,000 hp), SAE J1995",
+      "si": 746,
+      "appliesTo": "3508B EUI",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "34.5 L (2,105 in³)",
+      "si": 34.5,
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "60.4 km/h (39.9 mph)",
+      "si": 60.4,
+      "appliesTo": "Forward 7 with standard 27.00-R49 tyres; the specalog does not say loaded or empty",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "1137 L (300 gal)",
+      "si": 1137,
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Configuration",
+      "value": "Eight-cylinder, twin-turbocharged and aftercooled, electronic unit injection",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5140-02 (12-00), specifications pp. 17–18",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20251216065221/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "170 mm (6.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "190 mm (7.5 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Rated speed",
+      "value": "1750 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Peak torque",
+      "value": "4713 N·m (3,476 lb ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Torque rise",
+      "value": "23%",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No derating up to 2288 m (7,500 ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Empty operating weight",
+      "value": "64 670 kg (142,573 lb)",
+      "appliesTo": "Dual slope body",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Chassis weight",
+      "value": "46 600 kg (107,144 lb)",
+      "appliesTo": "Dual slope version",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Body weight",
+      "value": "16 070 kg (35,428 lb)",
+      "appliesTo": "Dual slope body",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "60.1 m³ (78.6 yd³)",
+      "appliesTo": "Dual slope body",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, struck",
+      "value": "42.1 m³ (55 yd³)",
+      "appliesTo": "Dual slope body",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body raise time, high idle",
+      "value": "15 seconds",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hoist pump flow, high idle",
+      "value": "498 L/min (131.5 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hoist relief valve setting, raise",
+      "value": "18 962 kPa (2,750 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Seven-speed, electronically controlled automatic power shift",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5140-02 (12-00), specifications pp. 17–18",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20251216065221/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Total reduction ratio",
+      "value": "19.16:1 (differential 2.74:1, planetary 7.00:1)",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse speed",
+      "value": "11.9 km/h (7.4 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface, front",
+      "value": "2787 cm² (432 in²)",
+      "appliesTo": "Specalog AEHQ5855 (2007)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface, rear",
+      "value": "102 116 cm² (15,828 in²)",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Retarding, continuous rating",
+      "value": "895 kW (1200 HP)",
+      "appliesTo": "Specalog AEHQ5140-02 (2000)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5140-02 (12-00), specifications pp. 17–18",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20251216065221/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard tyre",
+      "value": "27.00-R49 (E4)",
+      "appliesTo": null,
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Turning diameter, front wheel track",
+      "value": "25.3 m (83 ft)",
+      "appliesTo": "Standard tyres",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Steering angle, left or right",
+      "value": "30.5 degrees",
+      "appliesTo": "Specalog AEHQ5855 (2007)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "268 L (71 gal)",
+      "appliesTo": "Specalog AEHQ5855 (2007)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "91 L (24 gal)",
+      "appliesTo": "Specalog AEHQ5855 (2007)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives",
+      "value": "306 L (81 gal)",
+      "appliesTo": "Specalog AEHQ5855 (2007)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Steering tank",
+      "value": "40 L (11 gal)",
+      "appliesTo": "Specalog AEHQ5855 (2007)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Torque converter/brake/hoist hydraulic tank",
+      "value": "250 L (66 gal)",
+      "appliesTo": "Specalog AEHQ5855 (2007)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Torque converter/transmission tank",
+      "value": "95 L (25 gal)",
+      "appliesTo": "Specalog AEHQ5855 (2007)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5855 (3-07), specifications pp. 18–19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C229910",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "124 L (33 gal)",
+      "appliesTo": "Specalog AEHQ5140-02 (2000)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5140-02 (12-00), specifications pp. 17–18",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20251216065221/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "325 L (86 gal)",
+      "appliesTo": "Specalog AEHQ5140-02 (2000)",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5140-02 (12-00), specifications pp. 17–18",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20251216065221/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777d.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Variable-displacement steering pump",
+      "text": "The 2000 specalog lists a new variable-displacement steering pump for lower steering effort and shorter steering cycle times.",
+      "source": {
+        "title": "777D Off-Highway Truck specalog AEHQ5140-02 (12-00), specifications pp. 17–18",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20251216065221/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777d.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "275-2604",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2 (3 for engine 8BR634-UP)",
+      "scope": "777D serial number prefixes 3PR, AGC; also engine prefixes 2GR2413-UP, 8BR634-UP, C8T1-UP, JDM1-363",
+      "prefixes": [
+        "3PR",
+        "AGC"
+      ],
+      "supersession": [],
+      "note": "The guide lists 244-4484 as the Ultra High Efficiency alternative.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "272-1788",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D engine prefixes 2GR1-UP and 8BR1-633",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine prefix only; the guide gives 275-2604 (Advanced) and 244-4484 (UHE) as alternatives.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "777D section, engine prefix LJW5430-UP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Parts manual SEBP4975 (777D and Conversion to 777E) lists LJW1-UP among its engine prefixes but does not say which configuration uses it.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0755",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 3PR, AGC; also engine prefixes 2GR1-UP, 8BR1-UP, C8T1-UP, JDM1-363, LJW5430-UP",
+      "prefixes": [
+        "3PR",
+        "AGC"
+      ],
+      "supersession": [],
+      "note": "The guide lists 422-7587 as the Ultra High Efficiency alternative.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0750",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 2YW, AGC, AGY, FKR",
+      "prefixes": [
+        "2YW",
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 3PR, AGC",
+      "prefixes": [
+        "3PR",
+        "AGC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-9570",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 3PR, AGC",
+      "prefixes": [
+        "3PR",
+        "AGC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "111-0716",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "777D serial number prefixes 3PR, AGC",
+      "prefixes": [
+        "3PR",
+        "AGC"
+      ],
+      "supersession": [],
+      "note": "The guide lists 4P-7384 as the Ultra High Efficiency alternative.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4W-5228",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 2YW, 3PR, AGC, AGY; also engine prefix 2GR1-UP",
+      "prefixes": [
+        "2YW",
+        "3PR",
+        "AGC",
+        "AGY"
+      ],
+      "supersession": [],
+      "note": "The guide lists 132-7171 as the Ultra High Efficiency alternative.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "106-3969",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 3PR, AGC, FKR",
+      "prefixes": [
+        "3PR",
+        "AGC",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": "The guide lists 132-7168 as the Ultra High Efficiency alternative.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1N-4864",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 2YW, 3PR, AGC, AGY; also engine prefix 2GR1-UP",
+      "prefixes": [
+        "2YW",
+        "3PR",
+        "AGC",
+        "AGY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "106-3973",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 3PR, AGC, FKR",
+      "prefixes": [
+        "3PR",
+        "AGC",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6P-4603",
+      "name": "Power train oil filter",
+      "position": "Power train filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 3PR and 2YW77-UP",
+      "prefixes": [
+        "3PR",
+        "2YW"
+      ],
+      "supersession": [],
+      "note": "For prefix 2YW the guide lists it from serial 2YW77 on.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8875",
+      "name": "Power train oil filter (Ultra High Efficiency)",
+      "position": "Power train filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 2YW, 3PR, AGC, AGY, FKR",
+      "prefixes": [
+        "2YW",
+        "3PR",
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "343-4464",
+      "name": "Transmission oil filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial FKR1394-UP",
+      "prefixes": [
+        "FKR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "343-4465",
+      "name": "Transmission oil filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "777D serial FKR1394-UP",
+      "prefixes": [
+        "FKR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0773",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D prefixes AGC, AGY, FKR, plus 2YW106-UP and 3PR1008-UP",
+      "prefixes": [
+        "2YW",
+        "3PR",
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": "The guide does not say which hydraulic circuit each hydraulic filter serves.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0778",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "777D prefix FKR, plus AGC777-UP and AGY81-UP",
+      "prefixes": [
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0719",
+      "name": "Hydraulic oil filter cartridge",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D prefixes 3PR, AGC and 2YW1-105",
+      "prefixes": [
+        "2YW",
+        "3PR",
+        "AGC"
+      ],
+      "supersession": [],
+      "note": "The guide lists 1R-0773 (Advanced) and 132-8875 (UHE) as alternatives.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0741",
+      "name": "Hydraulic oil filter cartridge",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 2YW, 3PR, AGC, AGY, FKR",
+      "prefixes": [
+        "2YW",
+        "3PR",
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": "The guide lists 132-8876 as the Ultra High Efficiency alternative.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-3132",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1 (2YW, 3PR); 2 (others)",
+      "scope": "777D serial number prefixes 2YW, 3PR, AGC, AGY, FKR",
+      "prefixes": [
+        "2YW",
+        "3PR",
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-3131",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serials 2YW1-105 and 3PR1-1007 only",
+      "prefixes": [
+        "2YW",
+        "3PR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-6788",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes AGC, AGY, FKR",
+      "prefixes": [
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": "The guide lists 223-7809 as the Ultra High Efficiency alternative.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-3948",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D prefix AGC and serial FKR1394-UP",
+      "prefixes": [
+        "AGC",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": "The guide lists 184-3931 (Advanced) and 126-1813 (UHE) as alternatives.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "173-0159",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes AGC, AGY, FKR",
+      "prefixes": [
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8C-9657",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 2YW, 3PR, AGC, AGY, FKR",
+      "prefixes": [
+        "2YW",
+        "3PR",
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": "Listed as \"Air - Cab\"; the guide does not say whether it is the fresh air or another cab element.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "282-5339",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 2YW, 3PR, AGC, AGY, FKR",
+      "prefixes": [
+        "2YW",
+        "3PR",
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": "Listed as \"Air - Cab\" without further position.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "107-0266",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 2YW, 3PR, AGC, AGY, FKR",
+      "prefixes": [
+        "2YW",
+        "3PR",
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": "Listed as \"Air - Cab\" without further position.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6P-1319",
+      "name": "Cab recirculation air filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 3PR, AGC",
+      "prefixes": [
+        "3PR",
+        "AGC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "175-2841",
+      "name": "Cab air filter (Ultra High Efficiency)",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777D serial number prefixes 2YW, 3PR, AGC, AGY, FKR",
+      "prefixes": [
+        "2YW",
+        "3PR",
+        "AGC",
+        "AGY",
+        "FKR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777D, pp. 581–583",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "The start year rests only on the 1996 copyright printed in the 2000 specalog edition, and no end year is documented.",
+    "The covers of parts manuals SEBP2724 and SEBP3017 state \"Powered By 3512B Engine\", while every 777D specalog names the 3508B. This page follows the specalogs.",
+    "The 2000 and 2007 specalogs give different payloads, gross weights and refill capacities. The values depend on the build year; both are shown with their source.",
+    "Part numbers come only from Caterpillar's 2015 Filter and Fluid Application Guide, which lists fitment by serial number prefix. It gives no service intervals and does not say which circuit each hydraulic filter serves.",
+    "Engine filters follow the engine serial number prefix (2GR, 8BR, C8T, JDM or LJW), not the truck prefix. Check the engine plate before ordering.",
+    "Prefix AGC appears only in the filter guide; no parts or maintenance manual cover for AGC has been seen.",
+    "No source used here states which model the 777D replaced."
+  ],
+  "summary": "The Cat® 777D is a 100-ton (90-tonne) class off-highway truck whose earliest specalog on record carries a 1996 copyright. It is powered by the eight-cylinder Cat 3508B EUI rated 699 kW (938 hp) net. Caterpillar lists machine prefixes FKR, 3PR, AGY, AGC and 2YW for it. MEK Parts supplies genuine Cat parts for the 777D, including the engine, fuel, air, power train, hydraulic and cab filters listed here by serial number prefix.",
+  "intro": "Caterpillar's 777D specalogs list the 3508B EUI, a 34.5 L eight-cylinder engine rated 746 kW (1,000 hp) gross and 699 kW (938 hp) net, a seven-speed automatic power shift transmission and oil-cooled multiple disc brakes. The 2007 specalog gives a nominal payload of 90.4 tonnes, a target gross machine operating weight of 163 360 kg and a 1137 L fuel tank, and states compliance with U.S. EPA Tier 1. Caterpillar documents several machine prefixes: FKR, AGY and 3PR in parts and maintenance manuals, 2YW for the 777D HAA, and AGC in its filter guide. Two later models refer back to it. The 777F moved to the C32 ACERT engine; its specalog cites 500-hour engine service intervals, 250 hours more than the 777D. The 777E, with a C32 ACERT engine and Tier 2 equivalent emissions, was compared directly with the 777D in a 2016 Caterpillar sheet, and a combined parts manual covers the conversion of 777D trucks to 777E.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 777D?",
+      "a": "Caterpillar's 777D specalogs name the Cat 3508B EUI, an eight-cylinder 34.5 L engine rated 746 kW (1,000 hp) gross and 699 kW (938 hp) net at 1750 rpm. The covers of two parts manuals (SEBP2724, SEBP3017) state \"Powered By 3512B Engine\", so check the engine plate before ordering engine parts."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 777D have?",
+      "a": "Caterpillar publications list FKR (parts manual SEBP4975), 3PR (Operation and Maintenance Manual SEBU6757), AGY (SEBP3017) and 2YW for the 777D HAA (SEBP2724). The 2015 Filter and Fluid Application Guide also lists AGC under the 777D."
+    },
+    {
+      "q": "Which engine oil filter fits a Cat 777D?",
+      "a": "It depends on the engine serial number prefix. Caterpillar's 2015 filter guide lists 275-2604 for trucks 3PR and AGC and for several engine prefixes, 272-1788 for engines 2GR1-UP and 8BR1-633, and 1R-1808 for engine prefix LJW5430-UP. Check the engine serial number before ordering."
+    },
+    {
+      "q": "What replaced the Cat 777D?",
+      "a": "The 777F followed it, with a Cat C32 ACERT engine; its specalog cites 500-hour engine service intervals, 250 hours more than the 777D. In 2016 Caterpillar also compared the C32-powered 777E directly with the 777D, and it publishes a parts manual for converting 777D trucks to 777E."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 777D?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 777D, quoted per request. Send the part number or the full machine and engine serial numbers, because filters and engine parts change with the serial number prefix. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 777D Off-Highway Truck: Specs, Prefixes, Parts",
+    "description": "Cat 777D truck: 3508B engine, specs, serial prefixes FKR, 3PR, AGY, 2YW and genuine Cat filter numbers by prefix. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

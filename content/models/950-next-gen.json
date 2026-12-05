@@ -1,0 +1,509 @@
+{
+  "slug": "950-next-gen",
+  "family": "cat-950",
+  "machineType": "wheel-loaders",
+  "designation": "950",
+  "fullName": "Cat 950 Wheel Loader (Next Generation)",
+  "generation": "Next Generation",
+  "order": 60,
+  "aliases": [
+    "Cat 950",
+    "CAT 950",
+    "950 Next Gen",
+    "950 next generation",
+    "New Cat 950",
+    "Cat 950 2023"
+  ],
+  "status": "current",
+  "production": {
+    "from": 2023,
+    "to": null,
+    "ongoing": true,
+    "certainty": "third-party",
+    "basis": "Start year from the trade-press launch report of 15 February 2023 and the first edition of Caterpillar's technical specifications AEXQ3578-00 (April 2023). The model is current.",
+    "sources": [
+      {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "New Cat 950 and 962 Wheel Loaders feature Premium performance and technology (15 February 2023)",
+        "publisher": "Highways Today",
+        "url": "https://highways.today/2023/02/15/cat-950-962-loaders/",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "Tier 3 / Stage IIIA equivalent",
+      "text": "Version meeting Brazil MAR-1 and UN ECE R96 Stage IIIA, with the same 172 kW net rating.",
+      "region": "Markets with Brazil MAR-1 or UN ECE R96 Stage IIIA rules",
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Waste & Scrap Handler",
+      "text": "Configuration with its own section in the technical specifications.",
+      "region": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Forestry",
+      "text": "Configuration with its own section in the technical specifications.",
+      "region": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Corrosion Resistant",
+      "text": "Configuration with its own section in the technical specifications.",
+      "region": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "172 kW (231 hp) net at 2,100 rpm, ISO 9249:2007 / SAE J1349:2011",
+      "displacement": "7.01 L",
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V, Japan 2014",
+      "appliesTo": "Tier 4 Final / Stage V version",
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "172 kW (231 hp) net at 2,100 rpm, ISO 9249:2007 / SAE J1349:2011",
+      "displacement": "7.01 L",
+      "emissions": "Brazil MAR-1 and UN ECE R96 Stage IIIA (U.S. EPA Tier 3 / EU Stage IIIA equivalent)",
+      "appliesTo": "Tier 3 / Stage IIIA equivalent version",
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "19 260 kg (42,461 lb)",
+      "si": 19260,
+      "appliesTo": "Bridgestone 23.5R25 VJT L3 tires, standard counterweight, 3.1 m³ general purpose bucket with BOCE",
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "172 kW (231 hp) at 2,100 rpm, ISO 9249",
+      "si": 172,
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "188 kW (253 hp) at 2,100 rpm, SAE J1995",
+      "si": 188,
+      "appliesTo": "Tier 4 Final / Stage V version",
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.01 L",
+      "si": 7.01,
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "3.1 m³ (4.1 yd³)",
+      "si": 3.1,
+      "appliesTo": "General purpose bucket with BOCE used for the published weight; range 2.5-9.9 m³",
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "11 201 kg (24,694 lb)",
+      "si": 11201,
+      "appliesTo": "Full 40° turn, with tire deflection, ISO 14397-1",
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "181 kN (40,690 lbf)",
+      "si": 181,
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "39.5 km/h (24.5 mph)",
+      "si": 39.5,
+      "appliesTo": "Forward 5, empty bucket, L3 tires with 787 mm roll radius",
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "322 L/min (85 gal/min) at 2,340 rpm",
+      "si": 322,
+      "appliesTo": "Implement system",
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "29 300 kPa (4,250 psi)",
+      "si": 29300,
+      "appliesTo": "Implement system",
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "259.5 L (68.6 gal)",
+      "si": 259.5,
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Engine power, ISO 14396",
+      "value": "186 kW (249 hp) at 2,100 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net torque",
+      "value": "1170 N·m (863 lbf-ft) at 1,300 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, full 40° turn, no tire deflection",
+      "value": "11 961 kg (26,369 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Bucket capacity range",
+      "value": "2.5-9.9 m³ (3.3-13.0 yd³)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "5 forward / 3 reverse gears",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Implement pump type",
+      "value": "Variable displacement piston, load sensing",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Optional 3rd/4th function maximum flow",
+      "value": "240 L/min (63 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Total hydraulic cycle time",
+      "value": "9.1 seconds",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank (Tier 4 only)",
+      "value": "15 L (4.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "54 L (14.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "21 L (5.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "43 L (11.4 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, front / rear",
+      "value": "43 L (11.4 gal) each",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "97 L (25.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 Wheel Loader Technical Specifications AEXQ3578-00 (4-2023), pp. 2-3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230223-1cace-7c771",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Productivity",
+      "text": "Trade press reported Caterpillar's statement that the new 950 increases productivity by up to 10 percent over the previous models.",
+      "source": {
+        "title": "New Cat 950 and 962 Wheel Loaders feature Premium performance and technology (15 February 2023)",
+        "publisher": "Highways Today",
+        "url": "https://highways.today/2023/02/15/cat-950-962-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Extended service intervals",
+      "text": "The launch report states that service intervals are extended to lower maintenance costs by up to 30 percent.",
+      "source": {
+        "title": "New Cat 950 and 962 Wheel Loaders feature Premium performance and technology (15 February 2023)",
+        "publisher": "Highways Today",
+        "url": "https://highways.today/2023/02/15/cat-950-962-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Joystick steering option",
+      "text": "A seat-mounted electrohydraulic joystick steering option replaces the steering wheel with hand metering unit.",
+      "source": {
+        "title": "New Cat 950 and 962 Wheel Loaders feature Premium performance and technology (15 February 2023)",
+        "publisher": "Highways Today",
+        "url": "https://highways.today/2023/02/15/cat-950-962-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New dashboard and touch displays",
+      "text": "The cab received a new dashboard and high-resolution touch displays, according to the launch report.",
+      "source": {
+        "title": "New Cat 950 and 962 Wheel Loaders feature Premium performance and technology (15 February 2023)",
+        "publisher": "Highways Today",
+        "url": "https://highways.today/2023/02/15/cat-950-962-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Emissions",
+      "text": "The C7.1 engine meets U.S. EPA Tier 4 Final, EU Stage V, Korea Tier 5 and Japan 2014 standards.",
+      "source": {
+        "title": "New Cat 950 and 962 Wheel Loaders feature Premium performance and technology (15 February 2023)",
+        "publisher": "Highways Today",
+        "url": "https://highways.today/2023/02/15/cat-950-962-loaders/",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No Caterpillar document used for this reference lists the serial number prefixes of the next-generation 950.",
+    "This reference has no Parts Reference Guide for the next-generation 950, so no part numbers are listed. Filters of the 950M must not be assumed to fit, since Caterpillar changed the service intervals.",
+    "The launch report compares the new 950 with \"previous models\" without naming them, so no predecessor is linked here."
+  ],
+  "summary": "The Cat® 950 without letter suffix is the next-generation medium wheel loader reported by trade press in February 2023. It is powered by a Cat C7.1 engine rated 172 kW (231 hp) net and weighs 19 260 kg with a 3.1 m³ bucket. MEK Parts supplies genuine Cat parts for the current 950, quoted against the machine's serial number.",
+  "intro": "The next-generation Cat® 950 is sold without the letter suffix that earlier generations such as the 950H, 950K and 950M carried. Trade press reported the new 950 and 962 on 15 February 2023, and Caterpillar's technical specifications AEXQ3578-00 are dated April 2023. The launch report gives up to 10 percent more productivity than the previous models, service intervals extended to cut maintenance costs by up to 30 percent, an optional seat-mounted joystick steering and a new dashboard with touch displays. The engine stays a C7.1 of 7.01 L, rated 172 kW (231 hp) net in both the Tier 4 Final/Stage V version and the Tier 3/Stage IIIA equivalent version. Against the 950M EU specalog, the implement pump rises from 286 to 322 L/min and the fuel tank falls from 275 to 259.5 L. Caterpillar lists Waste & Scrap Handler, Forestry and Corrosion Resistant configurations. This reference does not yet list serial prefixes or part numbers for the model.",
+  "faqs": [
+    {
+      "q": "What engine is in the new Cat 950?",
+      "a": "The next-generation 950 uses a Cat C7.1 with 7.01 L displacement, rated 172 kW (231 hp) net at 2,100 rpm. Caterpillar offers it for U.S. EPA Tier 4 Final, EU Stage V and Japan 2014, and as a Tier 3/Stage IIIA equivalent version."
+    },
+    {
+      "q": "When did the new Cat 950 come out?",
+      "a": "Trade press reported the new 950 and 962 on 15 February 2023, and Caterpillar's technical specifications AEXQ3578-00 are dated April 2023."
+    },
+    {
+      "q": "How heavy is the new Cat 950?",
+      "a": "Caterpillar gives 19 260 kg (42,461 lb) for a machine with a 3.1 m³ general purpose bucket with bolt-on cutting edge, Bridgestone 23.5R25 L3 tires and standard counterweight."
+    },
+    {
+      "q": "Which filters fit the new Cat 950?",
+      "a": "No filter numbers are given yet, because this reference has no Parts Reference Guide for the next-generation 950. Caterpillar changed the service intervals, so 950M filters should not be assumed to fit. Send the serial number for a checked quote."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for the new 950?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the current 950, quoted per request. Send the full serial number or the part numbers. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 950 Wheel Loader (2023): Specs and Engine",
+    "description": "Next-generation Cat 950 wheel loader from 2023: C7.1 engine, operating weight, tipping load and capacities. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

@@ -1,0 +1,1990 @@
+{
+  "slug": "305e2-cr",
+  "family": "cat-305",
+  "machineType": "excavators",
+  "designation": "305E2 CR",
+  "fullName": "Cat 305E2 CR Mini Hydraulic Excavator",
+  "generation": "E2 Series",
+  "order": 50,
+  "aliases": [
+    "305E2",
+    "305 E2",
+    "305E2CR",
+    "CAT 305 E2 CR",
+    "305E2 CR mini excavator",
+    "305.5E2 CR",
+    "305.5E2",
+    "305.5 E2"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2015,
+    "to": 2021,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar publishes no production years. The start year is the date of spec sheet AEHQ7738 (December 2015, no revision suffix); the end year is the November 2021 launch of the Next Generation 305 CR reported by trade press.",
+    "sources": [
+      {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Cat Launches New 304 and 305 CR Mini Excavators and Advanced Grade Technology (25 November 2021)",
+        "publisher": "HeavyQuip Magazine",
+        "url": "https://www.heavyquipmag.com/2021/11/25/cat-launches-new-304-and-305-cr-mini-excavators/",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": {
+    "designation": "305 CR (Next Generation)",
+    "slug": "305-cr-next-gen"
+  },
+  "variants": [
+    {
+      "name": "305.5E2 CR",
+      "text": "Larger sister model in the same manuals and Parts Reference Guide; most service parts match, stick and bucket cylinders differ.",
+      "region": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "North America (Tier 4 Final)",
+      "text": "C2.4 meets U.S. EPA Tier 4 Final; diesel particulate filter and diesel oxidation catalyst are standard for North America only.",
+      "region": "North America",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Other regions (Stage IIIA / Tier 4i)",
+      "text": "The spec sheet lists EU Stage IIIA / Tier 4 Interim emission standards for all regions outside North America.",
+      "region": "All regions outside North America",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C2.4",
+      "engineSlug": null,
+      "power": "30 kW (40.2 hp) net @ 2,200 rpm, ISO 9249/EEC 80/1269",
+      "displacement": "2.4 L (146 in³)",
+      "emissions": "U.S. EPA Tier 4 Final (North America); EU Stage IIIA / Tier 4 Interim (other regions)",
+      "appliesTo": "305E2 CR spec sheet AEHQ7738",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "DJX",
+      "appliesTo": "305E2 CR",
+      "engine": null,
+      "note": "DJX 1-UP. The Parts Reference Guide PEBJ0150-03 also lists DJX for the 305E2 CR.",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E2 CR, 304E2 CR, 305E2 CR, 305.5E2 CR Mini Hydraulic Excavators, SEBU9202-06 (February 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9202.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "H5M",
+      "appliesTo": "305E2 CR",
+      "engine": null,
+      "note": "H5M 1-UP; listed as '305 E2' on the cover of SEBU9418-23.",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E2, 304E2, 305E2, 305.5E2 Mini Hydraulic Excavators, SEBU9418-23 (October 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9418.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BZ5",
+      "appliesTo": "305E2 CR",
+      "engine": null,
+      "note": "BZ5 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E2, 304E2, 305E2, 305.5E2 Mini Hydraulic Excavators, SEBU9410-04 (February 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9410.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "DF5",
+      "appliesTo": "305E2 CR",
+      "engine": null,
+      "note": "DF5 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E2, 304E2, 305E2, 305.5E2 Mini Hydraulic Excavators, SEBU9410-04 (February 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9410.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PYR",
+      "appliesTo": "305E2 CR",
+      "engine": null,
+      "note": "PYR 1-UP; Japanese-language manual",
+      "source": {
+        "title": "Operation and Maintenance Manual (Japanese) 303.5E2 CR, 304E2 CR, 305E2 CR, 305.5E2 CR, M0073522-01 (November 2016), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0073522JA.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "R5C",
+      "appliesTo": "305E2 CR",
+      "engine": null,
+      "note": "R5C 1-UP; Japanese-language manual",
+      "source": {
+        "title": "Operation and Maintenance Manual (Japanese) 303.5E2 CR, 304E2 CR, 305E2 CR, 305.5E2 CR, M0073522-01 (November 2016), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0073522JA.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "EJX",
+      "appliesTo": "305.5E2 CR",
+      "engine": null,
+      "note": "EJX 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E2 CR, 304E2 CR, 305E2 CR, 305.5E2 CR Mini Hydraulic Excavators, SEBU9202-06 (February 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9202.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "CR5",
+      "appliesTo": "305.5E2 CR",
+      "engine": null,
+      "note": "CR5 1-UP; listed as '305.5 E2' on the cover of SEBU9418-23.",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E2, 304E2, 305E2, 305.5E2 Mini Hydraulic Excavators, SEBU9418-23 (October 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9418.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "NC5",
+      "appliesTo": "305.5E2 CR",
+      "engine": null,
+      "note": "NC5 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E2, 304E2, 305E2, 305.5E2 Mini Hydraulic Excavators, SEBU9410-04 (February 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9410.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FR5",
+      "appliesTo": "305.5E2 CR",
+      "engine": null,
+      "note": "FR5 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E2, 304E2, 305E2, 305.5E2 Mini Hydraulic Excavators, SEBU9410-04 (February 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9410.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "SHW",
+      "appliesTo": "305.5E2 CR",
+      "engine": null,
+      "note": "SHW 1-UP; Japanese-language manual",
+      "source": {
+        "title": "Operation and Maintenance Manual (Japanese) 303.5E2 CR, 304E2 CR, 305E2 CR, 305.5E2 CR, M0073522-01 (November 2016), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0073522JA.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "HRX",
+      "appliesTo": "305.5E2 CR",
+      "engine": null,
+      "note": "HRX 1-UP; Japanese-language manual",
+      "source": {
+        "title": "Operation and Maintenance Manual (Japanese) 303.5E2 CR, 304E2 CR, 305E2 CR, 305.5E2 CR, M0073522-01 (November 2016), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0073522JA.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "5185 kg (11,443 lb)",
+      "si": 5185,
+      "appliesTo": "Cab, long stick; incl. counterweight, rubber tracks, bucket, operator, full fuel",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "4975 kg (10,970 lb)",
+      "si": 4975,
+      "appliesTo": "Canopy, standard stick; incl. counterweight, rubber tracks, bucket, operator, full fuel",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "30 kW (40.2 hp) @ 2,200 rpm, ISO 9249",
+      "si": 30,
+      "appliesTo": "Cat C2.4",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "31.2 kW (41.8 hp), ISO 14396",
+      "si": 31.2,
+      "appliesTo": "Cat C2.4",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "2.4 L (146 in³)",
+      "si": 2.4,
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "3280 mm (129 in)",
+      "si": 3280,
+      "appliesTo": "Standard stick (1350 mm)",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "5330 mm (210 in)",
+      "si": 5330,
+      "appliesTo": "Standard stick (1350 mm)",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "4.4 km/h (2.7 mph)",
+      "si": 4.4,
+      "appliesTo": "High speed",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "150 L/min (39.6 gal/min) at 2,400 rpm",
+      "si": 150,
+      "appliesTo": "Load-sensing variable displacement piston pump",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "245 bar (3,553 psi)",
+      "si": 24500,
+      "appliesTo": "Operating pressure, equipment and travel",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "63 L (16.6 gal)",
+      "si": 63,
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "78 L (20.6 gal)",
+      "si": 78,
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "87 mm (3.4 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "102.4 mm (4 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, canopy, long stick",
+      "value": "5020 kg (11,069 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, cab, standard stick",
+      "value": "5140 kg (11,334 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum digging depth, long stick",
+      "value": "3670 mm (144 in)",
+      "appliesTo": "Long stick (1750 mm)",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum reach at ground level, long stick",
+      "value": "5810 mm (229 in)",
+      "appliesTo": "Long stick (1750 mm)",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum dig height",
+      "value": "5250 mm (207 in)",
+      "appliesTo": "Standard stick",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum dump clearance",
+      "value": "3720 mm",
+      "appliesTo": "Standard stick",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing",
+      "value": "1100 mm (43 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Overall shipping height",
+      "value": "2550 mm (100 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Overall track width",
+      "value": "1980 mm (78 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Blade width",
+      "value": "1980 mm (78.0 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Digging force, bucket",
+      "value": "44.7 kN (10,050 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Digging force, stick (standard)",
+      "value": "24.7 kN (5,550 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Digging force, stick (long)",
+      "value": "21.3 kN (4,788 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Operating pressure, swing",
+      "value": "216 bar (3,132 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Auxiliary circuit, primary",
+      "value": "80 L/min (21.1 gal/min) at 186 bar",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Auxiliary circuit, secondary",
+      "value": "25 L/min (6.6 gal/min) at 174 bar",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Travel speed, low",
+      "value": "2.8 km/h (1.7 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum traction force, low speed",
+      "value": "45.2 kN (10,161 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Machine swing speed",
+      "value": "10 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Boom swing left / right",
+      "value": "80° (60° with stop) / 50°",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track rollers / carrier rollers (each side)",
+      "value": "3 / 3, triple-flange track rollers",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Rubber track width",
+      "value": "400 mm (16 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure",
+      "value": "29.5 kPa canopy / 30.5 kPa cab",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "10.5 L (2.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "9.5 L (2.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "68.3 L (18 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drive oil (each side)",
+      "value": "1 L",
+      "appliesTo": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic oil for 2,000-hour oil change",
+      "value": "48 L",
+      "appliesTo": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Tier 4 Final aftertreatment in North America",
+      "text": "For North America the C2.4 meets U.S. EPA Tier 4 Final, with a diesel particulate filter and diesel oxidation catalyst listed as standard there.",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Higher pump flow",
+      "text": "Pump flow at 2,400 rpm rose from 119.3 L/min on the 305E CR spec sheet to 150 L/min on the 305E2 CR spec sheet.",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "High Definition Hydraulic System",
+      "text": "The spec sheet lists a High Definition Hydraulic System with load sensing and flow sharing, optional in Europe.",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Power on Demand and site reference",
+      "text": "Power on Demand adjusts engine rating to the load, and the COMPASS monitor adds a site reference system using pitch and roll sensors.",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Engine rating speed",
+      "text": "Rated net power stays at 30 kW but is quoted at 2,200 rpm, against 2,400 rpm on the 305E CR spec sheet.",
+      "source": {
+        "title": "305E2 CR Mini Hydraulic Excavator with Swing Boom, specifications AEHQ7738 (12-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10790246",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "377-6969",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "The guide lists 9.5 L of engine oil for this change. The 2018 guide PEBJ0124-03 lists the same number.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-7206",
+      "name": "Fuel filter, in-line element",
+      "position": "Fuel filter (in-line)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "The guide marks this number 'Only for Tier 4 engines'.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "156-1200",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "Listed as 'FWS Element' under Fuel Filter Change.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "415-2592",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "415-2593",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "The same cell also lists 454-5034, marked for Tier 4 engines only.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "454-5034",
+      "name": "Engine air filter, secondary element (Tier 4 engines)",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "The guide marks this number 'Only for Tier 4 engines'.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "575-9920",
+      "name": "Cab recirculation filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (closed cab)",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "The 2018 guide PEBJ0124-03 lists 443-4035 in this column instead; no replacement relation is stated.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "443-4035",
+      "name": "Cab recirculation filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (closed cab)",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "The December 2019 guide PEBJ0150-03 lists 575-9920 in this column instead; no replacement relation is stated.",
+      "source": {
+        "title": "2018 Mini Hydraulic Excavator Parts Reference Guide (PEBJ0124-03, July 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170605-40710-34036",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-5481",
+      "name": "Hydraulic filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 250 hours, then every 2,000 service hours",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "The guide lists 48 L of hydraulic oil for the 2,000-hour oil change. The guide does not name the filter position (return or tank).",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-1590",
+      "name": "Engine V-belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1,000 service hours",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "415-2652",
+      "name": "A/C compressor V-belt",
+      "position": "A/C compressor belt",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1,000 service hours",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-1888",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1,500 service hours",
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "The maintenance table marks it for Tier 4 engines only; the engine parts table lists it for Tier 4 Final.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "436-0839",
+      "name": "Crankcase breather seal",
+      "position": "Engine crankcase breather",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5, Tier 4 Final engine",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "422-0837",
+      "name": "Roller",
+      "position": "Roller (track/carrier not specified)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "Listed in the 'Rollers' column; the guide does not separate track rollers from carrier rollers.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "260-6341",
+      "name": "Sprocket",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-9224",
+      "name": "Rubber belt track",
+      "position": "Rubber track",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "263-9239",
+      "name": "Steel track assembly",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "158-4777",
+      "name": "Steel track shoe",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "158-4775",
+      "name": "Track shoe bolt",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "158-4776",
+      "name": "Track shoe nut",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "163-7093",
+      "name": "Rubber track pad assembly",
+      "position": "Rubber track pad",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "The guide lists washer 3B-4508 and nut 6V-8149 with the pad.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "263-9242",
+      "name": "Steel track assembly with pads",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "433-3945",
+      "name": "Blade cutting edge, weld-on (straight blade)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "191-6758",
+      "name": "Blade cutting edge, weld-on (angle blade)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "522-6331",
+      "name": "Blade cutting edge, bolt-on",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "The guide notes that bolt-on cutting edges on Athens-built 303.5 to 305.5 machines are not retrofittable.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "522-6328",
+      "name": "Blade end bit, bolt-on",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "383-0589",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "153-5656",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "383-0592",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "383-0433",
+      "name": "Water pump (Tier 4 Interim)",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5, Tier 4 Interim engine",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "477-7577",
+      "name": "Water pump (Tier 4 Final)",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5, Tier 4 Final engine",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "383-0536",
+      "name": "Fuel injection pump (Tier 4 Interim)",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5, Tier 4 Interim engine",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "477-7689",
+      "name": "Fuel injection pump, high pressure (Tier 4 Final)",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5, Tier 4 Final engine",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "477-7729",
+      "name": "Fuel transfer pump (Tier 4 Final)",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5, Tier 4 Final engine",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "Listed as '(transfer)' in the Fuel Injector Pump column.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "370-4008",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "383-0544",
+      "name": "Fuel injector (Tier 4 Interim)",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5, Tier 4 Interim engine",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "477-7735",
+      "name": "Fuel injector (Tier 4 Final)",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5, Tier 4 Final engine",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "383-0538",
+      "name": "Glow plug",
+      "position": "Glow plug",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "477-7660",
+      "name": "DPF filter kit (Tier 4 Final)",
+      "position": "Diesel particulate filter",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5, Tier 4 Final engine",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "No DPF kit is listed for the Tier 4 Interim engine. The spec sheet lists the DPF for North America only.",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "486-5208",
+      "name": "DOC filter kit (Tier 4 Final)",
+      "position": "Diesel oxidation catalyst",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5, Tier 4 Final engine",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "461-0642",
+      "name": "Boom cylinder seal kit, rod",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "Listed for both boom cylinder versions (non-lowering and lowering control valve).",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "461-0643",
+      "name": "Boom cylinder seal kit, piston",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M and 305.5E2 CR prefixes EJX, CR5",
+      "prefixes": [
+        "DJX",
+        "H5M",
+        "EJX",
+        "CR5"
+      ],
+      "supersession": [],
+      "note": "Listed for both boom cylinder versions (non-lowering and lowering control valve).",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "461-0023",
+      "name": "Stick cylinder seal kit, rod",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M",
+      "prefixes": [
+        "DJX",
+        "H5M"
+      ],
+      "supersession": [],
+      "note": "The 305.5E2 CR uses a different stick cylinder (seal kits 461-0668 and 461-0669).",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "451-5100",
+      "name": "Stick cylinder seal kit, piston",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M",
+      "prefixes": [
+        "DJX",
+        "H5M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "375-0749",
+      "name": "Bucket cylinder seal kit, rod",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M",
+      "prefixes": [
+        "DJX",
+        "H5M"
+      ],
+      "supersession": [],
+      "note": "The 305.5E2 CR uses a different bucket cylinder (seal kits 461-0680 and 461-0681).",
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "375-0750",
+      "name": "Bucket cylinder seal kit, piston",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "305E2 CR prefixes DJX, H5M",
+      "prefixes": [
+        "DJX",
+        "H5M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Mini Excavator Parts Reference Guide (PEBJ0150-03, December 2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200212-e29fb-cd493",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Twelve serial prefixes appear across four Operation and Maintenance Manuals; the parts data covers only DJX and H5M (305E2 CR) and EJX and CR5 (305.5E2 CR).",
+    "Prefixes BZ5, DF5, PYR and R5C have no verified parts data here; confirm part numbers by serial number before ordering.",
+    "The guides list different cab recirculation filters: 443-4035 in July 2018 and 575-9920 in December 2019. Neither guide says that one number supersedes the other.",
+    "Several engine parts differ between Tier 4 Interim and Tier 4 Final engines, and the guide does not tie the engine version to a serial prefix.",
+    "Bucket teeth are listed in the guide by size class (J200, 3 to 5.5 t) and not by model, so no tooth numbers are given here.",
+    "The guide lists one roller number without separating track and carrier rollers; no idler number is listed.",
+    "Production years are not published by Caterpillar and are derived from literature dates and the successor launch.",
+    "No publication states that the 305E2 CR replaced the 305E CR; the changes listed compare the two spec sheets."
+  ],
+  "summary": "The Cat® 305E2 CR is the E2 Series 5-tonne mini hydraulic excavator with compact radius design, documented from 2015 until the Next Generation 305 CR followed in 2021. It is powered by a Cat C2.4 diesel engine rated 30 kW (40.2 hp) net, built to U.S. EPA Tier 4 Final for North America. MEK Parts supplies genuine Cat parts for it, including the filters, undercarriage and engine parts listed here by serial prefix.",
+  "intro": "The Cat® 305E2 CR has the same 2.4 L Cat C2.4 engine, 30 kW net rating and 63 L fuel tank as the 305E CR, according to their spec sheets. Caterpillar's 2015 spec sheet AEHQ7738 lists these differences from the 305E CR sheet: U.S. EPA Tier 4 Final for North America with a diesel particulate filter and diesel oxidation catalyst, EU Stage IIIA / Tier 4 Interim elsewhere, pump flow raised to 150 L/min, a High Definition Hydraulic System, Power on Demand and a site reference function in the COMPASS monitor. Operating weight is 4975 to 5185 kg depending on canopy or cab and stick length. Caterpillar's Operation and Maintenance Manuals list six prefixes for the 305E2 CR and six for the sister model 305.5E2 CR. The Parts Reference Guides of 2018 and 2019 give planned-maintenance kits, undercarriage, blade edges, engine parts and cylinder seal kits for prefixes DJX, H5M, EJX and CR5, with several engine parts split by Tier 4 Interim and Tier 4 Final. In November 2021 the Next Generation 305 CR followed with a Cat C1.7 Turbo engine.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 305E2 CR?",
+      "a": "The 305E2 CR uses a Cat C2.4 diesel engine with 2.4 L displacement, 87 mm bore and 102.4 mm stroke. Caterpillar's spec sheet AEHQ7738 rates it 30 kW (40.2 hp) net at 2,200 rpm. It meets U.S. EPA Tier 4 Final in North America and EU Stage IIIA / Tier 4 Interim in other regions."
+    },
+    {
+      "q": "Which serial number prefixes does the 305E2 CR have?",
+      "a": "Caterpillar's Operation and Maintenance Manuals list DJX, H5M, BZ5, DF5, PYR and R5C for the 305E2 CR. The 305.5E2 CR has EJX, CR5, NC5, FR5, SHW and HRX. The Parts Reference Guide covers only DJX, H5M, EJX and CR5."
+    },
+    {
+      "q": "Which engine oil and fuel filters fit a Cat 305E2 CR?",
+      "a": "Caterpillar's Parts Reference Guide lists engine oil filter 377-6969, fuel/water separator 156-1200 and, for Tier 4 engines, in-line fuel filter 1G-7206, all every 500 service hours, for prefixes DJX, H5M, EJX and CR5. Check the serial prefix before ordering."
+    },
+    {
+      "q": "What are the 305E2 CR maintenance intervals?",
+      "a": "The Parts Reference Guide lists engine oil, fuel and air filters every 500 hours, belts every 1,000 hours, the crankcase breather of Tier 4 engines every 1,500 hours and hydraulic filter 421-5481 every 2,000 hours. The hydraulic filter is also changed initially at 250 hours."
+    },
+    {
+      "q": "What replaced the Cat 305E2 CR?",
+      "a": "The Next Generation 305 CR, launched in November 2021. Trade press reported that its Cat C1.7 Turbo engine delivers more power than the previous C2.4 and that it digs 140 mm deeper than the 305E2."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 305E2 CR?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 305E2 CR, quoted per request. Send the part number or the full serial number so that prefix- and engine-dependent parts can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 305E2 CR Mini Excavator: Specs, Prefixes, Parts",
+    "description": "Cat 305E2 CR: C2.4 engine, specs, serial prefixes and genuine Cat filter, undercarriage and engine part numbers. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

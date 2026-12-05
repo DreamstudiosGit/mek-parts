@@ -1,0 +1,734 @@
+{
+  "slug": "777g",
+  "family": "cat-777",
+  "machineType": "off-highway-trucks",
+  "designation": "777G",
+  "fullName": "Cat 777G Off-Highway Truck",
+  "generation": "G Series",
+  "order": 60,
+  "aliases": [
+    "777 G",
+    "CAT 777G",
+    "CAT 777 G",
+    "777G OEM",
+    "777G OHT",
+    "777G truck"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2012,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar does not publish production years. The start year rests on Construction Equipment's product report of 3 April 2012; no end year is documented.",
+    "sources": [
+      {
+        "title": "Caterpillar 777G Haul Truck (3 April 2012)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/rigid-frame-trucks-off-highway/product/10727672/caterpillar-inc-caterpillar-777g-haul-truck",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "777F",
+    "slug": "777f"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "777G OEM",
+      "text": "OEM version with its own parts manual, SEBP6009, machine prefix T4Y and C32 engine prefixes FTB and FZS.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual 777G OEM Off-Highway Truck, SEBP6009-143 (July 2023), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP6009.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Tier 4 Final",
+      "text": "C32 ACERT with NRS exhaust gas recirculation, rated 683 kW (916 hp) net.",
+      "region": "U.S. and Canada (as named in the specalog)",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), feature pages 8–12",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Tier 2 Equivalent",
+      "text": "C32 ACERT rated 704 kW (945 hp) net, no derating up to 4600 m altitude.",
+      "region": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C32 ACERT",
+      "engineSlug": "c32",
+      "power": "683 kW (916 hp) net, SAE J1349; 765 kW (1,025 hp) gross, SAE J1995",
+      "displacement": "32.1 L (1,959 in³)",
+      "emissions": "U.S. EPA Tier 4 Final",
+      "appliesTo": "Tier 4 Final configuration",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C32 ACERT",
+      "engineSlug": "c32",
+      "power": "704 kW (945 hp) net, SAE J1349; 765 kW (1,025 hp) gross, SAE J1995",
+      "displacement": "32.1 L (1,959 in³)",
+      "emissions": "Tier 2 Equivalent",
+      "appliesTo": "Tier 2 Equivalent configuration",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "TNM",
+      "appliesTo": "777G",
+      "engine": "C32; engine prefixes FHS, FTB, FZS",
+      "note": "TNM1-UP (Machine); parts manual SEBP5098-131 (October 2021), \"Powered By C32 Engine\"",
+      "source": {
+        "title": "Parts Manual 777G Off-Highway Truck, SEBP5098-131 (October 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5098.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "T4Y",
+      "appliesTo": "777G OEM",
+      "engine": "C32; engine prefixes FTB, FZS",
+      "note": "T4Y1-UP (Machine); parts manual SEBP6009-143 (July 2023), \"Powered By C32 Engine\"",
+      "source": {
+        "title": "Parts Manual 777G OEM Off-Highway Truck, SEBP6009-143 (July 2023), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP6009.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "rated-payload",
+      "value": "89.4 tonnes (98.4 tons)",
+      "si": 89.4,
+      "appliesTo": "Nominal payload (100%), Tier 4 Final",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), cover p. 1",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "90.8 tonnes (100 tons)",
+      "si": 90.8,
+      "appliesTo": "Nominal payload (100%), Tier 2 Equivalent",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), cover p. 1",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "164 654 kg (363,000 lb)",
+      "si": 164654,
+      "appliesTo": "Target gross machine weight (loaded), Tier 4 Final and Tier 2 Equivalent",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), cover p. 1",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "683 kW (916 hp), SAE J1349",
+      "si": 683,
+      "appliesTo": "Tier 4 Final, 1,800 rpm",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "704 kW (945 hp), SAE J1349",
+      "si": 704,
+      "appliesTo": "Tier 2 Equivalent, 1,800 rpm",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "765 kW (1,025 hp), SAE J1995",
+      "si": 765,
+      "appliesTo": "Tier 4 Final and Tier 2 Equivalent",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "32.1 L (1,959 in³)",
+      "si": 32.1,
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "67.1 km/h (41.7 mph)",
+      "si": 67.1,
+      "appliesTo": "Forward 7, standard 27.00R49 (E4) tyres",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "1136 L (300 gal)",
+      "si": 1136,
+      "appliesTo": "Tank size used in the specalog payload calculation; a 1325 L size is also listed",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), Tier 4 Final weight/payload calculation p. 20",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Cylinders",
+      "value": "12",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Rated speed",
+      "value": "1,800 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net torque",
+      "value": "5286 N·m (3,899 lb-ft) at 1,200 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine power, ISO 14396",
+      "value": "752 kW (1,008 hp)",
+      "appliesTo": "Tier 4 Final",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine power, ISO 14396",
+      "value": "755 kW (1,012 hp)",
+      "appliesTo": "Tier 2 Equivalent",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No derating up to 2286 m (7,500 ft)",
+      "appliesTo": "Tier 4 Final",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No derating up to 4600 m (15,000 ft)",
+      "appliesTo": "Tier 2 Equivalent",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "EU Stage IV",
+      "value": "Not regulated under EU Stage IV because rated power exceeds 560 kW (750 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Empty chassis weight",
+      "value": "51 286 kg (113,085 lb)",
+      "appliesTo": "Tier 4 Final",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), Tier 4 Final weight/payload calculation p. 20",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Empty operating weight",
+      "value": "68 119 kg (150,202 lb)",
+      "appliesTo": "Tier 4 Final, X Body without liner",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), Tier 4 Final weight/payload calculation p. 20",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Target payload",
+      "value": "95 172 kg (209,794 lb)",
+      "appliesTo": "Tier 4 Final, X Body without liner",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), Tier 4 Final weight/payload calculation p. 20",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "64.1 m³ (83.8 yd³)",
+      "appliesTo": "X Body",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "60.2 m³ (78.8 yd³)",
+      "appliesTo": "Dual slope body",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body raise time, high idle",
+      "value": "15 seconds",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hoist pump flow, high idle",
+      "value": "458 L/min (120.9 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hoist relief valve setting, raise",
+      "value": "18 950 kPa (2,750 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Total reduction ratio",
+      "value": "19.1576:1 (differential 2.736:1, planetary 7.0:1)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse speed",
+      "value": "12.4 km/h (7.7 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface area, front",
+      "value": "40 846 cm² (6,331 in²)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface area, rear",
+      "value": "102 116 cm² (15,828 in²)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard tyre",
+      "value": "27.00R49 (E4)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Turning diameter, front",
+      "value": "25.3 m (83 ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Steer angle",
+      "value": "30.5°",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Fuel tank, second size listed",
+      "value": "1325 L (350 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "240 L (63.4 gal)",
+      "appliesTo": "Tier 4 Final",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "228 L (60.2 gal)",
+      "appliesTo": "Tier 2 Equivalent",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "109 L (28.7 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials",
+      "value": "227 L (59.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drives (each)",
+      "value": "76 L (20 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Steering system (includes tank)",
+      "value": "53.6 L (14.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Brake/hoist system (includes tank)",
+      "value": "444 L (117 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Torque converter/transmission system",
+      "value": "138.5 L (36.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "More torque",
+      "text": "Construction Equipment reported 7 percent more torque than the F Series predecessor.",
+      "source": {
+        "title": "Caterpillar 777G Haul Truck (3 April 2012)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/rigid-frame-trucks-off-highway/product/10727672/caterpillar-inc-caterpillar-777g-haul-truck",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Tier 4 Final option",
+      "text": "Tier 4 Final emission controls with NRS exhaust gas recirculation are named for the U.S. and Canada; a Tier 2 Equivalent engine version is also listed.",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), feature pages 8–12",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New transmission controls",
+      "text": "New APECS transmission controls, an adjustable economy mode and a new adaptive economy mode were introduced.",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), feature pages 8–12",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Wet brakes on all four corners",
+      "text": "Wet disc braking became standard on all four corners, and front brake lockout is no longer an option.",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), feature pages 8–12",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Longer hydraulic filter life",
+      "text": "Hydraulic oil filter life is extended to 1,000 hours under normal conditions, according to the specalog.",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), feature pages 8–12",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New frame and rear axle housing",
+      "text": "A new front frame design and a new rear axle housing that enables axle filtration are listed.",
+      "source": {
+        "title": "777G Off-Highway Truck specalog AEHQ6822-01 (02-2013), feature pages 8–12",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20130808193331/http://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777G.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Quieter cab",
+      "text": "Construction Equipment reported cab noise reduced by 50 percent compared with the predecessor.",
+      "source": {
+        "title": "Caterpillar 777G Haul Truck (3 April 2012)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/rigid-frame-trucks-off-highway/product/10727672/caterpillar-inc-caterpillar-777g-haul-truck",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No genuine Cat part numbers are confirmed for the 777G. Caterpillar's 2015 Filter and Fluid Application Guide does not list it, and no Parts Reference Guide has been located.",
+    "The start year comes from a single 2012 trade-press report, and no end year is documented.",
+    "The specalog lists two fuel tank sizes, 1136 L and 1325 L, without saying which is standard; the later 777 bare chassis sheet calls 1325 L optional.",
+    "The specalog prints the Tier 2 Equivalent bore as 146 mm and the Tier 4 Final bore as 145 mm; displacement is 32.1 L for both.",
+    "The sources used here do not say which model followed the 777G."
+  ],
+  "summary": "The Cat® 777G is the G Series 90-tonne class off-highway truck that Construction Equipment reported in April 2012 as the successor of the 777F. It is powered by a Cat C32 ACERT engine rated 765 kW (1,025 hp) gross, built in Tier 4 Final and Tier 2 Equivalent versions. Caterpillar lists machine prefixes TNM and T4Y (777G OEM). MEK Parts supplies genuine Cat parts for the 777G, quoted by serial number.",
+  "intro": "The Cat® 777G followed the 777F. Construction Equipment reported it in April 2012 with a Tier 4 Final diesel, 7 percent more torque than the F Series and cab noise halved. Specalog AEHQ6822-01 of 2013 lists two engine versions: Tier 4 Final with NRS exhaust gas recirculation, rated 683 kW (916 hp) net, and Tier 2 Equivalent, rated 704 kW (945 hp) net, both 765 kW (1,025 hp) gross. Nominal payload is 89.4 tonnes (Tier 4 Final) or 90.8 tonnes (Tier 2 Equivalent), and target gross machine weight is 164 654 kg. New for the G Series were APECS transmission controls with adaptive economy mode, wet disc brakes on all four corners, a new front frame and rear axle housing, and hydraulic oil filter life of 1,000 hours. Parts manuals list machine prefix TNM and, for the 777G OEM, T4Y. The sources used here do not name its successor; Caterpillar's current unlettered 777 uses the C32B engine.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 777G?",
+      "a": "The 777G uses a twelve-cylinder Cat C32 ACERT of 32.1 L, rated 765 kW (1,025 hp) gross. The Tier 4 Final version gives 683 kW (916 hp) net and the Tier 2 Equivalent version 704 kW (945 hp) net. Parts manual SEBP5098 lists engine prefixes FHS, FTB and FZS for machine prefix TNM."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 777G have?",
+      "a": "Parts manual SEBP5098 lists machine prefix TNM for the 777G. The 777G OEM has its own parts manual, SEBP6009, with machine prefix T4Y."
+    },
+    {
+      "q": "What is the payload of a Cat 777G?",
+      "a": "Specalog AEHQ6822-01 gives a nominal payload of 89.4 tonnes for Tier 4 Final trucks and 90.8 tonnes for Tier 2 Equivalent trucks, at 164 654 kg target gross machine weight. The payload examples in the specalog change with body and liner choice."
+    },
+    {
+      "q": "Which filters fit a Cat 777G?",
+      "a": "Filter numbers for the 777G are not yet confirmed from a Caterpillar or Cat dealer source. Send the machine serial number with your request, and the filters can be identified for the exact prefix."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 777G?",
+      "a": "Yes. MEK Parts can quote genuine Cat parts for the 777G. Send the part number or the full serial number, and say whether the truck is Tier 4 Final or Tier 2 Equivalent. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 777G Off-Highway Truck: Specs and Serial Prefixes",
+    "description": "Cat 777G truck: C32 ACERT Tier 4 Final and Tier 2 versions, payload, specs and serial prefixes TNM and T4Y. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

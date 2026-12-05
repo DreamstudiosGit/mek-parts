@@ -1,0 +1,737 @@
+{
+  "slug": "336f",
+  "family": "cat-336",
+  "machineType": "excavators",
+  "designation": "336F",
+  "fullName": "Cat 336F Hydraulic Excavator",
+  "generation": "F Series",
+  "order": 40,
+  "aliases": [
+    "336FL",
+    "336F L",
+    "336F LN",
+    "336F XE",
+    "336F L XE",
+    "336F LXE",
+    "CAT 336 F",
+    "336 F"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2014,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "The start year is the date of the 336F L specalog AEHQ7156 (May 2014), which replaces no earlier edition; Caterpillar does not state production years. Its successor, the Next Generation 336, was introduced in 2018; no end year is known.",
+    "sources": [
+      {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "More choice with next Cat generation (13 June 2018)",
+        "publisher": "KHL Group",
+        "url": "https://www.khl.com/news/more-choice-with-next-cat-generation/1133495.article",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "336E",
+    "slug": "336e"
+  },
+  "successor": {
+    "designation": "336 (Next Generation)",
+    "slug": "336-next-gen"
+  },
+  "variants": [
+    {
+      "name": "336F L",
+      "text": "Long undercarriage version; parts manual SEBP6548 lists machine prefixes RKB and TZA.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual 336F L Excavators, SEBP6548-31 (September 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP6548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "336F LN",
+      "text": "Long narrow version, covered with the 336F L by parts manual SEBP7553 (prefixes KFT and WTZ).",
+      "region": null,
+      "source": {
+        "title": "Parts Manual 336F L & 336F LN Excavators, SEBP7553 (February 2015), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP7553.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "336F XE / 336F LXE",
+      "text": "Hydraulic hybrid version; Caterpillar claims up to 20% less fuel than the standard 336E.",
+      "region": null,
+      "source": {
+        "title": "336F L XE Hydraulic Excavator 2017 specalog AEHQ7944",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1480975967.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "336F (EU Stage IV)",
+      "text": "Version with the C9.3 ACERT rated for EU Stage IV, documented in specalog AEHQ7471.",
+      "region": "Europe (EU Stage IV)",
+      "source": {
+        "title": "336F Hydraulic Excavator specalog AEHQ7471 (06-2015), EU Stage IV version",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10546312",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9.3 ACERT (ATAAC)",
+      "engineSlug": "c9-3",
+      "power": "226 kW (303 hp) net, SAE J1349; 240 kW (322 hp) gross, SAE J1995",
+      "displacement": "9.3 L (568 in³)",
+      "emissions": "U.S. EPA Tier 4 Final",
+      "appliesTo": "336F L specalog AEHQ7156 (05-2014)",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C9.3 ACERT",
+      "engineSlug": "c9-3",
+      "power": "228 kW (310 hp metric), ISO 9249; 234 kW (318 hp metric), ISO 14396",
+      "displacement": null,
+      "emissions": "EU Stage IV",
+      "appliesTo": "336F specalog AEHQ7471 (06-2015)",
+      "source": {
+        "title": "336F Hydraulic Excavator specalog AEHQ7471 (06-2015), EU Stage IV version",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10546312",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "RKB",
+      "appliesTo": "336F L",
+      "engine": "C9.3 (engine prefixes SSE, SYE)",
+      "note": "RKB1-UP (Machine); parts manual SEBP6548-31",
+      "source": {
+        "title": "Parts Manual 336F L Excavators, SEBP6548-31 (September 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP6548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TZA",
+      "appliesTo": "336F L",
+      "engine": "C9.3 (engine prefixes SSE, SYE)",
+      "note": "TZA1-UP (Machine); parts manual SEBP6548-31",
+      "source": {
+        "title": "Parts Manual 336F L Excavators, SEBP6548-31 (September 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP6548.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "KFT",
+      "appliesTo": "336F L & 336F LN",
+      "engine": "C9.3 (engine prefixes SSE, SYE)",
+      "note": "KFT1-Up (Machine); parts manual SEBP7553",
+      "source": {
+        "title": "Parts Manual 336F L & 336F LN Excavators, SEBP7553 (February 2015), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP7553.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "WTZ",
+      "appliesTo": "336F L & 336F LN",
+      "engine": "C9.3 (engine prefixes SSE, SYE)",
+      "note": "WTZ1-Up (Machine); parts manual SEBP7553",
+      "source": {
+        "title": "Parts Manual 336F L & 336F LN Excavators, SEBP7553 (February 2015), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP7553.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "NAJ",
+      "appliesTo": "336F XE & 336F LXE",
+      "engine": "C9.3 (engine prefix SYE)",
+      "note": "NAJ1-UP (Machine); parts manual M0070810-04",
+      "source": {
+        "title": "Parts Manual 336F XE & 336F LXE Excavators, M0070810-04 (July 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0070810EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PFL",
+      "appliesTo": "336F XE & 336F LXE",
+      "engine": "C9.3 (engine prefix SYE)",
+      "note": "PFL1-UP (Machine); parts manual M0070810-04",
+      "source": {
+        "title": "Parts Manual 336F XE & 336F LXE Excavators, M0070810-04 (July 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0070810EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "36 500 kg (80,500 lb), minimum",
+      "si": 36500,
+      "appliesTo": "HD reach boom, R3.2DB stick, 2.28 m³ GP bucket, 700 mm TG shoes",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "40 100 kg (88,400 lb), maximum",
+      "si": 40100,
+      "appliesTo": "Mass boom, M2.55TB stick, 2.41 m³ SD bucket, 850 mm TG shoes",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "226 kW (303 hp), SAE J1349",
+      "si": 226,
+      "appliesTo": "Cat C9.3 (ATAAC), Tier 4 Final",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "240 kW (322 hp), SAE J1995",
+      "si": 240,
+      "appliesTo": "Cat C9.3 (ATAAC), Tier 4 Final",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "9.3 L (568 in³)",
+      "si": 9.3,
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "7490 mm (24'7\")",
+      "si": 7490,
+      "appliesTo": "6.50 m HD/ES reach boom, R3.2DB stick",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), working ranges p. 19",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "11 020 mm (36'2\")",
+      "si": 11020,
+      "appliesTo": "6.50 m HD/ES reach boom, R3.2DB stick",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), working ranges p. 19",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "4.8 km/h (3 mph)",
+      "si": 4.8,
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "570 L/min (151 gal/min), total",
+      "si": 570,
+      "appliesTo": "Main system, both pumps",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "35 000 kPa (5,076 psi), normal",
+      "si": 35000,
+      "appliesTo": "Equipment, normal; 38 000 kPa in heavy lift",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "620 L (164 gal)",
+      "si": 620,
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "380 L (100 gal)",
+      "si": 380,
+      "appliesTo": "Hydraulic system including tank",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "115 mm (4.53 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "149 mm (5.87 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum digging depth, long stick",
+      "value": "8190 mm (26'10\")",
+      "appliesTo": "6.50 m reach boom, R3.9DB stick",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), working ranges p. 19",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum reach at ground level, long stick",
+      "value": "11 720 mm (38'5\")",
+      "appliesTo": "6.50 m reach boom, R3.9DB stick",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), working ranges p. 19",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum cutting height",
+      "value": "10 320 mm (33'10\")",
+      "appliesTo": "6.50 m reach boom, R3.2DB stick",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), working ranges p. 19",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight range, EU Stage IV version",
+      "value": "37 600–40 000 kg",
+      "appliesTo": "336F specalog AEHQ7471",
+      "source": {
+        "title": "336F Hydraulic Excavator specalog AEHQ7471 (06-2015), EU Stage IV version",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10546312",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight range, 336F L XE (2017)",
+      "value": "37 100–40 300 kg (81,800–88,800 lb)",
+      "appliesTo": "336F L XE",
+      "source": {
+        "title": "336F L XE Hydraulic Excavator 2017 specalog AEHQ7944",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1480975967.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Maximum drawbar pull",
+      "value": "294 kN (66,139 lbf)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, heavy lift",
+      "value": "38 000 kPa (5,511 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, swing",
+      "value": "28 000 kPa (4,061 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Swing system maximum flow",
+      "value": "279 L/min (74 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system maximum flow",
+      "value": "29 L/min (8 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system maximum pressure",
+      "value": "4100 kPa (595 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Boom cylinder bore × stroke",
+      "value": "150 mm × 1440 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Stick cylinder bore × stroke",
+      "value": "170 mm × 1738 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Bucket cylinder bore × stroke, DB family",
+      "value": "150 mm × 1151 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Bucket cylinder bore × stroke, TB family",
+      "value": "160 mm × 1356 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed",
+      "value": "8.9 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing torque",
+      "value": "109 kN·m (80,144 lbf-ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoes / track rollers / carrier rollers per side",
+      "value": "49 / 9 / 2",
+      "appliesTo": "Long undercarriage",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "56 L (15 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil (with filter)",
+      "value": "31 L (8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Swing drive (each)",
+      "value": "19 L (5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drive (each)",
+      "value": "8 L (2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "175 L (46 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "41 L (11 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Tier 4 Final engine",
+      "text": "The 336F L specalog states that the C9.3 engine meets U.S. EPA Tier 4 Final; the 336E was certified to Tier 4 Interim.",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), introduction and sustainability pp. 2, 16",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Diesel exhaust fluid tank",
+      "text": "The 336F L specalog lists a 41 L DEF tank among the service refill capacities; the 336E L specalog lists none.",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), specifications p. 17",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Fluid consumption",
+      "text": "Caterpillar states that the 336F consumes 5% less fluid than the 336E.",
+      "source": {
+        "title": "336F L Hydraulic Excavator specalog AEHQ7156 (05-2014), introduction and sustainability pp. 2, 16",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/hydraulic-excavators/336f_l_english-aehq7156-00.pdf?sfvrsn=47bd0e58_2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Hybrid XE version",
+      "text": "The 336F XE uses a hydraulic hybrid system; Caterpillar claims up to 20% less fuel than the standard 336E.",
+      "source": {
+        "title": "336F L XE Hydraulic Excavator 2017 specalog AEHQ7944",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1480975967.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No part numbers are listed for this generation, because no Caterpillar Parts Reference Guide for the 336F is available.",
+    "Caterpillar does not publish production years; the start year is the date of the earliest 336F L specalog available, and no end year is known.",
+    "Prefixes come from parts manual covers, which list KFT and WTZ for the 336F L and 336F LN together without assigning them to one variant.",
+    "The specalogs give different power ratings: 226 kW net (SAE J1349) for Tier 4 Final, 228 kW (ISO 9249, metric) for EU Stage IV."
+  ],
+  "summary": "The Cat® 336F is the F Series 36-tonne class hydraulic excavator; its first specalog is dated May 2014. It is powered by a Cat C9.3 ACERT rated 226 kW (303 hp) net and meeting U.S. EPA Tier 4 Final, with an EU Stage IV version. It was sold as 336F L, 336F LN and hybrid 336F XE. MEK Parts supplies genuine Cat parts for the 336F on request.",
+  "intro": "The Cat® 336F followed the 336E and keeps the 9.3 L C9.3 ACERT engine, now meeting U.S. EPA Tier 4 Final; its specalog adds a 41 L diesel exhaust fluid tank to the refill capacities. The 336F L specalog of May 2014 rates the engine 226 kW (303 hp) net and lists 36 500 to 40 100 kg operating weight and 570 L/min total main pump flow. A European version for EU Stage IV is documented in specalog AEHQ7471. Caterpillar states that the 336F consumes 5% less fluid than the 336E. The 336F XE and 336F LXE add a hydraulic hybrid system; Caterpillar claims up to 20% less fuel than the standard 336E. Parts manual covers list machine prefixes RKB, TZA, KFT and WTZ for the 336F L and LN, and NAJ and PFL for the XE. The Next Generation 336 followed in 2018; Caterpillar compares the new 336 with the 336F.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 336F?",
+      "a": "A Cat C9.3 ACERT of 9.3 L. The 336F L specalog AEHQ7156 rates it 226 kW (303 hp) net under SAE J1349 and states that it meets U.S. EPA Tier 4 Final. The EU Stage IV version is rated 228 kW (310 hp metric) under ISO 9249."
+    },
+    {
+      "q": "Which serial number prefixes does the 336F have?",
+      "a": "Parts manual covers list RKB and TZA for the 336F L, KFT and WTZ for the 336F L and 336F LN, and NAJ and PFL for the 336F XE and 336F LXE. The engine prefixes are SSE and SYE."
+    },
+    {
+      "q": "What is the difference between the 336F and the 336F XE?",
+      "a": "The 336F XE uses a hydraulic hybrid system. Caterpillar claims up to 20% lower fuel consumption than the standard 336E. It has its own parts manual, M0070810, with machine prefixes NAJ and PFL."
+    },
+    {
+      "q": "What replaced the Cat 336F?",
+      "a": "The Next Generation Cat 336, introduced in 2018 with a C9.3B engine. Caterpillar compares it with the 336F, claiming up to 15% better fuel efficiency and up to 20% lower maintenance costs."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 336F?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 336F, quoted per request. Send the part number or the full serial number. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 336F Excavator: Specs, Engine, Serial Prefixes",
+    "description": "Cat 336F, 336F L, LN and XE: C9.3 ACERT Tier 4 Final engine, specifications and serial prefixes. Request a quote for genuine Cat parts from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

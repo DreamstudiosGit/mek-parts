@@ -1,0 +1,454 @@
+{
+  "slug": "950k",
+  "family": "cat-950",
+  "machineType": "wheel-loaders",
+  "designation": "950K",
+  "fullName": "Cat 950K Wheel Loader",
+  "generation": "K Series",
+  "order": 40,
+  "aliases": [
+    "950 K",
+    "CAT 950K",
+    "CAT 950 K",
+    "950-K",
+    "950K Power Package"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2011,
+    "to": 2014,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "The start year comes from the first-edition specalog AEHQ6394, dated October 2011. The end year is the 950M launch reported on 14 November 2014, which names the K Series as predecessor. Caterpillar publishes no production years.",
+    "sources": [
+      {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Cat 950M, 962M Wheel Loaders Boost Performance (14 November 2014)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-950m-962m-wheel-loaders-boost-performance/23961",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "950H",
+    "slug": "950h"
+  },
+  "successor": {
+    "designation": "950M",
+    "slug": "950m"
+  },
+  "variants": [
+    {
+      "name": "950K Power Package",
+      "text": "Separate specalog AEHQ6429 (October 2011) for a Power Package version of the 950K with a C7.1 ACERT engine.",
+      "region": null,
+      "source": {
+        "title": "950K Wheel Loader Power Package specalog AEHQ6429 (10-2011)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C711022",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C7.1 ACERT",
+      "engineSlug": "c7-1",
+      "power": "157 kW (211 hp) net at 1,900 rpm, ISO 9249",
+      "displacement": "7.01 L (427.8 in³)",
+      "emissions": "U.S. EPA Tier 4 Interim / EU Stage IIIB",
+      "appliesTo": "950K specalog AEHQ6394 (2011)",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "J5M",
+      "appliesTo": "950K",
+      "engine": "C7.1 (engine prefix C7R1-UP)",
+      "note": "J5M1-UP (Machine); parts manual SEBP5725-30",
+      "source": {
+        "title": "Parts Manual 950K Wheel Loader, SEBP5725-30 (May 2018), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5725.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FER",
+      "appliesTo": "950K",
+      "engine": null,
+      "note": "FER1-UP; corrosion protection arrangements SEBC1556-01",
+      "source": {
+        "title": "Corrosion Protection Arrangements for 950K & 962K Wheel Loaders, SEBC1556-01 (October 2014), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBC1556.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "19 425 kg (42,811 lb)",
+      "si": 19425,
+      "appliesTo": "3.1 m³ (4.0 yd³) general purpose bucket with BOCE",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "157 kW (211 hp) at 1,900 rpm, ISO 9249",
+      "si": 157,
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "173 kW (232 hp) at 1,900 rpm, SAE J1995",
+      "si": 173,
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.01 L (427.8 in³)",
+      "si": 7.01,
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "3.1 m³ (4.0 yd³)",
+      "si": 3.1,
+      "appliesTo": "General purpose bucket with BOCE used for the published weight; range 2.50-9.20 m³",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "11 008 kg (24,261 lb)",
+      "si": 11008,
+      "appliesTo": "Full 40° turn, ISO 14397-1, 3.1 m³ general purpose bucket with BOCE",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "161 kN (36,203 lb)",
+      "si": 161,
+      "appliesTo": "3.1 m³ general purpose bucket with BOCE",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "37.9 km/h (23.6 mph)",
+      "si": 37.9,
+      "appliesTo": "Forward 4, empty bucket, L3 tires with 787 mm roll radius",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "340 L/min (90 gal/min) at 2,340 rpm",
+      "si": 340,
+      "appliesTo": "Implement system",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "26 200 kPa (3,800 psi)",
+      "si": 26200,
+      "appliesTo": "Implement system",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "314 L (83 gal)",
+      "si": 314,
+      "appliesTo": "Standard tank",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 135 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Peak net torque, SAE J1349",
+      "value": "988 N·m (729 ft-lb) at 1,400 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, full 40° turn, rigid tires",
+      "value": "11 774 kg (25,951 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse 4 travel speed",
+      "value": "39.8 km/h (24.7 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Optional 3rd and 4th function maximum flow",
+      "value": "280 L/min (74 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Total hydraulic cycle time",
+      "value": "10 seconds",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Rear axle oscillation",
+      "value": "±13 degrees",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "60 L (15.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "18 L (4.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "43 L (11.4 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, front / rear",
+      "value": "43 L (11.4 gal) each",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "189 L (49.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C7.1 ACERT engine for Tier 4 Interim",
+      "text": "The 950K uses the C7.1 ACERT engine, which Caterpillar states meets Tier 4 Interim / Stage IIIB emissions requirements.",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Optimized Z-bar linkage",
+      "text": "A new optimized Z-bar linkage was developed together with Performance Series buckets and the Fusion coupler.",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Load sensing hydraulics",
+      "text": "Load sensing hydraulics supply implement flow and pressure only on demand, according to the specalog.",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New four-post ROPS cab",
+      "text": "The specalog describes a new four-post ROPS cab with automatic climate control, viscous mounts and a convex windshield.",
+      "source": {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "This reference has no Parts Reference Guide for the 950K, so no part numbers are listed here.",
+    "Prefixes J5M and FER come from a parts manual and a custom product manual; other 950K prefixes may exist.",
+    "Caterpillar does not state the production years; the end year 2014 is the 950M launch date, not a documented last build."
+  ],
+  "summary": "The Cat® 950K is the K Series medium wheel loader that Caterpillar documented from 2011 until the 950M arrived in 2014. It is powered by a Cat C7.1 ACERT engine rated 157 kW (211 hp) net for Tier 4 Interim / Stage IIIB and weighs 19 425 kg with a 3.1 m³ bucket. MEK Parts supplies genuine Cat parts for the 950K, quoted against the serial number.",
+  "intro": "The Cat® 950K followed the 950H and moved the 950 to the C7.1 ACERT engine, rated 157 kW (211 hp) net and meeting Tier 4 Interim / Stage IIIB according to Caterpillar's specalog AEHQ6394 of October 2011. The same document introduces an optimized Z-bar linkage developed with the Performance Series buckets and Fusion coupler, load sensing hydraulics and a new four-post ROPS cab. It lists 19 425 kg operating weight and 11 008 kg static tipping load at full 40° turn with a 3.1 m³ general purpose bucket, 161 kN breakout force, a 340 L/min implement pump and a 314 L fuel tank. A separate Power Package specalog, AEHQ6429, dates from the same month. The 950M followed; trade press in November 2014 reported the new machine with 9 percent more power than its K Series counterpart.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 950K?",
+      "a": "The 950K uses the Cat C7.1 ACERT, 7.01 L, with 105 mm bore and 135 mm stroke. Specalog AEHQ6394 rates it 157 kW (211 hp) net at 1,900 rpm and states that it meets Tier 4 Interim / Stage IIIB."
+    },
+    {
+      "q": "Which serial number prefixes does the 950K have?",
+      "a": "Parts manual SEBP5725-30 covers 950K machine prefix J5M with engine prefix C7R, and Caterpillar's corrosion protection manual SEBC1556-01 names 950K prefix FER. Other prefixes are not confirmed."
+    },
+    {
+      "q": "How much does a Cat 950K weigh?",
+      "a": "Caterpillar's specalog gives 19 425 kg (42,811 lb) with a 3.1 m³ general purpose bucket with bolt-on cutting edge."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 950K?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 950K, quoted per request. This reference lists no 950K part numbers yet, so send the full serial number or the part numbers. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 950K Wheel Loader: Specs, Engine, Serial Prefixes",
+    "description": "Cat 950K wheel loader (2011-2014): C7.1 ACERT engine, weight, tipping load, capacities and serial prefixes. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

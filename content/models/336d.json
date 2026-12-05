@@ -1,0 +1,1817 @@
+{
+  "slug": "336d",
+  "family": "cat-336",
+  "machineType": "excavators",
+  "designation": "336D",
+  "fullName": "Cat 336D Hydraulic Excavator",
+  "generation": "D Series",
+  "order": 10,
+  "aliases": [
+    "336DL",
+    "336D L",
+    "336D LN",
+    "336DLN",
+    "CAT 336 D",
+    "336 D"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "Caterpillar does not publish production years for the 336D. The specalog AEHQ5991 is dated August 2008 and replaces an earlier edition, AEHQ5668-03, so the model was on sale before then; no start or end year is known.",
+    "sources": [
+      {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": {
+    "designation": "336E",
+    "slug": "336e"
+  },
+  "variants": [
+    {
+      "name": "336D L",
+      "text": "Long undercarriage version; Operation and Maintenance Manual SEBU8046-15 lists prefixes ZML, W3K, J2F, M4T and MDS for it.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual 330D and 336D Excavators, SEBU8046-15 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT330D.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "336D LN",
+      "text": "Long narrow undercarriage with 600 mm shoes and 2390 mm track gauge, against 2590 mm for the 336D L.",
+      "region": null,
+      "source": {
+        "title": "336D L and 336D LN Hydraulic Excavators specalog HEHH3857 (07/2008), dimensions p. 15",
+        "publisher": "Caterpillar specalog, hosted by Minimovers",
+        "url": "https://www.minimovers.nl/uploads/74/a32c/2c2adfa83a030f2284668faf69550d30c236.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9 with ACERT Technology",
+      "engineSlug": "c9",
+      "power": "200 kW net (net flywheel power and ISO 9249)",
+      "displacement": "8.8 L",
+      "emissions": "EU Stage II compliant (standard equipment list)",
+      "appliesTo": "336D/336D L specalog AEHQ5991 (8-08)",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications pp. 14 and 21",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C9 with ACERT Technology",
+      "engineSlug": "c9",
+      "power": "200 kW (270 hp) net at 1800 rpm, ISO 9249 and 80/1269/EEC",
+      "displacement": "8.8 L",
+      "emissions": "EU Stage IIIA",
+      "appliesTo": "336D L / 336D LN specalog HEHH3857 (07/2008)",
+      "source": {
+        "title": "336D L and 336D LN Hydraulic Excavators specalog HEHH3857 (07/2008), pp. 4 and 14",
+        "publisher": "Caterpillar specalog, hosted by Minimovers",
+        "url": "https://www.minimovers.nl/uploads/74/a32c/2c2adfa83a030f2284668faf69550d30c236.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "JBT",
+      "appliesTo": "336D",
+      "engine": null,
+      "note": "Listed in Parts Reference Guide PEDJ1217 (2023)",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "KKT",
+      "appliesTo": "336D",
+      "engine": null,
+      "note": "Listed in Parts Reference Guide PEDJ1217; fuel cap filter changes at KKT01098",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "M4T",
+      "appliesTo": "336D L",
+      "engine": null,
+      "note": "M4T 1-UP; also listed in Parts Reference Guide PEDJ1217",
+      "source": {
+        "title": "Operation and Maintenance Manual 330D and 336D Excavators, SEBU8046-15 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT330D.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "W3K",
+      "appliesTo": "336D L",
+      "engine": null,
+      "note": "W3K 1-UP; also listed in Parts Reference Guide PEDJ1217",
+      "source": {
+        "title": "Operation and Maintenance Manual 330D and 336D Excavators, SEBU8046-15 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT330D.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PRF",
+      "appliesTo": "336D L",
+      "engine": null,
+      "note": "Listed in Parts Reference Guide PEDJ1217; fuel cap filter changes at PRF01347",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ZML",
+      "appliesTo": "336D L",
+      "engine": null,
+      "note": "ZML 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 330D and 336D Excavators, SEBU8046-15 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT330D.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "J2F",
+      "appliesTo": "336D L",
+      "engine": null,
+      "note": "J2F 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 330D and 336D Excavators, SEBU8046-15 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT330D.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MDS",
+      "appliesTo": "336D L",
+      "engine": null,
+      "note": "MDS 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 330D and 336D Excavators, SEBU8046-15 (February 2019), cover",
+        "publisher": "Caterpillar (hosted by G.A. West)",
+        "url": "https://www.gawest.com/assets/uploads/CAT330D.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "33 750 kg",
+      "si": 33750,
+      "appliesTo": "Standard undercarriage, reach boom, R3.2DB stick, 1.4 m³ bucket, 600 mm shoes",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "35 020 kg",
+      "si": 35020,
+      "appliesTo": "Long undercarriage, reach boom, R3.2DB stick, 1.5 m³ bucket, 700 mm shoes",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "200 kW, ISO 9249",
+      "si": 200,
+      "appliesTo": "Cat C9 ACERT",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "8.8 L",
+      "si": 8.8,
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "7390 mm",
+      "si": 7390,
+      "appliesTo": "6.5 m reach boom, R3.2DB stick",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), working ranges p. 16",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "10 920 mm",
+      "si": 10920,
+      "appliesTo": "6.5 m reach boom, R3.2DB stick",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), working ranges p. 16",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "222 kN (ISO), bucket digging force",
+      "si": 222,
+      "appliesTo": "6.5 m reach boom, R3.2DB stick",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), working ranges p. 16",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5 km/h",
+      "si": 5,
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "280 L/min maximum flow (2x)",
+      "si": 280,
+      "appliesTo": "Main implement system, per pump",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "35 000 kPa",
+      "si": 35000,
+      "appliesTo": "Equipment and travel",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "620 L",
+      "si": 620,
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "410 L",
+      "si": 410,
+      "appliesTo": "Hydraulic system including tank",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "112 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "149 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No engine derating needed up to 2300 m",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum digging depth, long stick",
+      "value": "8090 mm",
+      "appliesTo": "6.5 m reach boom, R3.9DB stick",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), working ranges p. 16",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum reach at ground level, long stick",
+      "value": "11 640 mm",
+      "appliesTo": "6.5 m reach boom, R3.9DB stick",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), working ranges p. 16",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum cutting height",
+      "value": "10 240 mm",
+      "appliesTo": "6.5 m reach boom, R3.2DB stick",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), working ranges p. 16",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Track gauge",
+      "value": "2590 mm",
+      "appliesTo": "336D L",
+      "source": {
+        "title": "336D L and 336D LN Hydraulic Excavators specalog HEHH3857 (07/2008), dimensions p. 15",
+        "publisher": "Caterpillar specalog, hosted by Minimovers",
+        "url": "https://www.minimovers.nl/uploads/74/a32c/2c2adfa83a030f2284668faf69550d30c236.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Track gauge",
+      "value": "2390 mm",
+      "appliesTo": "336D LN",
+      "source": {
+        "title": "336D L and 336D LN Hydraulic Excavators specalog HEHH3857 (07/2008), dimensions p. 15",
+        "publisher": "Caterpillar specalog, hosted by Minimovers",
+        "url": "https://www.minimovers.nl/uploads/74/a32c/2c2adfa83a030f2284668faf69550d30c236.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick digging force (ISO)",
+      "value": "169 kN",
+      "appliesTo": "6.5 m reach boom, R3.2DB stick",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), working ranges p. 16",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Maximum drawbar pull",
+      "value": "300 kN",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, swing",
+      "value": "28 000 kPa",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system maximum flow",
+      "value": "43 L/min",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system maximum pressure",
+      "value": "3900 kPa",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Boom cylinder bore × stroke",
+      "value": "150 mm × 1440 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Stick cylinder bore × stroke",
+      "value": "170 mm × 1738 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Bucket cylinder bore × stroke, DB family",
+      "value": "150 mm × 1151 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Bucket cylinder bore × stroke, TB1 family",
+      "value": "160 mm × 1356 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed",
+      "value": "10 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing torque",
+      "value": "108.6 kN·m",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track shoes, standard undercarriage",
+      "value": "700 mm standard",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track shoes, long undercarriage",
+      "value": "800 mm standard",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track shoes, optional",
+      "value": "600 mm double grouser",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "40 L",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "40 L",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Swing drive",
+      "value": "19 L",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drive (each)",
+      "value": "8 L",
+      "appliesTo": null,
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "175 L",
+      "appliesTo": "336D/336D L specalog AEHQ5991",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), specifications p. 14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "310 L",
+      "appliesTo": "336D L / 336D LN specalog HEHH3857",
+      "source": {
+        "title": "336D L and 336D LN Hydraulic Excavators specalog HEHH3857 (07/2008), dimensions p. 15",
+        "publisher": "Caterpillar specalog, hosted by Minimovers",
+        "url": "https://www.minimovers.nl/uploads/74/a32c/2c2adfa83a030f2284668faf69550d30c236.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "More power from the C9 ACERT",
+      "text": "Caterpillar states that the C9 with ACERT Technology in the 336D/336D L gives 9% more horsepower than the C9 in the 330C/330C L.",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), engine p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "ADEM A4 engine controller",
+      "text": "An ADEM A4 electronic control module manages fuel delivery, with two-stage one-touch automatic engine speed control.",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), engine p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Selectable power modes",
+      "text": "The operator can switch engine power between standard and high power mode on the password-protected monitor.",
+      "source": {
+        "title": "336D/336D L Hydraulic Excavator specalog AEHQ5991 (8-08), engine p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C438864",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "The guide prints \"1R-1808 or 563-8152\" with the footnote \"depends on fuel injector serial number\"; it lists 40 L of DEO-ULS oil.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "563-8152",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Printed as the alternative to 1R-1808; the choice depends on the fuel injector serial number, per the guide footnote.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0762",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-7735",
+      "name": "Fuel tank cap filter",
+      "position": "Fuel tank cap filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "336D prefix JBT, KKT01098-KKT99999 and 336D L PRF01347-PRF99999",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "PRF"
+      ],
+      "supersession": [],
+      "note": "Earlier KKT and PRF serial numbers take 9X-2205.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9X-2205",
+      "name": "Fuel tank cap filter",
+      "position": "Fuel tank cap filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "336D KKT00001-KKT01097 and 336D L M4T, W3K and PRF00001-PRF01346",
+      "prefixes": [
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Later KKT and PRF serial numbers take 350-7735.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "093-7521",
+      "name": "Case drain filter",
+      "position": "Hydraulic case drain filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5I-8670",
+      "name": "Pilot system filter",
+      "position": "Hydraulic pilot filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "179-9806",
+      "name": "Hydraulic return filter element",
+      "position": "Hydraulic return filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Element only; service kit 201-9299 includes this element.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-9299",
+      "name": "Hydraulic return filter service kit",
+      "position": "Hydraulic return filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "The guide notes that the kit includes element 179-9806.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1339",
+      "name": "Engine air filter, primary element (standard efficiency)",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "220-0453",
+      "name": "Engine air filter, primary element (ultra high efficiency)",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1404",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "130-3280",
+      "name": "Air precleaner",
+      "position": "Air precleaner",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-1184",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "546-0006",
+      "name": "Cab AC/recirculating air filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "227-0590",
+      "name": "Hydraulic tank breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Listed with the hydraulic oil change; the guide gives 194 L (51.2 gal) of HYDO Advanced.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "240-0041",
+      "name": "Engine crankcase breather",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed (as-needed and high-interval parts list)",
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Also listed in the engine parts table, quantity 1.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "300-4545",
+      "name": "Track carrier roller",
+      "position": "Carrier roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "428-8691",
+      "name": "Track roller, single flange",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefix PRF",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "PRF"
+      ],
+      "supersession": [],
+      "note": "The guide names no track roller for M4T and W3K.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "490-5283",
+      "name": "Track roller, single flange",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336D prefix KKT",
+      "prefixes": [
+        "KKT"
+      ],
+      "supersession": [],
+      "note": "Listed for KKT next to 428-8691.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6Y-5685",
+      "name": "Sprocket",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "213-1971",
+      "name": "Track link assembly",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336D L prefixes M4T, PRF, W3K, for several grease lubricated track arrangements",
+      "prefixes": [
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "The link assembly depends on the track arrangement and shoe; check the track assembly number.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "213-1972",
+      "name": "Track link assembly",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336D prefixes JBT and KKT, for several grease lubricated track arrangements",
+      "prefixes": [
+        "JBT",
+        "KKT"
+      ],
+      "supersession": [],
+      "note": "The link assembly depends on the track arrangement and shoe.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-9118",
+      "name": "Track link assembly",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336D prefix JBT, with track assembly 216-4026 (600 mm triple grouser)",
+      "prefixes": [
+        "JBT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-9119",
+      "name": "Track link assembly",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336D L prefixes M4T, PRF, W3K, for 700, 750 and 850 mm triple grouser arrangements",
+      "prefixes": [
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "The guide pairs it with track assemblies 241-0985, 203-0861 and 260-9446 depending on prefix.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "318-2558",
+      "name": "Track shoe bolt",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Used with some shoe arrangements; others take bolt 318-2559.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "318-2559",
+      "name": "Track shoe bolt",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Used with some shoe arrangements; others take bolt 318-2558.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "311-8150",
+      "name": "Track shoe nut",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Listed for every 336D and 336D L track arrangement in the guide.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "590-9161",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "263-9574",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "185-5294",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 10R-9788.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "352-2125",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 10R-8655.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "267-3362",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "183-2823",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336D prefix JBT",
+      "prefixes": [
+        "JBT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "190-8970",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336D prefix KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "250-7700",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 10R-2858.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "557-7633",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-8968.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "497-8499",
+      "name": "Main hydraulic pump (includes head pumps)",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-0074.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "295-9660",
+      "name": "Hydraulic head pump",
+      "position": "Hydraulic head pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "334-9979",
+      "name": "Swing motor",
+      "position": "Swing motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 20R-1758.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "355-5668",
+      "name": "Travel motor",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336D prefixes JBT, KKT and 336D L prefixes M4T, PRF, W3K",
+      "prefixes": [
+        "JBT",
+        "KKT",
+        "M4T",
+        "PRF",
+        "W3K"
+      ],
+      "supersession": [],
+      "note": "Cat Reman alternative listed: 10R-2605.",
+      "source": {
+        "title": "336D, 336D L, 336D2 and 336D2 L Large Hydraulic Excavator Parts Reference Guide (PEDJ1217, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230705-e870f-d3be9",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar does not publish production years for the 336D, so none are given here.",
+    "No publication names a predecessor. Caterpillar covers the 330D L and 336D L in one manual and compares the 336D engine with the 330C, so none is given.",
+    "Part numbers come from one Parts Reference Guide covering prefixes JBT, KKT, M4T, PRF and W3K only. Nothing was verified for ZML, J2F or MDS, or for the 336D LN.",
+    "The engine oil filter is printed as 1R-1808 or 563-8152 depending on the fuel injector serial number; confirm with the machine serial number.",
+    "The fuel tank cap filter changes within prefixes KKT and PRF at the serial numbers given in the scope.",
+    "The two specalogs disagree on hydraulic tank volume: 175 L in AEHQ5991 and 310 L in HEHH3857.",
+    "The specalogs differ on emissions: AEHQ5991 lists EU Stage II compliance as standard equipment, HEHH3857 states EU Stage IIIA."
+  ],
+  "summary": "The Cat® 336D is the D Series 36-tonne class hydraulic excavator, documented by a Caterpillar specalog of 2008. It is powered by a Cat C9 with ACERT Technology rated 200 kW net. It was sold as 336D, 336D L and 336D LN. MEK Parts supplies genuine Cat parts for the 336D, including the filters, undercarriage, engine and hydraulic parts listed here by serial prefix.",
+  "intro": "The Cat® 336D is the D Series machine in the 36-tonne class. Caterpillar covers the 336D L in the same Operation and Maintenance Manual as the 330D L, and its 2008 specalog compares the 336D engine with the C9 of the 330C: the C9 with ACERT Technology gives 9% more horsepower. The specalog lists 200 kW net, 33 750 to 35 020 kg operating weight depending on undercarriage, two pumps of 280 L/min each and 35 000 kPa maximum implement pressure. An ADEM A4 controller and selectable power modes manage the engine. The 336D L uses a long undercarriage; the 336D LN a long narrow one with 2390 mm track gauge. Caterpillar's 2023 Parts Reference Guide groups the 336D and 336D L with the later 336D2 and 336D2 L, which have their own page here. The 336E followed; its specalog calls it the first model of the E Series.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 336D?",
+      "a": "The 336D uses a Cat C9 with ACERT Technology: 8.8 L, 112 mm bore and 149 mm stroke. The 2008 specalog AEHQ5991 rates it 200 kW net under ISO 9249 and says no derating is needed up to 2300 m."
+    },
+    {
+      "q": "Which serial number prefixes does the 336D have?",
+      "a": "The 2023 Parts Reference Guide lists JBT and KKT for the 336D and M4T, PRF and W3K for the 336D L. Operation and Maintenance Manual SEBU8046-15 also lists ZML, J2F and MDS for the 336D L. No prefix for the 336D LN is listed in these sources."
+    },
+    {
+      "q": "Which engine oil filter fits a Cat 336D?",
+      "a": "Caterpillar's Parts Reference Guide prints \"1R-1808 or 563-8152\" for all five listed prefixes, with a footnote that the choice depends on the fuel injector serial number. It is changed every 500 service hours with 40 L of engine oil. Confirm the number against the machine serial number."
+    },
+    {
+      "q": "What are the 336D filter service intervals?",
+      "a": "Every 500 hours: engine oil filter, fuel/water separator 326-1644 and secondary fuel filter 1R-0762. Every 1000 hours: fuel tank cap filter, case drain filter 093-7521 and pilot filter 5I-8670. Every 2000 hours: hydraulic return filter 179-9806 or kit 201-9299. Air and cab filters are changed as needed."
+    },
+    {
+      "q": "What replaced the Cat 336D?",
+      "a": "The 336E followed, with a C9.3 ACERT engine for U.S. EPA Tier 4 Interim. Caterpillar also built the 336D2 and 336D2 L, which share a Parts Reference Guide with the 336D and have their own page in this reference."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 336D?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 336D, quoted per request. Send the part number or the full serial number, because fuel cap filters, track rollers and priming pumps differ by prefix. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 336D Excavator: Specs, Serial Prefixes, Parts",
+    "description": "Cat 336D, 336D L and 336D LN: C9 ACERT engine, specs, serial prefixes and genuine Cat part numbers by prefix. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

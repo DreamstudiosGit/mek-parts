@@ -16,6 +16,7 @@ import {
   MachineTypeSchema,
   PartCategorySchema,
 } from '../src/lib/content/schema.ts'
+import { FamilySchema, ModelSchema, type Family, type Model } from '../src/lib/content/kb-schema.ts'
 import { COMBOS } from '../src/lib/content/taxonomy.ts'
 
 const ROOT = resolve(import.meta.dirname, '..')
@@ -30,6 +31,8 @@ const SCHEMAS = {
   countries: CountrySchema,
   combos: ComboSchema,
   guides: GuideSchema,
+  families: FamilySchema,
+  models: ModelSchema,
 } as const
 
 type Folder = keyof typeof SCHEMAS
@@ -82,6 +85,62 @@ function validate(file: string): string[] {
   return errors
 }
 
+/**
+ * Cross-file checks of the equipment reference: every model belongs to an existing family of the
+ * same machine type, generations are ordered without duplicates, predecessor/successor links
+ * resolve, and every serial prefix named for a part is documented on the model itself.
+ */
+function validateKb(): string[] {
+  const read = <T>(folder: 'families' | 'models'): T[] => {
+    const dir = join(CONTENT, folder)
+    if (!existsSync(dir)) return []
+    const out: T[] = []
+    for (const f of readdirSync(dir)) {
+      if (!f.endsWith('.json')) continue
+      try {
+        const res = SCHEMAS[folder].safeParse(JSON.parse(readFileSync(join(dir, f), 'utf8').replace(/^﻿/, '')))
+        if (res.success) out.push(res.data as T)
+      } catch {
+        /* reported by validate() */
+      }
+    }
+    return out
+  }
+  const families = read<Family>('families')
+  const models = read<Model>('models')
+  const errors: string[] = []
+  const bySlug = new Map(models.map((m) => [m.slug, m]))
+  for (const m of models) {
+    const at = `models/${m.slug}.json`
+    const fam = families.find((f) => f.slug === m.family)
+    if (!fam) errors.push(`${at}: family "${m.family}" has no (valid) file in content/families/`)
+    else if (fam.machineType !== m.machineType) errors.push(`${at}: machineType "${m.machineType}" differs from its family ("${fam.machineType}")`)
+    for (const [key, ref] of [
+      ['predecessor', m.predecessor],
+      ['successor', m.successor],
+    ] as const) {
+      if (ref?.slug && !bySlug.has(ref.slug)) errors.push(`${at}: ${key}.slug "${ref.slug}" has no (valid) file in content/models/ — use null until it exists`)
+    }
+    const own = new Set(m.serialPrefixes.map((p) => p.prefix))
+    const seen = new Set<string>()
+    for (const p of m.parts) {
+      for (const px of p.prefixes) if (!own.has(px)) errors.push(`${at}: part ${p.number} names serial prefix ${px}, which is missing in serialPrefixes`)
+      const k = `${p.number}|${p.scope}`
+      if (seen.has(k)) errors.push(`${at}: part ${p.number} is listed twice with the same scope`)
+      seen.add(k)
+    }
+    const dup = m.serialPrefixes.map((p) => `${p.prefix}|${p.appliesTo}`).filter((k, i, a) => a.indexOf(k) !== i)
+    if (dup.length) errors.push(`${at}: duplicate serial prefix entries ${[...new Set(dup)].join(', ')}`)
+  }
+  for (const f of families) {
+    const orders = models.filter((m) => m.family === f.slug).map((m) => m.order)
+    if (new Set(orders).size !== orders.length) errors.push(`families/${f.slug}.json: two models of this family share the same "order"`)
+    const years = f.milestones.map((x) => x.year)
+    if (years.some((y, i) => i > 0 && y < years[i - 1])) errors.push(`families/${f.slug}.json: milestones must be sorted oldest first`)
+  }
+  return errors
+}
+
 const args = process.argv.slice(2)
 const files = args.length ? args : listAll()
 let failed = 0
@@ -95,6 +154,12 @@ for (const f of files) {
   } else {
     console.log(`✓ ${rel}`)
   }
+}
+const kbErrors = validateKb()
+if (kbErrors.length) {
+  failed++
+  console.log('✗ equipment reference (cross-file checks)')
+  for (const e of kbErrors) console.log(`    - ${e}`)
 }
 console.log(`\n${files.length - failed}/${files.length} valid`)
 process.exit(failed ? 1 : 0)

@@ -1,0 +1,843 @@
+{
+  "slug": "777-next-gen",
+  "family": "cat-777",
+  "machineType": "off-highway-trucks",
+  "designation": "777",
+  "fullName": "Cat 777 Off-Highway Truck",
+  "generation": "Current unlettered 777",
+  "order": 80,
+  "aliases": [
+    "777 (07)",
+    "777-07",
+    "777 07B",
+    "777-05",
+    "777 (05)",
+    "CAT 777",
+    "Cat 777 C32B",
+    "777 next gen"
+  ],
+  "status": "current",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": true,
+    "certainty": "unknown",
+    "basis": "Caterpillar has not published a launch year. The earliest literature on record is brochure AEXQ2670-01 of March 2022; technical specifications were reissued in 2025 and 2026.",
+    "sources": [
+      {
+        "title": "Cat 777 Off-Highway Truck brochure AEXQ2670-01 (03-2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211124-0f568-08b7a",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "777 (07)",
+      "text": "Global build 07 with the C32B in Tier 4 Final/Stage V or Tier 2 Equivalent form.",
+      "region": "Global",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "777-05",
+      "text": "Build 05 with the C32B rated 711 kW net, meeting China Nonroad Stage III equivalent to U.S. EPA Tier 2.",
+      "region": "Africa-Middle East, Asia Pacific, Southeast Asia, South America",
+      "source": {
+        "title": "777-05 Off-Highway Truck Technical Specifications AEXQ2677-04 (08-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240620-1cafe-e8d60",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "777 (07) bare chassis",
+      "text": "Partial machine for specialty bodies such as water trucks, tow tractors and fuel/lube trucks.",
+      "region": "Global",
+      "source": {
+        "title": "777 (07) Off-Highway Truck Bare Chassis specifications AEXJ0122-04 (11-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20220523-f3e1b-b8388",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C32B",
+      "engineSlug": "c32",
+      "power": "683 kW (916 hp) net, SAE J1349; 765 kW (1,025 hp) gross, SAE J1995",
+      "displacement": "32.1 L (1,959 in³)",
+      "emissions": "U.S. EPA Tier 4 Final and EU Stage V",
+      "appliesTo": "777 (07), Tier 4 Final/Stage V",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C32B",
+      "engineSlug": "c32",
+      "power": "704 kW (945 hp) net, SAE J1349; 765 kW (1,025 hp) gross, SAE J1995",
+      "displacement": "32.1 L (1,959 in³)",
+      "emissions": "Noncertified configuration equivalent to U.S. EPA Tier 2",
+      "appliesTo": "777 (07), Tier 2 Equivalent",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C32B",
+      "engineSlug": "c32",
+      "power": "711 kW (953 hp) net, SAE J1349/ISO 9249; 765 kW (1,025 hp) gross",
+      "displacement": "32.1 L (1,959 in³)",
+      "emissions": "China Nonroad Stage III, equivalent to U.S. EPA Tier 2",
+      "appliesTo": "777-05 (build 05)",
+      "source": {
+        "title": "777-05 Off-Highway Truck Technical Specifications AEXQ2677-04 (08-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240620-1cafe-e8d60",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "7M2",
+      "appliesTo": "777 (build 07B)",
+      "engine": "C32B",
+      "note": "Printed as \"Build number: 07B (prefix: 7M2, 7M3)\" on brochure AEXQ2670-01",
+      "source": {
+        "title": "Cat 777 Off-Highway Truck brochure AEXQ2670-01 (03-2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211124-0f568-08b7a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "7M3",
+      "appliesTo": "777 (build 07B)",
+      "engine": "C32B",
+      "note": "Printed as \"Build number: 07B (prefix: 7M2, 7M3)\" on brochure AEXQ2670-01",
+      "source": {
+        "title": "Cat 777 Off-Highway Truck brochure AEXQ2670-01 (03-2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211124-0f568-08b7a",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "rated-payload",
+      "value": "96.6 tonnes (106.4 tons)",
+      "si": 96.6,
+      "appliesTo": "Target payload (100%), 777 (07) Tier 4 Final, X Body without liner",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), weight/payload calculation p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "91.7 tonnes (101.1 tons)",
+      "si": 91.7,
+      "appliesTo": "Target payload (100%), 777 (07) Tier 4 Final, X Body with liner",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), weight/payload calculation p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "97.3 t (107.2 ton)",
+      "si": 97.3,
+      "appliesTo": "Target payload (100%), 777-05, dual slope body without liner",
+      "source": {
+        "title": "777-05 Off-Highway Truck Technical Specifications AEXQ2677-04 (08-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240620-1cafe-e8d60",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "164 654 kg (363,000 lb)",
+      "si": 164654,
+      "appliesTo": "Target gross machine weight (loaded), 777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), weight/payload calculation p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "163 360 kg (360,147 lbs)",
+      "si": 163360,
+      "appliesTo": "Target gross machine weight (loaded), 777-05",
+      "source": {
+        "title": "777-05 Off-Highway Truck Technical Specifications AEXQ2677-04 (08-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240620-1cafe-e8d60",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "683 kW (916 hp), SAE J1349",
+      "si": 683,
+      "appliesTo": "777 (07), Tier 4 Final/Stage V",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "704 kW (945 hp), SAE J1349",
+      "si": 704,
+      "appliesTo": "777 (07), Tier 2 Equivalent",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "711 kW (953 hp), SAE J1349/ISO 9249",
+      "si": 711,
+      "appliesTo": "777-05",
+      "source": {
+        "title": "777-05 Off-Highway Truck Technical Specifications AEXQ2677-04 (08-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240620-1cafe-e8d60",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "765 kW (1,025 hp), SAE J1995:2014",
+      "si": 765,
+      "appliesTo": "777 (07), both emission versions; 777-05 lists the same",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "32.1 L (1,959 in³)",
+      "si": 32.1,
+      "appliesTo": null,
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "65.9 km/h (40.9 mph)",
+      "si": 65.9,
+      "appliesTo": "777 (07), forward 7, standard 27.00R49 (E4) tyres",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "67.1 km/h (41.7 mile/h)",
+      "si": 67.1,
+      "appliesTo": "777-05, top speed loaded",
+      "source": {
+        "title": "777-05 Off-Highway Truck Technical Specifications AEXQ2677-04 (08-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240620-1cafe-e8d60",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "1136 L (300 gal)",
+      "si": 1136,
+      "appliesTo": "777 (07); 1325 L (350 gal) optional",
+      "source": {
+        "title": "777 (07) Off-Highway Truck Bare Chassis specifications AEXJ0122-04 (11-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20220523-f3e1b-b8388",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Cylinders",
+      "value": "12",
+      "appliesTo": null,
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "145 mm (5.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "162 mm (6.4 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Rated speed",
+      "value": "1,800 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net torque at 1,200 rpm",
+      "value": "5044 N·m (3,720 lbf-ft)",
+      "appliesTo": "777 (07), Tier 4 Final/Stage V",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net torque at 1,200 rpm",
+      "value": "5286 N·m (3,899 lbf-ft)",
+      "appliesTo": "777 (07), Tier 2 Equivalent",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net torque at 1,200 rpm",
+      "value": "5130 N·m (3,784 lbf-ft)",
+      "appliesTo": "777-05",
+      "source": {
+        "title": "777-05 Off-Highway Truck Technical Specifications AEXQ2677-04 (08-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240620-1cafe-e8d60",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No derating up to 2286 m (7,500 ft)",
+      "appliesTo": "777 (07), Tier 4 Final/Stage V",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No derating up to 4572 m (15,000 ft)",
+      "appliesTo": "777 (07), Tier 2 Equivalent",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Aftertreatment",
+      "value": "Two engine-mounted diesel oxidation catalyst canisters",
+      "appliesTo": "Tier 4 only",
+      "source": {
+        "title": "Cat 777 Off-Highway Truck brochure AEXQ2670-01 (03-2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211124-0f568-08b7a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Empty chassis weight",
+      "value": "51 286 kg (113,066 lb)",
+      "appliesTo": "777 (07), Tier 4 Final",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), weight/payload calculation p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Empty machine operating weight",
+      "value": "68 092 kg (150,117 lb)",
+      "appliesTo": "777 (07), Tier 4 Final, X Body without liner",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), weight/payload calculation p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Empty operating weight",
+      "value": "66 083 kg (145,688 lbs)",
+      "appliesTo": "777-05, dual slope body",
+      "source": {
+        "title": "777-05 Off-Highway Truck Technical Specifications AEXQ2677-04 (08-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240620-1cafe-e8d60",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "64.1 m³ (83.8 yd³)",
+      "appliesTo": "X Body",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "60.1 m³ (78.6 yd³)",
+      "appliesTo": "Dual slope body",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body raise time, high idle",
+      "value": "15.0 seconds",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Top speed, Vietnam market",
+      "value": "Limited to 59.0 km/h (36.6 mph)",
+      "appliesTo": "777 build 05 brochure",
+      "source": {
+        "title": "777 Off-Highway Truck brochure AEXQ3081-06 (09-2026), build number 05",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260909-79ef2-0f175",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hoist pump flow, high idle",
+      "value": "458 L/min (120.9 gal/min)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hoist relief valve setting, raise",
+      "value": "18 950 kPa (2,750 psi)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hydraulic oil filter life",
+      "value": "1,000 hours under normal operating conditions",
+      "appliesTo": null,
+      "source": {
+        "title": "Cat 777 Off-Highway Truck brochure AEXQ2670-01 (03-2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211124-0f568-08b7a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "7-speed automatic powershift with ECPC and APECS software",
+      "appliesTo": null,
+      "source": {
+        "title": "Cat 777 Off-Highway Truck brochure AEXQ2670-01 (03-2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211124-0f568-08b7a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Total reduction ratio",
+      "value": "19.1576:1 (differential 2.736:1, planetary 7.0:1)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface, front",
+      "value": "40 846 cm² (6,331 in²)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface, front (dry)",
+      "value": "2787 cm² (432 in²); wet 40 225 cm² optional",
+      "appliesTo": "777-05",
+      "source": {
+        "title": "777-05 Off-Highway Truck Technical Specifications AEXQ2677-04 (08-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240620-1cafe-e8d60",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface, rear",
+      "value": "102 116 cm² (15,828 in²)",
+      "appliesTo": null,
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard tyre",
+      "value": "27.00R49 (E4)",
+      "appliesTo": null,
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Turning diameter, front",
+      "value": "25.3 m (83 ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Steer angle",
+      "value": "30.5°",
+      "appliesTo": null,
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "231 L (61 gal)",
+      "appliesTo": "777 (07), Tier 4 Final",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "219 L (57.9 gal)",
+      "appliesTo": "777 (07), Tier 2 Equivalent",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "109 L (28.7 gal)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials",
+      "value": "227 L (59.9 gal)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drives (each)",
+      "value": "76 L (20 gal)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Steering system (includes tank)",
+      "value": "53.6 L (14.1 gal)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hoist and brake hydraulic system",
+      "value": "444 L (117 gal)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Torque converter/transmission system",
+      "value": "138.5 L (36.5 gal)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Front wheels (each)",
+      "value": "7.5 L (1.98 gal)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Air conditioning refrigerant",
+      "value": "R134a 1.9 kg (4.2 lb) or R1234yf 1.85 kg (4.1 lb)",
+      "appliesTo": "777 (07)",
+      "source": {
+        "title": "777 Off-Highway Truck Technical Specifications AEXQ3420-04 (12-2025), pp. 2–3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220328-6e963-bcd70",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C32B engine",
+      "text": "The brochure describes a new C32B engine with Integrated Fuel Lines heads and Dual Sensor Coolant Protection.",
+      "source": {
+        "title": "Cat 777 Off-Highway Truck brochure AEXQ2670-01 (03-2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211124-0f568-08b7a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Redesigned cab",
+      "text": "The cab is completely redesigned, with a touchscreen display, automatic temperature control and integrated hoist and transmission controls.",
+      "source": {
+        "title": "Cat 777 Off-Highway Truck brochure AEXQ2670-01 (03-2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211124-0f568-08b7a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Tier 4 aftertreatment and EGR coolers",
+      "text": "Tier 4 trucks use two engine-mounted diesel oxidation catalysts and redesigned EGR coolers with flexible tubes.",
+      "source": {
+        "title": "Cat 777 Off-Highway Truck brochure AEXQ2670-01 (03-2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211124-0f568-08b7a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Improved ground-level access",
+      "text": "The brochure lists improved ground-level access to fuel fill and daily maintenance points, including ground-level refuelling.",
+      "source": {
+        "title": "Cat 777 Off-Highway Truck brochure AEXQ2670-01 (03-2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211124-0f568-08b7a",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No genuine Cat part numbers are confirmed for the current 777. No Parts Reference Guide or dealer maintenance-parts list has been located, and the 2015 filter guide predates this model.",
+    "The launch year is not published; the earliest literature available is dated March 2022.",
+    "Only prefixes 7M2 and 7M3 (build 07B) are confirmed. Prefixes for the 777-05 build and the bare chassis are not confirmed.",
+    "Payload figures depend on body, liner and build. The 777 (07) and 777-05 sheets use different target gross machine weights.",
+    "The sources used here do not state which model the current 777 replaced."
+  ],
+  "summary": "The Cat® 777 is Caterpillar's current unlettered 100-ton class mechanical-drive off-highway truck, documented from 2022. It is powered by a Cat C32B engine rated 765 kW (1,025 hp) gross, built as the global 777 (07) and the regional 777-05. Caterpillar names prefixes 7M2 and 7M3 for build 07B. MEK Parts supplies genuine Cat parts for the 777, quoted by serial number.",
+  "intro": "The current Cat® 777 drops the series letter used from the 777B to the 777G. Caterpillar's 2022 brochure describes a new C32B engine with Integrated Fuel Lines heads and Dual Sensor Coolant Protection, a completely redesigned cab with touchscreen display and integrated hoist and transmission controls, APECS transmission software and a four camera and radar system. The global build 07 is offered in Tier 4 Final/Stage V form, rated 683 kW (916 hp) net, and as a Tier 2 Equivalent configuration rated 704 kW (945 hp) net. Its target gross machine weight is 164 654 kg, and target payload with an X Body ranges from 96.6 tonnes without liner to 91.7 tonnes with liner. The 777-05 build for Africa-Middle East, Asia Pacific, Southeast Asia and South America lists 711 kW net and a 97.3-tonne target payload. Caterpillar also sells the 777 (07) as a bare chassis for water trucks, tow tractors and fuel/lube trucks.",
+  "faqs": [
+    {
+      "q": "What engine is in the current Cat 777?",
+      "a": "The current 777 uses the Cat C32B, a twelve-cylinder 32.1 L engine rated 765 kW (1,025 hp) gross. The 777 (07) gives 683 kW (916 hp) net in Tier 4 Final/Stage V form and 704 kW (945 hp) net as Tier 2 Equivalent; the regional 777-05 lists 711 kW (953 hp) net."
+    },
+    {
+      "q": "What is the difference between the 777 (07) and the 777-05?",
+      "a": "The 777 (07) is the global build with Tier 4 Final/Stage V or Tier 2 Equivalent engines. The 777-05 is listed for Africa-Middle East, Asia Pacific, Southeast Asia and South America, meets China Nonroad Stage III, has front dry brakes as standard and a 163 360 kg target gross machine weight."
+    },
+    {
+      "q": "Which serial number prefixes does the current Cat 777 have?",
+      "a": "Brochure AEXQ2670-01 prints prefixes 7M2 and 7M3 for build 07B. Prefixes for the 777-05 and the bare chassis are not confirmed, so check the machine plate."
+    },
+    {
+      "q": "What is the payload of the Cat 777?",
+      "a": "For the 777 (07) Tier 4 Final, Caterpillar gives a target payload of 96.6 tonnes with an X Body without liner and 91.7 tonnes with liner, at 164 654 kg target gross machine weight. The 777-05 lists 97.3 tonnes with a dual slope body without liner."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for the current 777?",
+      "a": "Yes. MEK Parts can quote genuine Cat parts for the current 777. Send the part number or the full serial number, and the build (07 or 05). Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 777 Off-Highway Truck (C32B): Specs and Prefixes",
+    "description": "Current Cat 777 truck: C32B engine, 777 (07) and 777-05 builds, payload, specs and serial prefixes 7M2 and 7M3. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

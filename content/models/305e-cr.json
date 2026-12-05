@@ -1,0 +1,530 @@
+{
+  "slug": "305e-cr",
+  "family": "cat-305",
+  "machineType": "excavators",
+  "designation": "305E CR",
+  "fullName": "Cat 305E CR Mini Hydraulic Excavator",
+  "generation": "E Series",
+  "order": 40,
+  "aliases": [
+    "305E",
+    "305 E",
+    "305ECR",
+    "CAT 305 E CR",
+    "305E CR mini excavator",
+    "305.5E CR",
+    "305.5E"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2012,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar publishes no production years. The start year is the date of spec sheet AEHQ6556 (January 2012), which carries no revision suffix; no end date is known.",
+    "sources": [
+      {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "305.5E CR",
+      "text": "Sister model in the same Operation and Maintenance Manual SEBU9033, with prefixes YGB, RSE and FSC.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E CR, 304E CR, 305E CR, 305.5E CR Mini Hydraulic Excavators, SEBU9033-01 (May 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9033.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C2.4",
+      "engineSlug": null,
+      "power": "30 kW (40.2 hp) net @ 2,400 rpm, ISO 9249/EEC 80/1269",
+      "displacement": "2.4 L (146 in³)",
+      "emissions": null,
+      "appliesTo": "305E CR spec sheet AEHQ6556",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "WDL",
+      "appliesTo": "305E CR",
+      "engine": null,
+      "note": "WDL 1-UP; listed as '305E' on the manual cover",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E CR, 304E CR, 305E CR, 305.5E CR Mini Hydraulic Excavators, SEBU9033-01 (May 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9033.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "XSC",
+      "appliesTo": "305E CR",
+      "engine": null,
+      "note": "XSC 1-UP; listed as '305E' on the manual cover",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E CR, 304E CR, 305E CR, 305.5E CR Mini Hydraulic Excavators, SEBU9033-01 (May 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9033.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "YGB",
+      "appliesTo": "305.5E CR",
+      "engine": null,
+      "note": "YGB 1-UP; listed as '305.5E' on the manual cover",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E CR, 304E CR, 305E CR, 305.5E CR Mini Hydraulic Excavators, SEBU9033-01 (May 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9033.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RSE",
+      "appliesTo": "305.5E CR",
+      "engine": null,
+      "note": "RSE 1-UP; listed as '305.5E' on the manual cover",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E CR, 304E CR, 305E CR, 305.5E CR Mini Hydraulic Excavators, SEBU9033-01 (May 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9033.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FSC",
+      "appliesTo": "305.5E CR",
+      "engine": null,
+      "note": "FSC 1-UP; listed as '305.5E' on the manual cover",
+      "source": {
+        "title": "Operation and Maintenance Manual 303.5E CR, 304E CR, 305E CR, 305.5E CR Mini Hydraulic Excavators, SEBU9033-01 (May 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9033.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "4915 kg (10,836 lb)",
+      "si": 4915,
+      "appliesTo": "Canopy; incl. counterweight, rubber tracks, bucket, operator, full fuel",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "5088 kg (11,217 lb)",
+      "si": 5088,
+      "appliesTo": "Cab; incl. counterweight, rubber tracks, bucket, operator, full fuel",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "30 kW (40.2 hp) @ 2,400 rpm, ISO 9249",
+      "si": 30,
+      "appliesTo": "Cat C2.4",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "31.2 kW (41.8 hp), ISO 14396",
+      "si": 31.2,
+      "appliesTo": "Cat C2.4",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "2.4 L (146 in³)",
+      "si": 2.4,
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "4.6 km/h (2.8 mph)",
+      "si": 4.6,
+      "appliesTo": "High speed",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "119.3 L/min (31.5 gal/min) at 2,400 rpm",
+      "si": 119.3,
+      "appliesTo": "Load-sensing variable displacement piston pump",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "245 bar (3,553 psi)",
+      "si": 24500,
+      "appliesTo": "Operating pressure, equipment and travel",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "63 L (16.6 gal)",
+      "si": 63,
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "78 L (20.6 gal)",
+      "si": 78,
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "87 mm (3.4 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "102.4 mm (4 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Digging force, bucket",
+      "value": "44.7 kN (10,050 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Digging force, stick (standard)",
+      "value": "24.7 kN (5,550 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Digging force, stick (long)",
+      "value": "21.3 kN (4,788 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Operating pressure, swing",
+      "value": "185 bar (2,690 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Auxiliary circuit, primary",
+      "value": "70 L/min (18.5 gal/min) at 186 bar",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Auxiliary circuit, secondary",
+      "value": "38 L/min (10 gal/min) at 174 bar",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Travel speed, low",
+      "value": "2.6 km/h (1.6 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum traction force, low speed",
+      "value": "45.2 kN (10,161 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Machine swing speed",
+      "value": "9 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Boom swing left / right",
+      "value": "80° / 50°",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure",
+      "value": "28.2 kPa (4.1 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Blade width × height",
+      "value": "1980 mm × 375 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "10.5 L (2.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "9.5 L (2.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "68.3 L (18 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Cat C2.4 instead of the Mitsubishi S4Q2",
+      "text": "The 305E CR spec sheet lists a 2.4 L Cat C2.4 rated 30 kW net; the 305D CR sheet lists a 2.5 L Mitsubishi S4Q2 rated 31 kW.",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "COMPASS control panel",
+      "text": "Caterpillar lists the COMPASS panel as new standard equipment, with a password security system, adjustable auxiliary flow and continuous flow.",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Economy mode",
+      "text": "Caterpillar lists an economy mode that it says saves up to 20 percent fuel.",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Smaller fuel tank",
+      "text": "The fuel tank is listed at 63 L, against 70 L on the 305D CR spec sheet; the hydraulic tank grows from 48 L to 68.3 L.",
+      "source": {
+        "title": "305E CR Mini Hydraulic Excavator, specifications AEHQ6556 (01-12)",
+        "publisher": "Caterpillar spec sheet, hosted by Company Wrench",
+        "url": "https://www.companywrench.com/PDF/CAT_305E_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No part numbers are listed: the 2018 and 2019 guides start with the E2 models, and no Parts Reference Guide covering the 305E CR is available.",
+    "The spec sheet AEHQ6556 does not state the engine emission standard.",
+    "The spec sheet's dimension table is numbered against a drawing without a text legend, so dig depth and reach are not given here.",
+    "Production years are not published by Caterpillar; only the spec-sheet date of January 2012 is available.",
+    "No publication states that the 305E CR replaced the 305D CR or was replaced by the 305E2 CR; the changes listed compare the two spec sheets."
+  ],
+  "summary": "The Cat® 305E CR is the E Series 5-tonne mini hydraulic excavator with compact radius design, documented by a Caterpillar spec sheet of January 2012. It is powered by a Cat C2.4 diesel engine rated 30 kW (40.2 hp) net and weighs 4915 to 5088 kg. MEK Parts supplies genuine Cat parts for the 305E CR on request, identified by serial number.",
+  "intro": "The Cat® 305E CR is the E Series 5-tonne compact radius mini excavator. Caterpillar's spec sheet AEHQ6556 of January 2012 lists a 2.4 L Cat C2.4 engine rated 30 kW (40.2 hp) net, where the 305D CR sheet of 2010 lists a Mitsubishi S4Q2. The sheet also marks the COMPASS control panel as new standard equipment, with a password-protected security system, adjustable and continuous auxiliary flow, and an economy mode that Caterpillar says saves up to 20 percent fuel. Operating weight is 4915 kg with canopy and 5088 kg with cab, pump flow 119.3 L/min at 245 bar, and the fuel tank holds 63 L. The Operation and Maintenance Manual SEBU9033 lists prefixes WDL and XSC for the 305E and YGB, RSE and FSC for the 305.5E. The 305E2 CR spec sheet of December 2015 also lists the C2.4, with Tier 4 Final aftertreatment for North America.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 305E CR?",
+      "a": "Caterpillar's spec sheet AEHQ6556 lists a Cat C2.4 with 2.4 L displacement, rated 30 kW (40.2 hp) net at 2,400 rpm and 31.2 kW gross. The sheet does not name the emission standard."
+    },
+    {
+      "q": "Which serial number prefixes does the 305E CR have?",
+      "a": "The Operation and Maintenance Manual SEBU9033 lists WDL and XSC for the 305E, and YGB, RSE and FSC for the 305.5E. No further prefixes for other markets are listed."
+    },
+    {
+      "q": "What is the difference between the 305E CR and the 305E2 CR?",
+      "a": "Both use the Cat C2.4. The 305E2 CR spec sheet adds Tier 4 Final aftertreatment for North America, raises pump flow from 119.3 to 150 L/min and quotes the net power at 2,200 rpm instead of 2,400 rpm."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 305E CR?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 305E CR, quoted per request. Send the part number or the full serial number so that the correct parts can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 305E CR Mini Excavator: Specs and Serial Prefixes",
+    "description": "Cat 305E CR mini excavator: Cat C2.4 engine, weights, hydraulics, capacities and serial prefixes WDL and XSC. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

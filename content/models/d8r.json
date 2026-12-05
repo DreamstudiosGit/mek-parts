@@ -1,0 +1,2273 @@
+{
+  "slug": "d8r",
+  "family": "cat-d8",
+  "machineType": "dozers",
+  "designation": "D8R",
+  "fullName": "Cat D8R Track-Type Tractor",
+  "generation": "R Series",
+  "order": 40,
+  "aliases": [
+    "D8 R",
+    "CAT D8R",
+    "Cat D 8 R",
+    "D8R II",
+    "D8R Series II",
+    "D8R-II",
+    "D8R LGP",
+    "D8R WH"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "Caterpillar does not publish production years for the D8R. The parts manuals used here carry later revision dates, the D8R specalog AEHQ7378 is dated December 2014, and catpublications.com tags two D8R parts manuals as 2015 models for Africa-Middle East, CIS and Asia-Pacific markets.",
+    "sources": [
+      {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Parts Manual D8R Track-Type Tractor, SEBP5824-07 (July 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5824.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "D8R Series II",
+      "text": "Own parts manual SEBP2876 for machine prefix 6YZ, powered by the 3406E engine.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual D8R Series II Track-Type Tractor, SEBP2876-15 (April 2003), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2876.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D8R LGP",
+      "text": "Low ground pressure version with 965 mm shoes, 2337 mm track gauge and 8.5 m³ SU LGP blade.",
+      "region": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D8R Desert Arrangement",
+      "text": "Option package for sandy or abrasive ground with copper-nickel radiator core, sealed bottom guard and extra seals.",
+      "region": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D8R WH (Waste Handler)",
+      "text": "Landfill arrangement with extra guarding, high-debris cooling system, landfill blades and trapezoidal-hole shoes.",
+      "region": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat 3406C DITA",
+      "engineSlug": "3406",
+      "power": "239 kW (320 hp) net maximum; 226 kW (303 hp) net rated, ISO 9249/SAE J1349",
+      "displacement": "14.6 L (893 in³)",
+      "emissions": "Capable of meeting the equivalent of non-current U.S. EPA Tier 1 / EU Stage I",
+      "appliesTo": "D8R specalog AEHQ7378 (12-2014)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3406",
+      "engineSlug": "3406",
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "D8R serial number prefix 7XM (parts manual SEBP2439)",
+      "source": {
+        "title": "Parts Manual D8R Track-Type Tractor, SEBP2439-134 (August 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2439.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3406E",
+      "engineSlug": "3406",
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "D8R Series II, serial number prefix 6YZ (parts manual SEBP2876)",
+      "source": {
+        "title": "Parts Manual D8R Series II Track-Type Tractor, SEBP2876-15 (April 2003), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2876.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C15",
+      "engineSlug": "c15",
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "D8R serial number prefixes DWJ and JR8 (Parts Reference Guide)",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "7XM",
+      "appliesTo": "D8R",
+      "engine": "3406 (engine prefixes 41Z, LHX, TXG, TXJ)",
+      "note": "7XM1-UP (Machine); parts manual SEBP2439-134",
+      "source": {
+        "title": "Parts Manual D8R Track-Type Tractor, SEBP2439-134 (August 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2439.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "9EM",
+      "appliesTo": "D8R",
+      "engine": "3406C (engine prefixes 41Z, TXC, TXJ)",
+      "note": "9EM1-Up (Machine); parts manual SEBP2536-111",
+      "source": {
+        "title": "Parts Manual D8R Track-Type Tractor, SEBP2536-111 (April 2015), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2536.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RJM",
+      "appliesTo": "D8R",
+      "engine": "3406C (engine prefix TXC)",
+      "note": "RJM1-UP (Machine); parts manual SEBP5824-07, tagged 2015 for Africa-Middle East, CIS and Asia-Pacific",
+      "source": {
+        "title": "Parts Manual D8R Track-Type Tractor, SEBP5824-07 (July 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5824.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MEJ",
+      "appliesTo": "D8R",
+      "engine": "3406C (engine prefix TXC)",
+      "note": "MEJ1-UP (Machine); parts manual SEBP7224-06, tagged 2015 for Africa-Middle East, CIS and Asia-Pacific",
+      "source": {
+        "title": "Parts Manual D8R Track-Type Tractor, SEBP7224-06 (July 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP7224.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "T5X",
+      "appliesTo": "D8R",
+      "engine": "3406C",
+      "note": "Listed in the 2020 Parts Reference Guide; engine as given in its major components table",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JR8",
+      "appliesTo": "D8R",
+      "engine": "C15",
+      "note": "Listed in the 2020 Parts Reference Guide; engine as given in its major components table",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "DWJ",
+      "appliesTo": "D8R",
+      "engine": "C15",
+      "note": "Listed in the 2020 Parts Reference Guide; engine as given in its major components table",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "6YZ",
+      "appliesTo": "D8R Series II",
+      "engine": "3406E (engine prefix BET)",
+      "note": "6YZ1-Up (Machine); parts manual SEBP2876-15, April 2003",
+      "source": {
+        "title": "Parts Manual D8R Series II Track-Type Tractor, SEBP2876-15 (April 2003), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2876.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "37 557 kg (82,800 lb)",
+      "si": 37557,
+      "appliesTo": "Standard, SU blade, single-shank ripper, 3406C (AEHQ7378)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "38 192 kg (84,200 lb)",
+      "si": 38192,
+      "appliesTo": "Standard, U blade, single-shank ripper, 3406C (AEHQ7378)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "35 562 kg (78,400 lb)",
+      "si": 35562,
+      "appliesTo": "LGP, SU blade, drawbar, 3406C (AEHQ7378)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "239 kW (320 hp), maximum, ISO 9249/SAE J1349",
+      "si": 239,
+      "appliesTo": "3406C DITA (AEHQ7378); rated net power 226 kW at 2,100 rpm",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "252 kW (338 hp), maximum, SAE J1995",
+      "si": 252,
+      "appliesTo": "3406C DITA (AEHQ7378)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "14.6 L (893 in³)",
+      "si": 14.6,
+      "appliesTo": "3406C DITA",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "8.7 m³ (11.4 yd³)",
+      "si": 8.7,
+      "appliesTo": "8SU semi-universal blade (AEHQ7378)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "11.7 m³ (15.3 yd³)",
+      "si": 11.7,
+      "appliesTo": "8U universal blade (AEHQ7378)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3937 mm (12'11\")",
+      "si": 3937,
+      "appliesTo": "8SU semi-universal blade (AEHQ7378)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "4262 mm (14'0\")",
+      "si": 4262,
+      "appliesTo": "8U universal blade (AEHQ7378)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "13.9 km/h (8.6 mph)",
+      "si": 13.9,
+      "appliesTo": "Third gear reverse; third gear forward is 10.8 km/h (AEHQ7378)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "239 L/min (63.1 gal/min)",
+      "si": 239,
+      "appliesTo": "Implement pump at 2,100 rpm and 7000 kPa (AEHQ7378)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "24 100 kPa (3,500 psi)",
+      "si": 24100,
+      "appliesTo": "Main relief valve setting (AEHQ7378)",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "625 L (165 gal)",
+      "si": 625,
+      "appliesTo": "D8R specalog AEHQ7378",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "137 mm (5.4 in)",
+      "appliesTo": "3406C DITA",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "165 mm (6.5 in)",
+      "appliesTo": "3406C DITA",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, rated",
+      "value": "226 kW (303 hp) at 2,100 rpm, ISO 9249/SAE J1349",
+      "appliesTo": "3406C DITA",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No derating up to 3800 m (12,500 ft)",
+      "appliesTo": "3406C DITA",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, A blade",
+      "value": "38 374 kg (84,600 lb)",
+      "appliesTo": "Standard, angle blade, single-shank ripper",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight, standard",
+      "value": "28 213 kg (62,200 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight, LGP",
+      "value": "29 302 kg (64,600 lb)",
+      "appliesTo": "D8R LGP",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "8A angle blade capacity",
+      "value": "4.7 m³ (6.1 yd³)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "8A angle blade width",
+      "value": "4978 mm (16'4\")",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "8SU LGP blade capacity",
+      "value": "8.5 m³ (11.1 yd³)",
+      "appliesTo": "D8R LGP",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "8SU LGP blade width",
+      "value": "4400 mm (14'5\")",
+      "appliesTo": "D8R LGP",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Single-shank ripper, maximum penetration",
+      "value": "1158 mm (3'10\"), standard tip",
+      "appliesTo": "Standard tip; value from p. 14, while p. 12 of the same specalog prints 1135 mm",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Multi-shank ripper beam width",
+      "value": "2464 mm (8'1\")",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Planetary power shift, 3 forward / 3 reverse, differential steering",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Torque divider split",
+      "value": "70 % through converter, 30 % direct drive",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoe type and width, standard",
+      "value": "Moderate service, 610 mm (24 in)",
+      "appliesTo": "Standard",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoe width, LGP",
+      "value": "965 mm (38 in)",
+      "appliesTo": "D8R LGP",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoes per side",
+      "value": "44",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track rollers per side",
+      "value": "8",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track pitch",
+      "value": "216 mm (8.5 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge, standard",
+      "value": "2083 mm (82 in)",
+      "appliesTo": "Standard",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge, LGP",
+      "value": "2337 mm (92 in)",
+      "appliesTo": "D8R LGP",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Length of track on ground",
+      "value": "3206 mm (126 in)",
+      "appliesTo": "Standard",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground contact area, standard",
+      "value": "3.91 m² (6,060 in²)",
+      "appliesTo": "Standard",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure, LGP (ISO 16754)",
+      "value": "50.7 kPa (7.4 psi)",
+      "appliesTo": "D8R LGP",
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Steering maximum operating pressure",
+      "value": "38 000 kPa (5,511 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Implement pump type",
+      "value": "Variable displacement piston",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "92 L (24.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "32.5 L (8.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Power train",
+      "value": "144 L (38 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drives (each)",
+      "value": "13.5 L (3.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "72 L (19 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for D8R Track-Type Tractor, AEHQ7378 (12-2014)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20141205-36092-04718",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "250 h (kit A) for 9EM, T5X, RJM, MEJ; 500 h (kit B) for JR8, DWJ",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "The guide lists 42 L engine oil (DEO-ULS) for 9EM, T5X, RJM, MEJ and 43 L for JR8, DWJ.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1642",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1643",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8R prefixes JR8, DWJ",
+      "prefixes": [
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0749",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "The guide lists two per service for JR8 and DWJ.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2505",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Listed in PM kit B (500 h) and kit C (1000 h)",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2506",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Listed in PM kit B (500 h) and kit C (1000 h)",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "The guide marks the secondary element 'if required'.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8875",
+      "name": "Transmission filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X",
+      "prefixes": [
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": "For 9EM and T5X the guide also lists 132-8875 as the steering charge filter element, with seal 2S-8439.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "337-5270",
+      "name": "Transmission filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8R prefixes RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "Listed with seal 095-1678.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6506",
+      "name": "Steering charge filter element",
+      "position": "Steering / brake filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8R prefixes RJM, MEJ",
+      "prefixes": [
+        "RJM",
+        "MEJ"
+      ],
+      "supersession": [],
+      "note": "Listed under 'Hydraulic Filter Change (Steering Charge)'.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "225-4118",
+      "name": "Steering charge filter element",
+      "position": "Steering / brake filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8R prefixes JR8, DWJ",
+      "prefixes": [
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "Listed under 'Hydraulic Filter Change (Steering Charge)'.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0735",
+      "name": "Hydraulic filter element, steering charge group",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X",
+      "prefixes": [
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": "Printed in the 'Filter Element Case' column of the steering charge filter group; no separate number is given for JR8 and DWJ.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0777",
+      "name": "Hydraulic filter element, steering charge group",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8R prefixes RJM, MEJ",
+      "prefixes": [
+        "RJM",
+        "MEJ"
+      ],
+      "supersession": [],
+      "note": "Printed in the 'Filter Element Case' column of the steering charge filter group.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6T-5068",
+      "name": "Cab recirculating air filter element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (PM kit C)",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X",
+      "prefixes": [
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "112-7448",
+      "name": "Cab recirculating air filter element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (PM kit C)",
+      "quantity": null,
+      "scope": "D8R prefixes RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6T-0988",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (PM kit C)",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X",
+      "prefixes": [
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "396-7087",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (PM kit C)",
+      "quantity": null,
+      "scope": "D8R prefixes RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9G-5127",
+      "name": "Transmission breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (PM kit C)",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "The guide gives 170 L transmission oil for 9EM, T5X, RJM, MEJ and 155 L for JR8, DWJ.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4N-4668",
+      "name": "Engine breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit D)",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3E-3535",
+      "name": "Air conditioning receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit D)",
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X",
+      "prefixes": [
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "106-5534",
+      "name": "Air conditioning receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit D)",
+      "quantity": null,
+      "scope": "D8R prefixes RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-4193",
+      "name": "End bit, right hand (general duty)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R semi-universal blades, general duty; listed by blade serial number prefix, not machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Left-hand end bit 8E-4194. Hardware listed: bolts 4J-9058, nuts 2J-3507, washers 5P-8250, quantity 33.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-4194",
+      "name": "End bit, left hand (general duty)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R semi-universal blades, general duty; listed by blade serial number prefix, not machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6Y-5540",
+      "name": "Cutting edge (end section)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "D8R semi-universal blades, general duty and level cut; listed by blade serial number prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-6381",
+      "name": "Cutting edge (centre section)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R semi-universal blades, general duty and level cut; listed by blade serial number prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-2451",
+      "name": "Ripper tip, short centerline (R450 pin-on)",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "Pin retainer hardware listed as 6Y-3394 and 8E-4743.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-2452",
+      "name": "Ripper tip, intermediate centerline (R450 pin-on)",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "114-0453",
+      "name": "Ripper tip, long centerline (R450 pin-on)",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-5770",
+      "name": "Ripper tip, intermediate A.R.M. (R450 pin-on)",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "380-1218",
+      "name": "Ripper tip, short centerline (CR450 CapSure)",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "CapSure pin kit listed as 380-1211.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "380-1209",
+      "name": "Ripper tip, intermediate centerline (CR450 CapSure)",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "272-6009",
+      "name": "Link assembly, heavy duty, 44 sections",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8R guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "391-3968",
+      "name": "Link assembly, general duty, 44 sections",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8R guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "246-0775",
+      "name": "Track roller, single flange, heavy duty",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8R guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide prints the same number in the carrier roller column.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "246-0779",
+      "name": "Track roller, double flange, heavy duty",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8R guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "419-7172",
+      "name": "Track roller, single flange, general duty",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8R guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide prints the same number in the carrier roller column.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "314-5462",
+      "name": "Sprocket segment, tough steel, 5 teeth, heavy duty",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8R guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-9557",
+      "name": "Sprocket segment, tough steel, 5 teeth, general duty",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8R guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "111-1730",
+      "name": "Front idler, large diameter, heavy duty",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8R guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "111-1729",
+      "name": "Rear idler, small diameter, heavy duty",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8R guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "415-6132",
+      "name": "Front idler, large diameter, general duty",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8R guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Rear idler, general duty: 415-6134.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "179-5922",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 0R-9899 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "483-0845",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes JR8, DWJ",
+      "prefixes": [
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "129-1351",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 0R-9943 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "355-6110",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes JR8, DWJ",
+      "prefixes": [
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1W-1700",
+      "name": "Fuel pump",
+      "position": "Fuel pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ"
+      ],
+      "supersession": [],
+      "note": "Printed as 'Fuel Pump'; Cat Reman 0R-3008 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "384-8612",
+      "name": "Fuel pump",
+      "position": "Fuel pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes JR8, DWJ",
+      "prefixes": [
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "Printed as 'Fuel Pump'; Cat Reman 20R-1525 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "352-0203",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 10R-0482 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "352-0211",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes JR8, DWJ",
+      "prefixes": [
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 10R-0484 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "338-3454",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 10R-9815 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "177-9953",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X",
+      "prefixes": [
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 10R-9790 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "197-8820",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes RJM, MEJ",
+      "prefixes": [
+        "RJM",
+        "MEJ"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 10R-9789 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "249-0313",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes JR8, DWJ",
+      "prefixes": [
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 10R-9097 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "336-5750",
+      "name": "Final drive",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 0R-2310 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9T-8346",
+      "name": "Implement pump",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 0R-8503 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "495-7571",
+      "name": "Implement pump",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes JR8, DWJ",
+      "prefixes": [
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-1808",
+      "name": "Steering pump",
+      "position": "Steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 0R-4612 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "325-9788",
+      "name": "Steering pump",
+      "position": "Steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes JR8, DWJ",
+      "prefixes": [
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-7025 listed alongside.",
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "319-3557",
+      "name": "Seal kit, SU blade lift cylinder",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "244-2067",
+      "name": "Seal kit, ripper lift cylinder",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "244-2050",
+      "name": "Seal kit, ripper tilt cylinder",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8R prefixes 9EM, T5X, RJM, MEJ, JR8, DWJ",
+      "prefixes": [
+        "9EM",
+        "T5X",
+        "RJM",
+        "MEJ",
+        "JR8",
+        "DWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8R Dozer Parts Reference Guide covering 9EM, T5X, RJM, MEJ, JR8, DWJ (PEBJ0168, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar does not publish production years for the D8R or the D8R Series II, so none are given here.",
+    "Specifications come from the 2014 specalog AEHQ7378 for the 3406C machine. Figures for the original 7XM machines, the Series II and the C15 prefixes JR8 and DWJ may differ.",
+    "Prefixes T5X, JR8 and DWJ appear only in the 2020 Parts Reference Guide; no parts manual cover is used for them.",
+    "The guide gives no undercarriage split by prefix, and it prints the track roller numbers again in the carrier roller column. Confirm undercarriage numbers by serial number.",
+    "Part numbers are given only for the six prefixes in the 2020 guide, and none for 7XM or the Series II prefix 6YZ.",
+    "Service intervals here are those of the guide's PM kits. Engine oil change for 9EM, T5X, RJM and MEJ is in kit A at 250 hours.",
+    "None of the sources used here states which model the D8R replaced or which replaced it, and no sourced comparison with the D8N is documented.",
+    "For JR8 and DWJ the guide prints starter '349-6350' with Reman 20R-1312, which Cat's D8T and D6R guides pair with 349-6530; the number is left out."
+  ],
+  "summary": "The Cat® D8R is the R Series track-type tractor of the D8 line. The 2014 specalog lists a 3406C DITA engine with 239 kW (320 hp) maximum net power; earlier machines used the 3406 and 3406E, and two late prefixes a C15. MEK Parts supplies genuine Cat parts for the D8R, including the filters, ground engaging tools and undercarriage listed here by serial number prefix.",
+  "intro": "The Cat® D8R is the R Series D8. Caterpillar's parts manuals document several versions of the model: prefix 7XM with the 3406 engine, prefix 9EM with the 3406C, the D8R Series II (prefix 6YZ) with the 3406E, and prefixes RJM and MEJ with the 3406C in manuals that catpublications.com tags as 2015 models for Africa-Middle East, CIS and Asia-Pacific markets. The December 2014 specalog AEHQ7378 describes this late D8R as a mechanical 3406C machine rated 239 kW (320 hp) maximum net, with a three-speed planetary power shift transmission, differential steering and a 70/30 torque divider. It lists 37 557 kg operating weight with SU blade and ripper, an 8.7 m³ SU blade and a 625 L fuel tank. Caterpillar's 2020 Parts Reference Guide covers prefixes 9EM, T5X, RJM, MEJ, JR8 and DWJ and names a C15 engine for JR8 and DWJ. Filters, engine parts and pumps differ between these prefixes, so the prefix decides the part.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat D8R?",
+      "a": "It depends on the serial number prefix. Caterpillar's parts manuals list the 3406 for prefix 7XM, the 3406C for 9EM, RJM and MEJ, and the 3406E for the D8R Series II (6YZ). The 2020 Parts Reference Guide names the 3406C for T5X and a C15 for JR8 and DWJ."
+    },
+    {
+      "q": "Which serial number prefixes does the D8R have?",
+      "a": "Parts manual covers list 7XM, 9EM, RJM and MEJ for the D8R and 6YZ for the D8R Series II. The 2020 Parts Reference Guide adds T5X, JR8 and DWJ. Other prefixes may exist that are not documented here."
+    },
+    {
+      "q": "Which engine oil filter fits a Cat D8R?",
+      "a": "Caterpillar's Parts Reference Guide lists 1R-1808 for all six prefixes it covers (9EM, T5X, RJM, MEJ, JR8, DWJ). On 9EM, T5X, RJM and MEJ it is changed with PM kit A every 250 hours; on JR8 and DWJ with kit B every 500 hours."
+    },
+    {
+      "q": "What are the D8R fuel filter part numbers?",
+      "a": "The guide lists primary element 326-1642 for 9EM, T5X, RJM and MEJ and 326-1643 for JR8 and DWJ. The secondary element is 1R-0749 on all six prefixes, two per service on JR8 and DWJ. Both are in PM kit B at 500 hours."
+    },
+    {
+      "q": "What replaced the Cat D8R?",
+      "a": "None of the sources used for this page states which model replaced the D8R. Caterpillar documented the D8T with the C15 ACERT in a specalog of April 2007 while D8R literature continued to 2014, and its later D8 brochure states that the D8T was renamed D8."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a D8R?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the D8R, quoted per request. Send the part number or the full serial number, because filters, engine parts and pumps differ between prefixes. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat D8R Dozer: Specs, Serial Prefixes, Parts",
+    "description": "Cat D8R and D8R Series II: 3406 engines, specs, serial number prefixes and genuine Cat filter, GET and undercarriage numbers. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

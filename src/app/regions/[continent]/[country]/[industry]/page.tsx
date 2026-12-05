@@ -63,7 +63,7 @@ export default async function ComboPage({ params }: Props) {
         </Block>
 
         <Block id="operations" eyebrow="Operations" title="Notable operations and projects">
-          <div className="overflow-x-auto border border-line bg-card">
+          <div className="relative overflow-x-auto border border-line bg-card">
             <table className="table-spec">
               <thead>
                 <tr>

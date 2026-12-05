@@ -1,0 +1,639 @@
+{
+  "slug": "305-cr-next-gen",
+  "family": "cat-305",
+  "machineType": "excavators",
+  "designation": "305 CR",
+  "fullName": "Cat 305 CR Mini Hydraulic Excavator (Next Generation)",
+  "generation": "Next Generation",
+  "order": 60,
+  "aliases": [
+    "305 CR Next Gen",
+    "305 CR Next Generation",
+    "305CR",
+    "Cat 305 CR",
+    "New Cat 305 CR",
+    "305 CR 2021",
+    "305 NG"
+  ],
+  "status": "current",
+  "production": {
+    "from": 2021,
+    "to": null,
+    "ongoing": true,
+    "certainty": "third-party",
+    "basis": "HeavyQuip Magazine reported the launch of the Next Generation 305 CR on 25 November 2021. Caterpillar's current spec sheets are dated September and October 2025.",
+    "sources": [
+      {
+        "title": "Cat Launches New 304 and 305 CR Mini Excavators and Advanced Grade Technology (25 November 2021)",
+        "publisher": "HeavyQuip Magazine",
+        "url": "https://www.heavyquipmag.com/2021/11/25/cat-launches-new-304-and-305-cr-mini-excavators/",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "305 CR Mini Excavator specifications AEHQ8376-04 (10-2025), build 07A (North America, Chile, Colombia)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210827-2c369-067ed",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "305E2 CR",
+    "slug": "305e2-cr"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "Build 07A, Europe/Turkey/ANZ",
+      "text": "Spec sheet AEHQ8394 lists the C1.7 Turbo as meeting U.S. EPA Tier 4 Final and EU Stage V, with cab or canopy versions.",
+      "region": "Europe, Turkey, Australia/New Zealand",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Build 07A, North America",
+      "text": "Spec sheet AEHQ8376 lists the same C1.7 Turbo and emission statement; weights are 10 kg lower than on the European sheet.",
+      "region": "North America, Chile, Colombia",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8376-04 (10-2025), build 07A (North America, Chile, Colombia)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210827-2c369-067ed",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C1.7 Turbo",
+      "engineSlug": null,
+      "power": "33.6 kW (45.0 hp) net, ISO 9249, 80/1269/EEC",
+      "displacement": "1.662 L (101 in³)",
+      "emissions": "U.S. EPA Tier 4 Final and EU Stage V",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "5105 kg (11,257 lb)",
+      "si": 5105,
+      "appliesTo": "Minimum with cab: rubber tracks, operator, full fuel, standard stick, straight blade, no bucket",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "5764 kg (12,710 lb)",
+      "si": 5764,
+      "appliesTo": "Maximum with cab: steel tracks with pads, long stick, extra counterweight, no bucket",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "33.6 kW (45.0 hp), ISO 9249",
+      "si": 33.6,
+      "appliesTo": "Cat C1.7 Turbo at 2,400 rpm",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "36.1 kW (48.4 hp), ISO 14396",
+      "si": 36.1,
+      "appliesTo": "Cat C1.7 Turbo",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "1.662 L (101 in³)",
+      "si": 1.662,
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "3420 mm (134.6 in)",
+      "si": 3420,
+      "appliesTo": "Standard stick (1351 mm)",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "5590 mm (220.1 in)",
+      "si": 5590,
+      "appliesTo": "Standard stick (1351 mm)",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "49.2 kN (11,061 lbf)",
+      "si": 49.2,
+      "appliesTo": "Digging force, bucket",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5.0 km/h (3.1 mph)",
+      "si": 5.0,
+      "appliesTo": "High speed",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "133 L/min (35 gal/min) at 2,400 rpm",
+      "si": 133,
+      "appliesTo": "Load-sensing variable displacement piston pump",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "265 bar (3,843 psi)",
+      "si": 26500,
+      "appliesTo": "Operating pressure, equipment and travel",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "68.0 L (18.0 gal)",
+      "si": 68,
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "75.0 L (20.0 gal)",
+      "si": 75,
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "84.0 mm (3.3 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "100.0 mm (3.9 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight with canopy, minimum / maximum",
+      "value": "5006 kg / 5665 kg",
+      "appliesTo": "Europe, Turkey, ANZ spec sheet",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight with cab, minimum / maximum",
+      "value": "5095 kg / 5754 kg",
+      "appliesTo": "North America spec sheet",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8376-04 (10-2025), build 07A (North America, Chile, Colombia)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210827-2c369-067ed",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Extra counterweight",
+      "value": "242 kg (534 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum digging depth, long stick",
+      "value": "3670 mm (144.5 in)",
+      "appliesTo": "Long stick (1601 mm)",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum reach at ground level, long stick",
+      "value": "5835 mm (229.7 in)",
+      "appliesTo": "Long stick (1601 mm)",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum dig height",
+      "value": "5215 mm (205.3 in)",
+      "appliesTo": "Standard stick",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing with / without counterweight",
+      "value": "1200 mm / 1095 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Overall shipping height",
+      "value": "2550 mm (100.4 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Track width",
+      "value": "1980 mm (78.0 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Blade width",
+      "value": "1980 mm (78.0 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Digging force, stick (standard / long)",
+      "value": "28.3 kN / 25.2 kN",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Operating pressure, swing",
+      "value": "200 bar (2,901 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Auxiliary circuit, primary",
+      "value": "80 L/min; 265 bar (flow and pressure not combinable)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Auxiliary circuit, secondary",
+      "value": "28 L/min; 265 bar (flow and pressure not combinable)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Travel speed, low",
+      "value": "2.8 km/h (1.7 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum traction force, low speed",
+      "value": "50.5 kN (11,353 lbf)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Machine swing speed",
+      "value": "9.0 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Boom swing left / right",
+      "value": "72° / 50°",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track belt / shoe width",
+      "value": "400 mm (15.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure, minimum / maximum weight",
+      "value": "27.3 kPa / 32.2 kPa",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "11.0 L (2.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "6.0 L (1.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "60.0 L (16.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Cat C1.7 Turbo replaces the C2.4",
+      "text": "Trade press reported that the turbocharged C1.7 Turbo, meeting Tier 4 Final and Stage V, delivers higher power than the previous C2.4 engine.",
+      "source": {
+        "title": "Cat Launches New 304 and 305 CR Mini Excavators and Advanced Grade Technology (25 November 2021)",
+        "publisher": "HeavyQuip Magazine",
+        "url": "https://www.heavyquipmag.com/2021/11/25/cat-launches-new-304-and-305-cr-mini-excavators/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Deeper dig depth",
+      "text": "The 305 CR offers 140 mm (5.6 in) deeper dig depth than the 305E2, according to the launch report.",
+      "source": {
+        "title": "Cat Launches New 304 and 305 CR Mini Excavators and Advanced Grade Technology (25 November 2021)",
+        "publisher": "HeavyQuip Magazine",
+        "url": "https://www.heavyquipmag.com/2021/11/25/cat-launches-new-304-and-305-cr-mini-excavators/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Higher performance than E2",
+      "text": "The 304 and 305 CR were reported to deliver more pump power and higher bucket breakout forces, with up to 20 percent more performance than the E2 models.",
+      "source": {
+        "title": "Cat Launches New 304 and 305 CR Mini Excavators and Advanced Grade Technology (25 November 2021)",
+        "publisher": "HeavyQuip Magazine",
+        "url": "https://www.heavyquipmag.com/2021/11/25/cat-launches-new-304-and-305-cr-mini-excavators/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Stick Steer and new monitor",
+      "text": "The spec sheet lists an optional Cat Stick Steer travel mode and a Next Generation LCD monitor, with a touchscreen monitor as an option.",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Higher working pressure",
+      "text": "Equipment and travel pressure is 265 bar, against 245 bar on the 305E2 CR spec sheet; pump flow is 133 L/min against 150 L/min.",
+      "source": {
+        "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210909-05cff-5ba5b",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "The Caterpillar sources used here give no serial number prefix for the Next Generation 305 CR, so none is listed.",
+    "The 2018 and 2019 Mini Excavator Parts Reference Guides predate this model, and no newer guide is available, so no part numbers are listed.",
+    "Production years rest on a trade-press launch report of November 2021; Caterpillar's own launch date was not verified."
+  ],
+  "summary": "The Cat® 305 CR Next Generation is a 5-tonne mini hydraulic excavator with compact radius design that followed the 305E2 CR in November 2021 and is still listed in Caterpillar's 2025 spec sheets. It is powered by a Cat C1.7 Turbo engine rated 33.6 kW (45 hp) net, meeting U.S. EPA Tier 4 Final and EU Stage V. MEK Parts supplies genuine Cat parts for it on request, identified by serial number.",
+  "intro": "The Cat® 305 CR Next Generation followed the 305E2 CR. HeavyQuip Magazine reported its launch on 25 November 2021, together with the 304, as the last models moved to Caterpillar's next generation mini excavator concept. The report says the turbocharged C1.7 Turbo engine delivers higher power than the previous C2.4, that dig depth is 140 mm deeper than on the 305E2 and that performance rises by up to 20 percent over the E2 models. Caterpillar's 2025 spec sheets list 33.6 kW (45 hp) net, 5105 to 5764 kg operating weight with cab, 3420 mm dig depth with the standard stick, 133 L/min pump flow at 265 bar and a 68 L fuel tank. Options include Cat Stick Steer, an angle blade, extra counterweight and the Ease of Use technology packages. The designation is the same as that of the first 305 CR, so the generation must be identified by serial number.",
+  "faqs": [
+    {
+      "q": "What engine is in the new Cat 305 CR?",
+      "a": "The Next Generation 305 CR uses a Cat C1.7 Turbo with 1.662 L displacement. Caterpillar's spec sheets rate it 33.6 kW (45 hp) net at 2,400 rpm and state that it meets U.S. EPA Tier 4 Final and EU Stage V."
+    },
+    {
+      "q": "When was the Next Generation 305 CR launched?",
+      "a": "Trade press reported its launch together with the Cat 304 on 25 November 2021. It followed the 305E2 CR and is still offered."
+    },
+    {
+      "q": "How deep does a Cat 305 CR dig?",
+      "a": "Caterpillar's spec sheet lists 3420 mm with the standard stick and 3670 mm with the long stick. Maximum reach at ground level is 5590 mm and 5835 mm."
+    },
+    {
+      "q": "Which serial number prefix does the Next Generation 305 CR have?",
+      "a": "Caterpillar sources give no prefix for this generation, so none is listed here. The serial number on the machine plate identifies the generation and the correct parts."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 305 CR?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 305 CR, quoted per request. Send the part number or the full serial number so that the correct parts can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 305 CR Next Gen Mini Excavator: Specs and Parts",
+    "description": "Cat 305 CR Next Generation (2021-): C1.7 Turbo engine, weights, dig depth, hydraulics and capacities. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

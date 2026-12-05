@@ -1,0 +1,674 @@
+{
+  "slug": "777e",
+  "family": "cat-777",
+  "machineType": "off-highway-trucks",
+  "designation": "777E",
+  "fullName": "Cat 777E Off-Highway Truck",
+  "generation": "E Series",
+  "order": 70,
+  "aliases": [
+    "777 E",
+    "CAT 777E",
+    "CAT 777 E",
+    "777E OHT",
+    "777E truck"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2016,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar does not state a launch year. 2016 is the date of product sheet AEXQ1950 (10-2016), which carries no revision suffix and is the earliest 777E literature on record; no end year is documented.",
+    "sources": [
+      {
+        "title": "777E Off-Highway Truck product sheet AEXQ1950 (10-2016), 777E and 777D comparison p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161202-48806-22360",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "777D",
+    "slug": "777d"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "777D converted to 777E",
+      "text": "Parts manual SEBP4975 covers 777D trucks with prefix FKR and their conversion to 777E; its cover lists engine prefixes C8T, JDM and LJW.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual 777D and Conversion to 777E Off-Highway Truck, SEBP4975-133 (April 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP4975.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C32 ACERT",
+      "engineSlug": "c32",
+      "power": "708 kW (949 hp) net, SAE J1349; 758 kW (1,016 hp) gross, SAE J1995",
+      "displacement": "32.1 L (1,959 in³)",
+      "emissions": "U.S. EPA Tier 2 Equivalent; certified for China Nonroad Stage III",
+      "appliesTo": "777E specalog AEHQ8041 (2017)",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "KDZ",
+      "appliesTo": "777E",
+      "engine": "C32 (engine prefix DLT)",
+      "note": "KDZ1-UP (Machine), DLT1-UP (Engine), JJS1-UP (Transmission); parts manual M0082206-03 (September 2017)",
+      "source": {
+        "title": "Parts Manual 777E Off-Highway Truck, M0082206-03 (September 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0082206EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "rated-payload",
+      "value": "98.2 tonnes (108.2 tons)",
+      "si": 98.2,
+      "appliesTo": "Nominal payload (100%), specalog AEHQ8041",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), cover p. 1",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "163 360 kg (360,147 lb)",
+      "si": 163360,
+      "appliesTo": "Target gross machine weight (loaded), all body versions",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "708 kW (949 hp), SAE J1349",
+      "si": 708,
+      "appliesTo": "C32 ACERT at 1,750 rpm",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "758 kW (1,016 hp), SAE J1995",
+      "si": 758,
+      "appliesTo": "C32 ACERT at 1,750 rpm",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "32.1 L (1,959 in³)",
+      "si": 32.1,
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "65.9 km/h (40.9 mph)",
+      "si": 65.9,
+      "appliesTo": "Forward 7, standard 27.00R49 (E4) tyres",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "1140 L (300 gal)",
+      "si": 1140,
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Cylinders",
+      "value": "12",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "145 mm (5.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "162 mm (6.4 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Rated speed",
+      "value": "1,750 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine power, ISO 14396",
+      "value": "749 kW (1,004 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net torque",
+      "value": "4757 N·m (3,509 lbf-ft) at 1,300 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net torque rise",
+      "value": "23%",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No derating up to 3048 m (10,000 ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine oil change interval",
+      "value": "500 hours",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck product sheet AEXQ1950 (10-2016), 777E and 777D comparison p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161202-48806-22360",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Empty operating weight",
+      "value": "65 158 kg (143,648 lb)",
+      "appliesTo": "Dual slope body without liner",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Empty operating weight",
+      "value": "70 753 kg (155,983 lb)",
+      "appliesTo": "Dual slope body with liner",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Body system weight",
+      "value": "16 070 kg (35,428 lb)",
+      "appliesTo": "Dual slope body",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Target payload",
+      "value": "92 607 kg (204,164 lb)",
+      "appliesTo": "Dual slope body with liner",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Target payload",
+      "value": "98 372 kg (216,873 lb)",
+      "appliesTo": "X Body without liner",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "60.1 m³ (78.6 yd³)",
+      "appliesTo": "Dual slope body",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "64.1 m³ (83.8 yd³)",
+      "appliesTo": "X Body",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Fuel consumption (Caterpillar comparison)",
+      "value": "70 L/hr (18.5 gal/hr)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck product sheet AEXQ1950 (10-2016), 777E and 777D comparison p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161202-48806-22360",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hoist pump flow, high idle",
+      "value": "491 L/min (130 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body raise time, high idle",
+      "value": "15 seconds",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Total reduction ratio",
+      "value": "19.16:1 (differential 2.74:1, planetary 7.00:1)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse speed",
+      "value": "12.1 km/h (7.5 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface area, front caliper",
+      "value": "2787 cm² (432 in²)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface area, front oil-cooled disc",
+      "value": "40 846 cm² (6,331 in²)",
+      "appliesTo": "If equipped",
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface area, rear",
+      "value": "102 116 cm² (15,828 in²)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard tyre",
+      "value": "27.00R49 (E4)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Turning diameter, front",
+      "value": "25.3 m (83 ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Steer angle",
+      "value": "30.5°",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "212 L (56 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "113.5 L (29.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials",
+      "value": "222 L (58.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drives (each)",
+      "value": "42 L (11 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Steering system (includes tank)",
+      "value": "59 L (15.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Torque converter/brake/hoist hydraulic tank",
+      "value": "385 L (101.7 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission system",
+      "value": "122 L (32.2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777E Off-Highway Truck specalog AEHQ8041 (07-2017), specifications pp. 16–17",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1500554431-31911.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C32 ACERT instead of 3508B",
+      "text": "Caterpillar's comparison sheet sets the 777E C32 ACERT at 758 kW gross against 746 kW for the 3508B of the 777D.",
+      "source": {
+        "title": "777E Off-Highway Truck product sheet AEXQ1950 (10-2016), 777E and 777D comparison p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161202-48806-22360",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Tier 2 Equivalent emissions",
+      "text": "The 777E engine meets U.S. EPA Tier 2 Equivalent standards; Caterpillar lists the 777D at Tier 1 Equivalent.",
+      "source": {
+        "title": "777E Off-Highway Truck product sheet AEXQ1950 (10-2016), 777E and 777D comparison p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161202-48806-22360",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Longer engine oil change interval",
+      "text": "Engine oil change interval rises from 250 hours on the 777D to 500 hours on the 777E.",
+      "source": {
+        "title": "777E Off-Highway Truck product sheet AEXQ1950 (10-2016), 777E and 777D comparison p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161202-48806-22360",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Lower fuel use and lighter empty truck",
+      "text": "Caterpillar lists 70 L/hr against 74 L/hr and an empty operating weight of 65 158 kg against 67 848 kg.",
+      "source": {
+        "title": "777E Off-Highway Truck product sheet AEXQ1950 (10-2016), 777E and 777D comparison p. 2",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161202-48806-22360",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Redesigned cab interior",
+      "text": "The cab interior was redesigned with a new dash, Advisor display and redesigned centre console.",
+      "source": {
+        "title": "777E Off-Highway Truck product sheet AEXQ1950 (10-2016), p. 1",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161202-48806-22360",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Inverted rear suspension cylinders",
+      "text": "The rear suspension cylinders were inverted to reduce contamination, and rear wheel spindles are solid steel.",
+      "source": {
+        "title": "777E Off-Highway Truck product sheet AEXQ1950 (10-2016), p. 1",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161202-48806-22360",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No genuine Cat part numbers are confirmed for the 777E. Caterpillar's 2015 Filter and Fluid Application Guide does not list it, and no Parts Reference Guide has been located.",
+    "Caterpillar does not state launch or end years. The start year is the date of the earliest 777E sheet on record.",
+    "Only machine prefix KDZ is confirmed by a Caterpillar publication.",
+    "The sources do not name markets for the 777E. Its China Nonroad Stage III certification is the only regional statement."
+  ],
+  "summary": "The Cat® 777E is the E Series 100-ton class off-highway truck that Caterpillar documented from 2016 and compares directly with the 777D. Its Cat C32 ACERT engine is rated 708 kW (949 hp) net and meets U.S. EPA Tier 2 Equivalent and China Nonroad Stage III. Caterpillar lists machine prefix KDZ. MEK Parts supplies genuine Cat parts for the 777E, quoted by serial number.",
+  "intro": "The Cat® 777E is the C32 ACERT-powered model that Caterpillar set directly against the 3508B-powered 777D. Although its letter comes before F and G, it appears in Caterpillar literature only from 2016, after the 777G. Caterpillar's 2016 comparison sheet sets the two side by side: 758 kW against 746 kW gross power, Tier 2 Equivalent against Tier 1 Equivalent emissions, a 500-hour instead of a 250-hour engine oil change interval, 70 instead of 74 L/hr fuel consumption and an empty operating weight of 65 158 kg instead of 67 848 kg, at the same 163 360 kg target gross machine weight. The 777E uses front dry caliper brakes with oil-cooled multiple disc brakes at the rear; oil-cooled front brakes are an option. The 2017 specalog gives a nominal payload of 98.2 tonnes, a 1140 L fuel tank and certification to China Nonroad Stage III. Caterpillar's parts manual M0082206 lists machine prefix KDZ with C32 engine prefix DLT, and a separate parts manual covers converting 777D trucks with prefix FKR to 777E.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 777E?",
+      "a": "The 777E uses a twelve-cylinder Cat C32 ACERT of 32.1 L, rated 758 kW (1,016 hp) gross and 708 kW (949 hp) net at 1,750 rpm. It meets U.S. EPA Tier 2 Equivalent standards and is certified for China Nonroad Stage III. Parts manual M0082206 lists engine prefix DLT."
+    },
+    {
+      "q": "What is the difference between the Cat 777D and 777E?",
+      "a": "Caterpillar's 2016 comparison lists a C32 ACERT engine instead of the 3508B, Tier 2 Equivalent instead of Tier 1 Equivalent emissions, 500-hour instead of 250-hour engine oil changes, lower fuel use and a lighter empty truck at the same 163 360 kg target gross machine weight."
+    },
+    {
+      "q": "Which serial number prefix does the Cat 777E have?",
+      "a": "Caterpillar's parts manual M0082206-03 lists machine prefix KDZ, engine prefix DLT and transmission prefix JJS. 777D trucks converted to 777E are covered by parts manual SEBP4975 under 777D prefix FKR."
+    },
+    {
+      "q": "Which filters fit a Cat 777E?",
+      "a": "Filter numbers for the 777E are not yet confirmed from a Caterpillar or Cat dealer source. Send the machine and engine serial numbers with your request, and the correct filters can be identified."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 777E?",
+      "a": "Yes. MEK Parts can quote genuine Cat parts for the 777E. Send the part number or the full serial number, and say whether the truck is a factory 777E or a converted 777D. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 777E Off-Highway Truck: Specs, Engine, Prefix",
+    "description": "Cat 777E truck: C32 ACERT engine, Tier 2 Equivalent, payload, specs, serial prefix KDZ and the 777D comparison. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

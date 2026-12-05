@@ -1,0 +1,1329 @@
+{
+  "slug": "950h",
+  "family": "cat-950",
+  "machineType": "wheel-loaders",
+  "designation": "950H",
+  "fullName": "Cat 950H Wheel Loader",
+  "generation": "H Series",
+  "order": 30,
+  "aliases": [
+    "950 H",
+    "CAT 950H",
+    "CAT 950 H",
+    "950-H"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "Caterpillar publishes no production years for the 950H. Specalog AEHQ5675-01 is dated May 2007 and replaces an earlier edition, so the model was on sale before 2007; the 950K specalog followed in 2011.",
+    "sources": [
+      {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "950K Wheel Loader specalog AEHQ6394 (10-2011), specifications pp. 14-15",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C844022",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "950G",
+    "slug": "950g"
+  },
+  "successor": {
+    "designation": "950K",
+    "slug": "950k"
+  },
+  "variants": [],
+  "engines": [
+    {
+      "name": "Cat C7 ACERT",
+      "engineSlug": "c7",
+      "power": "147 kW (197 hp) net, ISO 9249, at 1,800 rpm",
+      "displacement": "7.2 L (439 in³)",
+      "emissions": "U.S. EPA Tier III / EU Stage III",
+      "appliesTo": "950H specalog AEHQ5675-01 (2007)",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "K5K",
+      "appliesTo": "950H",
+      "engine": null,
+      "note": "Listed in the 950H/962H Parts Reference Guide",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "N1A",
+      "appliesTo": "950H",
+      "engine": null,
+      "note": "Listed in the 950H/962H Parts Reference Guide",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "J5J",
+      "appliesTo": "950H",
+      "engine": null,
+      "note": "Listed in the 950H/962H Parts Reference Guide",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "M1G",
+      "appliesTo": "950H",
+      "engine": null,
+      "note": "Listed in the 950H/962H Parts Reference Guide",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JAD",
+      "appliesTo": "950H",
+      "engine": null,
+      "note": "Listed in the 950H/962H Parts Reference Guide",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JLX",
+      "appliesTo": "950H",
+      "engine": null,
+      "note": "Listed in the 950H/962H Parts Reference Guide",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MXL",
+      "appliesTo": "950H",
+      "engine": null,
+      "note": "Listed in the 950H/962H Parts Reference Guide",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "18 338 kg (40,435 lb)",
+      "si": 18338,
+      "appliesTo": "3.1 m³ (4.0 yd³) general purpose bucket with BOCE",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "147 kW (197 hp), ISO 9249",
+      "si": 147,
+      "appliesTo": "Rated at 1,800 rpm",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "162 kW (217 hp), SAE J1995",
+      "si": 162,
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.2 L (439 in³)",
+      "si": 7.2,
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "3.1 m³ (4.0 yd³)",
+      "si": 3.1,
+      "appliesTo": "General purpose bucket with BOCE used for the published weight; range 2.5-3.5 m³",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "10 915 kg (24,068 lb)",
+      "si": 10915,
+      "appliesTo": "Full turn, 3.1 m³ general purpose bucket with BOCE",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "165 kN (37,125 lb)",
+      "si": 165,
+      "appliesTo": "3.1 m³ general purpose bucket with BOCE",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "37 km/h (23.0 mph)",
+      "si": 37,
+      "appliesTo": "Forward 4, 23.5-25 tires",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "270 L/min (71 gal/min)",
+      "si": 270,
+      "appliesTo": "Bucket/work tool system, rated at 2,100 rpm and 6900 kPa",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "314 L (83 gal)",
+      "si": 314,
+      "appliesTo": "Standard tank",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "110 mm × 127 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Peak net torque",
+      "value": "907 N·m (669 ft-lb) at 1,400 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Fuel system",
+      "value": "Hydraulically actuated electronically controlled unit injection (HEUI)",
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine controller",
+      "value": "ADEM A4",
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, full turn, forks",
+      "value": "4273 kg (9,421 lb)",
+      "appliesTo": "1829 mm quick coupler pallet forks",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse 4 travel speed",
+      "value": "40 km/h (24.9 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Total hydraulic cycle time",
+      "value": "10 seconds",
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "42 L (11 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "30 L (7.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "34 L (9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, front / rear",
+      "value": "36 L (9.5 gal) each",
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "110 L (29 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic oil (refill, 3000 h service)",
+      "value": "175 L (46 gal); 178 L (47 gal) with 3-valve system",
+      "appliesTo": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Coolant (Cat ELC, 12 000 h service)",
+      "value": "42 L (11.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C7 ACERT engine",
+      "text": "The 950H uses the 7.2 L Cat C7 with ACERT Technology, stated as EPA Tier III and EU Stage III compliant.",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "HEUI fuel system and ADEM A4",
+      "text": "Fuel is delivered by hydraulically actuated electronic unit injectors governed by an ADEM A4 control module.",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Integrated Braking System",
+      "text": "The specalog describes an Integrated Braking System that lowers axle oil temperatures and smooths the transmission neutralizer.",
+      "source": {
+        "title": "950H Wheel Loader specalog AEHQ5675-01 (5-07), specifications pp. 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C305744",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "1R-1807",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": "The guide lists 30 L (8 gal) of DEO-ULS and notes that the 500-hour interval applies only when oil type and operating conditions are met.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Primary fuel filter, water separator",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": "The guide lists filter seal 220-8678 with it.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0762",
+      "name": "Secondary fuel filter element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "341-6643",
+      "name": "Transmission oil filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 250 h, then every 500 h",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "225-4118",
+      "name": "Hydraulic system filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6506",
+      "name": "Hydraulic system filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950H prefixes JLX, MXL",
+      "prefixes": [
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "283-4236",
+      "name": "A/C receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-2829",
+      "name": "Hydraulic tank valve breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "272-0388",
+      "name": "Valve mechanism cover gasket",
+      "position": "Valve cover gasket",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8H-7521",
+      "name": "Magnetic screen filter cover seal",
+      "position": "Magnetic screen cover seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "119-3075",
+      "name": "Thermostat / water temperature regulator",
+      "position": "Thermostat",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 6000 service hours",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": "The guide lists gasket 222-5915 with it.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-6375",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-6376",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7X-6041",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": "2",
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "153-5710",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": "2",
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "352-2109",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 10R-5407 alongside it.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-9729",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 10R-6465 alongside it.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "557-7607",
+      "name": "Injector pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": "Listed as 'Injector Pump'; the guide lists Cat Reman 20R-9079 alongside it.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "217-8342",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "476-8766",
+      "name": "Fuel transfer pump",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-1635 alongside it.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-0787",
+      "name": "Starter",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 10R-0405 alongside it.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "561-2998",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "366-2756",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes JLX, MXL",
+      "prefixes": [
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-0957 alongside it.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "292-8767",
+      "name": "Piston implement pump",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 10R-7401 alongside it.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "367-8077",
+      "name": "Piston implement pump",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes JLX, MXL",
+      "prefixes": [
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "241-9299",
+      "name": "Piston steering pump",
+      "position": "Steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 10R-7733 alongside it.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "367-8078",
+      "name": "Piston steering pump",
+      "position": "Steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes JLX, MXL",
+      "prefixes": [
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "268-6505",
+      "name": "Transmission",
+      "position": "Transmission",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950H prefixes K5K, N1A, J5J, M1G, JAD, JLX, MXL",
+      "prefixes": [
+        "K5K",
+        "N1A",
+        "J5J",
+        "M1G",
+        "JAD",
+        "JLX",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "135-9666",
+      "name": "Heavy duty center cutting edge, 35 mm bolt-on",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "950H/962H buckets 2886 mm (113.6 in) wide, per the guide's common GET table; no prefix named",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Fitted with heavy duty end bits 132-1033 (2), plow bolts 4F-4042 (12) and nuts 2J-3507 (12) per the same table.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-1033",
+      "name": "Heavy duty end bit, 35 mm bolt-on cutting edge",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "950H/962H buckets 2886 mm (113.6 in) wide, per the guide's common GET table; no prefix named",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3984",
+      "name": "Cat Advansys tip, general purpose",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed under common ground engaging tools for the 950H/962H; no prefix or bucket named",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The same guide lists heavy duty 505-3982, heavy abrasion 505-3981 and heavy penetration 505-3980 tips.",
+      "source": {
+        "title": "950H/962H Medium Wheel Loader Parts Reference Guide (AEHJ0206-01, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar does not publish production years for the 950H; none are given here.",
+    "Hydraulic filter, alternator, implement pump and steering pump differ between prefixes K5K, N1A, J5J, M1G and JAD on one side and JLX and MXL on the other. Confirm the prefix before ordering.",
+    "The Parts Reference Guide's additional-note row repeats 465-6506 under the hydraulic filter column without naming a prefix; only the prefix-specific assignments are used here.",
+    "The guide names no engine prefix for any 950H machine prefix."
+  ],
+  "summary": "The Cat® 950H is the H Series medium wheel loader that came between the 950G and the 950K; its specalog was revised in 2007. It is powered by a 7.2 L Cat C7 ACERT engine rated 147 kW (197 hp) net for EPA Tier III / EU Stage III. MEK Parts supplies genuine Cat parts for the 950H, including the filters and engine parts listed here by serial prefix.",
+  "intro": "The Cat® 950H followed the 950G Series II and moved the 950 to the Cat C7 engine with ACERT Technology: 7.2 L, six cylinders, HEUI unit injection, a wastegate turbocharger with air-to-air aftercooling and an ADEM A4 controller, stated as EPA Tier III and EU Stage III compliant. Caterpillar's specalog AEHQ5675-01 of May 2007 lists 147 kW (197 hp) net, 18 338 kg operating weight and 10 915 kg static tipping load at full turn with a 3.1 m³ general purpose bucket, 165 kN breakout force and a 314 L fuel tank. It keeps a planetary powershift transmission with electronic clutch pressure control and adds the Integrated Braking System. Caterpillar's 950H/962H Parts Reference Guide lists seven 950H prefixes in two groups: K5K, N1A, J5J, M1G and JAD, and JLX and MXL, which differ in hydraulic filter, alternator and pumps. The 950K with the C7.1 ACERT engine followed in 2011.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 950H?",
+      "a": "The 950H uses the Cat C7 with ACERT Technology, 7.2 L, 110 mm bore and 127 mm stroke. Specalog AEHQ5675-01 rates it 147 kW (197 hp) net at 1,800 rpm and states EPA Tier III / EU Stage III compliance."
+    },
+    {
+      "q": "Which serial number prefixes does the 950H have?",
+      "a": "Caterpillar's 950H/962H Parts Reference Guide lists K5K, N1A, J5J, M1G and JAD in one group and JLX and MXL in a second group. Several parts differ between the groups."
+    },
+    {
+      "q": "Which engine oil and fuel filters fit a Cat 950H?",
+      "a": "The Parts Reference Guide lists engine oil filter 1R-1807, water separator 326-1644 and secondary fuel filter 1R-0762 for all seven 950H prefixes, each changed every 500 service hours."
+    },
+    {
+      "q": "Which hydraulic filter does a 950H need?",
+      "a": "The guide lists 225-4118 for prefixes K5K, N1A, J5J, M1G and JAD and 465-6506 for JLX and MXL, both every 500 hours. Check the prefix on the serial plate before ordering."
+    },
+    {
+      "q": "What replaced the Cat 950H?",
+      "a": "The 950K followed. Its specalog of October 2011 lists the C7.1 ACERT engine for Tier 4 Interim / Stage IIIB, a new four-post ROPS cab and load sensing hydraulics."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 950H?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 950H, quoted per request. Send the part number or the full serial number so prefix-dependent parts can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 950H Wheel Loader: Specs, Serial Prefixes, Parts",
+    "description": "Cat 950H wheel loader: C7 ACERT engine, specs, serial prefixes and genuine Cat filter and engine part numbers by prefix. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

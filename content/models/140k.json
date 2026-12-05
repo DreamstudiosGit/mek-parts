@@ -1,0 +1,1147 @@
+{
+  "slug": "140k",
+  "family": "cat-140",
+  "machineType": "motor-graders",
+  "designation": "140K",
+  "fullName": "Cat 140K Motor Grader",
+  "generation": "K Series",
+  "order": 30,
+  "aliases": [
+    "140 K",
+    "CAT 140K",
+    "140K2",
+    "140K Series 2",
+    "140-K"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "Caterpillar does not publish production years for the 140K. The earliest Caterpillar K Series brochure available is AEHQ7044 dated May 2013; the 140K still appears in brochure AEHQ8031-04 of August 2018 and in a 2023 Parts Reference Guide.",
+    "sources": [
+      {
+        "title": "K Series Motor Graders brochure, AEHQ7044 (05-2013)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C826361",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "140H",
+    "slug": null
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "140K2",
+      "text": "Listed next to the 140K in the 2023 Parts Reference Guide with its own serial prefix SZW; most service parts are shared.",
+      "region": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "14 ft moldboard",
+      "text": "The 3.7 m (12 ft) moldboard is standard; a 4.3 m (14 ft) moldboard is a factory option for the 140K.",
+      "region": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), p. 7",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C7 ACERT",
+      "engineSlug": "c7",
+      "power": "128 kW (171 hp) net base power, 1st gear; VHP 128-143 kW",
+      "displacement": "7.2 L (439 in³)",
+      "emissions": null,
+      "appliesTo": "140K, brochure AEHQ8031-04",
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "JPA",
+      "appliesTo": "140K",
+      "engine": null,
+      "note": "Listed in the 2023 Parts Reference Guide",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "SZL",
+      "appliesTo": "140K",
+      "engine": null,
+      "note": "Listed in the 2023 Parts Reference Guide",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "SZW",
+      "appliesTo": "140K2",
+      "engine": null,
+      "note": "Listed in the 2023 Parts Reference Guide",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "17 271 kg (38,076 lb)",
+      "si": 17271,
+      "appliesTo": "Gross vehicle weight, typically equipped: HVAC ROPS cab, ripper, push plate, transmission guard, 14.00-24 tires",
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "128 kW (171 hp), base power 1st gear",
+      "si": 128,
+      "appliesTo": "C7 ACERT, ISO 9249",
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.2 L (439 in³)",
+      "si": 7.2,
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3.7 m (12 ft)",
+      "si": 3700,
+      "appliesTo": "Standard moldboard (brochure p. 1 and p. 7)",
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), p. 1",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "47.3 km/h (29.4 mph) forward",
+      "si": 47.3,
+      "appliesTo": "17.50-25 12PR tires, high idle",
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "159.1 L/min (42 gal/min)",
+      "si": 159.1,
+      "appliesTo": "Standard pump at 2,150 rpm",
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "25 500 kPa (3,698.5 psi)",
+      "si": 25500,
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "305 L (80.6 gal)",
+      "si": 305,
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "VHP range, net",
+      "value": "128-143 kW (171-191 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, gears 4-8",
+      "value": "143 kW (191 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 127 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum torque, net",
+      "value": "996 N·m (735 lbf-ft) at 1,000 rpm, gears 4-8",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Rated speed",
+      "value": "2,000 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Gross vehicle weight, base",
+      "value": "14 750 kg (32,518 lb)",
+      "appliesTo": "14.00-24 tires, SP rims, operator",
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Gross vehicle weight, typically equipped",
+      "value": "17 510 kg (38,603 lb)",
+      "appliesTo": "As printed in the 2013 brochure AEHQ7044",
+      "source": {
+        "title": "K Series Motor Graders brochure, AEHQ7044 (05-2013)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C826361",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Gross vehicle weight, maximum",
+      "value": "22 870 kg (50,420 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Direct drive, power shift, 8 forward / 6 reverse",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Service brakes",
+      "value": "Air actuated, multiple oil disc",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Optional high-output pump",
+      "value": "210.5 L/min (55.6 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Cutting edge (spec page)",
+      "value": "203.3 mm wide × 19 mm thick",
+      "appliesTo": "Moldboard listed as 4.3 m on brochure p. 20",
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "End bit",
+      "value": "152 mm wide × 16 mm thick",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Ripping depth, maximum",
+      "value": "462 mm (18.2 in)",
+      "appliesTo": "Rear ripper, 5 shank holders",
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "40 L (10.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "18 L (4.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission / differential / final drives",
+      "value": "60 L (15.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Tandem housing (each)",
+      "value": "64 L (16.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic reservoir tank",
+      "value": "55 L (14.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Circle drive housing",
+      "value": "7 L (1.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "K Series Motor Graders 120K, 12K, 140K, 160K brochure, AEHQ8031-04 (08-2018), 140K specifications pp. 19-21",
+        "publisher": "Caterpillar (hosted by Tractors Singapore, Cat dealer)",
+        "url": "https://www.tractors.com.sg/images/product/Machine/Motorgrader/K_Series_Motorgrader_Brochure_-_AEHQ8031-04.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C7 ACERT engine",
+      "text": "All four K Series models, including the 140K, use the 7.2 L Cat C7 ACERT engine, according to a Cat dealer's launch release.",
+      "source": {
+        "title": "Caterpillar Introduces the K Series Motor Graders (press release, undated)",
+        "publisher": "Al-Bahar (Cat dealer)",
+        "url": "https://www.albahar.com/company/news-and-events/press-release/caterpillar-introduces-k-series-motor-graders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Built for lesser-regulated markets",
+      "text": "According to a Cat dealer's launch release, the K Series replaced the H Series Standard Version and was developed for lesser-regulated markets.",
+      "source": {
+        "title": "Caterpillar Introduces the K Series Motor Graders (press release, undated)",
+        "publisher": "Al-Bahar (Cat dealer)",
+        "url": "https://www.albahar.com/company/news-and-events/press-release/caterpillar-introduces-k-series-motor-graders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Emissions level",
+      "text": "The launch release states that the K Series models comply with EU Stage II (U.S. EPA Tier 2) emission requirements.",
+      "source": {
+        "title": "Caterpillar Introduces the K Series Motor Graders (press release, undated)",
+        "publisher": "Al-Bahar (Cat dealer)",
+        "url": "https://www.albahar.com/company/news-and-events/press-release/caterpillar-introduces-k-series-motor-graders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Electronic throttle and clutch control",
+      "text": "Electronic Throttle Control, Electronic Clutch Pressure Control and a load-sensing PPPC hydraulic system are listed in the launch release.",
+      "source": {
+        "title": "Caterpillar Introduces the K Series Motor Graders (press release, undated)",
+        "publisher": "Al-Bahar (Cat dealer)",
+        "url": "https://www.albahar.com/company/news-and-events/press-release/caterpillar-introduces-k-series-motor-graders/",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "1R-1807",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": "Listed with 18 L (4.8 US gal) of DEO-ULS engine oil for this change.",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": "Listed as primary element under Fuel Filter Change; the same cell names 436-7077 as the new canister-style filter.",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "436-7077",
+      "name": "Fuel filter, primary (new canister-style filter)",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": "Printed in the same cell as 326-1644 and marked 'New Canister Style Filter'. The guide does not state a supersession.",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0762",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": "The guide lists 1R-0762 for both the secondary and the tertiary fuel filter element; 500-0480 is named as the new canister-style filter.",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0480",
+      "name": "Fuel filter, secondary (new canister-style filter)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": "Printed with 1R-0762 in the secondary and tertiary element cells and marked 'New Canister Style Filter'. No supersession is stated.",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4H-6112",
+      "name": "Tandem breather",
+      "position": "Tandem breather",
+      "category": "drivetrain",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": "2",
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "337-5270",
+      "name": "Transmission filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 100 hours, then every 1000 service hours",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": "Listed under Transmission / Lower Power Train; the guide gives 47 L (12.4 US gal) of TDTO for the 1000-hour oil change.",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "183-3873",
+      "name": "Transmission filler tube breather",
+      "position": "Transmission breather",
+      "category": "drivetrain",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 100 hours, then every 1000 service hours",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0774",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic return filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": "Listed under Hydraulic Oil/Filter Change in the 1000-hour table; the 500-hour column shows no hydraulic filter for these prefixes.",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-7358",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 100 service hours (clean/replace)",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "231-4487",
+      "name": "Cab recirculating air filter element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 100 service hours (clean/replace)",
+      "quantity": "2",
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-6375",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-6376",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "164-0210",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "145-4212",
+      "name": "Engine air filter service indicator",
+      "position": "Air filter service indicator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required (inspect/replace)",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "198-3611",
+      "name": "Serpentine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required (adjust/replace)",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": "Listed in the Belts column as the serpentine belt; 9L-1630 is the fan belt.",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9L-1630",
+      "name": "Fan belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required (adjust/replace)",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "251-3227",
+      "name": "Cooling system pressure cap",
+      "position": "Cooling system pressure cap",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "115-4223",
+      "name": "Temperature regulator (97 °C)",
+      "position": "Thermostat",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 6000 service hours",
+      "quantity": null,
+      "scope": "140K prefixes JPA and SZL",
+      "prefixes": [
+        "JPA",
+        "SZL"
+      ],
+      "supersession": [],
+      "note": "The guide shows no temperature regulator for 140K2 prefix SZW.",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3T-5760",
+      "name": "Battery, 12 V 750 CCA (standard)",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (check/change)",
+      "quantity": "2",
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": "153-5710 is listed as the extreme-duty alternative.",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "153-5710",
+      "name": "Battery, extreme duty",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (check/change)",
+      "quantity": "2",
+      "scope": "140K prefixes JPA, SZL and 140K2 prefix SZW",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9J-3657",
+      "name": "Cutting edge, curved, 152 mm x 16 mm, 1.8 m",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "140K/K2 prefixes JPA, SZL, SZW with 12 ft blade, standard curved edge 152 mm (6 in) wide, 16 mm thick",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": "Listed with end bit 8E-5529 and 13 hardware sets per the 12 ft blade table.",
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7D-1576",
+      "name": "Cutting edge, curved, 203 mm x 19 mm, 1.8 m",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "140K/K2 prefixes JPA, SZL, SZW with 12 ft blade, standard curved edge 203 mm (8 in) wide, 19 mm thick",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7D-1577",
+      "name": "Cutting edge, curved, 203 mm x 19 mm, 2.1 m",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "140K/K2 prefixes JPA, SZL, SZW with 14 ft blade, standard curved edge 203 mm (8 in) wide, 19 mm thick",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-5529",
+      "name": "End bit",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "140K/K2 prefixes JPA, SZL, SZW, listed for both the 12 ft and the 14 ft blade tables",
+      "prefixes": [
+        "JPA",
+        "SZL",
+        "SZW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Series Motor Graders Parts Reference Guide covering 12K, 120K, 120K2, 140K, 140K2, 160K (PEDJ1168-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230505-124d3-45a4e",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar does not publish production start and end years for the 140K or 140K2, so none are given here.",
+    "Serial prefixes come from one Parts Reference Guide (JPA, SZL for 140K; SZW for 140K2). Other prefixes may exist; check the machine plate.",
+    "The 2018 brochure gives a 3.7 m standard moldboard on pp. 1 and 7, but its 140K specification page lists a 4.3 m blade width.",
+    "No Caterpillar spec sheet for the 140K2 is available, so the figures here are for the 140K.",
+    "The guide pairs 326-1644 with 436-7077 and 1R-0762 with 500-0480 as new canister-style filters without stating a supersession. Confirm the filter base before ordering.",
+    "Ripper tips and scarifier teeth have not been verified for the 140K and are not listed."
+  ],
+  "summary": "The Cat® 140K is the K Series motor grader that Caterpillar offered for lesser-regulated markets. It is powered by a Cat C7 ACERT engine of 7.2 L rated 128 kW (171 hp) net in first gear, with a 3.7 m standard moldboard. A 140K2 version shares most service parts. MEK Parts supplies genuine Cat parts for the 140K and 140K2, including the filters and cutting edges listed here by serial number prefix.",
+  "intro": "The Cat® 140K belongs to the K Series of motor graders (120K, 12K, 140K, 160K), which a Cat dealer's launch release describes as replacing the H Series Standard Version and as developed for lesser-regulated markets. All four models use the 7.2 L Cat C7 ACERT engine, and the release names EU Stage II (U.S. EPA Tier 2) compliance. Caterpillar's 2018 brochure gives the 140K 128 kW (171 hp) base net power, a variable-horsepower range up to 143 kW in gears 4 to 8, a direct-drive power shift transmission with 8 forward and 6 reverse gears, a 305 L fuel tank and 17 271 kg typically equipped gross vehicle weight. Caterpillar's 2023 Parts Reference Guide covers the 140K (prefixes JPA and SZL) together with the 140K2 (prefix SZW) and lists the planned-maintenance filters and ground engaging tools for them. The North American line of the same period is the M Series (140M, 140M2, 140M3).",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 140K motor grader?",
+      "a": "The 140K uses a Cat C7 ACERT engine with 7.2 L displacement, 105 mm bore and 127 mm stroke. Caterpillar's 2018 brochure rates it 128 kW (171 hp) net in first gear and up to 143 kW (191 hp) net in gears 4 to 8."
+    },
+    {
+      "q": "Which serial number prefixes does the 140K have?",
+      "a": "Caterpillar's 2023 Parts Reference Guide lists JPA and SZL for the 140K and SZW for the 140K2. Other prefixes are not confirmed, so check the machine plate before ordering parts."
+    },
+    {
+      "q": "Which filters does a Cat 140K need at 500 hours?",
+      "a": "The Parts Reference Guide lists engine oil filter 1R-1807, primary fuel element 326-1644 (or canister-style 436-7077), secondary and tertiary fuel elements 1R-0762 (or canister-style 500-0480) and two tandem breathers 4H-6112 for the 500-hour service."
+    },
+    {
+      "q": "Is the 140K2 different from the 140K?",
+      "a": "The 140K2 has its own serial prefix, SZW, but shares nearly all planned-maintenance parts with the 140K in the Parts Reference Guide. One listed difference is the 97 °C temperature regulator 115-4223, which the guide shows for JPA and SZL but not for SZW."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 140K?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 140K and 140K2, quoted per request. Send the part number or the full serial number so the prefix can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 140K Motor Grader: Specs, Serial Prefixes, Parts",
+    "description": "Cat 140K and 140K2 motor grader: C7 ACERT engine, specs, prefixes JPA, SZL, SZW and genuine Cat filter numbers. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

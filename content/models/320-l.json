@@ -1,0 +1,519 @@
+{
+  "slug": "320-l",
+  "family": "cat-320",
+  "machineType": "excavators",
+  "designation": "320 L",
+  "fullName": "Cat 320 L Hydraulic Excavator (first generation)",
+  "generation": "First generation",
+  "order": 10,
+  "aliases": [
+    "320",
+    "320L",
+    "CAT 320 L",
+    "320 N",
+    "320N",
+    "320 S",
+    "320S",
+    "Cat 320 first generation"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 1991,
+    "to": 1996,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar states no production years. 1991 is where the Construction Equipment Guide database starts its 320 and 320 L data; the oldest Caterpillar manual found is dated May 1992. The successor's start year, 1996, is where that database begins its 320B data. First-generation parts manuals of 1995 and 1998 give several prefixes a serial range ending 'to last built'.",
+    "sources": [
+      {
+        "title": "Caterpillar 320 L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-l/33851345",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Operation & Maintenance Manual SEBU6506, 320 & 320 L Excavators (May 1992), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6506.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Parts Manual XEBP7249-01, 320, 320 L & 320 N Track-Type Excavators, Powered by 3066 Engine (January 1998), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7249.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": {
+    "designation": "320B",
+    "slug": "320b"
+  },
+  "variants": [
+    {
+      "name": "320",
+      "text": "Base arrangement. Named on every first-generation Caterpillar manual cover together with the 320 L.",
+      "region": null,
+      "source": {
+        "title": "Operation & Maintenance Manual SEBU6537-01, 320 & 320 L Excavators (December 1992), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6537.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320 L",
+      "text": "Arrangement listed by Construction Equipment Guide with a 2.38 m track gauge and 3.18 m width, against 2.20 m and 2.80 m for the 320.",
+      "region": null,
+      "source": {
+        "title": "Caterpillar 320 L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-l/33851345",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320 N",
+      "text": "Narrow arrangement: Construction Equipment Guide lists a 1.90 m track gauge and 2.59 m width. Caterpillar manual covers name the 320 N for prefixes 9KK, 2DL, 1XM, 9WG, 4ZJ, 3XK and 6KM.",
+      "region": null,
+      "source": {
+        "title": "Caterpillar 320 N Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-n/34132497",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320 S",
+      "text": "Named only on the 3116-engined manuals for prefixes 9WG, 4ZJ, 3XK and 6KM; the sources do not explain the arrangement.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual SEBP2199-02, 320, 320 L, 320 N and 320 S Excavators (August 1994), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2199.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat 3116",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "320 and 320 L with prefixes 7WK and 1TL (parts manual XEBP7171, June 1992)",
+      "source": {
+        "title": "Parts Manual XEBP7171, 320 320 L Track-Type Excavators, Powered by 3116 Engine (June 1992), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7171.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3116",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "320, 320 L, 320 N and 320 S with prefixes 9WG, 4ZJ, 3XK and 6KM",
+      "source": {
+        "title": "Parts Manual SEBP2199-02, 320, 320 L, 320 N and 320 S Excavators, Powered By 3116 Engine (August 1994), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2199.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3066",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "320 and 320 L with prefixes 8LK and 1KL (parts manual XEBP7170)",
+      "source": {
+        "title": "Parts Manual XEBP7170-02, 320 320 L Track-Type Excavators, Powered by 3066 Engine (December 1995), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7170.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3066",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "320, 320 L and 320 N with prefixes 9KK, 2DL and 1XM (parts manuals XEBP7183, XEBP7249)",
+      "source": {
+        "title": "Parts Manual XEBP7249-01, 320, 320 L & 320 N Track-Type Excavators, Powered by 3066 Engine (January 1998), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7249.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "7WK",
+      "appliesTo": "320, 320 L",
+      "engine": "3116",
+      "note": "7WK1-Up (Vehicle) on parts manual XEBP7171, June 1992; also on O&M manual SEBU6506",
+      "source": {
+        "title": "Parts Manual XEBP7171, 320 320 L Track-Type Excavators, Powered by 3116 Engine (June 1992), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7171.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "1TL",
+      "appliesTo": "320, 320 L",
+      "engine": "3116",
+      "note": "1TL1-Up (Vehicle) on parts manual XEBP7171, June 1992; also on O&M manual SEBU6506",
+      "source": {
+        "title": "Parts Manual XEBP7171, 320 320 L Track-Type Excavators, Powered by 3116 Engine (June 1992), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7171.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "3RK",
+      "appliesTo": "320, 320 L",
+      "engine": null,
+      "note": "3RK1-Up on O&M manual SEBU6506, May 1992; the cover does not name the engine",
+      "source": {
+        "title": "Operation & Maintenance Manual SEBU6506, 320 & 320 L Excavators (May 1992), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6506.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "4BK",
+      "appliesTo": "320, 320 L",
+      "engine": null,
+      "note": "4BK1-Up on O&M manual SEBU6506, May 1992; the cover does not name the engine",
+      "source": {
+        "title": "Operation & Maintenance Manual SEBU6506, 320 & 320 L Excavators (May 1992), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6506.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "8LK",
+      "appliesTo": "320, 320 L",
+      "engine": "3066",
+      "note": "8LK1 to last built (Vehicle) on parts manual XEBP7170-02; 8LK1-Up on O&M manual SEBU6537-01 (December 1992)",
+      "source": {
+        "title": "Parts Manual XEBP7170-02, 320 320 L Track-Type Excavators, Powered by 3066 Engine (December 1995), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7170.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "1KL",
+      "appliesTo": "320, 320 L",
+      "engine": "3066",
+      "note": "1KL1 to last built (Vehicle) on parts manual XEBP7170-02; 1KL1-Up on O&M manual SEBU6537-01 (December 1992)",
+      "source": {
+        "title": "Parts Manual XEBP7170-02, 320 320 L Track-Type Excavators, Powered by 3066 Engine (December 1995), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7170.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "9KK",
+      "appliesTo": "320, 320 L & 320 N",
+      "engine": "3066",
+      "note": "9KK1-01358 in parts manual XEBP7183 (320, 320 L); 9KK01359 to last built in XEBP7249",
+      "source": {
+        "title": "Parts Manual XEBP7249-01, 320, 320 L & 320 N Track-Type Excavators, Powered by 3066 Engine (January 1998), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7249.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "2DL",
+      "appliesTo": "320, 320 L & 320 N",
+      "engine": "3066",
+      "note": "2DL1-00213 in parts manual XEBP7183 (320, 320 L); 2DL00214 to last built in XEBP7249",
+      "source": {
+        "title": "Parts Manual XEBP7249-01, 320, 320 L & 320 N Track-Type Excavators, Powered by 3066 Engine (January 1998), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7249.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "1XM",
+      "appliesTo": "320, 320 L & 320 N",
+      "engine": "3066",
+      "note": "1XM1 to last built (Vehicle) in parts manual XEBP7249-01; 1XM1-Up on O&M manual SEBU6656-01 (September 1995)",
+      "source": {
+        "title": "Parts Manual XEBP7249-01, 320, 320 L & 320 N Track-Type Excavators, Powered by 3066 Engine (January 1998), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7249.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "9WG",
+      "appliesTo": "320, 320 L, 320 N & 320 S",
+      "engine": "3116",
+      "note": "9WG1-722 in parts manual SEBP2034 (320, 320 L & 320 N); 9WG723-Up (Machine) in SEBP2199",
+      "source": {
+        "title": "Parts Manual SEBP2199-02, 320, 320 L, 320 N and 320 S Excavators, Powered By 3116 Engine (August 1994), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2199.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "4ZJ",
+      "appliesTo": "320, 320 L, 320 N & 320 S",
+      "engine": "3116",
+      "note": "4ZJ1-459 in parts manual SEBP2034 (320, 320 L & 320 N); 4ZJ460-Up (Machine) in SEBP2199",
+      "source": {
+        "title": "Parts Manual SEBP2199-02, 320, 320 L, 320 N and 320 S Excavators, Powered By 3116 Engine (August 1994), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2199.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "3XK",
+      "appliesTo": "320, 320 L, 320 N & 320 S",
+      "engine": "3116",
+      "note": "3XK1-821 in parts manual SEBP2034 (320, 320 L & 320 N); 3XK822-Up (Machine) in SEBP2199",
+      "source": {
+        "title": "Parts Manual SEBP2199-02, 320, 320 L, 320 N and 320 S Excavators, Powered By 3116 Engine (August 1994), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2199.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "6KM",
+      "appliesTo": "320, 320 L, 320 N & 320 S",
+      "engine": "3116",
+      "note": "6KM1-Up (Machine) in parts manual SEBP2199-02 and O&M manual SEBU6679-03",
+      "source": {
+        "title": "Parts Manual SEBP2199-02, 320, 320 L, 320 N and 320 S Excavators, Powered By 3116 Engine (August 1994), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2199.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "42,150 lbs (19,120 kg), approx.",
+      "si": 19120,
+      "appliesTo": "320 (database entry from 1991)",
+      "source": {
+        "title": "Caterpillar 320 Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320/33105341",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "44,910 lbs (20,370 kg)",
+      "si": 20370,
+      "appliesTo": "320 L",
+      "source": {
+        "title": "Caterpillar 320 L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-l/33851345",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "44,150 lbs (20,050 kg), approx.",
+      "si": 20050,
+      "appliesTo": "320 N",
+      "source": {
+        "title": "Caterpillar 320 N Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-n/34132497",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "128 hp (95.45 kW) flywheel horsepower",
+      "si": 95.45,
+      "appliesTo": "320 L; the same figure is listed for the 320 and 320 N",
+      "source": {
+        "title": "Caterpillar 320 L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-l/33851345",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "dimensions",
+      "label": "Maximum reach (configuration not stated)",
+      "value": "417 in (10.63 m)",
+      "appliesTo": "320 L",
+      "source": {
+        "title": "Caterpillar 320 L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-l/33851345",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Length",
+      "value": "369 in (9.37 m)",
+      "appliesTo": "320 L",
+      "source": {
+        "title": "Caterpillar 320 L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-l/33851345",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Height",
+      "value": "115 in (2.93 m)",
+      "appliesTo": "320 L",
+      "source": {
+        "title": "Caterpillar 320 L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-l/33851345",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Width",
+      "value": "110 in (2.80 m)",
+      "appliesTo": "320",
+      "source": {
+        "title": "Caterpillar 320 Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320/33105341",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Width",
+      "value": "125 in (3.18 m)",
+      "appliesTo": "320 L",
+      "source": {
+        "title": "Caterpillar 320 L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-l/33851345",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Width",
+      "value": "102 in (2.59 m)",
+      "appliesTo": "320 N",
+      "source": {
+        "title": "Caterpillar 320 N Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-n/34132497",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "87 in (2.20 m)",
+      "appliesTo": "320",
+      "source": {
+        "title": "Caterpillar 320 Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320/33105341",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "94 in (2.38 m)",
+      "appliesTo": "320 L",
+      "source": {
+        "title": "Caterpillar 320 L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-l/33851345",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "78 in (1.90 m)",
+      "appliesTo": "320 N",
+      "source": {
+        "title": "Caterpillar 320 N Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320-n/34132497",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [],
+  "dataGaps": [
+    "No Caterpillar specification sheet for the first-generation 320 was available, so weights, power and dimensions come from the Construction Equipment Guide database, not from Caterpillar.",
+    "No genuine Cat part numbers are listed here: no Caterpillar or Cat dealer source tying filter, undercarriage or GET numbers to these serial number prefixes was found. Confirm parts with the full serial number.",
+    "Caterpillar manual covers name the engine per prefix group (3116 or 3066), but no source gives engine ratings, displacement or emission data for this generation.",
+    "Manual covers list several arrangements per prefix (320, 320 L, 320 N, 320 S) without saying which arrangement each prefix belongs to. The engine fitted to prefixes 3RK and 4BK is not stated.",
+    "Construction Equipment Guide lists further prefixes (8LG, 7GJ, 3XM, 8HJ, 4JM) that could not be confirmed in Caterpillar literature, so they are not included.",
+    "Caterpillar states no production years. The years shown come from the Construction Equipment Guide database (1991 for the 320, 1996 for the 320B); the oldest Caterpillar manual found is dated May 1992."
+  ],
+  "summary": "The first-generation Cat® 320 is a 20-tonne class hydraulic excavator built from about 1991 to 1996 and sold as 320, 320 L, 320 N and 320 S. Depending on serial number prefix it was powered by a Cat 3116 or a Cat 3066 diesel engine. MEK Parts supplies genuine Cat parts for it, quoted against the machine's serial number.",
+  "intro": "The original Cat® 320, without a series letter, opened the 320 line. The Construction Equipment Guide database starts its 320 data in 1991; Caterpillar's earliest dated literature found is an Operation and Maintenance Manual from May 1992 covering the 320 and 320 L, followed by a parts manual in June 1992 for machines powered by the Cat 3116 engine. A second group of serial number prefixes (8LK, 1KL, later 9KK, 2DL and 1XM) was documented with the Cat 3066 engine, and by August 1994 a further 3116-engined group (9WG, 4ZJ, 3XK, 6KM) was listed as 320, 320 L, 320 N and 320 S. Arrangements differ mainly in undercarriage: Construction Equipment Guide lists track gauges of 2.20 m for the 320, 2.38 m for the 320 L and 1.90 m for the 320 N. The 320B followed; the same database starts its 320B data in 1996. For parts, the serial number prefix is the deciding detail, because engine family and manual set change from one prefix group to the next.",
+  "faqs": [
+    {
+      "q": "What engine is in the first Cat 320 excavator?",
+      "a": "It depends on the serial number prefix. Caterpillar parts manuals name the Cat 3116 engine for prefixes 7WK, 1TL, 9WG, 4ZJ, 3XK and 6KM, and the Cat 3066 engine for prefixes 8LK, 1KL, 9KK, 2DL and 1XM. The engine for prefixes 3RK and 4BK is not stated on the manual cover."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 320 L (first generation) have?",
+      "a": "Caterpillar manuals list 7WK, 1TL, 3RK, 4BK, 8LK, 1KL, 9KK, 2DL, 1XM, 9WG, 4ZJ, 3XK and 6KM for the first-generation 320 and its arrangements. The covers name several arrangements per manual, so they do not show which prefix is a 320 L and which a 320 or 320 N."
+    },
+    {
+      "q": "When was the Cat 320 introduced?",
+      "a": "Caterpillar does not publish a launch date in the sources checked. The Construction Equipment Guide database lists the model from 1991, and the earliest dated Caterpillar manuals for the 320 and 320 L are from May and June 1992."
+    },
+    {
+      "q": "What replaced the original Cat 320?",
+      "a": "The 320B followed it. The Construction Equipment Guide database starts its 320B data in 1996 and lists it with a Cat 3066T or 3116T engine depending on where the machine was sourced."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for an old 320 or 320 L?",
+      "a": "Yes, for the whole 320 line. Engine and manual set change with the serial number prefix, so send the full serial number with your request. Price, availability and lead time are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 320 L First Generation: Serial Prefixes, Engines",
+    "description": "First-generation Cat 320, 320 L, 320 N and 320 S: serial number prefixes and 3116 or 3066 engine by prefix, from Caterpillar manuals. Request a quote."
+  },
+  "lastReviewed": "2026-12"
+}

@@ -1,0 +1,1012 @@
+{
+  "slug": "966-gc",
+  "family": "cat-966",
+  "machineType": "wheel-loaders",
+  "designation": "966 GC",
+  "fullName": "Cat 966 GC Wheel Loader",
+  "generation": "GC",
+  "order": 80,
+  "aliases": [
+    "966GC",
+    "966 GC",
+    "CAT 966 GC",
+    "CAT 966GC",
+    "966-GC"
+  ],
+  "status": "current",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": true,
+    "certainty": "unknown",
+    "basis": "No source gives a launch date for the 966 GC. The earliest dated Caterpillar document used here is the Parts Reference Guide of July 2020, and a Cat dealer still lists the machine as new equipment.",
+    "sources": [
+      {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "966 GC Wheel Loader",
+        "publisher": "NMC Cat (Cat dealer)",
+        "url": "https://nmccat.com/products/new-equipment/wheel-loaders/966-gc-wheel-loader/",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "Tier 3 / Stage IIIA equivalent",
+      "text": "C9.3B rated 196 kW net at 2,200 rpm, meeting Brazil MAR-1, equivalent to Tier 3 and Stage IIIA.",
+      "region": "Africa-Middle East, Eurasia, South America excluding Chile, Australia-New Zealand, parts of Asia (spec sheet build 01B)",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Tier 4 Final / Stage V",
+      "text": "C9.3B rated 292 hp net at 1,600 rpm (ISO 9249), listed by a North American Cat dealer.",
+      "region": null,
+      "source": {
+        "title": "966 GC Wheel Loader",
+        "publisher": "NMC Cat (Cat dealer)",
+        "url": "https://nmccat.com/products/new-equipment/wheel-loaders/966-gc-wheel-loader/",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "power": "196 kW (263 hp) net at 2,200 rpm, ISO 9249:2007 / SAE J1349:2011",
+      "displacement": "9.30 L (568 in³)",
+      "emissions": "Brazil MAR-1, equivalent to U.S. EPA Tier 3 and EU Stage IIIA",
+      "appliesTo": "Spec sheet AEXQ2901-01 (4-2023)",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "power": "292 hp net at 1,600 rpm, ISO 9249:2007 / SAE J1349:2011",
+      "displacement": null,
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V, China Nonroad Stage IV, Japan 2014",
+      "appliesTo": "Dealer specification page (North America)",
+      "source": {
+        "title": "966 GC Wheel Loader",
+        "publisher": "NMC Cat (Cat dealer)",
+        "url": "https://nmccat.com/products/new-equipment/wheel-loaders/966-gc-wheel-loader/",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "SGW",
+      "appliesTo": "966 GC",
+      "engine": null,
+      "note": "Only prefix listed in the 2020 Parts Reference Guide (planned maintenance kits - SGW)",
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "21 577 kg (47,569 lb)",
+      "si": 21577,
+      "appliesTo": "Triangle 26.5R25 L3 tires, open differentials, 4.0 m³ general purpose bucket with BOCE",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "196 kW (263 hp) at 2,200 rpm, ISO 9249",
+      "si": 196,
+      "appliesTo": "Tier 3 / Stage IIIA equivalent version",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "223 kW (299 hp) at 2,200 rpm, SAE J1995",
+      "si": 223,
+      "appliesTo": "Tier 3 / Stage IIIA equivalent version",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "9.30 L (568 in³)",
+      "si": 9.3,
+      "appliesTo": null,
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "3.2-7.1 m³ (4.25-9.25 yd³)",
+      "si": 7.1,
+      "appliesTo": "Bucket range; si is the largest bucket",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "13 594 kg (29,970 lb), full 38° turn, with tire deflection",
+      "si": 13594,
+      "appliesTo": "Configuration as defined for operating weight",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "164 kN (36,869 lbf)",
+      "si": 164,
+      "appliesTo": "Configuration as defined for operating weight",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "34.8 km/h (21.6 mph), forward 4",
+      "si": 34.8,
+      "appliesTo": "26.5R25 tires",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "320 L/min (85 gal/min) at 2,275 rpm",
+      "si": 320,
+      "appliesTo": "Implement system",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "27 900 kPa (4,047 psi) at 50 L/min",
+      "si": 27900,
+      "appliesTo": "Implement system maximum operating pressure",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "320 L (84.5 gal)",
+      "si": 320,
+      "appliesTo": null,
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "115 mm × 149 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine power at 2,200 rpm, ISO 14396",
+      "value": "219 kW (294 hp)",
+      "appliesTo": "Tier 3 / Stage IIIA equivalent version",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net torque at 1,100 rpm",
+      "value": "1679 N·m (1,238 lbf-ft)",
+      "appliesTo": "Tier 3 / Stage IIIA equivalent version",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, full 38° turn, no tire deflection",
+      "value": "14 568 kg (32,117 lb)",
+      "appliesTo": "Configuration as defined for operating weight",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Hydraulic cycle time: raise / dump / lower",
+      "value": "6.5 / 2.7 / 2.8 s",
+      "appliesTo": null,
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Optional 3rd function maximum flow",
+      "value": "320 L/min (85 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Optional 3rd function maximum pressure at 20 L/min",
+      "value": "23 500 kPa (3,408 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Forward speeds, gears 1 / 2 / 3",
+      "value": "6.4 / 12.1 / 21.0 km/h",
+      "appliesTo": "26.5R25 tires",
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight (Tier 4 Final dealer listing)",
+      "value": "48,018 lb",
+      "appliesTo": "4.0 m³ (5.2 yd³) general purpose bucket with BOCE",
+      "source": {
+        "title": "966 GC Wheel Loader",
+        "publisher": "NMC Cat (Cat dealer)",
+        "url": "https://nmccat.com/products/new-equipment/wheel-loaders/966-gc-wheel-loader/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "53 L (14.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "25 L (6.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "55 L (14.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, front / rear",
+      "value": "57 / 57 L (15.1 / 15.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "120 L (31.7 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 GC Wheel Loader Technical Specifications (AEXQ2901-01, 4-2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200618-7ec5c-809e9",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic oil per change",
+      "value": "206 L (TDTO), every 3,000 hours",
+      "appliesTo": "Prefix SGW",
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "328-3655",
+      "name": "Transmission oil filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 250 hours, then every 500 service hours",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": "The guide prints '(UHE 338-3540)' next to this number.",
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0483",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": "The guide gives 25 L of DEO-ULS per oil change.",
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0481",
+      "name": "Primary fuel filter (water separator)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0480",
+      "name": "Secondary fuel filter element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": "2",
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "126-1818",
+      "name": "Hydraulic system filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-7735",
+      "name": "Fuel tank cap filter element",
+      "position": "Fuel tank cap filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2,000 service hours",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "312-2684",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2,000 service hours",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "450-6492",
+      "name": "Refrigerant dryer",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5,000 service hours",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-3818",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-3819",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "290-2288",
+      "name": "Cab fresh air filter",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "290-2287",
+      "name": "Cab recirculation filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "374-8491",
+      "name": "Serpentine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "153-5700",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": "2",
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-3561",
+      "name": "Engine thermostat",
+      "position": "Thermostat",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "966 GC prefix SGW",
+      "prefixes": [
+        "SGW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "557-9567",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 966 GC in the Parts Reference Guide; the repair table names no prefix (the guide's maintenance kits cover SGW)",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "490-5709",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 966 GC in the Parts Reference Guide; the repair table names no prefix (the guide's maintenance kits cover SGW)",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "559-0877",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 966 GC in the Parts Reference Guide; the repair table names no prefix (the guide's maintenance kits cover SGW)",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "510-1695",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 966 GC in the Parts Reference Guide; the repair table names no prefix (the guide's maintenance kits cover SGW)",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5081",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 966 GC in the Parts Reference Guide; the repair table names no prefix (the guide's maintenance kits cover SGW)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-0958 alongside it.",
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "349-6536",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 966 GC in the Parts Reference Guide; the repair table names no prefix (the guide's maintenance kits cover SGW)",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "241-8686",
+      "name": "Powertrain oil pump",
+      "position": "Powertrain oil pump",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the 966 GC in the Parts Reference Guide; the repair table names no prefix (the guide's maintenance kits cover SGW)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-6493 alongside it.",
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3991",
+      "name": "Cat Advansys tip, heavy abrasion",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common ground engaging tool listed for the 966 GC in the Parts Reference Guide; no prefix or bucket named",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3990",
+      "name": "Cat Advansys tip, heavy penetration",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common ground engaging tool listed for the 966 GC in the Parts Reference Guide; no prefix or bucket named",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3996",
+      "name": "Cat Advansys tip, heavy duty",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common ground engaging tool listed for the 966 GC in the Parts Reference Guide; no prefix or bucket named",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3994",
+      "name": "Cat Advansys tip, general purpose",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common ground engaging tool listed for the 966 GC in the Parts Reference Guide; no prefix or bucket named",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966 GC Wheel Loader Parts Reference Guide (AEXQ3089, July 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220308-ca193-7b8af",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "No source gives a launch date for the 966 GC, so production years are not given.",
+    "The Parts Reference Guide covers prefix SGW only; whether the Tier 4 Final / Stage V version uses other prefixes is not documented in the sources used here.",
+    "Specifications on this page come from the Tier 3 equivalent spec sheet AEXQ2901-01; the Tier 4 Final version is rated at 1,600 rpm and differs.",
+    "The guide prints '(UHE 338-3540)' beside transmission filter 328-3655 without explaining it; no replacement relationship is assumed here."
+  ],
+  "summary": "The Cat® 966 GC is a medium wheel loader that Caterpillar sells alongside the main 966 line. It is powered by a Cat C9.3B engine, rated 196 kW net in the Tier 3 equivalent version, and a Tier 4 Final / Stage V version is also listed. MEK Parts supplies genuine Cat parts for the 966 GC, including the filters listed here for prefix SGW and the engine parts and Advansys tips in its Parts Reference Guide.",
+  "intro": "The Cat® 966 GC is sold under its own designation alongside the 966 rather than as a successor in the lettered line, and none of the sources used here dates its launch. Caterpillar's technical specifications AEXQ2901-01 describe a Cat C9.3B rated 196 kW net at 2,200 rpm, meeting Brazil MAR-1 and equivalent to Tier 3 and Stage IIIA, with 21 577 kg operating weight, 13 594 kg static tipping load at full 38° turn and 164 kN breakout force. That version is issued for Africa and the Middle East, Eurasia, South America excluding Chile, Australia-New Zealand and parts of Asia. A North American Cat dealer lists a Tier 4 Final / Stage V version rated 292 hp net at 1,600 rpm. Caterpillar's Parts Reference Guide of July 2020 lists serial prefix SGW, with engine oil, fuel and hydraulic filters on a 500-hour interval, tank breathers at 2,000 hours and hydraulic oil at 3,000 hours.",
+  "faqs": [
+    {
+      "q": "What engine is in the Cat 966 GC?",
+      "a": "The 966 GC uses a Cat C9.3B with 9.30 L displacement. The Tier 3 equivalent version is rated 196 kW (263 hp) net at 2,200 rpm; a North American dealer lists a Tier 4 Final / Stage V version at 292 hp net at 1,600 rpm."
+    },
+    {
+      "q": "Which serial number prefix does the Cat 966 GC have?",
+      "a": "Caterpillar's 2020 Parts Reference Guide lists SGW for the 966 GC. Further prefixes, for example for the Tier 4 Final version, are not documented in the sources used here."
+    },
+    {
+      "q": "Which filters does a 966 GC need at 500 hours?",
+      "a": "For prefix SGW the Parts Reference Guide lists engine oil filter 500-0483, primary fuel filter 500-0481, two secondary fuel filters 500-0480, transmission filter 328-3655 and hydraulic filter 126-1818 every 500 hours."
+    },
+    {
+      "q": "Is the 966 GC the same as the 966?",
+      "a": "No. Both use a C9.3B engine, but Caterpillar's spec sheets give the 966 GC lower figures: 196 kW net and 21 577 kg against 226 kW and 23 196 kg for the Tier 3 equivalent 966. Many service parts differ, so order by serial number."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 966 GC?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 966 GC, quoted per request. Send the part number or the full serial number. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 966 GC Wheel Loader: Specs, Prefix SGW, Parts",
+    "description": "Cat 966 GC wheel loader: C9.3B engine, specifications, serial prefix SGW and genuine Cat filter, engine and tip part numbers. Request a quote."
+  },
+  "lastReviewed": "2026-12"
+}

@@ -1,0 +1,2044 @@
+{
+  "slug": "d8t",
+  "family": "cat-d8",
+  "machineType": "dozers",
+  "designation": "D8T",
+  "fullName": "Cat D8T Track-Type Tractor",
+  "generation": "T Series",
+  "order": 50,
+  "aliases": [
+    "D8 T",
+    "CAT D8T",
+    "Cat D 8 T",
+    "D8T LGP",
+    "D8T WH",
+    "D8T dozer"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "No production years from Caterpillar are documented in the sources used. The earliest D8T literature used here is specalog AEHQ5590-01 of April 2007, catpublications.com tags D8T parts manuals as 2005 Tier 3 and 2014 Tier 4 Final models, and Caterpillar's later D8 brochure says the D8T was renamed D8.",
+    "sources": [
+      {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Parts Manual D8T Track-Type Tractor, SEBP7213-23 (June 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP7213.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "D8 Track-Type Tractor product brochure, AEXQ3318-01 (Build 21B, Japan)",
+        "publisher": "Caterpillar (hosted by Mantrac)",
+        "url": "https://www.mantracgroup.com/media/xwzjfq1k/aexq3318-00.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": {
+    "designation": "D8",
+    "slug": "d8-next-gen"
+  },
+  "variants": [
+    {
+      "name": "D8T LGP",
+      "text": "Low ground pressure version; the 2015 specalog lists 37 420 kg and 965 mm shoes.",
+      "region": null,
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D8T Tier 4 Final",
+      "text": "C15 ACERT for U.S. EPA Tier 4 Final, EU Stage IV, Japan 2014 and Korea Tier 4 Final, with DEF tank.",
+      "region": "North America, Europe, Japan, Korea (emission standards named in the specalog)",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C15 ACERT",
+      "engineSlug": "c15",
+      "power": "231 kW (310 hp) net, ISO 9249 / EU 80/1269, at 1,850 rpm",
+      "displacement": "15.2 L (928 in³)",
+      "emissions": "U.S. EPA Tier 3 / EU Stage IIIa",
+      "appliesTo": "D8T specalog AEHQ5590-01 (4-07)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C15 ACERT",
+      "engineSlug": "c15",
+      "power": "233 kW (312 hp) net rated; 252 kW (335 hp) net maximum, ISO 9249/SAE J1349",
+      "displacement": "15.2 L (928 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage IV / Japan 2014 / Korea Tier 4 Final",
+      "appliesTo": "D8T specalog AEHQ7251-02 (07-2015)",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "J8B",
+      "appliesTo": "D8T",
+      "engine": "C15 (engine prefixes LHX, TXG)",
+      "note": "J8B1-Up (Machine); parts manual SEBP4195-76, tagged D8T 2005 Tier 3 Global",
+      "source": {
+        "title": "Parts Manual D8T Track-Type Tractor, SEBP4195-76 (May 2013), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP4195.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "KPZ",
+      "appliesTo": "D8T",
+      "engine": "C15 (engine prefixes LHX, TXG)",
+      "note": "KPZ1-UP (Machine); parts manual SEBP3654-153",
+      "source": {
+        "title": "Parts Manual D8T Track-Type Tractor, SEBP3654-153 (January 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP3654.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MLN",
+      "appliesTo": "D8T",
+      "engine": "C15 (engine prefixes L4X, TXL)",
+      "note": "MLN1-UP (Machine); parts manual SEBP5088-51",
+      "source": {
+        "title": "Parts Manual D8T Track-Type Tractor, SEBP5088-51 (May 2018), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5088.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FCT",
+      "appliesTo": "D8T",
+      "engine": "C15 (engine prefixes L4X, TXL)",
+      "note": "FCT1-Up (Machine); parts manual SEBP5805-18",
+      "source": {
+        "title": "Parts Manual D8T Track-Type Tractor, SEBP5805-18 (October 2013), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5805.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FMC",
+      "appliesTo": "D8T",
+      "engine": "C15 (engine prefix ENG)",
+      "note": "FMC1-UP (Machine); parts manual SEBP7213-23, tagged D8T 2014 Tier 4 Final North America",
+      "source": {
+        "title": "Parts Manual D8T Track-Type Tractor, SEBP7213-23 (June 2017), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP7213.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MB8",
+      "appliesTo": "D8T",
+      "engine": null,
+      "note": "Listed in the 2020 D8T Parts Reference Guide; not on any parts manual cover used here",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JJ5",
+      "appliesTo": "D8T",
+      "engine": null,
+      "note": "Listed in the 2020 D8T Parts Reference Guide; not on any parts manual cover used here",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AW4",
+      "appliesTo": "D8T",
+      "engine": null,
+      "note": "Listed in the 2020 D8T Parts Reference Guide; not on any parts manual cover used here; its parts differ from all other D8T prefixes in the guide",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "38 488 kg (84,850 lb)",
+      "si": 38488,
+      "appliesTo": "SU blade, single-shank ripper, 560 mm MS shoes, Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "39 420 kg (86,900 lb)",
+      "si": 39420,
+      "appliesTo": "Standard, SU blade, single-shank ripper, 610 mm MS shoes, Tier 4 Final (AEHQ7251-02)",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "37 420 kg (82,496 lb)",
+      "si": 37420,
+      "appliesTo": "LGP, SU blade, 965 mm MS shoes, Tier 4 Final (AEHQ7251-02)",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "231 kW (310 hp), ISO 9249",
+      "si": 231,
+      "appliesTo": "C15 ACERT Tier 3, at 1,850 rpm (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "233 kW (312 hp), rated, ISO 9249/SAE J1349",
+      "si": 233,
+      "appliesTo": "C15 ACERT Tier 4 Final; 252 kW maximum (AEHQ7251-02)",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "259 kW (347 hp)",
+      "si": 259,
+      "appliesTo": "C15 ACERT Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "15.2 L (928 in³)",
+      "si": 15.2,
+      "appliesTo": "C15 ACERT",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "8.7 m³ (11.4 yd³), SAE J1265",
+      "si": 8.7,
+      "appliesTo": "8SU blade, Tier 3 machine (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "11.7 m³ (15.3 yd³), SAE J1265",
+      "si": 11.7,
+      "appliesTo": "8U blade, Tier 3 machine (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3940 mm (12.9 ft) over end bits",
+      "si": 3940,
+      "appliesTo": "8SU blade, Tier 3 machine (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "4267 mm (14 ft) over end bits",
+      "si": 4267,
+      "appliesTo": "8U blade, Tier 3 machine (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "14.2 km/h (8.8 mph)",
+      "si": 14.2,
+      "appliesTo": "Third gear reverse; third forward 10.6 km/h (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "226 L/min (60 gal/min)",
+      "si": 226,
+      "appliesTo": "Implement pump at 1,850 rpm and 6895 kPa (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "24 100 kPa (3,500 psi)",
+      "si": 24100,
+      "appliesTo": "Bulldozer relief valve setting (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "643 L (170 gal)",
+      "si": 643,
+      "appliesTo": "Tier 3 machine (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "627 L (165 gal)",
+      "si": 627,
+      "appliesTo": "Tier 4 Final machine, plus 24 L DEF tank (AEHQ7251-02)",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "137 mm (5.4 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "172 mm (6.75 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, SAE J1349",
+      "value": "229 kW (307 hp)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No derating up to 3658 m (12,000 ft)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Gross power, SAE J1995 (maximum)",
+      "value": "271 kW (363 hp)",
+      "appliesTo": "Tier 4 Final (AEHQ7251-02)",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight",
+      "value": "29 553 kg (65,152 lb)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, multi-shank ripper",
+      "value": "39 280 kg (86,597 lb)",
+      "appliesTo": "SU blade, Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, 8U blade",
+      "value": "39 051 kg (86,093 lb)",
+      "appliesTo": "Single-shank ripper, Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "8A angle blade capacity",
+      "value": "4.7 m³ (6.1 yd³)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "8A angle blade width",
+      "value": "4990 mm (16.3 ft)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "8SU blade capacity",
+      "value": "8.6 m³ (11.3 yd³)",
+      "appliesTo": "Tier 4 Final (AEHQ7251-02)",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "8SU blade width over end bits",
+      "value": "3931 mm (12.9 ft)",
+      "appliesTo": "Tier 4 Final (AEHQ7251-02)",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "8SU LGP blade capacity",
+      "value": "9.9 m³ (12.9 yd³)",
+      "appliesTo": "D8T LGP, Tier 4 Final (AEHQ7251-02)",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Single-shank ripper, maximum penetration",
+      "value": "1130 mm (44.4 in)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Single-shank ripper, pry-out force",
+      "value": "222.7 kN (50,070 lb)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Electronically controlled power shift, 3 forward / 3 reverse",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoe type and width",
+      "value": "Moderate service, 560 mm (22 in)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoes per side",
+      "value": "44",
+      "appliesTo": null,
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track rollers per side",
+      "value": "8",
+      "appliesTo": null,
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Carrier rollers",
+      "value": "1 per side (optional)",
+      "appliesTo": null,
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track pitch",
+      "value": "216 mm (8.5 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "2082 mm (82 in)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Length of track on ground",
+      "value": "3207 mm (10.5 ft)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Steering pump output",
+      "value": "276 L/min (73 gal/min)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Steering relief pressure",
+      "value": "39 200 kPa (5,700 psi)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "77 L (20.3 gal)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase with filters",
+      "value": "38 L (10 gal)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Power train",
+      "value": "155 L (41 gal)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drives (each)",
+      "value": "12.5 L (3.3 gal)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Roller frames (each)",
+      "value": "65 L (17.2 gal)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Pivot shaft compartment",
+      "value": "40 L (10.6 gal)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "75 L (19.8 gal)",
+      "appliesTo": "Tier 3 (AEHQ5590-01)",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "24 L (6.3 gal)",
+      "appliesTo": "Tier 4 Final (AEHQ7251-02)",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C15 engine instead of the 3406 family",
+      "text": "D8T parts manuals name the C15 engine, while D8R manuals name the 3406, 3406C and 3406E.",
+      "source": {
+        "title": "Parts Manual D8T Track-Type Tractor, SEBP4195-76 (May 2013), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP4195.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Tier 3 / Stage IIIa emissions with ACERT",
+      "text": "The 2007 specalog states that ACERT Technology lets the C15 meet U.S. EPA Tier 3 and EU Stage IIIa.",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "ADEM A4 engine controller",
+      "text": "The specalog lists an ADEM A4 electronic control module for fuel delivery and constant net horsepower.",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Electro-hydraulic implement controls",
+      "text": "The specalog describes electro-hydraulic dozer and ripper controls and one-hand steering and gear selection.",
+      "source": {
+        "title": "D8T Track-Type Tractor specalog AEHQ5590-01 (4-07)",
+        "publisher": "Caterpillar (hosted by plmcat.com)",
+        "url": "https://www.plmcat.com/docs/default-source/track-type-tractors/d8t-brochure-in-english.pdf?sfvrsn=0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Tier 4 Final version with DEF",
+      "text": "The 2015 specalog lists a Tier 4 Final C15 ACERT with a 24 L diesel exhaust fluid tank.",
+      "source": {
+        "title": "Specalog for D8T Track-Type Tractor, AEHQ7251-02 (07-2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10215396",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8T prefixes MLN, FCT, FMC, MB8, JJ5",
+      "prefixes": [
+        "MLN",
+        "FCT",
+        "FMC",
+        "MB8",
+        "JJ5"
+      ],
+      "supersession": [],
+      "note": "For MB8 and JJ5 the guide marks 1R-1808 as high efficiency (HE) and 1R-0716 as standard.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0716",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8T prefixes J8B, MB8, JJ5",
+      "prefixes": [
+        "J8B",
+        "MB8",
+        "JJ5"
+      ],
+      "supersession": [],
+      "note": "Marked standard (STD) for MB8 and JJ5. No engine oil filter is printed in the KPZ row.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0483",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8T prefix AW4",
+      "prefixes": [
+        "AW4"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1643",
+      "name": "Fuel/water separator filter",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8T prefixes MLN, FCT, FMC",
+      "prefixes": [
+        "MLN",
+        "FCT",
+        "FMC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator filter",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8T prefix J8B",
+      "prefixes": [
+        "J8B"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0749",
+      "name": "Fuel filter",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8T prefixes MLN, FCT, FMC",
+      "prefixes": [
+        "MLN",
+        "FCT",
+        "FMC"
+      ],
+      "supersession": [],
+      "note": "Printed in the 'Filter Assembly' column of the fuel filter group, quantity (6).",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "337-5270",
+      "name": "Transmission oil filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8T prefixes MLN, FCT",
+      "prefixes": [
+        "MLN",
+        "FCT"
+      ],
+      "supersession": [],
+      "note": "Printed under 'Transmission Oil Filter', column 'Filter Element', quantity (3).",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8876",
+      "name": "Transmission oil filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8T prefixes J8B, KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": "Column heading reads 'S/N J8B 1-1425 Filter Element'.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "328-3655",
+      "name": "Transmission oil filter assembly",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8T prefixes J8B, KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": "Column heading reads 'S/N J8B 1914-UP Filter Assembly'. The guide does not cover J8B 1426-1913.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0777",
+      "name": "Hydraulic case drain filter",
+      "position": "Hydraulic case drain filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8T prefixes MLN, FCT, J8B",
+      "prefixes": [
+        "MLN",
+        "FCT",
+        "J8B"
+      ],
+      "supersession": [],
+      "note": "Case drain cover seal 5H-6733 and O-ring 2H-6124 listed for FCT and J8B.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6506",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (PM kit C)",
+      "quantity": null,
+      "scope": "D8T prefixes MLN, FCT, FMC",
+      "prefixes": [
+        "MLN",
+        "FCT",
+        "FMC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "126-1813",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit D)",
+      "quantity": null,
+      "scope": "D8T prefixes J8B, KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Steering charge oil filter",
+      "position": "Steering / brake filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "D8T prefix J8B",
+      "prefixes": [
+        "J8B"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "396-2122",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed",
+      "quantity": null,
+      "scope": "D8T prefixes MLN, FCT",
+      "prefixes": [
+        "MLN",
+        "FCT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "420-5282",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed",
+      "quantity": null,
+      "scope": "D8T prefix FMC",
+      "prefixes": [
+        "FMC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2505",
+      "name": "Engine air filter element assembly",
+      "position": "Engine air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit D)",
+      "quantity": "(2)",
+      "scope": "D8T prefixes J8B, KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": "Kit D prints (2) 6I-2506 and (2) 6I-2505 in one 'Filter Element Assembly' cell without naming primary or secondary.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "331-8111",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As needed",
+      "quantity": null,
+      "scope": "D8T prefixes MLN, FCT, FMC",
+      "prefixes": [
+        "MLN",
+        "FCT",
+        "FMC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2506",
+      "name": "Engine air filter element assembly",
+      "position": "Engine air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit D)",
+      "quantity": "(2)",
+      "scope": "D8T prefixes J8B, KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": "Kit D prints (2) 6I-2506 and (2) 6I-2505 in one 'Filter Element Assembly' cell without naming primary or secondary.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3E-3535",
+      "name": "Air conditioning receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit D)",
+      "quantity": null,
+      "scope": "D8T prefixes J8B, KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "320-0562",
+      "name": "Air conditioning receiver dryer assembly",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 6000 service hours (PM kit F)",
+      "quantity": null,
+      "scope": "D8T prefixes MLN, FCT",
+      "prefixes": [
+        "MLN",
+        "FCT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-4193",
+      "name": "End bit, right hand (general duty, 30 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8 semi-universal blades, general duty; the guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Left hand 8E-4194; marked 'equipped from factory', group 7T-5558.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-4194",
+      "name": "End bit, left hand (general duty, 30 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8 semi-universal blades, general duty; the guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6Y-5540",
+      "name": "Cutting edge, end (28 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "D8 semi-universal blades, general duty; the guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-6381",
+      "name": "Cutting edge, centre (28 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8 semi-universal blades, general duty; the guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-6378",
+      "name": "Cutting edge, end (28 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "D8 universal blades, general duty; the guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-5232",
+      "name": "Cutting edge, centre (28 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "D8 universal blades, general duty; the guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-2451",
+      "name": "Ripper tip, short centerline (R450)",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D8N, D8R and D8T, R450 tip size; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-2452",
+      "name": "Ripper tip, intermediate centerline (R450)",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D8N, D8R and D8T, R450 tip size; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "114-0453",
+      "name": "Ripper tip, long centerline (R450)",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D8N, D8R and D8T, R450 tip size; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-5452",
+      "name": "Ripper tip, intermediate penetration (R450)",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D8N, D8R and D8T, R450 tip size; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Short penetration tip 4T-5451.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "380-1209",
+      "name": "Ripper tip, intermediate centerline (CR450 CapSure)",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D8N, D8R and D8T, R450/CR450 tip size; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "CapSure pin kit 380-1211.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "272-6009",
+      "name": "Link assembly, heavy duty, 44 sections",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8T guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "391-3968",
+      "name": "Link assembly, general duty, 44 sections",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8T guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "246-0775",
+      "name": "Track roller, single flange, heavy duty",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8T guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide prints the same number in the carrier roller column.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "246-0779",
+      "name": "Track roller, double flange, heavy duty",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8T guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "314-5462",
+      "name": "Sprocket segment, tough steel, 5 teeth, heavy duty",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the D8T guide's undercarriage table; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "278-2363",
+      "name": "Sprocket segment",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes J8B, KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": "Listed under 'Sprocket Segment Replace Each' with nut 7H-3608, bolt 5P-7665 and washer 6V-5841.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "111-1730",
+      "name": "Front idler, large diameter, heavy duty",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes J8B, KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": "Also in the general undercarriage table as heavy-duty front idler; rear idler 111-1729.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6V-1723",
+      "name": "Track shoe bolt",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes J8B, KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7G-6442",
+      "name": "Track shoe nut",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes J8B, KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "450-0542",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes MLN, FCT",
+      "prefixes": [
+        "MLN",
+        "FCT"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-9352 listed alongside.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "483-0845",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes MB8, JJ5",
+      "prefixes": [
+        "MB8",
+        "JJ5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "450-0528",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefix AW4",
+      "prefixes": [
+        "AW4"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "355-6110",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes MB8, JJ5",
+      "prefixes": [
+        "MB8",
+        "JJ5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "371-8891",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefix AW4",
+      "prefixes": [
+        "AW4"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-3455 listed alongside.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "352-0211",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes MB8, JJ5",
+      "prefixes": [
+        "MB8",
+        "JJ5"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 10R-0484 listed alongside.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "366-0168",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefix AW4",
+      "prefixes": [
+        "AW4"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-0952 listed alongside.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "249-0313",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes MB8, JJ5, J8B, KPZ",
+      "prefixes": [
+        "MB8",
+        "JJ5",
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "272-1889",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefix AW4",
+      "prefixes": [
+        "AW4"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-0053 listed alongside.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "349-6530",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes MB8, JJ5, AW4",
+      "prefixes": [
+        "MB8",
+        "JJ5",
+        "AW4"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-1312 listed alongside.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "336-5750",
+      "name": "Final drive",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes MB8, JJ5, AW4",
+      "prefixes": [
+        "MB8",
+        "JJ5",
+        "AW4"
+      ],
+      "supersession": [],
+      "note": "Printed without dash (3365750); marked 'Std' for AW4. Cat Reman 0R-2310 listed alongside.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "244-2050",
+      "name": "Hydraulic cylinder seal kit (ripper tilt cylinder)",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8T prefixes J8B, KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": "Listed as Kit-Hyd Cylinder Seal under ripper tilt cylinder reseal.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar does not publish D8T production years; the catalogue tags of 2005 and 2014 are model-year labels, not confirmed launch dates.",
+    "None of the sources used here states which model the D8T replaced, so no predecessor is named.",
+    "Prefixes MB8, JJ5 and AW4 come only from the 2020 Parts Reference Guide. AW4 uses newer numbers than all other D8T prefixes; whether it is the machine later sold as D8 is not documented.",
+    "In the guide's maintenance table the lower rows for MB8, JJ5 and AW4 are visibly shifted (part numbers in oil volume columns), so their fuel, steering, power train, breather, air and AC filter entries are left out.",
+    "The guide's maintenance table leaves many cells empty, for example no engine oil filter for KPZ. A blank cell is not a statement that a part does not fit.",
+    "For J8B the guide splits the transmission filter at serial 1425 and 1914, so J8B 1426 to 1913 is not covered.",
+    "Cab air filter numbers are not listed because the guide prints two columns both headed 'Recirculation'.",
+    "Undercarriage and GET tables in the guide have no machine prefix split. GET is listed by blade serial number and applies to D8R, D8T and D8."
+  ],
+  "summary": "The Cat® D8T is the T Series track-type tractor of the D8 line, later renamed D8. It is powered by a Cat C15 ACERT engine, rated 231 kW (310 hp) net in the Tier 3 specalog of 2007. MEK Parts supplies genuine Cat parts for the D8T, including the filters, ground engaging tools, undercarriage and engine components listed here by serial number prefix.",
+  "intro": "The Cat® D8T has a C15 engine, where D8R manuals name the 3406 family. The April 2007 specalog AEHQ5590-01 lists the C15 ACERT at 231 kW (310 hp) net for U.S. EPA Tier 3 and EU Stage IIIa, an ADEM A4 controller, electro-hydraulic implement controls and a three-speed power shift transmission. It gives 38 488 kg operating weight with SU blade and single-shank ripper and an 8.7 m³ SU blade. The 2015 specalog AEHQ7251-02 covers the Tier 4 Final version at 233 kW rated net with a 24 L DEF tank. Caterpillar parts manuals list machine prefixes J8B, KPZ, MLN, FCT and FMC, and the 2020 Parts Reference Guide adds MB8, JJ5 and AW4. Caterpillar's D8 brochure compares the current D8 with 'D8T Build 20 (SN Prefix FMC)' and states that the D8T was renamed D8 when dozer names dropped the series letters.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat D8T?",
+      "a": "The D8T uses the Cat C15 with ACERT Technology, 15.2 L. The 2007 specalog rates it 231 kW (310 hp) net for Tier 3; the 2015 Tier 4 Final specalog gives 233 kW rated and 252 kW maximum net."
+    },
+    {
+      "q": "Which serial number prefixes does the D8T have?",
+      "a": "Parts manual covers list J8B, KPZ, MLN, FCT and FMC. The 2020 Parts Reference Guide also lists MB8, JJ5 and AW4. FMC is the Tier 4 Final build that Caterpillar calls D8T Build 20."
+    },
+    {
+      "q": "Which engine oil filter fits a Cat D8T?",
+      "a": "The 2020 Parts Reference Guide lists 1R-1808 for MLN, FCT and FMC, 1R-0716 for J8B, 1R-0716 standard or 1R-1808 high efficiency for MB8 and JJ5, and 500-0483 for AW4. It is part of PM kit B every 500 hours."
+    },
+    {
+      "q": "What are the D8T fuel filter numbers?",
+      "a": "The guide lists fuel/water separator 326-1643 for MLN, FCT and FMC and 326-1644 for J8B, with fuel filter 1R-0749 on MLN, FCT and FMC, all in PM kit B every 500 hours. The fuel filter cells for MB8, JJ5 and AW4 sit in a shifted table row and are not listed here."
+    },
+    {
+      "q": "What replaced the Cat D8T?",
+      "a": "Caterpillar renamed the D8T to D8 when it dropped series letters from dozer names. The D8 brochure lists a fully automatic four-speed transmission and claims up to 18 percent more material moved per hour against D8T Build 20 (prefix FMC)."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a D8T?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the D8T, quoted per request. Send the part number or the full serial number, since filters and engine parts differ by prefix. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat D8T Dozer: Specs, Serial Prefixes, Parts",
+    "description": "Cat D8T with C15 ACERT: specs, serial number prefixes J8B to FMC and genuine Cat filter, GET and undercarriage numbers. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

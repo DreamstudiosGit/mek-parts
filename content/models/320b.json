@@ -1,0 +1,948 @@
+{
+  "slug": "320b",
+  "family": "cat-320",
+  "machineType": "excavators",
+  "designation": "320B",
+  "fullName": "Cat 320B Hydraulic Excavator",
+  "generation": "B Series",
+  "order": 20,
+  "aliases": [
+    "320BL",
+    "320B L",
+    "320 B",
+    "CAT 320 B",
+    "320B N",
+    "320BN",
+    "320B LN",
+    "320B S"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 1996,
+    "to": 2000,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar states no production years. 1996 is where the Construction Equipment Guide database starts its 320B data; the oldest Caterpillar 320B manual found is dated August 1997. 2000 is the successor's start: the oldest 320C parts manual found is dated June 2000. 320B parts manuals of 2002 give several prefixes a serial range ending 'to last built'.",
+    "sources": [
+      {
+        "title": "Parts Manual SEBP3144, 320C & 320C L Excavators, Powered By 3066 Engine (June 2000), cover preview",
+        "publisher": "Caterpillar (catpublications.com preview, CDN mirror)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP3144.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Parts Manual XEBP7646, 320B L Track-Type Excavator, Powered by 3066 Engine (August 1997), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7646.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "320 L",
+    "slug": "320-l"
+  },
+  "successor": {
+    "designation": "320C",
+    "slug": "320c"
+  },
+  "variants": [
+    {
+      "name": "320B",
+      "text": "Base arrangement. The Operation and Maintenance Manual SEBU6975 assigns eight serial number prefixes to it.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320B L",
+      "text": "Construction Equipment Guide lists a 2,380 mm track gauge against 2,200 mm for the 320B. SEBU6975 assigns seven serial number prefixes to the 320B L.",
+      "region": null,
+      "source": {
+        "title": "Caterpillar 320B L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b-l/30689427",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320B N",
+      "text": "Arrangement with its own parts manual, XEBP7688, for prefix 4NR, powered by the 3066 engine.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual XEBP7688-02, 320B N Track-Type Excavator, Powered by 3066 Engine (December 2002), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7688.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320B LN and 320B S",
+      "text": "Listed only on parts manual SEBP2840 for the 3116-engined machines, together with 320B, 320B L and 320B N.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual SEBP2840-43, 320B, 320B L, 320B LN, 320B N & 320B S Excavators, Powered By 3116 Engine (August 2013), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2840.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat 3066T",
+      "engineSlug": null,
+      "power": "128 hp (96 kW) flywheel power",
+      "displacement": "389 cu in (6.4 L)",
+      "emissions": null,
+      "appliesTo": "320B sourced from Japan and Brazil, per Construction Equipment Guide",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3116T",
+      "engineSlug": null,
+      "power": "128 hp (96 kW) flywheel power",
+      "displacement": "403 cu in (6.6 L)",
+      "emissions": null,
+      "appliesTo": "320B sourced from Belgium, per Construction Equipment Guide",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3066",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "320B, 320B L with prefixes 3MR and 4MR (parts manual XEBP7614)",
+      "source": {
+        "title": "Parts Manual XEBP7614-03, 320B 320B L Track-Type Excavators, Powered by 3066 Engine (November 2002), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7614.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3066",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "320B, 320B L with prefixes 5BR and 6CR (parts manual XEBP7645)",
+      "source": {
+        "title": "Parts Manual XEBP7645-03, 320B 320B L Track-Type Excavators, Powered by 3066 Engine (October 2002), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7645.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3066",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "320B, 320B L with prefixes 4XW and 5GW (parts manual SEBP2781)",
+      "source": {
+        "title": "Parts Manual SEBP2781-03, 320B & 320B L Excavators, Powered By 3066 Engine (June 2000), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2781.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3066",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "320B L with prefix 1ES, hammer and demolition arrangements (XEBP7646); 320B N with prefix 4NR (XEBP7688)",
+      "source": {
+        "title": "Parts Manual XEBP7646, 320B L Track-Type Excavator, Powered by 3066 Engine (August 1997), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7646.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3066",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "320B, 320B L with prefixes 1CS and 2WZ, breaker and demolition specification (Japanese catalogue XJBP7615)",
+      "source": {
+        "title": "Parts catalogue XJBP7615-03 (Japanese), 320B 320B L hydraulic excavators, 3066 engine, breaker and demolition specification (11-2002), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XJBP7615.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3116",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "320B, 320B L, 320B LN, 320B N and 320B S with prefixes 1XS, 2AS, 3YZ, 5MS, 6LW, 7JR and 9WS",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "3MR",
+      "appliesTo": "320B",
+      "engine": "3066",
+      "note": "3MR1-Up; parts manual XEBP7614-03 (320B, 320B L) names the 3066 engine, 3MR1 to last built",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "4MR",
+      "appliesTo": "320B L",
+      "engine": "3066",
+      "note": "4MR1-Up; parts manual XEBP7614-03 (320B, 320B L) names the 3066 engine, 4MR1 to last built",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "5BR",
+      "appliesTo": "320B",
+      "engine": "3066",
+      "note": "5BR1-Up; parts manual XEBP7645-03 (320B, 320B L) names the 3066 engine, 5BR1 to last built",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "6CR",
+      "appliesTo": "320B L",
+      "engine": "3066",
+      "note": "6CR1-Up; parts manual XEBP7645-03 (320B, 320B L) names the 3066 engine, 6CR1 to last built",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "4XW",
+      "appliesTo": "320B",
+      "engine": "3066",
+      "note": "4XW1-Up; parts manual SEBP2781-03 (320B & 320B L) names the 3066 engine",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "5GW",
+      "appliesTo": "320B L",
+      "engine": "3066",
+      "note": "5GW1-Up; parts manual SEBP2781-03 (320B & 320B L) names the 3066 engine",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "1ES",
+      "appliesTo": "320B L",
+      "engine": "3066",
+      "note": "1ES1-Up; parts manual XEBP7646 (August 1997) covers 320B L hammer and demolition arrangements with the 3066 engine",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "4NR",
+      "appliesTo": "320B",
+      "engine": "3066",
+      "note": "4NR1-Up; O&M manual SEBU6975 lists it as 320B, parts manual XEBP7688-02 is titled 320B N and names the 3066 engine",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "9KR",
+      "appliesTo": "320B",
+      "engine": null,
+      "note": "9KR1-Up",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "1CS",
+      "appliesTo": "320B",
+      "engine": "3066",
+      "note": "1CS1-Up; Japanese parts catalogue XJBP7615-03 (320B, 320B L, breaker and demolition specification) names the 3066 engine",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "1DS",
+      "appliesTo": "320B",
+      "engine": null,
+      "note": "1DS1-Up",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "8ES",
+      "appliesTo": "320B",
+      "engine": null,
+      "note": "8ES1-Up",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AED",
+      "appliesTo": "320B L",
+      "engine": null,
+      "note": "AED1-Up",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "9CS",
+      "appliesTo": "320B L",
+      "engine": null,
+      "note": "9CS1-Up",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "2WZ",
+      "appliesTo": "320B L",
+      "engine": "3066",
+      "note": "2WZ1-Up; Japanese parts catalogue XJBP7615-03 (320B, 320B L, breaker and demolition specification) names the 3066 engine",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU6975-08, 320B, 320B L, 320B N Excavators (February 2019), cover",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU6975.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "1XS",
+      "appliesTo": "320B, 320B L, 320B LN, 320B N & 320B S",
+      "engine": "3116",
+      "note": "1XS1-Up (Machine); the cover does not assign prefixes to single arrangements",
+      "source": {
+        "title": "Parts Manual SEBP2840-43, 320B, 320B L, 320B LN, 320B N & 320B S Excavators, Powered By 3116 Engine (August 2013), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2840.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "2AS",
+      "appliesTo": "320B, 320B L, 320B LN, 320B N & 320B S",
+      "engine": "3116",
+      "note": "2AS1-Up (Machine); the cover does not assign prefixes to single arrangements",
+      "source": {
+        "title": "Parts Manual SEBP2840-43, 320B, 320B L, 320B LN, 320B N & 320B S Excavators, Powered By 3116 Engine (August 2013), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2840.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "3YZ",
+      "appliesTo": "320B, 320B L, 320B LN, 320B N & 320B S",
+      "engine": "3116",
+      "note": "3YZ1-Up (Machine); the cover does not assign prefixes to single arrangements",
+      "source": {
+        "title": "Parts Manual SEBP2840-43, 320B, 320B L, 320B LN, 320B N & 320B S Excavators, Powered By 3116 Engine (August 2013), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2840.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "5MS",
+      "appliesTo": "320B, 320B L, 320B LN, 320B N & 320B S",
+      "engine": "3116",
+      "note": "5MS1-Up (Machine); the cover does not assign prefixes to single arrangements",
+      "source": {
+        "title": "Parts Manual SEBP2840-43, 320B, 320B L, 320B LN, 320B N & 320B S Excavators, Powered By 3116 Engine (August 2013), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2840.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "6LW",
+      "appliesTo": "320B, 320B L, 320B LN, 320B N & 320B S",
+      "engine": "3116",
+      "note": "6LW1-Up (Machine); the cover does not assign prefixes to single arrangements",
+      "source": {
+        "title": "Parts Manual SEBP2840-43, 320B, 320B L, 320B LN, 320B N & 320B S Excavators, Powered By 3116 Engine (August 2013), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2840.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "7JR",
+      "appliesTo": "320B, 320B L, 320B LN, 320B N & 320B S",
+      "engine": "3116",
+      "note": "7JR1-Up (Machine); the cover does not assign prefixes to single arrangements",
+      "source": {
+        "title": "Parts Manual SEBP2840-43, 320B, 320B L, 320B LN, 320B N & 320B S Excavators, Powered By 3116 Engine (August 2013), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2840.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "9WS",
+      "appliesTo": "320B, 320B L, 320B LN, 320B N & 320B S",
+      "engine": "3116",
+      "note": "9WS1-Up (Machine); the cover does not assign prefixes to single arrangements",
+      "source": {
+        "title": "Parts Manual SEBP2840-43, 320B, 320B L, 320B LN, 320B N & 320B S Excavators, Powered By 3116 Engine (August 2013), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2840.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "42,770 lbs (19,400 kg)",
+      "si": 19400,
+      "appliesTo": "320B, Japan/Brazil-sourced (3066T)",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "45,250 lbs (20,520 kg)",
+      "si": 20520,
+      "appliesTo": "320B, Belgium-sourced (3116T)",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "45,690 lbs (20,720 kg)",
+      "si": 20720,
+      "appliesTo": "320B L, Japan/Brazil-sourced (3066T)",
+      "source": {
+        "title": "Caterpillar 320B L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b-l/30689427",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "47,140 lbs (21,380 kg)",
+      "si": 21380,
+      "appliesTo": "320B L, Belgium-sourced (3116T)",
+      "source": {
+        "title": "Caterpillar 320B L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b-l/30689427",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "43,940 lbs (19,930 kg)",
+      "si": 19930,
+      "appliesTo": "320B N (3066T)",
+      "source": {
+        "title": "Caterpillar 320B N Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b-n/30748162",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "49,680 lbs (22,530 kg)",
+      "si": 22530,
+      "appliesTo": "320B S (3116T)",
+      "source": {
+        "title": "Caterpillar 320B S Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b-s/30748176",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "128 hp (96 kW) flywheel power",
+      "si": 96,
+      "appliesTo": "320B, both 3066T and 3116T",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "389 cu in (6.40 L)",
+      "si": 6.4,
+      "appliesTo": "3066T engine (Japan/Brazil)",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "403 cu in (6.60 L)",
+      "si": 6.6,
+      "appliesTo": "3116T engine (Belgium)",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "261 in (6.64 m)",
+      "si": 6640,
+      "appliesTo": "320B, Japan, reach boom, 2.92 m stick",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "385 in (9.78 m)",
+      "si": 9780,
+      "appliesTo": "320B, Japan, reach boom, 2.92 m stick",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "3.4 mph (5.5 km/h)",
+      "si": 5.5,
+      "appliesTo": "320B, high speed at rated rpm",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "2 x 49 US gpm (2 x 185 L/min)",
+      "si": 370,
+      "appliesTo": "320B, maximum implement pump output at rated rpm (two pumps)",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "4,980 psi (34,300 kPa)",
+      "si": 34300,
+      "appliesTo": "320B, implement circuit relief valve setting",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "90 US gal (340 L)",
+      "si": 340,
+      "appliesTo": "320B, Japan/Brazil-sourced",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "77 US gal (290 L)",
+      "si": 290,
+      "appliesTo": "320B, Belgium-sourced",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Rated engine speed",
+      "value": "1,800 rpm",
+      "appliesTo": "320B, both engines",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore x stroke",
+      "value": "102 mm x 130 mm (4.0 in x 5.1 in), 6 cylinders",
+      "appliesTo": "3066T engine (Japan/Brazil)",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore x stroke",
+      "value": "105 mm x 127 mm (4.1 in x 5.0 in), 6 cylinders",
+      "appliesTo": "3116T engine (Belgium)",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Relief valve setting, swing circuit",
+      "value": "3,340 psi (23,000 kPa)",
+      "appliesTo": "320B",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Relief valve setting, travel circuit",
+      "value": "4,980 psi (34,300 kPa)",
+      "appliesTo": "320B",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Relief valve setting, pilot circuit",
+      "value": "600 psi (4,140 kPa)",
+      "appliesTo": "320B",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum drawbar pull (low / high)",
+      "value": "177 kN (39,800 lbf) / 106 kN (23,810 lbf)",
+      "appliesTo": "320B",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Travel speed, low range",
+      "value": "2.1 mph (3.4 km/h)",
+      "appliesTo": "320B",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "2,200 mm (87 in)",
+      "appliesTo": "320B",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "2,380 mm (94 in)",
+      "appliesTo": "320B L, Japan/Brazil-sourced",
+      "source": {
+        "title": "Caterpillar 320B L Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b-l/30689427",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Overall track length",
+      "value": "4,075 mm (160 in)",
+      "appliesTo": "320B",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track shoe widths (triple grouser)",
+      "value": "600 mm standard; 700 mm and 800 mm listed",
+      "appliesTo": "320B with 3066T engine",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure, 600 mm shoes",
+      "value": "6.36 psi (44.7 kPa)",
+      "appliesTo": "320B, 3066T, reach boom, medium stick and bucket",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing radius",
+      "value": "2,750 mm (108 in)",
+      "appliesTo": "320B",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Shipping length",
+      "value": "9,440 mm (372 in)",
+      "appliesTo": "320B, Japan, reach boom",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum digging depth",
+      "value": "7.58 m (298 in)",
+      "appliesTo": "320B, Japan, reach boom, 3.86 m stick",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum reach at ground level",
+      "value": "10.63 m (419 in)",
+      "appliesTo": "320B, Japan, reach boom, 3.86 m stick",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Counterweight",
+      "value": "4,410 kg (9,725 lb)",
+      "appliesTo": "320B and 320B L, Belgium-sourced",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Counterweight",
+      "value": "4,710 kg (10,385 lb)",
+      "appliesTo": "320B LN and 320B S, Belgium-sourced",
+      "source": {
+        "title": "Caterpillar 320B Excavator specs",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/charts/excavators/caterpillar/320b/4492",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [],
+  "dataGaps": [
+    "No Caterpillar 320B specification sheet was available. All figures come from the Construction Equipment Guide database, which splits several values by sourcing region (Japan/Brazil or Belgium).",
+    "No genuine Cat part numbers are listed: no Caterpillar or Cat dealer parts list for 320B serial number prefixes was found. Confirm parts with the full serial number.",
+    "What changed against the first-generation 320 is not documented in the sources found.",
+    "Prefix 4NR is listed as 320B in Operation and Maintenance Manual SEBU6975, but its parts manual XEBP7688 is titled 320B N.",
+    "The 3116-engined prefixes (1XS, 2AS, 3YZ, 5MS, 6LW, 7JR, 9WS) are not assigned to single arrangements, and no cover checked names the engine for prefixes 9KR, 1DS, 8ES, AED and 9CS.",
+    "Caterpillar states no production years. The start year comes from a database and the end year is the date of the oldest 320C manual found; the changeover may differ by market and plant."
+  ],
+  "summary": "The Cat® 320B is the B Series generation of the 20-tonne class 320 hydraulic excavator, built from about 1996 to 2000. Depending on serial number prefix it was powered by a Cat 3066 or a Cat 3116 engine, both listed at 128 hp flywheel power. MEK Parts supplies genuine Cat parts for the 320B, quoted against the serial number.",
+  "intro": "The Cat® 320B succeeded the first-generation 320; the Construction Equipment Guide database starts its 320B data in 1996, and the oldest Caterpillar 320B manual found is dated August 1997. It was sold as 320B, 320B L and 320B N, with 320B LN and 320B S also named on one parts manual. Caterpillar literature splits the generation into two engine groups: parts manuals for prefixes 3MR, 4MR, 5BR, 6CR, 4XW, 5GW, 1ES, 4NR, 1CS and 2WZ name the Cat 3066 engine, while parts manual SEBP2840 names the Cat 3116 for 1XS, 2AS, 3YZ, 5MS, 6LW, 7JR and 9WS. Construction Equipment Guide ties the same split to sourcing: Japan and Brazil with the 3066T, Belgium with the 3116T, both at 128 hp flywheel power. Operating weights in that database run from about 19,400 kg for a Japan/Brazil-sourced 320B to 22,530 kg for the 320B S. The 320C followed; its oldest parts manual found is dated June 2000. For parts work, the serial number prefix decides which engine and which manual apply.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 320B?",
+      "a": "Either a Cat 3066 or a Cat 3116, depending on the serial number prefix. Caterpillar parts manuals name the 3066 for prefixes 3MR, 4MR, 5BR, 6CR, 4XW, 5GW, 1ES, 4NR, 1CS and 2WZ, and the 3116 for 1XS, 2AS, 3YZ, 5MS, 6LW, 7JR and 9WS. Construction Equipment Guide lists 128 hp flywheel power for both."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 320B L have?",
+      "a": "Operation and Maintenance Manual SEBU6975 assigns AED, 4MR, 6CR, 1ES, 9CS, 5GW and 2WZ to the 320B L. Parts manual SEBP2840 adds 3116-engined prefixes for the 320B range without assigning them to single arrangements."
+    },
+    {
+      "q": "How heavy is a Cat 320B?",
+      "a": "Construction Equipment Guide lists 19,400 kg for a Japan/Brazil-sourced 320B and 20,520 kg for a Belgium-sourced one, 20,720 to 21,380 kg for the 320B L, 19,930 kg for the 320B N and 22,530 kg for the 320B S. Configuration details behind these figures are not given."
+    },
+    {
+      "q": "When was the Cat 320B built?",
+      "a": "Caterpillar does not state production years. The Construction Equipment Guide database starts its 320B data in 1996, the oldest Caterpillar 320B manual found is dated August 1997, and the oldest 320C parts manual found is dated June 2000."
+    },
+    {
+      "q": "What replaced the Cat 320B?",
+      "a": "The 320C followed it. Caterpillar's oldest 320C parts manual found, SEBP3144, is dated June 2000 and names the Cat 3066 engine for prefixes BPR and BRX."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 320B?",
+      "a": "Yes. Engine family and parts manual change with the prefix, so send the full serial number with your request. MEK Parts confirms price, availability and lead time in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 320B Excavator: Specs, Serial Prefixes, Engines",
+    "description": "Cat 320B, 320B L and 320B N: serial number prefixes from Caterpillar manuals, 3066 or 3116 engine by prefix, weights and specs. Request a quote."
+  },
+  "lastReviewed": "2026-12"
+}

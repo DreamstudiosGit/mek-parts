@@ -6,6 +6,8 @@ import { CtaBand, QuoteButtons } from '@/components/cta'
 import { Block, DetailBody, Lead, LinkGrid } from '@/components/detail'
 import { HeaderPhoto } from '@/components/header-photo'
 import { JsonLd } from '@/components/json-ld'
+import { FamilyIndex } from '@/components/kb/reference-links'
+import { familiesForMachineType, getModels, kbHref } from '@/lib/content/kb'
 import { PartNumberTable } from '@/components/verified-blocks'
 import { partNumbersFor } from '@/lib/verified'
 import { Container, PageHeader, Section } from '@/components/ui'
@@ -40,11 +42,14 @@ export default async function MachineTypePage({ params }: Props) {
   const ctx = { topic: `Cat ${m.name.toLowerCase()} parts`, machine: m.slug }
   const numbers = partNumbersFor('machines', m.slug)
   const guides = guidesRelatedTo('machineTypes', m.slug)
+  const families = familiesForMachineType(m.slug)
+  // model generations of this machine type that have their own reference page, by designation
+  const modelPages = new Map(getModels().filter((x) => x.machineType === m.slug).map((x) => [x.designation.toLowerCase(), x]))
   const current = m.models.filter((x) => x.status === 'current')
   const legacy = m.models.filter((x) => x.status === 'legacy')
 
   const modelTable = (rows: typeof m.models, caption: string) => (
-    <div className="overflow-x-auto border border-line bg-card">
+    <div className="relative overflow-x-auto border border-line bg-card">
       <table className="table-spec">
         <caption className="sr-only">{caption}</caption>
         <thead>
@@ -60,7 +65,15 @@ export default async function MachineTypePage({ params }: Props) {
         <tbody>
           {rows.map((x) => (
             <tr key={x.model}>
-              <th scope="row" className="font-mono font-medium whitespace-nowrap text-ink">Cat {x.model}</th>
+              <th scope="row" className="font-mono font-medium whitespace-nowrap text-ink">
+                {modelPages.has(x.model.toLowerCase()) ? (
+                  <Link href={kbHref.model(modelPages.get(x.model.toLowerCase())!)} className="link">
+                    Cat {x.model}
+                  </Link>
+                ) : (
+                  <>Cat {x.model}</>
+                )}
+              </th>
               <td>
                 {x.engineSlug && isLiveHref(href.engine(x.engineSlug)) ? (
                   <Link href={href.engine(x.engineSlug)} className="link">
@@ -126,6 +139,16 @@ export default async function MachineTypePage({ params }: Props) {
         {legacy.length > 0 && (
           <Block id="legacy" eyebrow="Legacy models" title="Earlier models still in the field">
             {modelTable(legacy, `Legacy Cat ${m.name} models and engines`)}
+          </Block>
+        )}
+
+        {families.length > 0 && (
+          <Block id="model-histories" eyebrow="Model reference" title={`Cat ${m.name.toLowerCase()} by generation`}>
+            <p className="mb-5 max-w-3xl leading-relaxed text-ink-2">
+              Production years, engines, serial number prefixes, specifications and genuine Cat part numbers by model generation, each
+              figure with its source.
+            </p>
+            <FamilyIndex families={families} />
           </Block>
         )}
 

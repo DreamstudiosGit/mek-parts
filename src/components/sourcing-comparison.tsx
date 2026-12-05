@@ -16,7 +16,7 @@ const ROWS: [string, string][] = [
 export function SourcingComparison() {
   return (
     <div>
-      <div className="reveal overflow-x-auto border border-line bg-card">
+      <div className="reveal relative overflow-x-auto border border-line bg-card">
         <table className="table-spec min-w-[36rem]">
           <thead>
             <tr>

@@ -1,0 +1,676 @@
+{
+  "slug": "966m",
+  "family": "cat-966",
+  "machineType": "wheel-loaders",
+  "designation": "966M",
+  "fullName": "Cat 966M Wheel Loader",
+  "generation": "M Series",
+  "order": 70,
+  "aliases": [
+    "966 M",
+    "CAT 966M",
+    "CAT 966 M",
+    "966M XE",
+    "966-M"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2013,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Construction Equipment Guide reported the introduction of the 966M and 966M XE on 19 November 2013. No source gives an end year or names the 966M's successor.",
+    "sources": [
+      {
+        "title": "Caterpillar Introduces M Series 966, 972 Wheel Loaders (19 November 2013)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/caterpillar-introduces-m-series-966-972-wheel-loaders/21589",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "966K",
+    "slug": "966k"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "966M XE",
+      "text": "Version with a Cat continuously variable transmission; the 2017 European specalog rates its C9.3 ACERT 233 kW net (ISO 9249).",
+      "region": null,
+      "source": {
+        "title": "966M XE/972M XE Wheel Loaders specalog AEHQ7962 (2017), Europe",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1505484027-32666.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Tier 3 / Stage IIIA equivalent",
+      "text": "C9.3 version rated 207 kW net, meeting Brazil MAR-1, UN ECE R96 Stage IIIA and China Nonroad Stage III.",
+      "region": "Spec sheet issued for global markets excluding the EU",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "966M Industrial & Waste",
+      "text": "Industrial and waste configuration with its own section in the Caterpillar technical specifications.",
+      "region": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "966M Forestry",
+      "text": "Forestry configuration with log forks and woodchip buckets, documented in its own section of the technical specifications.",
+      "region": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9.3",
+      "engineSlug": "c9-3",
+      "power": "206 kW (276 hp) net at 1,700 rpm, ISO 9249 / SAE J1349",
+      "displacement": "9.3 L (568 in³)",
+      "emissions": "U.S. EPA Tier 4 Final or EU Stage V, Japan 2014, Korea Tier 4 Final, by region",
+      "appliesTo": "Tier 4 Final / Stage V version, spec sheet AEXQ2427-02",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C9.3",
+      "engineSlug": "c9-3",
+      "power": "207 kW (278 hp) net at 1,700 rpm, ISO 9249 / SAE J1349",
+      "displacement": "9.3 L (568 in³)",
+      "emissions": "Brazil MAR-1, UN ECE R96 Stage IIIA, China Nonroad Stage III; equivalent to Tier 3 / Stage IIIA",
+      "appliesTo": "Tier 3 / Stage IIIA equivalent version, spec sheet AEXQ2427-02",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C9.3 ACERT",
+      "engineSlug": "c9-3",
+      "power": "233 kW (317 hp metric) net, ISO 9249",
+      "displacement": null,
+      "emissions": "EU Stage IV",
+      "appliesTo": "966M XE, European specalog AEHQ7962",
+      "source": {
+        "title": "966M XE/972M XE Wheel Loaders specalog AEHQ7962 (2017), Europe",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1505484027-32666.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "DYC",
+      "appliesTo": "966M",
+      "engine": null,
+      "note": "DYC 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966M and 972M Wheel Loaders, SEBU9053-19 (July 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9053.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "EJA",
+      "appliesTo": "966M",
+      "engine": null,
+      "note": "EJA 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966M and 972M Wheel Loaders, SEBU9053-19 (July 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9053.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GMS",
+      "appliesTo": "966M",
+      "engine": null,
+      "note": "GMS 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966M and 972M Wheel Loaders, SEBU9053-19 (July 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9053.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "KJP",
+      "appliesTo": "966M",
+      "engine": null,
+      "note": "KJP 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966M and 972M Wheel Loaders, SEBU9053-19 (July 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9053.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LMM",
+      "appliesTo": "966M",
+      "engine": null,
+      "note": "LMM 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966M and 972M Wheel Loaders, SEBU9053-19 (July 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9053.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MD7",
+      "appliesTo": "966M",
+      "engine": null,
+      "note": "MD7 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966M and 972M Wheel Loaders, SEBU9053-19 (July 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9053.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "L8R",
+      "appliesTo": "966M",
+      "engine": null,
+      "note": "L8R 1-UP; listed in OMM SEBU9317-05",
+      "source": {
+        "title": "Operation and Maintenance Manual 966M and 972M Wheel Loaders, SEBU9317-05 (September 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9317.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "R8D",
+      "appliesTo": "966M",
+      "engine": "C9.3 (engine prefix WYE)",
+      "note": "R8D1-UP (Machine) with WYE1-UP (Engine) in parts manual M0065612-24; also on the cover of OMM SEBU9317-05",
+      "source": {
+        "title": "Parts Manual 966M Wheel Loader, M0065612-24 (December 2018), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0065612EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "23 220 kg (51,176 lb)",
+      "si": 23220,
+      "appliesTo": "Michelin 26.5R25 XHA2 L3 tires, 4.2 m³ general purpose bucket with BOCE",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "206 kW (276 hp) at 1,700 rpm, ISO 9249",
+      "si": 206,
+      "appliesTo": "Tier 4 Final / Stage V version",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "207 kW (278 hp) at 1,700 rpm, ISO 9249",
+      "si": 207,
+      "appliesTo": "Tier 3 / Stage IIIA equivalent version",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "232 kW (311 hp) at 1,800 rpm, SAE J1995",
+      "si": 232,
+      "appliesTo": "Tier 4 Final / Stage V version",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "9.3 L (568 in³)",
+      "si": 9.3,
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "3.20-7.40 m³ (4.19-9.68 yd³)",
+      "si": 7.4,
+      "appliesTo": "Bucket range; si is the largest bucket",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "14 668 kg (32,329 lb), full 37° turn, with tire deflection",
+      "si": 14668,
+      "appliesTo": "Configuration as defined for operating weight",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "173 kN (38,984 lbf)",
+      "si": 173,
+      "appliesTo": "Configuration as defined for operating weight",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "39.5 km/h (24.5 mph), forward 4",
+      "si": 39.5,
+      "appliesTo": "Empty bucket, standard L3 tires with 826 mm roll radius",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "360 L/min (95 gal/min) at 2,200 rpm",
+      "si": 360,
+      "appliesTo": "Implement system, variable displacement piston pump",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "31 000 kPa (4,496 psi)",
+      "si": 31000,
+      "appliesTo": "Implement system maximum operating pressure",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "302.0 L (79.8 gal)",
+      "si": 302,
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "115 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2443-00, 11-2018), Europe",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190214-43610-31127",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "149 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2443-00, 11-2018), Europe",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190214-43610-31127",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum net torque at 1,000 rpm",
+      "value": "1527 N·m (1,126 lbf-ft)",
+      "appliesTo": "Tier 4 Final / Stage V version",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum net torque at 1,000 rpm",
+      "value": "1507 N·m (1,112 lbf-ft)",
+      "appliesTo": "Tier 3 / Stage IIIA equivalent version",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, full 37° turn, no tire deflection",
+      "value": "15 822 kg (34,873 lb)",
+      "appliesTo": "Configuration as defined for operating weight",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Hydraulic cycle time, total",
+      "value": "10.1 s (raise 6.1, dump 1.4, lower empty float down 2.6)",
+      "appliesTo": "With rated payload",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Optional 3rd/4th function maximum flow",
+      "value": "240 L/min (63 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Optional 3rd/4th function maximum pressure",
+      "value": "21 780 kPa (3,159 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Forward speeds, gears 1 / 2 / 3",
+      "value": "6.5 / 13.0 / 23.5 km/h",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse speeds, gears 1 / 2 / 3 / 4",
+      "value": "7.1 / 14.4 / 25.9 / 39.5 km/h",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Rear axle oscillation",
+      "value": "±13 degrees",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "16.8 L (4.4 gal)",
+      "appliesTo": "Tier 4 Final / Stage V models",
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "71.6 L (18.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "24.5 L (6.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "58.5 L (15.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, front / rear",
+      "value": "57.0 / 57.0 L (15.1 / 15.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "125 L (33.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966M Wheel Loader Technical Specifications (AEXQ2427-02, 1-2020), global excluding EU",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190323-59984-35562",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Tier 4 Final engine",
+      "text": "Launch coverage describes U.S. EPA Tier 4 Final ACERT engines for the 966M and 966M XE.",
+      "source": {
+        "title": "Caterpillar Introduces M Series 966, 972 Wheel Loaders (19 November 2013)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/caterpillar-introduces-m-series-966-972-wheel-loaders/21589",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Lock-up clutch torque converter",
+      "text": "The 966M powertrain gained a lock-up clutch torque converter, a split-flow transmission oil system and multi-viscosity oil.",
+      "source": {
+        "title": "Caterpillar Introduces M Series 966, 972 Wheel Loaders (19 November 2013)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/caterpillar-introduces-m-series-966-972-wheel-loaders/21589",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Fuel consumption",
+      "text": "Caterpillar stated 10 percent lower fuel consumption on average compared with the 966K, according to the launch report.",
+      "source": {
+        "title": "Caterpillar Introduces M Series 966, 972 Wheel Loaders (19 November 2013)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/caterpillar-introduces-m-series-966-972-wheel-loaders/21589",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Axles and parking brake",
+      "text": "Disc-type front differential locks became standard, and external caliper parking brakes replaced the drum brakes of the 966K.",
+      "source": {
+        "title": "Caterpillar Introduces M Series 966, 972 Wheel Loaders (19 November 2013)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/caterpillar-introduces-m-series-966-972-wheel-loaders/21589",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Mono-block main valve",
+      "text": "The main hydraulic valve became a mono-block with integrated ride control and 40 percent fewer leak points; ride control gained a second accumulator.",
+      "source": {
+        "title": "Caterpillar Introduces M Series 966, 972 Wheel Loaders (19 November 2013)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/caterpillar-introduces-m-series-966-972-wheel-loaders/21589",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Hydraulic filtration",
+      "text": "Full-flow return filtration was combined with a case drain screen and a separate, finer kidney-loop filter.",
+      "source": {
+        "title": "Caterpillar Introduces M Series 966, 972 Wheel Loaders (19 November 2013)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/caterpillar-introduces-m-series-966-972-wheel-loaders/21589",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "This reference has no Caterpillar Parts Reference Guide for the 966M, so no part numbers are listed on this page.",
+    "Two Operation and Maintenance Manuals list different 966M prefixes (SEBU9053-19 and SEBU9317-05); neither cover says which engine version or XE build each prefix belongs to.",
+    "Serial prefixes of the 966M XE are not separately confirmed by the sources used here.",
+    "Power ratings differ by emissions version and source: 206 kW, 207 kW, and 233 kW for the 966M XE.",
+    "No source gives the last production year. The 2021 reports of the Next Gen 966 compare it with \"previous models\" without naming the 966M, so no successor is linked here."
+  ],
+  "summary": "The Cat® 966M is the M Series medium wheel loader that followed the 966K and was reported in November 2013. It is powered by a Cat C9.3 ACERT engine, rated 206 kW net in Tier 4 Final / Stage V form and 207 kW in the Tier 3 equivalent version. MEK Parts supplies genuine Cat parts for the 966M, quoted by serial number.",
+  "intro": "The Cat® 966M and 966M XE were reported in November 2013 and followed the 966K. Launch coverage lists Tier 4 Final ACERT engines, a lock-up clutch torque converter, disc-type differential locks, external caliper parking brakes and a mono-block main valve with integrated ride control, and states 10 percent lower average fuel consumption than the 966K. The XE version continued the continuously variable transmission first offered on the 966K XE. Caterpillar's 2020 technical specifications list 23 220 kg operating weight, 14 668 kg static tipping load at full turn with tire deflection, 173 kN breakout force and a 302 L fuel tank, with 206 kW net for the Tier 4 Final / Stage V engine and 207 kW for markets with Tier 3 equivalent rules. Industrial and waste and forestry configurations were offered. Operation and Maintenance Manuals list eight 966M serial prefixes. Trade press reported the unlettered Next Gen 966 and 966 XE in November 2021, comparing them with unnamed previous models.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 966M?",
+      "a": "The 966M uses a 9.3 L Cat C9.3 engine. Caterpillar's specification sheet rates the Tier 4 Final / Stage V version at 206 kW (276 hp) net and the Tier 3 / Stage IIIA equivalent version at 207 kW (278 hp) net, both at 1,700 rpm. The 2017 European specalog rates the 966M XE at 233 kW net."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 966M have?",
+      "a": "Operation and Maintenance Manual SEBU9053-19 lists DYC, EJA, GMS, KJP, LMM and MD7, and SEBU9317-05 lists L8R and R8D. The covers do not say which prefix belongs to which engine version or to the XE."
+    },
+    {
+      "q": "What is the difference between the 966M and the 966M XE?",
+      "a": "The 966M uses a powershift transmission with a lock-up clutch torque converter; the 966M XE uses a Cat continuously variable transmission. Launch coverage in 2013 cited 25 percent lower average fuel consumption for the XE technology than machines with traditional torque converters."
+    },
+    {
+      "q": "Which Cat 966 came after the 966M?",
+      "a": "No source names a successor of the 966M. Trade press reported the unlettered Next Gen Cat 966 and 966 XE in November 2021, with a Cat C9.3B engine and maintenance intervals extended to 1,000 hours. The reports compare them with \"previous models\" but do not name the 966M."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 966M?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 966M, quoted per request. Send the part number or the full serial number, since the engine version and prefix decide many service parts. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 966M Wheel Loader: Specs, Serial Prefixes, Engine",
+    "description": "Cat 966M and 966M XE wheel loader (from 2013): C9.3 engine versions, specifications and serial prefixes. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

@@ -1,0 +1,1135 @@
+{
+  "slug": "d6r2",
+  "family": "cat-d6",
+  "machineType": "dozers",
+  "designation": "D6R2",
+  "fullName": "Cat D6R2 Track-Type Tractor",
+  "generation": "D6R2 (regional model)",
+  "order": 40,
+  "aliases": [
+    "D6R 2",
+    "D6R2 XL",
+    "D6R2 LGP",
+    "D6R2 STD",
+    "CAT D6 R2",
+    "D6-R2"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "No launch, end or current-sale date is documented in the sources used. Caterpillar's technical specifications AEXQ3405-00 are dated November 2021 and the parts manual SEBP7236-37 September 2024; neither states that the model is still sold.",
+    "sources": [
+      {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Parts Manual D6R2 Track-Type Tractor STD, XL, LGP, SEBP7236-37 (September 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP7236.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "D6R2 Standard",
+      "text": "39-section undercarriage with six bottom rollers and 560 mm shoes; 19 066 kg with SU blade.",
+      "region": null,
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6R2 XL",
+      "text": "Higher-rated XL arrangement, 19 914 kg operating weight with SU blade.",
+      "region": null,
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6R2 LGP",
+      "text": "Low ground pressure arrangement, 21 661 kg operating weight.",
+      "region": null,
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Tier 2 / Tier 3 equivalent versions",
+      "text": "The spec sheet lists a C9 equivalent to Tier 2/Stage II and one meeting China Nonroad Stage III, equivalent to Tier 3/Stage IIIA.",
+      "region": "Afr-ME, Aus-NZ, China, CIS, Hong Kong, India, Indonesia, SE Asia, Taiwan, Thailand",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9",
+      "engineSlug": "c9",
+      "power": "133 kW (179 hp) STD, 148 kW (198 hp) XL/LGP rated net, ISO 9249/SAE J1349",
+      "displacement": "8.8 L (537 in³)",
+      "emissions": "Equivalent to China Nonroad Stage II / U.S. EPA Tier 2 / EU Stage II",
+      "appliesTo": "D6R2, Tier 2 equivalent version",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C9",
+      "engineSlug": "c9",
+      "power": "147 kW (196 hp) STD, 153 kW (206 hp) XL/LGP rated net, ISO 9249/SAE J1349",
+      "displacement": "8.8 L (537 in³)",
+      "emissions": "China Nonroad Stage III, equivalent to U.S. EPA Tier 3 / EU Stage IIIA",
+      "appliesTo": "D6R2, Tier 3 equivalent version",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "SSS",
+      "appliesTo": "D6R2 STD, XL, LGP",
+      "engine": "C9 (engine prefix TXD)",
+      "note": "SSS1-UP (Machine); parts manual SEBP7236-37 does not split the prefixes by arrangement",
+      "source": {
+        "title": "Parts Manual D6R2 Track-Type Tractor STD, XL, LGP, SEBP7236-37 (September 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP7236.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TTT",
+      "appliesTo": "D6R2 STD, XL, LGP",
+      "engine": "C9 (engine prefix TXD)",
+      "note": "TTT1-UP (Machine); parts manual SEBP7236-37 does not split the prefixes by arrangement",
+      "source": {
+        "title": "Parts Manual D6R2 Track-Type Tractor STD, XL, LGP, SEBP7236-37 (September 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP7236.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PPP",
+      "appliesTo": "D6R2 STD, XL, LGP",
+      "engine": "C9 (engine prefix TXD)",
+      "note": "PPP1-UP (Machine); parts manual SEBP7236-37 does not split the prefixes by arrangement",
+      "source": {
+        "title": "Parts Manual D6R2 Track-Type Tractor STD, XL, LGP, SEBP7236-37 (September 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP7236.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "19 066 kg (42,033 lb)",
+      "si": 19066,
+      "appliesTo": "D6R2 Standard with SU blade",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "19 914 kg (43,903 lb)",
+      "si": 19914,
+      "appliesTo": "D6R2 XL with SU blade",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "21 661 kg (47,754 lb)",
+      "si": 21661,
+      "appliesTo": "D6R2 LGP",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "133 kW (179 hp), ISO 9249/SAE J1349 at 2,000 rpm",
+      "si": 133,
+      "appliesTo": "D6R2 Standard, Tier 2 equivalent C9",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "147 kW (196 hp), ISO 9249/SAE J1349 at 1,850 rpm",
+      "si": 147,
+      "appliesTo": "D6R2 Standard, Tier 3 equivalent C9",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "8.8 L (537 in³)",
+      "si": 8.8,
+      "appliesTo": "C9",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "5.6 m³ (7.3 yd³), SAE J1265",
+      "si": 5.6,
+      "appliesTo": "D6R2 Standard, semi-universal blade (6SU)",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3260 mm (128.3 in) across end bits",
+      "si": 3260,
+      "appliesTo": "D6R2 Standard, semi-universal blade (6SU)",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "11.5 km/h (7.1 mph) forward, 3rd gear",
+      "si": 11.5,
+      "appliesTo": "D6R2",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "424 L (112 gal)",
+      "si": 424,
+      "appliesTo": "D6R2",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "112 mm × 149 mm (4.4 in × 5.9 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Rated net power, XL/LGP",
+      "value": "148 kW (198 hp) Tier 2 eq.; 153 kW (206 hp) Tier 3 eq.",
+      "appliesTo": "D6R2 XL and LGP",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, S blade",
+      "value": "18 984 kg (41,853 lb)",
+      "appliesTo": "D6R2 Standard",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, A blade",
+      "value": "19 448 kg (42,875 lb)",
+      "appliesTo": "D6R2 Standard",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight",
+      "value": "16 209 kg (35,735 lb)",
+      "appliesTo": "D6R2 Standard",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Straight blade (6S) capacity / width",
+      "value": "4.0 m³ (5.2 yd³) / 3360 mm",
+      "appliesTo": "D6R2 Standard",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Angle blade (6A) capacity / width",
+      "value": "4.0 m³ (5.2 yd³) / 4166 mm",
+      "appliesTo": "D6R2 Standard",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Undercarriage",
+      "value": "39 sections with 6 bottom rollers",
+      "appliesTo": "D6R2 Standard",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge / standard shoe",
+      "value": "1880 mm / 560 mm moderate service",
+      "appliesTo": "D6R2 Standard",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure (ISO 16754)",
+      "value": "62.6 kPa (9.1 psi) with SU blade",
+      "appliesTo": "D6R2 Standard",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Implement pump output",
+      "value": "203 L/min (53.6 gal/min)",
+      "appliesTo": "Tier 2 equivalent version",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Implement pump output",
+      "value": "188 L/min (49.7 gal/min)",
+      "appliesTo": "Tier 3 equivalent version",
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Main relief valve, implement / steering",
+      "value": "21 700 kPa / 45 500 kPa",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "59.4 L (15.7 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "28 L (7.4 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Power train",
+      "value": "146 L (38.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drives (each)",
+      "value": "13.5 L (3.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "51.5 L (13.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6R2 Track-Type Tractor, AEXQ3405-00 (11-2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211116-33397-f9080",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter element assembly",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Same cell covers D6R prefixes S6X, S6T, S6Y, JEN, EMM and prefixes SSS, PPP, TTT, which SEBP7236 assigns to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "The guide lists 28 L of engine oil (DEO-ULS) for the oil change.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "438-5386",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "D6R prefixes S6X to EMM take 326-1644 in this position.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0762",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Same cell covers D6R prefixes S6X, S6T, S6Y, JEN, EMM and prefixes SSS, PPP, TTT, which SEBP7236 assigns to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2501",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Same cell covers D6R prefixes S6X, S6T, S6Y, JEN, EMM and prefixes SSS, PPP, TTT, which SEBP7236 assigns to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Listed under kit A and again under kit B.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2502",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Same cell covers D6R prefixes S6X, S6T, S6Y, JEN, EMM and prefixes SSS, PPP, TTT, which SEBP7236 assigns to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Kit A lists it 'if required'.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "095-1678",
+      "name": "Transmission filter seal",
+      "position": "Transmission filter",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "The filter element printed beside this seal for SSS, PPP and TTT carries a stray apostrophe ('337-5270) and is not listed here.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6506",
+      "name": "Steering filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Listed in the hydraulic filter (steering charge) group.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6T-5068",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "Same cell covers D6R prefixes S6X, S6T, S6Y, JEN, EMM and prefixes SSS, PPP, TTT, which SEBP7236 assigns to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6T-0988",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "Same cell covers D6R prefixes S6X, S6T, S6Y, JEN, EMM and prefixes SSS, PPP, TTT, which SEBP7236 assigns to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9G-5127",
+      "name": "Transmission breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "Same cell covers D6R prefixes S6X, S6T, S6Y, JEN, EMM and prefixes SSS, PPP, TTT, which SEBP7236 assigns to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Kit B also covers the transmission oil change; the guide gives 146 L.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3E-3535",
+      "name": "Air conditioning receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit C)",
+      "quantity": null,
+      "scope": "Same cell covers D6R prefixes S6X, S6T, S6Y, JEN, EMM and prefixes SSS, PPP, TTT, which SEBP7236 assigns to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "476-6616",
+      "name": "Implement pump",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-6857.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "433-9811",
+      "name": "Steering pump",
+      "position": "Steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-6862.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "325-9776",
+      "name": "Steering motor",
+      "position": "Steering motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-6867.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "420-0748",
+      "name": "Transmission pump",
+      "position": "Transmission pump",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "417-8819",
+      "name": "Transmission (Tier 3)",
+      "position": "Transmission",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2; Tier 3 version",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "The guide lists 417-8818 for the Tier 2 version.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "417-8818",
+      "name": "Transmission (Tier 2)",
+      "position": "Transmission",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2; Tier 2 version",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "The guide lists 417-8819 for the Tier 3 version.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "338-0944",
+      "name": "Torque converter (Tier 3)",
+      "position": "Torque converter",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2; Tier 3 version",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "The guide lists 317-7051 for the Tier 2 version.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "349-6530",
+      "name": "Starter motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-1312.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "226-7683",
+      "name": "Alternator, standard",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefixes SSS, PPP, TTT in the Caterpillar Parts Reference Guide titled D6R; the parts manual SEBP7236 assigns these prefixes to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 10R-9095. Heavy-duty alternator listed as 272-1889 (Reman 20R-0053).",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-2536",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed as 'All' in the Parts Reference Guide titled D6R, which includes prefixes SSS, PPP, TTT; SEBP7236 assigns these to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-0259.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "252-5165",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed as 'All' in the Parts Reference Guide titled D6R, which includes prefixes SSS, PPP, TTT; SEBP7236 assigns these to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 10R-3749.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "476-8769",
+      "name": "Fuel pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed as 'All' in the Parts Reference Guide titled D6R, which includes prefixes SSS, PPP, TTT; SEBP7236 assigns these to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-1636.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "387-9434",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed as 'All' in the Parts Reference Guide titled D6R, which includes prefixes SSS, PPP, TTT; SEBP7236 assigns these to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 10R-7221.",
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "153-5710",
+      "name": "Battery, heavy duty premium high output",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "(2)",
+      "scope": "Listed as 'All' in the Parts Reference Guide titled D6R, which includes prefixes SSS, PPP, TTT; SEBP7236 assigns these to the D6R2",
+      "prefixes": [
+        "SSS",
+        "PPP",
+        "TTT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6R Dozer Parts Reference Guide covering S6X, S6T, S6Y, JEN, EMM, SSS, PPP, TTT (PEBJ0166, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-1b657-fd846",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "No launch or end date for the D6R2 is documented, and no source confirms that it is still sold.",
+    "The parts manual lists SSS, TTT and PPP for STD, XL and LGP without saying which prefix belongs to which arrangement.",
+    "Part numbers come from a 2020 Parts Reference Guide titled D6R that lists SSS, PPP and TTT; the D6R2 name comes from parts manual SEBP7236.",
+    "The transmission filter element for SSS, PPP and TTT is printed with a stray apostrophe ('337-5270) in the guide, so it is not listed; confirm it by serial number.",
+    "Transmission and torque converter differ between Tier 2 and Tier 3 versions; check the emission version on the machine.",
+    "No sourced comparison with the D6R is available, so no changes are listed."
+  ],
+  "summary": "The Cat® D6R2 is a medium track-type tractor offered in STD, XL and LGP arrangements in regions such as Africa-Middle East, China, India and Southeast Asia. Caterpillar's 2021 specifications list a Cat C9 engine in Tier 2 and Tier 3 equivalent versions, rated 133 to 153 kW net. MEK Parts supplies genuine Cat parts for the D6R2, including the filters and major components listed here by serial number prefix.",
+  "intro": "The Cat® D6R2 carries the D6R name but has its own literature and serial number prefixes. Parts manual SEBP7236 covers the D6R2 STD, XL and LGP with machine prefixes SSS, TTT and PPP and a C9 engine with prefix TXD. Caterpillar's technical specifications AEXQ3405-00 of November 2021 list the model for Africa-Middle East, Australia-New Zealand, China, the CIS, India, Indonesia, Southeast Asia, Taiwan and Thailand. Two engine versions are described: one equivalent to U.S. EPA Tier 2 and one meeting China Nonroad Stage III, equivalent to Tier 3. The Standard weighs 19 066 kg with the 5.6 m³ semi-universal blade. Caterpillar's 2020 Parts Reference Guide titled D6R lists the same three prefixes next to five D6R prefixes and gives separate filters, pumps, transmission and torque converter numbers for them. None of the sources used here explains how the D6R2 relates to the D6T or the current D6.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat D6R2?",
+      "a": "Caterpillar's specifications list an 8.8 L Cat C9. The Tier 2 equivalent version is rated 133 kW (179 hp) net for the Standard and 148 kW (198 hp) for XL and LGP; the Tier 3 equivalent version is rated 147 and 153 kW respectively. The parts manual names engine prefix TXD."
+    },
+    {
+      "q": "Which serial number prefixes does the D6R2 have?",
+      "a": "Parts manual SEBP7236-37 lists machine prefixes SSS, TTT and PPP for the D6R2 STD, XL and LGP. It does not say which prefix belongs to which arrangement."
+    },
+    {
+      "q": "Which fuel filters fit a Cat D6R2?",
+      "a": "The Parts Reference Guide lists primary element 438-5386 and secondary element 1R-0762 for prefixes SSS, PPP and TTT, changed with PM kit A every 500 hours. Engine oil filter 1R-1808 is listed in the same kit."
+    },
+    {
+      "q": "Is the D6R2 the same machine as the D6R?",
+      "a": "It has its own parts manual, specifications and prefixes. Several service parts are shared with D6R prefixes S6X to EMM in the same guide, but the primary fuel filter, steering filter, pumps, starter and alternator differ."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a D6R2?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the D6R2, quoted per request. Send the part number or the full serial number and the emission version, because transmission and torque converter numbers differ. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat D6R2 Dozer: Specs, Serial Prefixes, Parts",
+    "description": "Cat D6R2 STD, XL and LGP: C9 engine, specs, serial number prefixes SSS, TTT, PPP and genuine Cat part numbers. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

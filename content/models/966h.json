@@ -1,0 +1,1179 @@
+{
+  "slug": "966h",
+  "family": "cat-966",
+  "machineType": "wheel-loaders",
+  "designation": "966H",
+  "fullName": "Cat 966H Wheel Loader",
+  "generation": "H Series",
+  "order": 50,
+  "aliases": [
+    "966 H",
+    "CAT 966H",
+    "CAT 966 H",
+    "966-H",
+    "966H WL"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": 2011,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar does not publish 966H production years. The end year is the date of the first 966K specalog (AEHQ6309, July 2011); no start year is documented. The 966H specalog used here is dated May 2006.",
+    "sources": [
+      {
+        "title": "966K Wheel Loader specalog AEHQ6309 (07-2011), Europe",
+        "publisher": "Caterpillar specalog, hosted by Hather Plant Hire",
+        "url": "https://hatherplanthire.com/pdf/cat966.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "966G Series II",
+    "slug": null
+  },
+  "successor": {
+    "designation": "966K",
+    "slug": "966k"
+  },
+  "variants": [],
+  "engines": [
+    {
+      "name": "Cat C11 with ACERT Technology",
+      "engineSlug": "c11",
+      "power": "195 kW (265 hp metric) net at 1800 rpm, ISO 9249 and 80/1269/EEC",
+      "displacement": "11.1 L",
+      "emissions": "EU Stage IIIA",
+      "appliesTo": "European specalog HEHL3375",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "A6D",
+      "appliesTo": "966H",
+      "engine": null,
+      "note": "A6D 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966H, 972H Wheel Loaders, SEBU7887-22 (July 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7887.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "A6G",
+      "appliesTo": "966H",
+      "engine": null,
+      "note": "A6G 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966H, 972H Wheel Loaders, SEBU7887-22 (July 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7887.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "A6J",
+      "appliesTo": "966H",
+      "engine": null,
+      "note": "A6J 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966H, 972H Wheel Loaders, SEBU7887-22 (July 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7887.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RYF",
+      "appliesTo": "966H",
+      "engine": null,
+      "note": "RYF 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966H, 972H Wheel Loaders, SEBU7887-22 (July 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7887.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TAL",
+      "appliesTo": "966H",
+      "engine": null,
+      "note": "TAL 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966H, 972H Wheel Loaders, SEBU7887-22 (July 2022), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7887.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BS6",
+      "appliesTo": "966H",
+      "engine": null,
+      "note": "Listed in the 2020 Parts Reference Guide; not on the cover of OMM SEBU7887-22",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BJ6",
+      "appliesTo": "966H",
+      "engine": null,
+      "note": "Listed in the 2020 Parts Reference Guide; not on the cover of OMM SEBU7887-22",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "23 900 kg",
+      "si": 23900,
+      "appliesTo": "4.2 m³ universal bucket with bolt-on cutting edge",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "195 kW (265 hp metric) at 1800 rpm, ISO 9249",
+      "si": 195,
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "211 kW (287 hp metric), SAE J1995",
+      "si": 211,
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "11.1 liter",
+      "si": 11.1,
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "3.5 to 4.8 m³",
+      "si": 4.8,
+      "appliesTo": "Bucket range; si is the largest bucket",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "16 130 kg, full turn",
+      "si": 16130,
+      "appliesTo": "4.2 m³ universal bucket with bolt-on cutting edge",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "191 kN",
+      "si": 191,
+      "appliesTo": "4.2 m³ universal bucket with bolt-on cutting edge",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "37 km/h, forward 4th gear",
+      "si": 37,
+      "appliesTo": "26.5-25 tires",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "320 l/min",
+      "si": 320,
+      "appliesTo": "Implement system, variable axial piston pump",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "310 bar, relief lift and tilt valve setting",
+      "si": 31000,
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "380 liters",
+      "si": 380,
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "130 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "140 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Peak torque (net) at 1400 rpm",
+      "value": "1215 Nm",
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Total torque rise",
+      "value": "38%",
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Hydraulic cycle time, total",
+      "value": "9.9 s (raise 5.9, dump 1.6, lower empty float down 2.4)",
+      "appliesTo": "With rated payload",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Forward speeds, gears 1 / 2 / 3",
+      "value": "7 / 13 / 22 km/h",
+      "appliesTo": "26.5-25 tires",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse speeds, gears 1 / 2 / 3 / 4",
+      "value": "8 / 14 / 24 / 37 km/h",
+      "appliesTo": "26.5-25 tires",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Rear axle oscillation",
+      "value": "± 13°",
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Maximum single-wheel rise and fall",
+      "value": "502 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "39 liters",
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "35 liters",
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "50 liters",
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, front / rear",
+      "value": "64 / 64 liters",
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "110 liters",
+      "appliesTo": null,
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic oil per change (PM kit C)",
+      "value": "198 L (53.6 US gal); 203 L with 3-valve hydraulic system",
+      "appliesTo": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Operator sound pressure level, ISO 6394:1998",
+      "value": "71 dB(A)",
+      "appliesTo": "Cab offered by Caterpillar, doors and windows closed",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C11 ACERT engine",
+      "text": "The 966H specalog lists an 11.1 L six-cylinder Cat C11 with ACERT Technology, electronically governed, with MEUI unit injection.",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "EU Stage IIIA emissions",
+      "text": "The 966H specalog states that the C11 engine is EU Stage IIIA compliant.",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Fuel efficiency",
+      "text": "Caterpillar's specalog states that customer testing showed an improvement in fuel efficiency over the 966G Series II.",
+      "source": {
+        "title": "966H Wheel Loader specalog HEHL3375 (05/2006), Europe",
+        "publisher": "Caterpillar specalog, hosted by MMT Italia",
+        "url": "https://www.mmtitalia.it/macchine_edili/marchi/caterpillar/pdf/966h/966H.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "328-3655",
+      "name": "Transmission oil filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 250 hours, then every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "966H prefixes A6D, A6G, RYF, TAL, BS6 and BJ6",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "966H prefixes A6D, A6G, RYF, TAL, BS6 and BJ6",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": "The guide gives 35 L of DEO-ULS per change; a 500-hour oil change interval applies only if operating conditions and oil type are met, otherwise 250 hours.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Primary fuel filter (water separator)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "966H prefixes A6D, A6G, RYF, TAL, BS6 and BJ6",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": "Listed with filter seal 220-8678.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0762",
+      "name": "Secondary fuel filter element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "966H prefixes A6D, A6G, RYF, TAL, BS6 and BJ6",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "225-4118",
+      "name": "Hydraulic system filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "966H prefixes A6D, A6G, RYF, TAL",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6506",
+      "name": "Hydraulic system filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "966H prefixes BS6, BJ6",
+      "prefixes": [
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "257-3226",
+      "name": "Air conditioning receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit C)",
+      "quantity": null,
+      "scope": "966H prefixes A6D, A6G, RYF, TAL, BS6 and BJ6",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-2829",
+      "name": "Hydraulic tank valve breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit C)",
+      "quantity": null,
+      "scope": "966H prefixes A6D, A6G, RYF, TAL, BS6 and BJ6",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "248-5513",
+      "name": "Thermostat (water temperature regulator)",
+      "position": "Thermostat",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 6000 service hours (PM kit E)",
+      "quantity": null,
+      "scope": "966H prefixes A6D, A6G, RYF, TAL, BS6 and BJ6",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": "Listed with regulator seals 224-6361 and 227-5075.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-3818",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "966H prefixes A6D, A6G, RYF, TAL, BS6 and BJ6",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-3819",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "966H prefixes A6D, A6G, RYF, TAL, BS6 and BJ6",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7X-6041",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": "2",
+      "scope": "966H prefixes A6D, A6G, RYF, TAL, BS6 and BJ6",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": "The guide does not say whether this is the fresh-air or recirculation filter.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "153-5710",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": "2",
+      "scope": "966H prefixes A6D, A6G, RYF, TAL, BS6 and BJ6",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "352-0206",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all 966H/972H prefixes in the Parts Reference Guide (966H: A6D, A6G, RYF, TAL, BS6, BJ6)",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 10R-2129 alongside it.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "217-7455",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all 966H/972H prefixes in the Parts Reference Guide (966H: A6D, A6G, RYF, TAL, BS6, BJ6)",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "247-2957",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all 966H/972H prefixes in the Parts Reference Guide (966H: A6D, A6G, RYF, TAL, BS6, BJ6)",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 10R-3596 alongside it.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "363-9839",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all 966H/972H prefixes in the Parts Reference Guide (966H: A6D, A6G, RYF, TAL, BS6, BJ6)",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 10R-8909 alongside it.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "561-3000",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "966H prefixes A6D, A6G, RYF, TAL",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 10R-9096 alongside it.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5081",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "966H prefixes BS6, BJ6",
+      "prefixes": [
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-0958 alongside it.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "241-8686",
+      "name": "Engine-mounted powertrain pump",
+      "position": "Powertrain oil pump",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all 966H/972H prefixes in the Parts Reference Guide (966H: A6D, A6G, RYF, TAL, BS6, BJ6)",
+      "prefixes": [
+        "A6D",
+        "A6G",
+        "RYF",
+        "TAL",
+        "BS6",
+        "BJ6"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-6493 alongside it.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-0593",
+      "name": "Bolt-on cutting edge, 30 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Common GET listed for the 966H/972H in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed for a 119.4 in (3032 mm) base edge, with end bits 3G-6395, plow bolts 5P-8823 and nuts 3K-9770.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "100-6668",
+      "name": "Bolt-on cutting edge, 30 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Common GET listed for the 966H/972H in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed for a 125.7 in (3193 mm) base edge, with end bits 3G-6395.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3G-6395",
+      "name": "Cutting edge end bit",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Common GET listed for the 966H/972H in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed for both the 3032 mm and 3193 mm bolt-on cutting edges.",
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3994",
+      "name": "Cat Advansys tip, general purpose",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common GET listed for the 966H/972H in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3996",
+      "name": "Cat Advansys tip, heavy duty",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common GET listed for the 966H/972H in the Parts Reference Guide; no prefix split given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "966H/972H Wheel Loader Parts Reference Guide (AEHJ0207, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201118-568fa-8ea0a.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar does not publish 966H production years; the start year is not documented in the available sources.",
+    "Prefix A6J appears on the cover of Operation and Maintenance Manual SEBU7887-22 but not in the 2020 Parts Reference Guide, so no part numbers are confirmed for it here.",
+    "Prefixes BS6 and BJ6 appear only in the Parts Reference Guide, which gives them a different hydraulic filter and alternator than A6D, A6G, RYF and TAL.",
+    "The Parts Reference Guide gives two different seat belt numbers for BS6 and BJ6 on different pages, so no seat belt number is listed.",
+    "Specifications come from a European specalog of 2006; figures for other markets may differ."
+  ],
+  "summary": "The Cat® 966H is the H Series medium wheel loader that came after the 966G Series II and before the 966K. It is powered by a Cat C11 with ACERT Technology, rated 195 kW net in the European specalog and compliant with EU Stage IIIA. MEK Parts supplies genuine Cat parts for the 966H, including the filters, engine parts and cutting edges listed here by serial prefix.",
+  "intro": "The Cat® 966H followed the 966G Series II. Its main change was the engine: the 10.3 L Caterpillar 3176C of the Series II gave way to an 11.1 L Cat C11 with ACERT Technology and MEUI unit injection. The European specalog of May 2006 lists 195 kW net, an operating weight of 23 900 kg with a 4.2 m³ universal bucket, a static tipping load of 16 130 kg at full turn and 191 kN breakout force, and states EU Stage IIIA compliance. Caterpillar's Operation and Maintenance Manual SEBU7887-22 lists the 966H prefixes A6D, A6G, A6J, RYF and TAL; the 2020 Parts Reference Guide, which covers the 966H and 972H together, adds BS6 and BJ6. That guide groups the service parts into PM kits from 500 to 12,000 hours. The 966K followed with a 9.3 L Cat C9.3 ACERT engine for Tier 4 Interim and Stage IIIB; its first specalogs are dated July 2011.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 966H?",
+      "a": "The 966H uses a Cat C11 with ACERT Technology, an 11.1 L six-cylinder engine with 130 mm bore and 140 mm stroke. The European specalog rates it 195 kW (265 hp metric) net at 1800 rpm and 211 kW gross, and states EU Stage IIIA compliance."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 966H have?",
+      "a": "Operation and Maintenance Manual SEBU7887-22 lists A6D, A6G, A6J, RYF and TAL for the 966H. Caterpillar's 2020 Parts Reference Guide adds BS6 and BJ6, and lists no parts for A6J."
+    },
+    {
+      "q": "Which engine oil and fuel filters fit a Cat 966H?",
+      "a": "The Parts Reference Guide lists engine oil filter 1R-1808, primary fuel filter (water separator) 326-1644 and secondary fuel filter 1R-0762 for all 966H prefixes it covers. All three are in PM kit A every 500 service hours."
+    },
+    {
+      "q": "Which hydraulic filter does a 966H take?",
+      "a": "It depends on the prefix. The Parts Reference Guide lists 225-4118 for A6D, A6G, RYF and TAL and 465-6506 for BS6 and BJ6, both in PM kit A every 500 hours. Check the prefix on the machine plate before ordering."
+    },
+    {
+      "q": "What replaced the Cat 966H?",
+      "a": "The 966K followed it. Its first specalogs are dated July 2011, and it moved to a 9.3 L Cat C9.3 ACERT engine for Tier 4 Interim and Stage IIIB. It has its own page in this reference."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 966H?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 966H, quoted per request. Send the part number or the full serial number so prefix-dependent parts such as the hydraulic filter and alternator can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 966H Wheel Loader: Specs, Serial Prefixes, Parts",
+    "description": "Cat 966H wheel loader: C11 ACERT engine, specs, serial prefixes and genuine Cat filter and engine part numbers by prefix. Request a quote."
+  },
+  "lastReviewed": "2026-12"
+}

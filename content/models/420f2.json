@@ -1,0 +1,1188 @@
+{
+  "slug": "420f2",
+  "family": "cat-420",
+  "machineType": "backhoe-loaders",
+  "designation": "420F2",
+  "fullName": "Cat 420F2 Backhoe Loader",
+  "generation": "F2 Series",
+  "order": 40,
+  "aliases": [
+    "420F2 IT",
+    "420F2 ST",
+    "420 F2",
+    "CAT 420 F2",
+    "Cat 420F2",
+    "420F2IT",
+    "Caterpillar 420F2"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2014,
+    "to": 2020,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "The 420F2 specalog AEHQ7379, which names no earlier edition, is dated December 2014. The end year is the launch year of the successor 420 and 420 XE, which trade press reported in April 2020 as replacing the 420F2 and 420F2 IT.",
+    "sources": [
+      {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Caterpillar presents new Backhoe Loaders (14 April 2020)",
+        "publisher": "North America FarmQuip Magazine",
+        "url": "https://www.americafem.com/2020/04/14/caterpillar-presents-new-backhoe-loaders/",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "420F",
+    "slug": "420f"
+  },
+  "successor": {
+    "designation": "420",
+    "slug": "420-next-gen"
+  },
+  "variants": [
+    {
+      "name": "420F2 IT",
+      "text": "Integrated toolcarrier loader version; Operation and Maintenance Manual SEBU9212 lists prefix LYC for the 420F2 IT.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual 416F2, 420F2, 430F2 Backhoe Loaders, SEBU9212-16 (May 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9212.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "420F2 ST",
+      "text": "Single-tilt loader version; Operation and Maintenance Manual SEBU9212 lists prefix LYB for the 420F2 ST.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual 416F2, 420F2, 430F2 Backhoe Loaders, SEBU9212-16 (May 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9212.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "power": "69 kW (93 hp) net, SAE J1349; 70 kW (94 hp) ISO 9249",
+      "displacement": "4.4 L (268 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage IV",
+      "appliesTo": "420F2/420F2 IT specalog AEHQ7379",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "HWC",
+      "appliesTo": "420F2 / IT",
+      "engine": null,
+      "note": "Listed together with HWD for \"420F2 / IT\" in the North American Parts Reference Guide",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "HWD",
+      "appliesTo": "420F2 / IT",
+      "engine": null,
+      "note": "Listed together with HWC for \"420F2 / IT\" in the North American Parts Reference Guide",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "NSB",
+      "appliesTo": "420F2",
+      "engine": null,
+      "note": "NSB 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 416F2, 420F2, 430F2 Backhoe Loaders, SEBU9212-16 (May 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9212.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LBS",
+      "appliesTo": "420F2",
+      "engine": null,
+      "note": "LBS 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 416F2, 420F2, 430F2 Backhoe Loaders, SEBU9212-16 (May 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9212.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LYC",
+      "appliesTo": "420F2 IT",
+      "engine": null,
+      "note": "LYC 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 416F2, 420F2, 430F2 Backhoe Loaders, SEBU9212-16 (May 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9212.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LYB",
+      "appliesTo": "420F2 ST",
+      "engine": null,
+      "note": "LYB 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 416F2, 420F2, 430F2 Backhoe Loaders, SEBU9212-16 (May 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9212.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "7726 kg (17,033 lb), minimum",
+      "si": 7726,
+      "appliesTo": "Single tilt loader, OROPS, 2WD, standard stick, 0.96 m³ GP bucket, 610 mm hoe bucket, 240 kg counterweight",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "69 kW (93 hp), SAE J1349",
+      "si": 69,
+      "appliesTo": "Cat C4.4 ACERT at 2200 rpm",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "76 kW (102 hp), SAE J1995",
+      "si": 76,
+      "appliesTo": "Cat C4.4 ACERT",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "4.4 L (268 in³)",
+      "si": 4.4,
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "4360 mm (14'4\")",
+      "si": 4360,
+      "appliesTo": "Backhoe, standard stick, SAE maximum",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "0.96 m³ (1.25 yd³)",
+      "si": 0.96,
+      "appliesTo": "Single tilt loader, GP bucket",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "64 191 N (14,431 lbf)",
+      "si": 64.191,
+      "appliesTo": "Backhoe bucket dig force, standard stick",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "40 km/h (25 mph)",
+      "si": 40,
+      "appliesTo": "Power shuttle transmission (standard), forward 4th",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "163 L/min (43 gal/min)",
+      "si": 163,
+      "appliesTo": "At 2200 rpm",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "25 000 kPa (3,600 psi)",
+      "si": 25000,
+      "appliesTo": "Backhoe and loader",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "160 L (42 gal)",
+      "si": 160,
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "95.0 L (25.1 gal)",
+      "si": 95,
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 127 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net peak power at 1800 rpm, SAE J1349",
+      "value": "78 kW (105 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net peak torque, SAE J1349",
+      "value": "436 N·m (322 lbf-ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, maximum (ROPS capacity)",
+      "value": "11 000 kg (24,251 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Digging depth, E-stick extended (SAE)",
+      "value": "5442 mm (17'11\")",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Reach from swing pivot at ground line, standard stick",
+      "value": "5612 mm (18'5\")",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick dig force, standard stick",
+      "value": "43 510 N (9,781 lbf)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Loader lift breakout force",
+      "value": "49 809 N (11,197 lbf)",
+      "appliesTo": "Single tilt loader, 0.96 m³ GP bucket",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Loader lift capacity at maximum height",
+      "value": "3283 kg (7,237 lb)",
+      "appliesTo": "Single tilt loader, 0.96 m³ GP bucket",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "AutoShift (optional), forward 6th",
+      "value": "40 km/h (25 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid",
+      "value": "19 L (5.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil with filter",
+      "value": "8.8 L (2.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "40.0 L (10.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system with air conditioning",
+      "value": "22.5 L (5.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission, AutoShift 4WD",
+      "value": "19.0 L (5.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Tier 4 Final with SCR",
+      "text": "The C4.4 ACERT now meets U.S. EPA Tier 4 Final/EU Stage IV, using selective catalytic reduction with a diesel oxidation catalyst.",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Diesel exhaust fluid added",
+      "text": "The specalog lists a 19 L diesel exhaust fluid tank in the service refill capacities, which the F Series specalog did not have.",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New operator station",
+      "text": "Caterpillar describes an all new operator station with new backhoe control pods and an air suspension seat.",
+      "source": {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "7W-2326",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": "Listed with 8.8 L (2.3 gal) of DEO-ULS engine oil.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-6687",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-6688",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-4133",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8960",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "417-8134",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "211-2660",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "471-7003",
+      "name": "Transmission filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "362-1163",
+      "name": "Hydraulic filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": "Listed with housing seal 526-0891 and plug seal 2M-9780.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-3251",
+      "name": "Transmission breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": "Listed for powershift / lock-up transmissions with seal 5P-6718.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "339-1048",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "495-1507",
+      "name": "Diesel exhaust fluid filter element",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-0533",
+      "name": "Serpentine belt (no A/C)",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": "For machines without air conditioning.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-0537",
+      "name": "Serpentine belt (with A/C)",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": "For machines with air conditioning.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9R-9925",
+      "name": "Hydraulic tank breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD (North America)",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": "Listed with the hydraulic oil change (40 L Hydo Advance).",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "436-5177",
+      "name": "Engine",
+      "position": "Engine assembly",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD, engine parts table",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman long block 20R-7184.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "321-8927",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD, engine parts table",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-3601 is listed for it.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "418-3229",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD, engine parts table",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "370-8363",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD, engine parts table",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": "Cat Reman 20R-4783 is listed for it.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-5683",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD, engine parts table",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "331-7010",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD, engine parts table",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-4762.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "450-1871",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420F2 / 420F2 IT, prefixes HWC and HWD, engine parts table",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "230-6368",
+      "name": "Battery, standard",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420F2 / IT, prefixes HWC and HWD, battery table",
+      "prefixes": [
+        "HWC",
+        "HWD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8215",
+      "name": "Cutting edge (loader, 2262 mm edge group)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "F2 Series common GET table of the guide; no model, prefix or bucket size is given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2 in bolt-on edge group 9R-5321 (2262 mm).",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "135-8203",
+      "name": "Unitooth tip (loader)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "F2 Series common GET table of the guide; no model, prefix or bucket size is given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 8 in tooth group 9R-5866.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5235",
+      "name": "Tip, penetration (hoe, DRS230)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "F2 Series common GET table of the guide; no model, prefix or bucket size is given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Diagonal Retention System DRS230; listed with retainer 201-1239 and pin 500-0269.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-1239",
+      "name": "Retainer (hoe, DRS230)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "F2 Series common GET table of the guide; no model, prefix or bucket size is given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0269",
+      "name": "Pin, GET (hoe, DRS230)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "F2 Series common GET table of the guide; no model, prefix or bucket size is given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The F Series guide of 2015 lists pin 201-1238 instead; no supersession is stated.",
+      "source": {
+        "title": "F2 Series Backhoe Loader Center Pivot Models Parts Reference Guide (AEXQ1594-05, September 2022, North America)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150828-34258-49621",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "The North American Parts Reference Guide lists HWC and HWD together for \"420F2 / IT\" without saying which is the IT. The Operation and Maintenance Manual lists four further prefixes, NSB, LBS, LYC and LYB, for which no parts guide is available.",
+    "Part numbers here are confirmed for HWC and HWD only. Check machines with NSB, LBS, LYB or LYC prefixes against the serial number before ordering.",
+    "The common GET table is not tied to a model or bucket width, so check the bucket before ordering edges and tips.",
+    "Caterpillar does not publish production years; start and end years rest on the first specalog date and the successor launch."
+  ],
+  "summary": "The Cat® 420F2 is the F2 Series center-pivot backhoe loader, first documented in a Caterpillar specalog of December 2014 and replaced in 2020. It uses the Cat C4.4 ACERT engine rated 69 kW (93 hp) net, meeting U.S. EPA Tier 4 Final with SCR. MEK Parts supplies genuine Cat parts for the 420F2 and 420F2 IT, including the filters and PM parts listed here by serial number prefix.",
+  "intro": "The Cat® 420F2 followed the 420F. Its specalog AEHQ7379 of December 2014 keeps the 4.4 L Cat C4.4 ACERT and the 69 kW (93 hp) net rating, but the engine now meets U.S. EPA Tier 4 Final/EU Stage IV with selective catalytic reduction and a diesel oxidation catalyst, which adds a 19 L diesel exhaust fluid tank. Caterpillar also lists an all new operator station. Dig depth (4360 mm standard stick), pump flow (163 L/min) and system pressure (25 000 kPa) match the 420F figures. Caterpillar's Parts Reference Guide for North America lists the 420F2 and 420F2 IT under prefixes HWC and HWD, with service at 500, 1000, 1500, 2000 and 12,000 hours. The Operation and Maintenance Manual SEBU9212 adds prefixes NSB, LBS, LYB and LYC. Trade press reported in April 2020 that the new 420 and 420 XE replace the 420F2 and 420F2 IT.",
+  "faqs": [
+    {
+      "q": "Which fuel filters fit a Cat 420F2?",
+      "a": "For prefixes HWC and HWD, Caterpillar's Parts Reference Guide lists primary element 479-4133 and secondary element 360-8960, both changed every 500 service hours. No parts guide is available for the other 420F2 prefixes."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 420F2 have?",
+      "a": "Operation and Maintenance Manual SEBU9212-16 lists NSB and LBS for the 420F2, LYB for the 420F2 ST and LYC for the 420F2 IT. The North American Parts Reference Guide lists HWC and HWD for the 420F2 / IT."
+    },
+    {
+      "q": "Does the Cat 420F2 need DEF?",
+      "a": "Yes. The specalog states that the C4.4 ACERT meets Tier 4 Final with selective catalytic reduction and lists a 19 L diesel exhaust fluid tank. The Parts Reference Guide lists DEF filter 495-1507 at 1500 hours for HWC and HWD."
+    },
+    {
+      "q": "What replaced the Cat 420F2?",
+      "a": "The 420 and 420 XE with the Cat C3.6 engine. Trade press reported in April 2020 that they replace the 420F2 and the 420F2 IT."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 420F2?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 420F2 and 420F2 IT, quoted per request. Send the serial number, because the confirmed part numbers here apply to prefixes HWC and HWD. Price, availability and lead time are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 420F2 Backhoe Loader: Specs, Prefixes, Filter Numbers",
+    "description": "Cat 420F2 and 420F2 IT: C4.4 ACERT Tier 4 Final, specs, serial prefixes and genuine Cat filter and engine part numbers. Request a quote."
+  },
+  "lastReviewed": "2026-12"
+}

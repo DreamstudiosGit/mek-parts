@@ -38,7 +38,16 @@ export function Footer() {
         { label: 'Contact', href: '/contact/' },
         { label: 'FAQ', href: '/faq/' },
         { label: 'Regions', href: '/regions/' },
+      ],
+    },
+    {
+      title: 'Reference',
+      links: [
+        { label: 'Part number register', href: '/part-numbers/' },
+        { label: 'Serial number prefix lookup', href: '/serial-number-prefixes/' },
+        { label: 'Model histories', href: '/machines/#model-histories' },
         ...(getGuides().length ? [{ label: 'Guides', href: '/guides/' }] : []),
+        { label: 'Sources and method', href: '/data-sources/' },
       ],
     },
   ]
@@ -79,7 +88,7 @@ export function Footer() {
               </a>
             </div>
           </div>
-          <nav aria-label="Footer" className="grid grid-cols-2 gap-8 sm:grid-cols-4">
+          <nav aria-label="Footer" className="grid grid-cols-2 gap-8 sm:grid-cols-3 xl:grid-cols-5">
             {cols.map((c) => (
               <div key={c.title}>
                 <p className="eyebrow text-white">{c.title}</p>

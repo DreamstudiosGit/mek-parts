@@ -1,0 +1,1323 @@
+{
+  "slug": "950-gc",
+  "family": "cat-950",
+  "machineType": "wheel-loaders",
+  "designation": "950 GC",
+  "fullName": "Cat 950 GC Wheel Loader",
+  "generation": "GC",
+  "order": 70,
+  "aliases": [
+    "950GC",
+    "950 GC",
+    "CAT 950 GC",
+    "950-GC",
+    "Cat 950GC"
+  ],
+  "status": "current",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": true,
+    "certainty": "unknown",
+    "basis": "No source gives a launch date. The Parts Reference Guide AEXQ2138-01 (June 2021) and brochure AEXQ2505-04 (July 2024) are revisions, not first editions; the 2024 brochure shows the model still offered.",
+    "sources": [
+      {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "950 GC (M5T)",
+      "text": "Prefix M5T has DEF parts, an in-line fuel filter and a fumes disposal filter in its maintenance list.",
+      "region": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "950 GC (M5K)",
+      "text": "Prefix M5K has no DEF parts in the guide, a shorter engine oil interval and its own air filters, belt and engine parts.",
+      "region": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "168 kW (225 hp) net at 1,700 rpm, ISO 9249:2007 / SAE J1349:2011",
+      "displacement": "7.01 L (428 in³)",
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V, Korea Stage V, Japan 2014",
+      "appliesTo": "950 GC brochure AEXQ2505-04 (2024)",
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "M5T",
+      "appliesTo": "950 GC",
+      "engine": null,
+      "note": "Maintenance list includes DEF injector, DEF pump filter and DEF manifold filter",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "M5K",
+      "appliesTo": "950 GC",
+      "engine": null,
+      "note": "No DEF parts listed in the guide",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "19 069 kg (42,040 lb)",
+      "si": 19069,
+      "appliesTo": "Maxam 23.5R25 tires, standard counterweight, 3.1 m³ general purpose bucket with BOCE",
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "168 kW (225 hp) at 1,700 rpm, ISO 9249",
+      "si": 168,
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "180 kW (241 hp) at 2,000 rpm, SAE J1995",
+      "si": 180,
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.01 L (428 in³)",
+      "si": 7.01,
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "3.1 m³ (4.0 yd³)",
+      "si": 3.1,
+      "appliesTo": "General purpose bucket with BOCE used for the published weight; range 2.7-4.4 m³",
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "11 160 kg (24,604 lb)",
+      "si": 11160,
+      "appliesTo": "Full 38° turn, with tire deflection, ISO 14397-1",
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "154 kN (34,645 lbf)",
+      "si": 154,
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "36.0 km/h (22.4 mph)",
+      "si": 36,
+      "appliesTo": "Forward 4, empty bucket, L3 tires with 760 mm roll radius",
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "256 L/min (68 gal/min) at 2,390 rpm",
+      "si": 256,
+      "appliesTo": "Implement system",
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "27 900 kPa (4,047 psi)",
+      "si": 27900,
+      "appliesTo": "Implement system, at 50 L/min",
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "290 L (76.6 gal)",
+      "si": 290,
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 135 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine power, ISO 14396",
+      "value": "179 kW (240 hp) at 2,000 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net torque",
+      "value": "1041 N·m (768 lbf-ft) at 1,400 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, full 38° turn, no tire deflection",
+      "value": "11 906 kg (26,248 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Bucket range",
+      "value": "2.7-4.4 m³ (3.5-5.75 yd³)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Automatic power shift, 4 forward / 3 reverse",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse speed, 3rd gear",
+      "value": "22.8 km/h (14.2 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Optional 3rd function maximum flow",
+      "value": "240 L/min (63 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Raise time from carry position",
+      "value": "5.4 seconds",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "16 L (4.2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "50 L (13.2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "18 L (4.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "45 L (11.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, front",
+      "value": "40 L (10.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, rear",
+      "value": "38 L (10.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "112 L (29.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader brochure AEXQ2505-04 (07-2024), technical specifications p. 9",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190502-15a2f-18e6d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic oil (refill, 3000 h service)",
+      "value": "190 L",
+      "appliesTo": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "462-1171",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 h (M5T); every 250 h (M5K)",
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": "The guide lists 15.8 L of DEO-ULS engine oil with the filter change for both prefixes.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-4131",
+      "name": "Primary fuel filter, water separator",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "439-5037",
+      "name": "Primary fuel filter, water separator",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950 GC prefix M5K",
+      "prefixes": [
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8960",
+      "name": "Secondary fuel filter element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": "The guide gives quantity 2 for prefix M5K.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "525-6206",
+      "name": "In-line fuel filter element",
+      "position": "Fuel filter (in-line)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6506",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "341-6643",
+      "name": "Transmission oil filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 500 h, then every 1000 h (M5T) or 500 h (M5K)",
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-7735",
+      "name": "Fuel tank cap filter element",
+      "position": "Fuel tank cap filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-2829",
+      "name": "Hydraulic tank breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "339-1048",
+      "name": "Fumes disposal filter element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": "Listed in the guide as 'Fumes Disposal Filter'.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "450-6492",
+      "name": "Refrigerant dryer",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "378-3187",
+      "name": "DEF pump filter",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "460-9257",
+      "name": "DEF injector",
+      "position": "DEF injector",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "557-1433",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": "Printed as 557-1433 in the M5T table and the upgrade table; the 950M guide lists 577-1433. Confirm before ordering. Upgrade elements: 577-1438 (ultra high efficiency), 518-1709 (landfill).",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "337-0790",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-6375",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "950 GC prefix M5K",
+      "prefixes": [
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-6376",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "950 GC prefix M5K",
+      "prefixes": [
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "290-2288",
+      "name": "Cab fresh air filter",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "290-2287",
+      "name": "Cab recirculation filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": "The guide names 348-3432 (activated carbon) as an upgrade element.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-8742",
+      "name": "Serpentine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "338-0499",
+      "name": "Serpentine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "950 GC prefix M5K",
+      "prefixes": [
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "153-5710",
+      "name": "Battery (heavy duty)",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-5682",
+      "name": "Engine water pump (kit)",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "485-4895",
+      "name": "Engine water pump (kit)",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefix M5K",
+      "prefixes": [
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "556-7936",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": "The guide lists 556-7936 and 457-3636 together in the turbocharger cell for M5T.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "457-3636",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": "The guide lists 556-7936 and 457-3636 together in the turbocharger cell for M5T.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "435-4501",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefix M5K",
+      "prefixes": [
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "370-7282",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-2478 alongside it.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "396-9626",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefix M5K",
+      "prefixes": [
+        "M5K"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-4561 alongside it.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "368-9041",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-4782 alongside it.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "375-2647",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefix M5K",
+      "prefixes": [
+        "M5K"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-4562 alongside it.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "352-4700",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefix M5T",
+      "prefixes": [
+        "M5T"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-0959 alongside it.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5081",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefix M5K",
+      "prefixes": [
+        "M5K"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-0958 alongside it.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "424-6652",
+      "name": "Starter motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "367-8077",
+      "name": "Implement pump",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 20R-7879 in the implement pump column.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "367-8078",
+      "name": "Steering pump",
+      "position": "Steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "950 GC prefixes M5T and M5K",
+      "prefixes": [
+        "M5T",
+        "M5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3984",
+      "name": "Cat Advansys tip, general purpose",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed under common ground engaging tools for the 950 GC; no prefix or bucket named",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The same guide lists heavy duty 505-3982, heavy abrasion 505-3981 and heavy penetration 505-3980 tips.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-4030",
+      "name": "Cat Advansys adapter, flushmount",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed under common ground engaging tools for the 950 GC; no prefix or bucket named",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed for 25-38 mm edge thickness.",
+      "source": {
+        "title": "950 GC Wheel Loader Parts Reference Guide (AEXQ2138-01, June 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220221-41c51-d0ee3",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "No source gives a launch year for the 950 GC, so production years are not given.",
+    "The Parts Reference Guide names prefixes M5T and M5K but not the emission standard or market of each; only M5T lists DEF parts.",
+    "The front page of brochure AEXQ2505-04 gives 169 kW (227 hp) maximum power, while its specification page gives 179 kW (240 hp) ISO 14396 and 168 kW net. The specification page values are used here.",
+    "Ground engaging tools are listed in the guide without a prefix or bucket, so check the bucket before ordering tips or adapters.",
+    "The guide prints the M5T primary air filter as 557-1433, while the 950M guide lists 577-1433 with the same secondary filter; a printing error is possible, so the number is given as printed and should be confirmed by serial number."
+  ],
+  "summary": "The Cat® 950 GC is a medium wheel loader that Caterpillar sells alongside the main 950 line; its launch year is not documented here. It is powered by a Cat C7.1 engine rated 168 kW (225 hp) net and weighs about 19 069 kg. MEK Parts supplies genuine Cat parts for the 950 GC, including the filters and engine parts listed here for serial prefixes M5T and M5K.",
+  "intro": "The Cat® 950 GC sits next to the main 950 models as a simpler machine for material handling, truck loading, general construction and stockpiling, according to Caterpillar's brochure. It shares the C7.1 engine family with the 950M and the current 950 but uses its own four-speed automatic power shift transmission, a 256 L/min implement pump and a 38° articulation for its tipping-load rating. The 2024 brochure AEXQ2505-04 lists 168 kW (225 hp) net, 19 069 kg operating weight with a 3.1 m³ general purpose bucket, 11 160 kg static tipping load at full turn and 154 kN breakout force, with an engine meeting U.S. EPA Tier 4 Final and EU Stage V. Caterpillar's 2021 Parts Reference Guide covers two serial prefixes. M5T has DEF aftertreatment parts, an in-line fuel filter and a fumes disposal filter; M5K has none of these in the guide; it has a 250-hour engine oil interval instead of 500 hours and different air filters, belt and engine components. The 2024 brochure shows it still in Caterpillar's range.",
+  "faqs": [
+    {
+      "q": "What engine is in the Cat 950 GC?",
+      "a": "The 950 GC uses a Cat C7.1 with 7.01 L displacement. Caterpillar's 2024 brochure rates it 168 kW (225 hp) net at 1,700 rpm and states that it meets U.S. EPA Tier 4 Final, EU Stage V, Korea Stage V and Japan 2014."
+    },
+    {
+      "q": "Which serial number prefixes does the 950 GC have?",
+      "a": "Caterpillar's 950 GC Parts Reference Guide (June 2021) lists two prefixes, M5T and M5K. Many filters differ between them, so check the first three characters of the serial number before ordering."
+    },
+    {
+      "q": "Which engine oil filter fits a Cat 950 GC?",
+      "a": "The Parts Reference Guide lists 462-1171 for both M5T and M5K, with 15.8 L of DEO-ULS oil. The change interval is 500 hours for M5T and 250 hours for M5K."
+    },
+    {
+      "q": "Which fuel filters does the 950 GC use?",
+      "a": "For M5T the guide lists water separator 479-4131, secondary filter 360-8960 and in-line filter 525-6206. For M5K it lists water separator 439-5037 and secondary filter 360-8960 with quantity 2. All are changed every 500 hours."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 950 GC?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 950 GC, quoted per request. Send the part number or the full serial number so prefix-dependent parts can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 950 GC Wheel Loader: Specs, Prefixes, Parts",
+    "description": "Cat 950 GC wheel loader: C7.1 engine, key specs, serial prefixes M5T and M5K and genuine Cat filter numbers. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

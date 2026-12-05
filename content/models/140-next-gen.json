@@ -1,0 +1,707 @@
+{
+  "slug": "140-next-gen",
+  "family": "cat-140",
+  "machineType": "motor-graders",
+  "designation": "140",
+  "fullName": "Cat 140 Motor Grader (unlettered)",
+  "generation": "Unlettered 140 (Builds 15B and 16A)",
+  "order": 80,
+  "aliases": [
+    "Cat 140",
+    "140 Next Gen",
+    "140 Next Generation",
+    "140 AWD",
+    "140 LVR",
+    "140 JS",
+    "140 Joystick",
+    "New Cat 140"
+  ],
+  "status": "current",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": true,
+    "certainty": "unknown",
+    "basis": "Caterpillar publishes no production years. A C9.3 build 15B spec sheet is dated January 2025, the C7.1 build 16A sheet October 2025, and a Cat dealer wrote in February 2026 that production of the next-generation 140 is underway.",
+    "sources": [
+      {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Next Generation Cat 140 Motor Grader Pre-Launch Guide (24 February 2026)",
+        "publisher": "WesTrac (Cat dealer)",
+        "url": "https://www.westrac.com.au/blog/next-generation-cat-140-motor-grader-pre-launch-guide",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "Build 15B (C9.3)",
+      "text": "C9.3 version meeting U.S. EPA Tier 4 Final, EU Stage V and Japan 2014, with VHP Plus and an AWD option; spec sheet AEXQ3193-00.",
+      "region": "North America and Japan",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Build 16A, Tier 4 Final / Stage V",
+      "text": "Next-generation C7.1 platform in configurations meeting U.S. EPA Tier 4 Final and EU Stage V; spec sheet AEXQ4475-00.",
+      "region": "Global",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Build 16A, Tier 3 equivalent",
+      "text": "C7.1 configuration meeting Brazil MAR-1 emission standards, equivalent to U.S. EPA Tier 3 and EU Stage IIIA.",
+      "region": "Australia-New Zealand, South America, Africa-Middle East, China, Taiwan, Indonesia, India, South-East Asia",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4583-00 (11-2025), Build 16A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251112-83405-56ae4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Lever (LVR) and Joystick (JS)",
+      "text": "Build 16A is specified as lever/steering-wheel (LVR) and joystick (JS) configurations, each with tandem or AWD drive.",
+      "region": null,
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "140 AWD",
+      "text": "All-wheel-drive version; on Build 16A its net power range is 98-194 kW against 94-174 kW for the tandem machine.",
+      "region": null,
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9.3",
+      "engineSlug": "c9-3",
+      "power": "133 kW (179 hp) net base power, 1st gear; VHP Plus 133-172 kW",
+      "displacement": "9.3 L (567.5 in³)",
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V and Japan 2014",
+      "appliesTo": "Build 15B (AEXQ3193-00)",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "94-174 kW (126-233 hp) net range, tandem; 98-194 kW AWD",
+      "displacement": "7.01 L",
+      "emissions": "Tier 4 Final / Stage V, or equivalent to Tier 3 / Stage IIIA, or to Tier 2, by configuration",
+      "appliesTo": "Build 16A (AEXQ4475-00 and AEXQ4583-00)",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "ENF",
+      "appliesTo": "140",
+      "engine": null,
+      "note": "ENF 1-UP (140) on the cover of Operation and Maintenance Manual SEBU9017-21, which does not name the build or engine",
+      "source": {
+        "title": "Operation and Maintenance Manual 140, 150, 160, 12M Series 3, 140M Series 3, 160M Series 3 Motor Graders, SEBU9017-21 (April 2025), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9017.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "EB2",
+      "appliesTo": "140",
+      "engine": null,
+      "note": "EB2 1-UP (140) on the cover of Operation and Maintenance Manual SEBU9017-21, which does not name the build or engine",
+      "source": {
+        "title": "Operation and Maintenance Manual 140, 150, 160, 12M Series 3, 140M Series 3, 160M Series 3 Motor Graders, SEBU9017-21 (April 2025), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9017.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ENH",
+      "appliesTo": "140",
+      "engine": null,
+      "note": "ENH 1-UP (140) on the cover of Operation and Maintenance Manual SEBU9017-21, which does not name the build or engine",
+      "source": {
+        "title": "Operation and Maintenance Manual 140, 150, 160, 12M Series 3, 140M Series 3, 160M Series 3 Motor Graders, SEBU9017-21 (April 2025), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9017.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "EB3",
+      "appliesTo": "140",
+      "engine": null,
+      "note": "EB3 1-UP (140) on the cover of Operation and Maintenance Manual SEBU9017-21, which does not name the build or engine",
+      "source": {
+        "title": "Operation and Maintenance Manual 140, 150, 160, 12M Series 3, 140M Series 3, 160M Series 3 Motor Graders, SEBU9017-21 (April 2025), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9017.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "19 344 kg (42,647 lb)",
+      "si": 19344,
+      "appliesTo": "Build 15B (C9.3), typically equipped, non-AWD",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "20 236 kg (44,614 lb)",
+      "si": 20236,
+      "appliesTo": "Build 15B (C9.3) AWD, typically equipped",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "19 127 kg (42,167.8 lb)",
+      "si": 19127,
+      "appliesTo": "Build 16A Tier 4 Final/Stage V, lever, tandem, typically equipped",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "18 748 kg (41,332.3 lb)",
+      "si": 18748,
+      "appliesTo": "Build 16A Tier 3/Stage IIIA equivalent, lever, tandem, typically equipped",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "133 kW (179 hp), base power 1st gear",
+      "si": 133,
+      "appliesTo": "Build 15B, C9.3",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "9.3 L (567.5 in³)",
+      "si": 9.3,
+      "appliesTo": "Build 15B, C9.3",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.01 L",
+      "si": 7.01,
+      "appliesTo": "Build 16A, C7.1",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3.7 m (12 ft)",
+      "si": 3700,
+      "appliesTo": "Build 15B moldboard",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3.7 m (12.1 ft)",
+      "si": 3700,
+      "appliesTo": "Build 16A, 12 ft moldboard; 14 ft (4.3 m) options listed",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "46.6 km/h (29.0 mph) forward",
+      "si": 46.6,
+      "appliesTo": "Build 15B, 14.0R24 tires",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "48.3 km/h (30.1 mph) forward",
+      "si": 48.3,
+      "appliesTo": "Build 16A, 14.00R24 tires, 2,150 rpm",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "394 L (104 gal)",
+      "si": 394,
+      "appliesTo": "Build 15B",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "371 L (98.0 gal)",
+      "si": 371,
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "25 500 kPa (3,698 psi)",
+      "si": 25500,
+      "appliesTo": "Build 16A, maximum system pressure",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "VHP Plus range, net",
+      "value": "133-172 kW (179-231 hp)",
+      "appliesTo": "Build 15B",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "AWD range, net",
+      "value": "141-188 kW (189-252 hp)",
+      "appliesTo": "Build 15B AWD",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net engine power range, tandem",
+      "value": "94-174 kW (126-233 hp), ISO 9249:2007/SAE J1349",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net engine power range, AWD",
+      "value": "98-194 kW (131-260 hp)",
+      "appliesTo": "Build 16A AWD",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 135 mm",
+      "appliesTo": "Build 16A, C7.1",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum torque, tandem",
+      "value": "1070 N·m (789.2 lbf-ft)",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum torque (VHP Plus)",
+      "value": "1138 N·m (840 lb-ft)",
+      "appliesTo": "Build 15B",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ3193-00 (1-2025), Build 15B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250114-c9b84-ad028",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum altitude at full power",
+      "value": "4500 m non-AWD; 3000 m AWD",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, typically equipped",
+      "value": "19 297 kg (42,542.6 lb)",
+      "appliesTo": "Build 16A Tier 4 Final, joystick, tandem",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, typically equipped",
+      "value": "19 730 kg (43,497.2 lb)",
+      "appliesTo": "Build 16A Tier 4 Final, joystick, AWD",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, typically equipped",
+      "value": "19 631 kg (43,278.9 lb)",
+      "appliesTo": "Build 16A Tier 4 Final, lever, AWD",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Direct drive powershift, 9 forward (incl. finish gear) / 6 reverse",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Finish gear speed",
+      "value": "3.0 km/h (1.9 mph)",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Implement, steering and brake pump flow",
+      "value": "0-148 L/min (74 cc); 0-200 L/min (100 cc, with reversing fan)",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Reservoir tank",
+      "value": "60 L (15.85 gal)",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Cutting edge, 12 ft moldboard",
+      "value": "152.4 mm high × 15.9 mm thick, 1.8 m sections",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global), p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Cutting edge, 14 ft moldboard",
+      "value": "203.2 mm high × 19 mm thick, 2.1 m sections",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global), p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "20 L (5.3 gal)",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global), p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "43 L (11.4 gal)",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global), p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid tank",
+      "value": "17 L (4.5 gal)",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global), p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission and differential",
+      "value": "68 L (18.0 gal)",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global), p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Tandem housing (each)",
+      "value": "70 L (18.5 gal)",
+      "appliesTo": "Build 16A",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global), p. 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Common platform with 150 and 160",
+      "text": "A Cat dealer reports that the next-generation 140 moved to a new common global platform shared with the 150 and 160.",
+      "source": {
+        "title": "Next Generation Cat 140 Motor Grader Pre-Launch Guide (24 February 2026)",
+        "publisher": "WesTrac (Cat dealer)",
+        "url": "https://www.westrac.com.au/blog/next-generation-cat-140-motor-grader-pre-launch-guide",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "C7.1 instead of C9.3",
+      "text": "Build 16A uses a 7.01 L Cat C7.1 engine, where the Build 15B 140 used the 9.3 L C9.3.",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Finish gear added",
+      "text": "Build 16A lists 9 forward gears including a 3.0 km/h finish gear, against 8 forward gears on Build 15B.",
+      "source": {
+        "title": "140 Motor Grader Technical Specifications, AEXQ4475-00 (10-2025), Build 16A (Global)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251020-9fc62-c247d",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Centralised filter bank",
+      "text": "The dealer reports that filters were consolidated into a centralised bank with cartridge-in-canister elements.",
+      "source": {
+        "title": "Next Generation Cat 140 Motor Grader Pre-Launch Guide (24 February 2026)",
+        "publisher": "WesTrac (Cat dealer)",
+        "url": "https://www.westrac.com.au/blog/next-generation-cat-140-motor-grader-pre-launch-guide",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Aligned service intervals",
+      "text": "Fluid and filter change intervals were extended and aligned across systems, according to the dealer; no hour figures were given.",
+      "source": {
+        "title": "Next Generation Cat 140 Motor Grader Pre-Launch Guide (24 February 2026)",
+        "publisher": "WesTrac (Cat dealer)",
+        "url": "https://www.westrac.com.au/blog/next-generation-cat-140-motor-grader-pre-launch-guide",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "Caterpillar has sold two different machines as the unlettered 140: Build 15B with a C9.3 engine and the next-generation Build 16A with a C7.1. Check the build and engine before ordering parts.",
+    "Operation and Maintenance Manual SEBU9017-21 lists prefixes ENF, EB2, ENH and EB3 for the 140 without naming the build, so they are not tied to an engine here.",
+    "No launch date from Caterpillar is confirmed, so production years are left open. Build 15B shares engine family, fuel tank and gear speeds with the 140M3, but no source calls it the successor.",
+    "No Caterpillar Parts Reference Guide for the 140 is available, so no part numbers are listed yet.",
+    "The dealer names extended service intervals for Build 16A but gives no hour figures."
+  ],
+  "summary": "The Cat® 140 is the unlettered motor grader that Caterpillar lists in the same manual as the 140M3. Caterpillar documents two builds: Build 15B with a 9.3 L Cat C9.3 rated 133 kW (179 hp) net base power, and the next-generation Build 16A with a 7.01 L Cat C7.1 on a platform shared with the 150 and 160. Lever, joystick and AWD versions exist. MEK Parts supplies genuine Cat parts for the 140, quoted per request.",
+  "intro": "Caterpillar documents the unlettered 140 in two builds. Build 15B uses the C9.3 engine with VHP Plus (133-172 kW net), meets U.S. EPA Tier 4 Final, EU Stage V and Japan 2014, and lists 19 344 kg typically equipped operating weight, a 394 L fuel tank and 46.6 km/h top speed. The Operation and Maintenance Manual SEBU9017 places the 140 in the same manual as the M Series 3 and lists prefixes ENF, EB2, ENH and EB3. Caterpillar's October 2025 spec sheet then describes Build 16A, the next-generation 140 with a 7.01 L Cat C7.1, 94-174 kW net (98-194 kW AWD), 9 forward gears including a finish gear and lever (LVR) or joystick (JS) controls. A Cat dealer reports a common platform with the 150 and 160, a centralised filter bank and aligned service intervals, with production underway in February 2026.",
+  "faqs": [
+    {
+      "q": "What engine is in the new Cat 140 motor grader?",
+      "a": "It depends on the build. Build 15B uses a 9.3 L Cat C9.3 rated 133 kW (179 hp) net base power. The next-generation Build 16A uses a 7.01 L Cat C7.1 with a net range of 94-174 kW for tandem machines and 98-194 kW for AWD."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 140 have?",
+      "a": "Operation and Maintenance Manual SEBU9017-21 (April 2025) lists ENF, EB2, ENH and EB3 for the 140. The manual does not say which build or engine each prefix belongs to, so confirm the engine on the machine before ordering."
+    },
+    {
+      "q": "Is the Cat 140 available with joystick controls?",
+      "a": "Yes. The Build 16A spec sheet covers lever (LVR) and joystick (JS) configurations, each as tandem or AWD. A Cat dealer listed a \"140 (JOY)\" on platform 16A for mid-2026."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a Cat 140?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 140, quoted per request. Because two builds with different engines share the name, send the full serial number or the part number. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 140 Motor Grader (Next Gen): Specs, Prefixes",
+    "description": "Cat 140 motor grader, Build 15B (C9.3) and next-generation Build 16A (C7.1): specs, serial prefixes and variants. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

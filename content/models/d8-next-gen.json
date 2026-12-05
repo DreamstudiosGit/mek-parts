@@ -1,0 +1,928 @@
+{
+  "slug": "d8-next-gen",
+  "family": "cat-d8",
+  "machineType": "dozers",
+  "designation": "D8",
+  "fullName": "Cat D8 Track-Type Tractor",
+  "generation": "Renamed D8 (from D8T)",
+  "order": 60,
+  "aliases": [
+    "CAT D8",
+    "Cat D8 dozer",
+    "D8 2022",
+    "New D8",
+    "D8 LGP",
+    "D8 Waste Handler",
+    "D8 WH"
+  ],
+  "status": "current",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": true,
+    "certainty": "unknown",
+    "basis": "No launch date from Caterpillar or the trade press is documented in the sources used. The D8 literature used here is dated January 2022 (AEXQ3483-00) to May 2024 (AEXQ3723), and the model is still offered in that literature.",
+    "sources": [
+      {
+        "title": "Technical Specifications D8 Track-Type Tractor, AEXQ3483-00 (01-2022), Build 19B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220215-ea8f3-e87b8",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "D8T",
+    "slug": "d8t"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "D8 LGP",
+      "text": "Low ground pressure version; AEXQ3723 lists 38 085 kg operating weight.",
+      "region": null,
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D8 Waste Handler",
+      "text": "Landfill configuration with high-debris cooling and guarding; AEXQ3723 lists 39 900 kg.",
+      "region": null,
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D8 Build 19B",
+      "text": "C15 equivalent to Tier 3/Stage IIIA or Tier 2/Stage II, 242 kW at 1,900 rpm, three-speed transmission, 600 L fuel tank.",
+      "region": "Afr-ME, Aus-NZ, Eurasia, HK, India, Indonesia, S Am, SE Asia, Taiwan, Thailand, Turkey (as printed)",
+      "source": {
+        "title": "Technical Specifications D8 Track-Type Tractor, AEXQ3483-00 (01-2022), Build 19B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220215-ea8f3-e87b8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D8 Build 21B (Japan)",
+      "text": "C15 for Japan 2014 (Tier 4 Final), 264 kW net at 1,900 rpm.",
+      "region": "Japan",
+      "source": {
+        "title": "D8 Track-Type Tractor product brochure, AEXQ3318-01 (Build 21B, Japan)",
+        "publisher": "Caterpillar (hosted by Mantrac)",
+        "url": "https://www.mantracgroup.com/media/xwzjfq1k/aexq3318-00.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C15",
+      "engineSlug": "c15",
+      "power": "271 kW (363 hp) net at 2,050 rpm, ISO 9249/SAE J1349",
+      "displacement": "15.2 L (927.56 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage V / Korea Stage V / China Nonroad Stage IV",
+      "appliesTo": "Build 22A, AEXQ3723 (05-2024)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C15",
+      "engineSlug": "c15",
+      "power": "242 kW (325 hp) at 1,900 rpm, ISO 9249/SAE J1349",
+      "displacement": "15.2 L (928 in³)",
+      "emissions": "Brazil MAR-1 / China Nonroad Stage III (Tier 3/Stage IIIA equivalent) or Tier 2/Stage II equivalent",
+      "appliesTo": "Build 19B, AEXQ3483-00 (01-2022)",
+      "source": {
+        "title": "Technical Specifications D8 Track-Type Tractor, AEXQ3483-00 (01-2022), Build 19B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220215-ea8f3-e87b8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C15",
+      "engineSlug": "c15",
+      "power": "264 kW (354 hp) net at 1,900 rpm, ISO 9249/SAE J1349",
+      "displacement": "15.2 L (928 in³)",
+      "emissions": "Japan 2014 (Tier 4 Final)",
+      "appliesTo": "Build 21B, Japan, AEXQ3318-01",
+      "source": {
+        "title": "D8 Track-Type Tractor product brochure, AEXQ3318-01 (Build 21B, Japan)",
+        "publisher": "Caterpillar (hosted by Mantrac)",
+        "url": "https://www.mantracgroup.com/media/xwzjfq1k/aexq3318-00.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "39 500 kg (87,083 lb)",
+      "si": 39500,
+      "appliesTo": "Standard, blade, ripper, ROPS/FOPS cab, Build 22A (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "38 085 kg (83,963 lb)",
+      "si": 38085,
+      "appliesTo": "D8 LGP, Build 22A (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "38 834 kg (85,614 lb)",
+      "si": 38834,
+      "appliesTo": "Standard, SU blade, single-shank ripper, 610 mm ES shoes, Build 19B (AEXQ3483-00)",
+      "source": {
+        "title": "Technical Specifications D8 Track-Type Tractor, AEXQ3483-00 (01-2022), Build 19B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220215-ea8f3-e87b8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "271 kW (363 hp), ISO 9249/SAE J1349",
+      "si": 271,
+      "appliesTo": "C15 Tier 4 Final/Stage V at 2,050 rpm, Build 22A (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "242 kW (325 hp), ISO 9249/SAE J1349",
+      "si": 242,
+      "appliesTo": "C15 at 1,900 rpm, Build 19B (AEXQ3483-00)",
+      "source": {
+        "title": "Technical Specifications D8 Track-Type Tractor, AEXQ3483-00 (01-2022), Build 19B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220215-ea8f3-e87b8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "296 kW (397 hp), SAE J1995:2014",
+      "si": 296,
+      "appliesTo": "Build 22A at 1,600 rpm (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "15.2 L (927.56 in³)",
+      "si": 15.2,
+      "appliesTo": "C15",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "10.3 m³ (13.47 yd³), ISO 9246",
+      "si": 10.3,
+      "appliesTo": "Semi-Universal (SU) blade, Build 22A (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "11.8 m³ (15.43 yd³), ISO 9246",
+      "si": 11.8,
+      "appliesTo": "Universal (U) blade, Build 22A (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "4038 mm (159 in) across end bits",
+      "si": 4038,
+      "appliesTo": "Semi-Universal (SU) blade, Build 22A (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "4263 mm (167.8 in) across end bits",
+      "si": 4263,
+      "appliesTo": "Universal (U) blade, Build 22A (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "11.3 km/h (6.99 mph)",
+      "si": 11.3,
+      "appliesTo": "Gear 3.0 reverse; 3.0 forward 11.1 km/h, Build 22A (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "280 L/min (74 gal/min)",
+      "si": 280,
+      "appliesTo": "Implement pump at 2,000 rpm, Build 22A (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "32 500 kPa (4,714 psi)",
+      "si": 32500,
+      "appliesTo": "Bulldozer relief valve setting, Build 22A (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "627 L (165.6 gal)",
+      "si": 627,
+      "appliesTo": "Build 22A, plus 33 L DEF tank (AEXQ3723)",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "600 L (158.3 gal)",
+      "si": 600,
+      "appliesTo": "Build 19B (AEXQ3483-00)",
+      "source": {
+        "title": "Technical Specifications D8 Track-Type Tractor, AEXQ3483-00 (01-2022), Build 19B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220215-ea8f3-e87b8",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "137 mm (5.4 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "172 mm (6.8 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine power, ISO 14396",
+      "value": "296 kW (394 hp) at 1,600 rpm",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No derating up to 3657 m (12,000 ft)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight",
+      "value": "34 530 kg (76,126 lb)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, Waste Handler LGP",
+      "value": "41 545 kg (91,591 lb)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Angle blade capacity (ISO 9246)",
+      "value": "6.1 m³ (7.98 yd³)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Angle blade width across end bits",
+      "value": "5046 mm (198.7 in)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Drawbar pull, gear 1.0 forward",
+      "value": "642.2 kN (144,361 lbf)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Fully automatic, gears 1.0 to 3.0 in half steps forward and reverse",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "3 forward / 3 reverse",
+      "appliesTo": "Build 19B",
+      "source": {
+        "title": "Technical Specifications D8 Track-Type Tractor, AEXQ3483-00 (01-2022), Build 19B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220215-ea8f3-e87b8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track sections and rollers",
+      "value": "44 sections, 8 bottom rollers per side",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard shoe width",
+      "value": "610 mm (24.0 in)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "2.08 m (6'10\")",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground contact area (ISO 16754)",
+      "value": "4.3 m² (46.5 ft²)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure (ISO 16754)",
+      "value": "89.7 kPa (13.01 psi)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Steering pump output",
+      "value": "311 L/min (82 gal/min)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Steering maximum operating pressure",
+      "value": "43 500 kPa (6,309 psi)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Implement maximum operating pressure",
+      "value": "24 000 kPa (3,481 psi)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "33 L (8.7 gal)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "82 L (21.7 gal)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase with oil filter",
+      "value": "43 L (11.4 gal)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Power train",
+      "value": "208 L (54.9 gal)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drives (each)",
+      "value": "12.5 L (3.3 gal)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Roller frames (each)",
+      "value": "47 L (12.4 gal)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Pivot shaft compartment",
+      "value": "32 L (8.5 gal)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "69 L (18.2 gal)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Air conditioning refrigerant",
+      "value": "R134a, 1.36 kg (2.99 lb)",
+      "appliesTo": "Build 22A",
+      "source": {
+        "title": "Technical Specifications for D8 Track-Type Tractor, AEXQ3723 (05-2024), Build 22A",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240521-7d384-367d8",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "New name without series letter",
+      "text": "Caterpillar states that the D8T became D8 as dozer names were simplified to D1 to D11 without series letters.",
+      "source": {
+        "title": "D8 Track-Type Tractor product brochure, AEXQ3318-01 (Build 21B, Japan)",
+        "publisher": "Caterpillar (hosted by Mantrac)",
+        "url": "https://www.mantracgroup.com/media/xwzjfq1k/aexq3318-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Fully automatic 4-speed transmission",
+      "text": "The brochure describes a Caterpillar-designed, fully automatic four-speed transmission as the main performance change.",
+      "source": {
+        "title": "D8 Track-Type Tractor product brochure, AEXQ3318-01 (Build 21B, Japan)",
+        "publisher": "Caterpillar (hosted by Mantrac)",
+        "url": "https://www.mantracgroup.com/media/xwzjfq1k/aexq3318-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "More material moved",
+      "text": "Caterpillar claims up to 18 percent more material per hour than D8T Build 20, serial number prefix FMC.",
+      "source": {
+        "title": "D8 Track-Type Tractor product brochure, AEXQ3318-01 (Build 21B, Japan)",
+        "publisher": "Caterpillar (hosted by Mantrac)",
+        "url": "https://www.mantracgroup.com/media/xwzjfq1k/aexq3318-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Larger SU blade",
+      "text": "The brochure states that the semi-universal blade offers 19 percent more capacity.",
+      "source": {
+        "title": "D8 Track-Type Tractor product brochure, AEXQ3318-01 (Build 21B, Japan)",
+        "publisher": "Caterpillar (hosted by Mantrac)",
+        "url": "https://www.mantracgroup.com/media/xwzjfq1k/aexq3318-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Engine oil interval 500 hours",
+      "text": "A larger one-piece oil pan doubles the engine oil service interval to 500 hours, according to the brochure.",
+      "source": {
+        "title": "D8 Track-Type Tractor product brochure, AEXQ3318-01 (Build 21B, Japan)",
+        "publisher": "Caterpillar (hosted by Mantrac)",
+        "url": "https://www.mantracgroup.com/media/xwzjfq1k/aexq3318-00.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Reversing fan and fluid checks standard",
+      "text": "An automatic reversing fan is standard, and coolant, power train and engine oil levels are verified electronically at start-up.",
+      "source": {
+        "title": "D8 Track-Type Tractor product brochure, AEXQ3318-01 (Build 21B, Japan)",
+        "publisher": "Caterpillar (hosted by Mantrac)",
+        "url": "https://www.mantracgroup.com/media/xwzjfq1k/aexq3318-00.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "8E-4193",
+      "name": "End bit, right hand (general duty, 30 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8 semi-universal blades, general duty; the D8T guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Left hand 8E-4194; marked 'equipped from factory', group 7T-5558. Hardware: bolts 4J-9058, nuts 2J-3507, washers 5P-8250.",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-4194",
+      "name": "End bit, left hand (general duty, 30 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8 semi-universal blades, general duty; the D8T guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6Y-5540",
+      "name": "Cutting edge, end (28 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "D8 semi-universal blades, general duty; the D8T guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-6381",
+      "name": "Cutting edge, centre (28 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8 semi-universal blades, general duty; the D8T guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-8129",
+      "name": "End bit, right hand (Performance)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8 semi-universal blades, Performance edges; the D8T guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Left hand 479-8130; edges 479-8131 (RH), 479-8132 (LH), 7T-9126 (centre).",
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-8131",
+      "name": "Cutting edge, right hand (Performance)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "D8 semi-universal blades, Performance edges; the D8T guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-6378",
+      "name": "Cutting edge, end (28 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "D8 universal blades, general duty; the D8T guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-5232",
+      "name": "Cutting edge, centre (28 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "D8 universal blades, general duty; the D8T guide applies the table to D8R, D8T and D8 by blade serial number",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D8T Dozer Parts Reference Guide covering AW4, MB8, JJ5, J8B, KPZ, MLN, FCT, FMC (PEBJ0167, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "None of the sources used ties a serial number prefix to the D8 by name. The 2020 D8T guide lists prefix AW4 with newer part numbers, but it names the machine D8T.",
+    "No D8 Parts Reference Guide is used here, so filter and engine part numbers are not listed. Only blade GET that Caterpillar's guide applies to D8R, D8T and D8 is given.",
+    "No dated source confirms the launch year of the renamed D8.",
+    "Figures differ between builds 19B, 21B and 22A; each value names its build. Check the build and region of the machine.",
+    "No D8 GC model appears in the Caterpillar literature used here."
+  ],
+  "summary": "The Cat® D8 is the current large track-type tractor of the D8 line, renamed from the D8T according to Caterpillar. It uses a Cat C15 engine, rated 271 kW (363 hp) net for Tier 4 Final and EU Stage V in the 2024 specifications, with a fully automatic four-speed transmission. MEK Parts supplies genuine Cat parts for the D8, including blade end bits and cutting edges.",
+  "intro": "The Cat® D8 is the D8T under a new name. Caterpillar's brochure explains that its dozer range was renamed D1 to D11 without series letters, and it compares the D8 with 'D8T Build 20 (SN Prefix FMC)'. Against that machine Caterpillar claims up to 18 percent more material per hour, a semi-universal blade with 19 percent more capacity, a fully automatic four-speed transmission, a standard reversing fan and an engine oil interval doubled to 500 hours. The May 2024 specifications AEXQ3723 (Build 22A) list a C15 rated 271 kW net for U.S. EPA Tier 4 Final and EU Stage V, 39 500 kg operating weight, a 10.3 m³ SU blade and a 627 L fuel tank. For regions such as Africa-Middle East, India and South America the January 2022 sheet AEXQ3483-00 (Build 19B) lists a C15 at 242 kW with a three-speed transmission. No D8 serial number prefixes or filter numbers are documented here; blade GET from Caterpillar's D8T guide is listed because the guide applies it to the D8.",
+  "faqs": [
+    {
+      "q": "What engine is in the current Cat D8?",
+      "a": "A Cat C15 of 15.2 L. The 2024 specifications list 271 kW (363 hp) net for U.S. EPA Tier 4 Final and EU Stage V. Build 19B for regions such as Africa-Middle East and South America is rated 242 kW and the Japanese build 21B 264 kW."
+    },
+    {
+      "q": "Is the Cat D8 the same as the D8T?",
+      "a": "Caterpillar says the D8T was renamed D8 when it dropped series letters from dozer names. The D8 brochure still lists changes against D8T Build 20 (prefix FMC), including a fully automatic four-speed transmission."
+    },
+    {
+      "q": "How heavy is a Cat D8?",
+      "a": "The 2024 specifications AEXQ3723 list 39 500 kg (87,083 lb) operating weight for the standard machine and 38 085 kg for the LGP. Build 19B is listed at 38 834 kg with SU blade and single-shank ripper."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat D8 have?",
+      "a": "None of the sources used for this page ties a serial number prefix to the D8 by name. Check the product identification plate and send the full serial number with any parts request."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a D8?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the D8, quoted per request. Send the part number or the full serial number so that filters and engine parts can be matched. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat D8 Dozer (ex D8T): Specs and Parts",
+    "description": "Current Cat D8, renamed from D8T: C15 engine, specs by build, changes against the D8T and genuine Cat blade GET numbers. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

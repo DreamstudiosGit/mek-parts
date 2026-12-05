@@ -1,0 +1,529 @@
+{
+  "slug": "950g",
+  "family": "cat-950",
+  "machineType": "wheel-loaders",
+  "designation": "950G",
+  "fullName": "Cat 950G Wheel Loader",
+  "generation": "G Series",
+  "order": 20,
+  "aliases": [
+    "950 G",
+    "CAT 950G",
+    "950G II",
+    "950G Series II",
+    "950G Series 2",
+    "950G2",
+    "950 G II"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "No acceptable source gives the production years of the 950G or 950G Series II. The Series II brochure HEHL2724 is dated July 2003 but is not a first edition, so it does not date the launch.",
+    "sources": []
+  },
+  "predecessor": null,
+  "successor": {
+    "designation": "950H",
+    "slug": "950h"
+  },
+  "variants": [
+    {
+      "name": "950G Series II",
+      "text": "Update with the 3126B ATAAC engine, a new cab and its own brochure and parts manuals.",
+      "region": null,
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Command Control Steering",
+      "text": "Steering option offered alongside conventional steering, with electro-hydraulic implement controls.",
+      "region": null,
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat 3126",
+      "engineSlug": null,
+      "power": null,
+      "displacement": null,
+      "emissions": null,
+      "appliesTo": "950G (parts manuals SEBP2527, SEBP2704, XEBP7425)",
+      "source": {
+        "title": "Parts Manual 950G Wheel Loader, SEBP2527-45 (March 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2527.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3126B ATAAC",
+      "engineSlug": null,
+      "power": "137 kW (183 hp) net at 2,200 rpm, ISO 9249; 147 kW (197 hp) maximum at 1,800 rpm",
+      "displacement": "7.2 L",
+      "emissions": "EU directive 97/68/EC Stage II",
+      "appliesTo": "950G Series II",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "4BS",
+      "appliesTo": "950G",
+      "engine": "3126 (engine prefix 55K1-Up)",
+      "note": "4BS1-Up (Machine); parts manual SEBP2527-45",
+      "source": {
+        "title": "Parts Manual 950G Wheel Loader, SEBP2527-45 (March 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2527.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "5FW",
+      "appliesTo": "950G",
+      "engine": "3126 (engine prefix 6JK155-Up)",
+      "note": "5FW1-Up (Machine); parts manual SEBP2704-44",
+      "source": {
+        "title": "Parts Manual 950G Wheel Loader, SEBP2704-44 (October 2001), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP2704.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "5MW",
+      "appliesTo": "950G",
+      "engine": "3126 (engine prefix 3AK)",
+      "note": "5MW00001-UP (Vehicle); parts manual XEBP7425-01",
+      "source": {
+        "title": "Parts Manual 950G Wheel Loader powered by 3126 engine, XEBP7425-01, cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7425.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AXR",
+      "appliesTo": "950G II",
+      "engine": "3126B (engine prefix 5GG1-Up)",
+      "note": "AXR1-Up (Machine); parts manual SEBP3494-19",
+      "source": {
+        "title": "Parts Manual 950G II Wheel Loader, SEBP3494-19 (August 2005), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP3494.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AYS",
+      "appliesTo": "950G Series II",
+      "engine": "3126B (engine prefix CSW)",
+      "note": "AYS00001-Up (Machine); parts manual XEBP7534-02, printed in Japan",
+      "source": {
+        "title": "Parts Manual 950G Series II Wheel Loader, XEBP7534-02 (July 2009), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/XEBP7534.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "17 975 kg",
+      "si": 17975,
+      "appliesTo": "950G Series II brochure HEHL2724 (EU), 3.1 m³ universal bucket with bolt-on cutting edge, 23.5-R25 L-3 tires",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "137 kW (183 hp) at 2,200 rpm, ISO 9249",
+      "si": 137,
+      "appliesTo": "950G Series II, 3126B ATAAC",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.2 L",
+      "si": 7.2,
+      "appliesTo": "950G Series II, 3126B",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "3.1 m³",
+      "si": 3.1,
+      "appliesTo": "950G Series II brochure HEHL2724 (EU), universal bucket with bolt-on cutting edge; range 2.7-4.0 m³",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "10 641 kg",
+      "si": 10641,
+      "appliesTo": "950G Series II brochure HEHL2724 (EU), at 40° articulation, 3.1 m³ universal bucket with bolt-on edge",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "154.6 kN",
+      "si": 154.6,
+      "appliesTo": "950G Series II brochure HEHL2724 (EU), 3.1 m³ universal bucket with bolt-on edge",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "37.0 km/h",
+      "si": 37.0,
+      "appliesTo": "950G Series II brochure HEHL2724 (EU), forward 4, 23.5-R25 L-3 tires",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "292 L/min",
+      "si": 292,
+      "appliesTo": "950G Series II brochure HEHL2724 (EU), implement gear pump at 2,200 rpm and 6900 kPa",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "20 700 kPa",
+      "si": 20700,
+      "appliesTo": "950G Series II brochure HEHL2724 (EU), implement relief valve setting",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "295 L",
+      "si": 295,
+      "appliesTo": "950G Series II brochure HEHL2724 (EU), dry fill",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "153 L",
+      "si": 153,
+      "appliesTo": "950G Series II brochure HEHL2724 (EU), hydraulic system including tank",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "110 mm × 127 mm",
+      "appliesTo": "950G Series II, 3126B",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum flywheel torque",
+      "value": "910 N·m at 1,400 rpm",
+      "appliesTo": "950G Series II, 3126B",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Fuel system and controller",
+      "value": "HEUI unit injection, ADEM III electronic control",
+      "appliesTo": "950G Series II, 3126B",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No derating required up to 3050 m",
+      "appliesTo": "950G Series II, 3126B",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, straight",
+      "value": "12 156 kg",
+      "appliesTo": "950G Series II brochure HEHL2724 (EU), 3.1 m³ universal bucket, bolt-on edge",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Electronic planetary power shift, 4 forward / 4 reverse, automatic shift capability",
+      "appliesTo": "950G Series II",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse 4 travel speed",
+      "value": "39.5 km/h",
+      "appliesTo": "950G Series II",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Lift cylinder bore × stroke",
+      "value": "152.4 mm × 800 mm",
+      "appliesTo": "950G Series II",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Tilt cylinder bore × stroke",
+      "value": "177.8 mm × 540 mm",
+      "appliesTo": "950G Series II",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Steering pump output",
+      "value": "160 L/min at 2,200 rpm and 7000 kPa",
+      "appliesTo": "950G Series II",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "49 L",
+      "appliesTo": "950G Series II",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "30 L",
+      "appliesTo": "950G Series II",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "34 L",
+      "appliesTo": "950G Series II",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, front",
+      "value": "36 L",
+      "appliesTo": "950G Series II",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "88 L",
+      "appliesTo": "950G Series II",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "3126B engine in the Series II",
+      "text": "Parts manuals name the 3126 engine for 950G prefixes 4BS and 5FW and the 3126B for 950G II prefix AXR.",
+      "source": {
+        "title": "Parts Manual 950G II Wheel Loader, SEBP3494-19 (August 2005), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP3494.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New Series II cab",
+      "text": "The Series II brochure describes a new cab with revised control placement, improved ventilation and more storage.",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "On-demand fan standard",
+      "text": "An on-demand cooling fan that regulates its speed to the cooling requirement is standard on all 950G Series II machines.",
+      "source": {
+        "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
+        "publisher": "Caterpillar brochure, hosted by bidadoo (auction house)",
+        "url": "https://static.bidadoo.com/PDF/Caterpillar/Caterpillar%20950G%20Series%20II.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "This reference has no Parts Reference Guide for the 950G or 950G Series II, so no part numbers are listed here.",
+    "All performance figures come from the EU brochure of the 950G Series II; no specification sheet of the original 950G is used here.",
+    "Production years are not given: there is no Caterpillar statement, dated launch report or first-edition document for the 950G.",
+    "No source used here names a predecessor of the 950G, so none is given.",
+    "Prefixes come from parts manual covers; other 950G prefixes may exist. A Caterpillar publication listing (SEBC1370) also names AXS, AXX and AXY together with AXR without assigning them to a model, so they are not listed here."
+  ],
+  "summary": "The Cat® 950G is the G Series medium wheel loader, later updated as the 950G Series II. The 950G uses a Cat 3126 engine; the Series II has the 3126B ATAAC rated 137 kW (183 hp) net. Production years are not documented here. MEK Parts supplies genuine Cat parts for the 950G and 950G Series II, quoted against the serial number.",
+  "intro": "The Cat® 950G is the G Series medium wheel loader that came before the 950H; none of the sources used here gives its dates. Caterpillar's parts manuals name the Cat 3126 engine for 950G prefixes 4BS, 5FW and 5MW and the 3126B for the Series II prefixes AXR and AYS. The EU brochure HEHL2724 of the Series II describes a six-cylinder 3126B ATAAC with HEUI injection and ADEM III control, rated 137 kW (183 hp) net at 2,200 rpm with 147 kW (197 hp) maximum at 1,800 rpm and meeting EU Stage II. With a 3.1 m³ universal bucket it lists 17 975 kg operating weight, 10 641 kg static tipping load at 40° articulation and 154.6 kN breakout force. The Series II also brought a new cab and a standard on-demand fan. The electronic planetary powershift transmission has four speeds in each direction. The 950H with the C7 ACERT engine followed.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 950G?",
+      "a": "Caterpillar's parts manuals name the Cat 3126 for the 950G and the 3126B for the 950G Series II. The Series II brochure rates the 3126B ATAAC at 137 kW (183 hp) net at 2,200 rpm, ISO 9249."
+    },
+    {
+      "q": "Which serial number prefixes does the 950G have?",
+      "a": "Parts manual covers list 4BS, 5FW and 5MW for the 950G, and AXR and AYS for the 950G Series II. Other prefixes may exist but are not confirmed."
+    },
+    {
+      "q": "What is the difference between the 950G and the 950G Series II?",
+      "a": "The Series II has the 3126B engine instead of the 3126, a new cab and a standard on-demand fan, and its own prefixes and parts manuals. Parts often differ, so order by serial number."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 950G?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 950G and 950G Series II, quoted per request. Send the full serial number or the part numbers. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 950G & 950G Series II: Specs, Engine, Prefixes",
+    "description": "Cat 950G and 950G Series II wheel loader: 3126 and 3126B engines, key specs and serial prefixes. Request a quote for genuine Cat parts from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

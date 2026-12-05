@@ -1,0 +1,2721 @@
+{
+  "slug": "320d2",
+  "family": "cat-320",
+  "machineType": "excavators",
+  "designation": "320D2",
+  "fullName": "Cat 320D2 Hydraulic Excavator",
+  "generation": "D2 Series",
+  "order": 60,
+  "aliases": [
+    "320D2 L",
+    "320D2L",
+    "320 D2",
+    "CAT 320 D2",
+    "320D2 GC",
+    "320D2GC",
+    "320D Series 2",
+    "320 D2 L"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2013,
+    "to": 2018,
+    "ongoing": false,
+    "certainty": "conflicting",
+    "basis": "Start: Caterpillar released the 320D Series 2 in June 2013 for Asia Pacific, China and South America (236PR13), although its publication catalogue files parts manual SEBP6512 under 2012. End: 2018 is the Indian launch of the 320D3, reported as the 320D2's successor; other markets may differ.",
+    "sources": [
+      {
+        "title": "Cat 320D Series 2 Hydraulic Excavator Features New Fuel-Efficient Engine (release 236PR13, June 2013)",
+        "publisher": "Caterpillar (cat.com, archived by the Internet Archive)",
+        "url": "https://web.archive.org/web/20190823102929/https://www.cat.com/en_ID/news/engine-press-releases/cat-320d-series-2hydraulicexcavatorfeaturesnewfuelefficientengin.html",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Cat Publications Online: search results for \"320D2\" (parts manual SEBP6512 tagged \"320D2/D2L - 2012 - Tier 2 - LRC\")",
+        "publisher": "Caterpillar (Cat Publications Online)",
+        "url": "https://catpublications.com/en-US/Search?category=Equipment&prodFamily=Excavators",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Caterpillar launches next Generation 20-Ton Excavators: Cat 320D3 and Cat 323D3 (24 September 2018)",
+        "publisher": "EPC World",
+        "url": "https://www.epcworld.in/caterpillar-launches-next-generation-20-ton-excavators-cat320d3-and-cat323d3/",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "320D",
+    "slug": "320d"
+  },
+  "successor": {
+    "designation": "320D3",
+    "slug": null
+  },
+  "variants": [
+    {
+      "name": "320D2 L",
+      "text": "Long-undercarriage arrangement with eight track rollers and 49 shoes per side instead of seven and 45. Operating weight up to 22 300 kg with 790 mm shoes.",
+      "region": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "320D2 GC",
+      "text": "Lower-cost arrangement. Caterpillar's November 2015 release describes it with an electronically controlled Cat C4.4 ACERT engine rated 85 kW net, a maximum operating weight of 20 800 kg and up to 17 percent lower fuel use than the C7.1.",
+      "region": "South America, Africa, Middle East, CIS, Asia Pacific",
+      "source": {
+        "title": "Cat 320D2 GC excavator press release 327PR15 (November 2015)",
+        "publisher": "Caterpillar (cat.com, archived by the Internet Archive)",
+        "url": "https://web.archive.org/web/20191016134812/https://www.cat.com/en_ZA/news/machine-press-releases/cat-320d2-gc-designedforoptimumlifecyclevaluefeaturingnewfueleff.html",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Brazil version (MAR-1)",
+      "text": "A 2017 Caterpillar specalog for Brazil lists the C7.1 at 106 kW net (SAE J1349), meeting Brazil MAR-1 emission standards, with operating weights of 21 200 to 22 000 kg.",
+      "region": "Brazil",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog, 2017 (Brazil MAR-1 version)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.be/img/pdf/e/6/1736436433342382454/CM20170126-29212-54463.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Super Long Reach (SLR)",
+      "text": "Front with 8.85 m boom and 6.28 m stick, giving 11 880 mm maximum digging depth and 15 730 mm reach at ground line with a 0.53 m³ GD bucket.",
+      "region": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "104 kW (139 hp)",
+      "displacement": null,
+      "emissions": "U.S. EPA Tier 2, EU Stage II and China non-road stage 2",
+      "appliesTo": "320D/D L Series 2 as released June 2013 for Asia Pacific, China and South America",
+      "source": {
+        "title": "Cat 320D Series 2 Hydraulic Excavator Features New Fuel-Efficient Engine (release 236PR13, June 2013)",
+        "publisher": "Caterpillar (cat.com, archived by the Internet Archive)",
+        "url": "https://web.archive.org/web/20190823102929/https://www.cat.com/en_ID/news/engine-press-releases/cat-320d-series-2hydraulicexcavatorfeaturesnewfuelefficientengin.html",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "109 kW (146 hp) net, SAE J1349; 112 kW (150 hp), ISO 14396",
+      "displacement": "7.01 L (428 in³)",
+      "emissions": "U.S. EPA Tier 3 / EU Stage IIIA equivalent; mechanically governed fuel system",
+      "appliesTo": "320D2 / 320D2 L, specalog AEHQ7775 (SE Asia and Indonesia)",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "106 kW (142 hp) net, SAE J1349; 112.5 kW (151 hp), ISO 14396",
+      "displacement": null,
+      "emissions": "Brazil MAR-1",
+      "appliesTo": "320D2 / 320D2 L, 2017 Brazil specalog",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog, 2017 (Brazil MAR-1 version)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.be/img/pdf/e/6/1736436433342382454/CM20170126-29212-54463.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3054CA",
+      "engineSlug": null,
+      "power": "88.4 kW net, SAE J1349",
+      "displacement": null,
+      "emissions": "U.S. EPA Tier 2 / EU Stage II equivalent",
+      "appliesTo": "320D2 GC as presented in April 2015",
+      "source": {
+        "title": "Cat 320D2 GC Hydraulic Excavator Presented (9 April 2015)",
+        "publisher": "DredgingToday",
+        "url": "https://www.dredgingtoday.com/2015/04/09/cat-320d2-gc-hydraulic-excavator-presented/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "power": "85 kW net",
+      "displacement": null,
+      "emissions": "U.S. EPA Tier 3/EU Stage IIIA equivalent and China Stage III Nonroad",
+      "appliesTo": "320D2 GC per Caterpillar release 327PR15 (November 2015)",
+      "source": {
+        "title": "Cat 320D2 GC excavator press release 327PR15 (November 2015)",
+        "publisher": "Caterpillar (cat.com, archived by the Internet Archive)",
+        "url": "https://web.archive.org/web/20191016134812/https://www.cat.com/en_ZA/news/machine-press-releases/cat-320d2-gc-designedforoptimumlifecyclevaluefeaturingnewfueleff.html",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "DNP",
+      "appliesTo": "320D2 & 320D2 L Excavators",
+      "engine": "C7.1 (engine prefix D7A)",
+      "note": "DNP1-Up (Machine); parts manual SEBP6512-04, January 2014",
+      "source": {
+        "title": "Parts Manual SEBP6512-04, 320D2 & 320D2 L Excavators (January 2014), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/SEBP6512.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "EKT",
+      "appliesTo": "320D2 & 320D2 L Excavators",
+      "engine": "C7.1 (engine prefix D7A)",
+      "note": "EKT1-Up (Machine); parts manual SEBP6512-04, January 2014",
+      "source": {
+        "title": "Parts Manual SEBP6512-04, 320D2 & 320D2 L Excavators (January 2014), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/SEBP6512.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FKK",
+      "appliesTo": "320D2 & 320D2 L Excavators",
+      "engine": "C7.1 (engine prefix D7A)",
+      "note": "FKK1-Up (Machine); parts manual SEBP6512-04, January 2014",
+      "source": {
+        "title": "Parts Manual SEBP6512-04, 320D2 & 320D2 L Excavators (January 2014), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/SEBP6512.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MDJ",
+      "appliesTo": "320D2 Excavator",
+      "engine": "C7.1 (engine prefix D7A)",
+      "note": "MDJ1-UP (Machine); parts manual SEBP7476-07, May 2019",
+      "source": {
+        "title": "Parts Manual SEBP7476-07, 320D2 Excavator (May 2019), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/SEBP7476.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TGJ",
+      "appliesTo": "320D2 & 320D2 L Excavators",
+      "engine": "C7.1 (engine prefix M8Z)",
+      "note": "TGJ1-UP (Machine); parts manual M0074824-03, April 2017",
+      "source": {
+        "title": "Parts Manual M0074824-03, 320D2 & 320D2 L Excavators (April 2017), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/M0074824EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "XAN",
+      "appliesTo": "320D2 & 320D2 L Excavators",
+      "engine": "C7.1 (engine prefix M8Z)",
+      "note": "XAN1-UP (Machine); parts manual M0074824-03, April 2017",
+      "source": {
+        "title": "Parts Manual M0074824-03, 320D2 & 320D2 L Excavators (April 2017), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/M0074824EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "XBA",
+      "appliesTo": "320D2 Excavator",
+      "engine": "C7.1 (engine prefix D7A)",
+      "note": "XBA1-UP (Machine); parts manual M0065912-10, June 2018",
+      "source": {
+        "title": "Parts Manual M0065912-10, 320D2 Excavator (June 2018), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/M0065912EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "YBK",
+      "appliesTo": "320D2 & 320D2 L Excavators",
+      "engine": "C7.1 (engine prefix M73)",
+      "note": "YBK1-UP (Machine); parts manual M0069722-01, September 2016",
+      "source": {
+        "title": "Parts Manual M0069722-01, 320D2 & 320D2 L Excavators (September 2016), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/M0069722EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ZBM",
+      "appliesTo": "320D2 & 320D2 L Excavators",
+      "engine": "C7.1 (engine prefix M73)",
+      "note": "ZBM1-UP (Machine); parts manual M0069722-01, September 2016",
+      "source": {
+        "title": "Parts Manual M0069722-01, 320D2 & 320D2 L Excavators (September 2016), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/M0069722EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GBA",
+      "appliesTo": "320D2",
+      "engine": null,
+      "note": "Sales model 320D2 in the Caterpillar Parts Reference Guide; no serial range or engine given",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ZBD",
+      "appliesTo": "320D2",
+      "engine": null,
+      "note": "Sales model 320D2 in the Caterpillar Parts Reference Guide; no serial range or engine given",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JFM",
+      "appliesTo": "320D2 GC",
+      "engine": null,
+      "note": "Sales model 320D2 GC in the Caterpillar Parts Reference Guide; no serial range or engine given",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ZBH",
+      "appliesTo": "320D2 GC",
+      "engine": null,
+      "note": "Sales model 320D2 GC in the Caterpillar Parts Reference Guide; no serial range or engine given",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "21 100 kg (46,500 lb)",
+      "si": 21100,
+      "appliesTo": "320D2, standard undercarriage, 5.7 m HD reach boom, R2.5 or R2.9 HD stick, 1.0 m³ HD bucket, 600 mm shoes",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "109 kW (146 hp), SAE J1349",
+      "si": 109,
+      "appliesTo": "Cat C7.1, Tier 3 / Stage IIIA equivalent version",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "112 kW (150 hp), ISO 14396",
+      "si": 112,
+      "appliesTo": "Cat C7.1, Tier 3 / Stage IIIA equivalent version",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.01 L (428 in³)",
+      "si": 7.01,
+      "appliesTo": "Cat C7.1",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "1.00 m³ (1.3 yd³)",
+      "si": 1,
+      "appliesTo": "HD bucket used for the published operating weights",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "6720 mm (22'1\")",
+      "si": 6720,
+      "appliesTo": "5.7 m HD reach boom with HD R2.9 B1 stick",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "9890 mm (32'5\")",
+      "si": 9890,
+      "appliesTo": "5.7 m HD reach boom with HD R2.9 B1 stick",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "140 kN (31,500 lbf)",
+      "si": 140,
+      "appliesTo": "Bucket digging force (ISO), 5.7 m HD reach boom",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5.4 km/h (3.4 mph)",
+      "si": 5.4,
+      "appliesTo": "High travel speed",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "404 L/min (106.7 gal/min)",
+      "si": 404,
+      "appliesTo": "Main system, total of two pumps",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "35 MPa (5,076 psi)",
+      "si": 35000,
+      "appliesTo": "Equipment circuit",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "410 L (108.3 gal)",
+      "si": 410,
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "260 L (68.7 gal)",
+      "si": 260,
+      "appliesTo": "Hydraulic system including tank",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 135 mm (4.13 in × 5.31 in)",
+      "appliesTo": "Cat C7.1",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Power rating speed",
+      "value": "1,800 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability without aid",
+      "value": "Up to 4000 m (13,120 ft), with natural power de-rate above sea level",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine serial number prefix",
+      "value": "D7A (C7.1)",
+      "appliesTo": "Machine prefixes DNP, EKT, FKK",
+      "source": {
+        "title": "Parts Manual SEBP6512-04, 320D2 & 320D2 L Excavators (January 2014), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/SEBP6512.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine serial number prefix",
+      "value": "M8Z (C7.1)",
+      "appliesTo": "Machine prefixes TGJ, XAN",
+      "source": {
+        "title": "Parts Manual M0074824-03, 320D2 & 320D2 L Excavators (April 2017), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/M0074824EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine serial number prefix",
+      "value": "M73 (C7.1)",
+      "appliesTo": "Machine prefixes YBK, ZBM",
+      "source": {
+        "title": "Parts Manual M0069722-01, 320D2 & 320D2 L Excavators (September 2016), cover",
+        "publisher": "Caterpillar (catpublications.com preview)",
+        "url": "https://catpublications.com/previews/M0069722EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight",
+      "value": "21 700 kg (47,800 lb)",
+      "appliesTo": "320D2, standard undercarriage, HD reach boom and stick, 1.0 m³ HD bucket, 790 mm shoes",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight",
+      "value": "21 600 kg (47,600 lb)",
+      "appliesTo": "320D2 L, long undercarriage, HD reach boom and stick, 1.0 m³ HD bucket, 600 mm shoes",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight",
+      "value": "22 300 kg (49,200 lb)",
+      "appliesTo": "320D2 L, long undercarriage, HD R2.9 stick, 1.0 m³ HD bucket, 790 mm shoes",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Ground pressure",
+      "value": "48.6 kPa (7.0 psi)",
+      "appliesTo": "320D2, standard undercarriage, 600 mm shoes, HD reach front",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Ground pressure",
+      "value": "35.2 kPa (5.1 psi)",
+      "appliesTo": "320D2 L, long undercarriage, 790 mm shoes, HD R2.9 stick",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum digging depth",
+      "value": "6300 mm (20'8\")",
+      "appliesTo": "5.7 m HD reach boom with HD R2.5 B1 stick",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum reach at ground line",
+      "value": "9470 mm (31'1\")",
+      "appliesTo": "5.7 m HD reach boom with HD R2.5 B1 stick",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum cutting height",
+      "value": "9490 mm (31'2\")",
+      "appliesTo": "5.7 m HD reach boom with HD R2.9 B1 stick",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum loading height",
+      "value": "6490 mm (21'4\")",
+      "appliesTo": "5.7 m HD reach boom with HD R2.9 B1 stick",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum vertical wall digging depth",
+      "value": "5690 mm (18'8\")",
+      "appliesTo": "5.7 m HD reach boom with HD R2.9 B1 stick",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick digging force (ISO)",
+      "value": "107 kN (24,000 lbf)",
+      "appliesTo": "5.7 m HD reach boom with HD R2.9 B1 stick",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick digging force (ISO)",
+      "value": "118 kN (26,600 lbf)",
+      "appliesTo": "5.7 m HD reach boom with HD R2.5 B1 stick",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Bucket digging force (SAE)",
+      "value": "125 kN (28,100 lbf)",
+      "appliesTo": "5.7 m HD reach boom",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum drawbar pull",
+      "value": "205 kN (46,086 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed",
+      "value": "10.9 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing torque",
+      "value": "61.8 kN·m (45,581 lbf-ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Flow per main pump",
+      "value": "202 L/min (53.36 gal/min), two pumps",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure – travel",
+      "value": "35 MPa (5,076 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure – swing",
+      "value": "25 MPa (3,626 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system maximum flow",
+      "value": "32.4 L/min (8.6 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Pilot system maximum pressure",
+      "value": "3900 kPa (566 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Boom cylinder bore × stroke",
+      "value": "120 mm × 1260 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Stick cylinder bore × stroke",
+      "value": "140 mm × 1504 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Bucket cylinder bore × stroke",
+      "value": "120 mm × 1104 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track rollers per side",
+      "value": "7",
+      "appliesTo": "320D2, standard undercarriage",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track rollers per side",
+      "value": "8",
+      "appliesTo": "320D2 L, long undercarriage",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Carrier rollers per side",
+      "value": "2",
+      "appliesTo": "Standard and long undercarriage",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track shoes per side",
+      "value": "45",
+      "appliesTo": "320D2, standard undercarriage",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track shoes per side",
+      "value": "49",
+      "appliesTo": "320D2 L, long undercarriage",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "25 L (6.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "22 L (5.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil change quantity (Parts Reference Guide)",
+      "value": "18 L",
+      "appliesTo": "Prefixes GBA, ZBD, JFM, ZBH",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Swing drive",
+      "value": "8 L (2.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drive (each)",
+      "value": "8 L (2.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "138 L (36.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Sound, ISO 6395 (external)",
+      "value": "102 dB(A)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Sound, ISO 6396 (inside cab)",
+      "value": "72 dB(A)",
+      "appliesTo": null,
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Engine changed to the Cat C7.1",
+      "text": "Caterpillar's June 2013 release gives the 320D Series 2 a Cat C7.1 with an electric governor and mechanically actuated low-pressure fuel injection, using about 3 to 5 percent less fuel than its predecessor.",
+      "source": {
+        "title": "Cat 320D Series 2 Hydraulic Excavator Features New Fuel-Efficient Engine (release 236PR13, June 2013)",
+        "publisher": "Caterpillar (cat.com, archived by the Internet Archive)",
+        "url": "https://web.archive.org/web/20190823102929/https://www.cat.com/en_ID/news/engine-press-releases/cat-320d-series-2hydraulicexcavatorfeaturesnewfuelefficientengin.html",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New fuel filtration",
+      "text": "The 2013 release names a new filtration system with a primary fuel filter / water separator and a secondary fuel filter.",
+      "source": {
+        "title": "Cat 320D Series 2 Hydraulic Excavator Features New Fuel-Efficient Engine (release 236PR13, June 2013)",
+        "publisher": "Caterpillar (cat.com, archived by the Internet Archive)",
+        "url": "https://web.archive.org/web/20190823102929/https://www.cat.com/en_ID/news/engine-press-releases/cat-320d-series-2hydraulicexcavatorfeaturesnewfuelefficientengin.html",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Mechanically governed fuel system",
+      "text": "Caterpillar's specalog describes the C7.1 in the 320D2 as mechanically governed, meeting Tier 3 / Stage IIIA equivalent standards, and as less sensitive to low-quality fuel.",
+      "source": {
+        "title": "320D2/D2 L Hydraulic Excavator specalog AEHQ7775 (02-2016, SE Asia and Indonesia)",
+        "publisher": "Caterpillar specalog, hosted by Machineryline",
+        "url": "https://machineryline.com.br/img/pdf/a/7/1712911874794028748/320d2-l-en(3d5)%20(1).pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New engine oil and fuel filters",
+      "text": "The engine oil filter changes from 1R-0739 (320D FAL, JFZ) to 322-3155, and the primary fuel filter from 1R-0751 to 1R-1804 (360-8960 for ZBH).",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Hydraulic service filters carried over",
+      "text": "Pilot filter 5I-8670, case drain filter 093-7521 and hydraulic filter element 179-9806 are listed for every 320D and 320D2 prefix in the guide.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Carrier roller and sprocket carried over",
+      "text": "Carrier roller 8E-5600 and sprocket 8E-9805 are listed for both the 320D and the 320D2 prefixes in the guide.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "322-3155",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Same filter for all four prefixes. The guide gives the oil change quantity as 18 L for these prefixes.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1804",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8960",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "438-5386",
+      "name": "Water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Grease cartridge, Cat Prime Application Grease (formerly Advanced 3Moly), 390 g",
+      "position": "Machine lubrication (grease)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Listed for 320D2 (ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed under 'Lubricate Machine' in PM kit A; the guide's grease table gives 452-6006 as the 390 g cartridge.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-0960",
+      "name": "Grease",
+      "position": "Machine lubrication (grease)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (PM kit A)",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA); no serial range given",
+      "prefixes": [
+        "GBA"
+      ],
+      "supersession": [],
+      "note": "Listed in the 'Grease Adv 3Moly' column of PM kit A; the guide does not describe the product further.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5I-8670",
+      "name": "Hydraulic pilot oil filter",
+      "position": "Hydraulic pilot filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Same number listed for all 320D and 320D GC prefixes in the guide.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "093-7521",
+      "name": "Case drain oil filter element",
+      "position": "Hydraulic case drain filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (PM kit B)",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Same number listed for all 320D and 320D GC prefixes in the guide.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "179-9806",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic return filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit C)",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed under 'Hydraulic Oil/Filter Change' in kit C; hydraulic oil quantity given as 138 L.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "176-1902",
+      "name": "A/C receiver dryer (accumulator group)",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (PM kit C)",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "131-8822",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "131-8821",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "528-7222",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "Listed for 320D2 (ZBD) and 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBD",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "447-0761",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "Listed for 320D2 (ZBD); no serial range given",
+      "prefixes": [
+        "ZBD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "529-0132",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-1184",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-7823",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "546-0006",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "When required",
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-5600",
+      "name": "Carrier roller",
+      "position": "Carrier roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed as 'Carriage' in the rollers column; also listed for the 320D and 320D GC.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "163-4143",
+      "name": "Track roller, single flange (type 1)",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA); no serial range given",
+      "prefixes": [
+        "GBA"
+      ],
+      "supersession": [],
+      "note": "Listed for GBA together with 423-3580 (type 2).",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "423-3580",
+      "name": "Track roller, single flange",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed as 'Single Flange Type 2' for GBA and as 'Single Flange' for ZBD, JFM and ZBH.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-9805",
+      "name": "Sprocket",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "One sprocket number covers all 320D, 320D GC, 320D2 and 320D2 GC prefixes in the guide.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "194-1920",
+      "name": "Steel track assembly, 600 mm triple grouser, grease lubricated",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "419-0977",
+      "name": "Steel track assembly, 600 mm triple grouser, grease lubricated",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (ZBD); no serial range given",
+      "prefixes": [
+        "ZBD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "422-6106",
+      "name": "Steel track assembly, 600 mm triple grouser, GD, grease lubricated",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "194-1609",
+      "name": "Track link assembly",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": "Listed as 'Link As' in the steel track shoe column.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "422-5505",
+      "name": "Track link assembly",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed as 'Link As' in the steel track shoe column.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "126-5062",
+      "name": "Track shoe, 600 mm triple grouser",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-9453",
+      "name": "Track shoe, 600 mm triple grouser",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (ZBD); no serial range given",
+      "prefixes": [
+        "ZBD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "422-2391",
+      "name": "Track shoe, 600 mm triple grouser, GD",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3619",
+      "name": "Track shoe bolt",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "425-7758",
+      "name": "Track shoe bolt",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3361",
+      "name": "Track shoe nut",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "456-0207",
+      "name": "Hydraulic cylinder seal kit",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed for the boom cylinder (510-9213 tube, 510-9214 rod) and for the bucket cylinder with 352-1100 tube / 495-1192 rod.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "456-0200",
+      "name": "Hydraulic cylinder seal kit, stick cylinder",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Stick cylinder with 586-3639 tube / 495-1188 rod; for JFM also with 589-6074 tube / 352-1105 rod.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "526-6137",
+      "name": "Hydraulic cylinder seal kit, stick cylinder",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": "Stick cylinder with 516-5835 tube / 516-5836 rod; listed as an alternative to the 586-3639 cylinder.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4227",
+      "name": "Hydraulic cylinder seal kit, bucket cylinder",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": "Bucket cylinder with 390-4219 tube / 390-4220 rod.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "456-0209",
+      "name": "Hydraulic cylinder seal kit, bucket cylinder",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "JFM"
+      ],
+      "supersession": [],
+      "note": "Bucket cylinder with 516-5843 tube / 516-5844 rod.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "464-2932",
+      "name": "Hydraulic cylinder seal kit (Arctic)",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Arctic seal kit for the boom cylinder (510-9213 tube); listed for the 320D2 GC rows only.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "256-0093",
+      "name": "Main hydraulic pump (drive)",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed in the 'Head Pump' column as 'Drive'.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "256-0096",
+      "name": "Main hydraulic pump (driven)",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed in the 'Head Pump' column as 'Driven'.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5281",
+      "name": "Main hydraulic pump (drive)",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (ZBD); no serial range given",
+      "prefixes": [
+        "ZBD"
+      ],
+      "supersession": [],
+      "note": "Listed in the 'Head Pump' column as 'Drive'.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5282",
+      "name": "Main hydraulic pump (driven)",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (ZBD); no serial range given",
+      "prefixes": [
+        "ZBD"
+      ],
+      "supersession": [],
+      "note": "Listed in the 'Head Pump' column as 'Driven'.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "191-5537",
+      "name": "Auxiliary pump",
+      "position": "Auxiliary hydraulic pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "334-9968",
+      "name": "Swing motor",
+      "position": "Swing motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed 'S/N 1-Up' with Cat Reman number 20R-0075. The guide lists 334-9976 in the same column for the same prefixes without saying which applies.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "334-9976",
+      "name": "Swing motor",
+      "position": "Swing motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed 'S/N 1-Up' with Cat Reman number 20R-1757, next to 334-9968 for the same prefixes.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "209-5992",
+      "name": "Travel motor",
+      "position": "Travel motor / final drive",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Cat Reman number 10R-2154 is listed with it.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "354-5671",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": "Cat Reman number 20R-4877 is listed with it.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "357-5205",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5081",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "560-6109",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "263-9574",
+      "name": "Battery (cold weather)",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3T-5760",
+      "name": "Battery (maintenance free)",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "485-4894",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "355-8710",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "398-1498",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": "Cat Reman number 20R-4819 is listed with it.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "449-3641",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (ZBD); no serial range given",
+      "prefixes": [
+        "ZBD"
+      ],
+      "supersession": [],
+      "note": "Cat Reman number 20R-6821 is listed with it.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "375-2647",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Cat Reman number 20R-4562 is listed with it.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "299-9265",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": "The guide shows no priming pump number for ZBD.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-6840",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "454-5091",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "454-5090",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (ZBD); no serial range given",
+      "prefixes": [
+        "ZBD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "449-3315",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "431-4572",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "482-0233",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-2238",
+      "name": "Glow plug",
+      "position": "Glow plug",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-2235",
+      "name": "Glow plug",
+      "position": "Glow plug",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 GC (ZBH); no serial range given",
+      "prefixes": [
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "244-4277",
+      "name": "Linkage bushing",
+      "position": "Boom foot / boom nose bushing",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 per position",
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed at the boom foot (PT1) and at the boom nose / stick pivot (PT4); quantity 2 per position as printed. Some rows are for B, CB, reach or long-reach linkage.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "357-5711",
+      "name": "Linkage bushing",
+      "position": "Stick cylinder head end bushing",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320D2 (GBA, ZBD) and 320D2 GC (JFM, ZBH); no serial range given",
+      "prefixes": [
+        "GBA",
+        "ZBD",
+        "JFM",
+        "ZBH"
+      ],
+      "supersession": [],
+      "note": "Listed at the stick cylinder head end (PT3); for ZBD as reach linkage and for JFM as B linkage, reach.",
+      "source": {
+        "title": "320D, 320D GC, 320D2 & 320D2 GC Hydraulic Excavators Parts Reference Guide (AEHJ0208, 2020)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201215-529f8-81db9.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Production years: Caterpillar released the 320D2 in June 2013, but its publication catalogue files the first parts manual under 2012. The end year 2018 is the Indian launch of the 320D3; other markets may have built the 320D2 longer.",
+    "Part numbers in this file come from a Caterpillar guide that covers only prefixes GBA, ZBD (320D2), JFM and ZBH (320D2 GC). For DNP, EKT, FKK, MDJ, TGJ, XAN, XBA, YBK and ZBM, check fitment by serial number.",
+    "Engine oil: the specalog gives 22 L capacity, while the Parts Reference Guide gives an 18 L oil change quantity for the 320D2 prefixes and prints it as '8 US Gal', which does not match 18 L.",
+    "320D2 GC engine: an April 2015 trade report names a Cat 3054CA (88.4 kW net), Caterpillar's November 2015 release a C4.4 ACERT (85 kW net). Neither names a prefix; the guide lists the same engine parts for JFM as for GBA and different ones for ZBH.",
+    "C7.1 ratings differ by market and document: 104 kW (2013 release, Tier 2), 109 kW net (2016 SE Asia specalog, Tier 3 equivalent), 106 kW net (2017 Brazil specalog). The specalogs used are mirrored copies.",
+    "Caterpillar's 2013 release mentions a secondary fuel filter, but the Parts Reference Guide lists only the primary element and the water separator, so no secondary fuel filter number is given here.",
+    "The 320D3 is documented as the 320D2's successor only for India (September 2018). The guide's bucket tooth table is not split by sales model, so no GET numbers are listed here."
+  ],
+  "summary": "The Cat® 320D2 (320D Series 2) is a 21-tonne hydraulic excavator that Caterpillar released in June 2013 for Asia Pacific, China and South America as the successor of the 320D. It is powered by a Cat C7.1 engine with mechanically actuated fuel injection, rated 104 to 109 kW depending on market. A 320D2 GC followed in 2015. MEK Parts supplies genuine Cat parts for the 320D2, 320D2 L and 320D2 GC, quoted per request against the machine's serial number.",
+  "intro": "The Cat® 320D2, released by Caterpillar in June 2013 as the 320D Series 2 for Asia Pacific, China and South America, builds on the 320D. Its main change is the engine: a Cat C7.1 with an electric governor and mechanically actuated, low-pressure fuel injection, which Caterpillar says uses about 3 to 5 percent less fuel than its predecessor. The 2013 release rates it at 104 kW to Tier 2 / Stage II; the 2016 specalog for Southeast Asia and Indonesia (AEHQ7775) lists a Tier 3 / Stage IIIA equivalent version at 109 kW net, and a 2017 edition for Brazil rates it at 106 kW net to MAR-1. The 320D2 L is the long-undercarriage arrangement. The 320D2 GC was reported in April 2015 with a four-cylinder Cat 3054CA engine; Caterpillar's November 2015 release for South America, Africa, the Middle East, CIS and Asia Pacific describes it with an electronically controlled C4.4 ACERT rated 85 kW net. Caterpillar's 2020 Parts Reference Guide covers the 320D and 320D2 together: the 320D2 has a new engine oil filter and primary fuel filter, while the hydraulic filters, carrier roller and sprocket carry over. In India the 320D3 was launched in September 2018 and reported as the successor of the 320D2.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 320D2?",
+      "a": "The 320D2 and 320D2 L use a Cat C7.1 (7.01 L) with mechanically actuated fuel injection. Ratings differ by market: 104 kW in Caterpillar's 2013 release (Tier 2 / Stage II), 109 kW net in the 2016 Southeast Asia specalog (Tier 3 / Stage IIIA equivalent) and 106 kW net in the 2017 Brazil specalog. The 320D2 GC is covered in the next question."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 320D2 have?",
+      "a": "Caterpillar parts manuals list DNP, EKT, FKK, TGJ, XAN, YBK and ZBM for the 320D2 and 320D2 L, and MDJ and XBA for the 320D2. The Parts Reference Guide adds GBA and ZBD for the 320D2 and JFM and ZBH for the 320D2 GC. Several prefixes use different engine and filter numbers, so the full serial number matters when ordering."
+    },
+    {
+      "q": "What is the engine oil filter for the Cat 320D2?",
+      "a": "The Caterpillar Parts Reference Guide lists engine oil filter 322-3155 for prefixes GBA, ZBD, JFM and ZBH, changed with PM kit A every 500 service hours. The primary fuel filter is 1R-1804, or 360-8960 for ZBH. For other prefixes, confirm the number against the serial number."
+    },
+    {
+      "q": "What is the difference between the 320D2 and the 320D2 GC?",
+      "a": "The 320D2 GC is the lower-cost arrangement. A trade report of April 2015 names a four-cylinder Cat 3054CA rated 88.4 kW net; Caterpillar's November 2015 release names a C4.4 ACERT rated 85 kW net and a maximum operating weight of 20 800 kg. In the Parts Reference Guide, prefix JFM shares its engine parts with the 320D2 prefix GBA, while ZBH uses different engine parts throughout."
+    },
+    {
+      "q": "What replaced the Cat 320D2?",
+      "a": "In India Caterpillar launched the 320D3 in September 2018; trade coverage of that launch compares it with its predecessor, the 320D2. No source found documents a successor or an end of production for other markets."
+    }
+  ],
+  "seo": {
+    "title": "Cat 320D2 Excavator: Specs, Serial Prefixes, Parts",
+    "description": "Cat 320D2, 320D2 L and 320D2 GC: C7.1 engine data, serial number prefixes and sourced genuine Cat part numbers by prefix. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

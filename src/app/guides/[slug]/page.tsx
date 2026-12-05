@@ -78,7 +78,7 @@ export default async function GuidePage({ params }: Props) {
                   </h2>
                   <Prose markdown={s.body} className="prose-mek mt-5" />
                   {s.table && (
-                    <div className="mt-6 overflow-x-auto border border-line bg-card">
+                    <div className="relative mt-6 overflow-x-auto border border-line bg-card">
                       <table className="table-spec">
                         <caption className="px-4 pt-3 text-left text-sm text-muted">{s.table.caption}</caption>
                         <thead>

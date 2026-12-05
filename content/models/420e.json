@@ -1,0 +1,570 @@
+{
+  "slug": "420e",
+  "family": "cat-420",
+  "machineType": "backhoe-loaders",
+  "designation": "420E",
+  "fullName": "Cat 420E Backhoe Loader",
+  "generation": "E Series",
+  "order": 20,
+  "aliases": [
+    "420E IT",
+    "420 E",
+    "CAT 420 E",
+    "Cat 420E",
+    "420EIT",
+    "Caterpillar 420E"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "Caterpillar publishes no production years. Specalog AEHQ5685-02 of November 2007 replaces an earlier edition, a 420E IT was handed over in November 2011, and the F Series was reported as new in October 2012.",
+    "sources": [
+      {
+        "title": "420E/420E IT Backhoe Loader specalog AEHQ5685-02 (11-07), specifications pp. 17-18",
+        "publisher": "Caterpillar specalog, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/420E%20Backhoe%20Loader.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "250,000 not out for Cat as backhoe loader production reaches a new milestone (9 November 2011)",
+        "publisher": "The Construction Index",
+        "url": "https://www.theconstructionindex.co.uk/the-digger-blog/view/250000-not-out-for-cat-as-backhoe-loader-production-reaches-a-new-milestone",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "14-Foot Backhoe Loaders Enter Tier 4-I Territory (26 October 2012)",
+        "publisher": "Construction Equipment",
+        "url": "https://constructionequipment.com/14-foot-backhoe-loaders-enter-tier-4-i-territory",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "420D",
+    "slug": "420d"
+  },
+  "successor": {
+    "designation": "420F",
+    "slug": "420f"
+  },
+  "variants": [
+    {
+      "name": "420E IT",
+      "text": "Integrated toolcarrier loader version, covered by the same specalogs as the single-tilt 420E.",
+      "region": null,
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C4.4 ACERT DIT",
+      "engineSlug": "c4-4",
+      "power": "69 kW (93 hp) net, SAE J1349; 70 kW (94 hp) ISO 9249",
+      "displacement": "4.4 L (268 in³)",
+      "emissions": "U.S. EPA Tier 3 / EU Stage IIIA",
+      "appliesTo": "Standard engine in specalog AEHQ6011 (September 2008)",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3054C DIT",
+      "engineSlug": null,
+      "power": "66 kW (89 hp) net, SAE J1349; 67 kW (90 hp) ISO 9249",
+      "displacement": "4.4 L (268 in³)",
+      "emissions": "U.S. EPA Tier 2 / EU Stage II",
+      "appliesTo": "Specalog AEHQ5685-02 (November 2007); parts manual SEBP3703 for prefix HLS",
+      "source": {
+        "title": "420E/420E IT Backhoe Loader specalog AEHQ5685-02 (11-07), specifications pp. 17-18",
+        "publisher": "Caterpillar specalog, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/420E%20Backhoe%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "HLS",
+      "appliesTo": "420E",
+      "engine": "Cat 3054C (engine prefixes CRS and G4D)",
+      "note": "HLS 1-Up; parts manual SEBP3703-54 (420E Single Tilt, Center Pivot) lists HLS1-Up with the 3054C",
+      "source": {
+        "title": "Operation and Maintenance Manual 420E, 430E, 432E, 434E, 442E and 444E Backhoe Loaders, SEBU7687-10 (February 2015), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7687.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "KMW",
+      "appliesTo": "420E",
+      "engine": null,
+      "note": "KMW 1-Up",
+      "source": {
+        "title": "Operation and Maintenance Manual 420E, 430E, 432E, 434E, 442E and 444E Backhoe Loaders, SEBU7687-10 (February 2015), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7687.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "6895 kg (15,201 lb), nominal",
+      "si": 6895,
+      "appliesTo": "Specalog AEHQ6011, C4.4 ACERT engine",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "7025 kg (15,474 lb), nominal",
+      "si": 7025,
+      "appliesTo": "Specalog AEHQ5685-02, 3054C DIT engine",
+      "source": {
+        "title": "420E/420E IT Backhoe Loader specalog AEHQ5685-02 (11-07), specifications pp. 17-18",
+        "publisher": "Caterpillar specalog, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/420E%20Backhoe%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "69 kW (93 hp), SAE J1349",
+      "si": 69,
+      "appliesTo": "Cat C4.4 ACERT DIT at 2200 rpm",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "66 kW (89 hp), SAE J1349",
+      "si": 66,
+      "appliesTo": "Cat 3054C DIT at 2200 rpm",
+      "source": {
+        "title": "420E/420E IT Backhoe Loader specalog AEHQ5685-02 (11-07), specifications pp. 17-18",
+        "publisher": "Caterpillar specalog, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/420E%20Backhoe%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "75 kW (101 hp), SAE J1995",
+      "si": 75,
+      "appliesTo": "Cat C4.4 ACERT DIT",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "4.4 L (268 in³)",
+      "si": 4.4,
+      "appliesTo": null,
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "4360 mm (14 ft 4 in)",
+      "si": 4360,
+      "appliesTo": "Backhoe, standard stick",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "0.96 m³ (1.25 yd³)",
+      "si": 0.96,
+      "appliesTo": "Loader bucket, general purpose",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "61.7 kN (13,875 lb)",
+      "si": 61.7,
+      "appliesTo": "Backhoe bucket dig force, standard stick",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "40 km/h (25 mph)",
+      "si": 40,
+      "appliesTo": "Power shuttle, forward 4th, 2WD with 19.5 x 24 rear tyres",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "163 L/min (43 gal/min)",
+      "si": 163,
+      "appliesTo": "At 2200 rpm",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "24 900 kPa (3,611 psi)",
+      "si": 24900,
+      "appliesTo": "Backhoe",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "170 L (45 gal)",
+      "si": 170,
+      "appliesTo": "Specalog AEHQ6011",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "95 L (25.1 gal)",
+      "si": 95,
+      "appliesTo": "Specalog AEHQ6011",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 127 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net peak torque at 1400 rpm, SAE J1349",
+      "value": "408 N·m (301 lb ft)",
+      "appliesTo": "C4.4 ACERT DIT",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net peak torque at 1400 rpm, SAE J1349",
+      "value": "386 N·m (285 lb ft)",
+      "appliesTo": "3054C DIT",
+      "source": {
+        "title": "420E/420E IT Backhoe Loader specalog AEHQ5685-02 (11-07), specifications pp. 17-18",
+        "publisher": "Caterpillar specalog, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/420E%20Backhoe%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, maximum",
+      "value": "11 000 kg (24,251 lb)",
+      "appliesTo": "Specalog AEHQ6011",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, maximum",
+      "value": "10 700 kg (23,568 lb)",
+      "appliesTo": "Specalog AEHQ5685-02",
+      "source": {
+        "title": "420E/420E IT Backhoe Loader specalog AEHQ5685-02 (11-07), specifications pp. 17-18",
+        "publisher": "Caterpillar specalog, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/420E%20Backhoe%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Dig depth, E-stick extended",
+      "value": "5456 mm (17 ft 11 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Reach from swing pivot, standard stick",
+      "value": "5618 mm (18 ft 5 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick dig force, standard stick",
+      "value": "43 kN (9,662 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Loader bucket breakout force",
+      "value": "45.6 kN (10,242 lb)",
+      "appliesTo": "Single-tilt loader",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Loader bucket breakout force",
+      "value": "47.1 kN (10,593 lb)",
+      "appliesTo": "IT loader with quick coupler",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "System pressure, loader",
+      "value": "22 800 kPa (3,307 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Auto-Shift (optional), forward 5th",
+      "value": "41 km/h (25 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Fuel tank",
+      "value": "144 L (38 gal)",
+      "appliesTo": "Specalog AEHQ5685-02",
+      "source": {
+        "title": "420E/420E IT Backhoe Loader specalog AEHQ5685-02 (11-07), specifications pp. 17-18",
+        "publisher": "Caterpillar specalog, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/420E%20Backhoe%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil with filter",
+      "value": "7.6 L (2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "38 L (10 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "20.5 L (5.4 gal)",
+      "appliesTo": "Specalog AEHQ6011",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "New operator station",
+      "text": "The 2007 specalog describes an all-new operator station with standard pilot-operated joystick controls.",
+      "source": {
+        "title": "420E/420E IT Backhoe Loader specalog AEHQ5685-02 (11-07), new features pp. 2-3",
+        "publisher": "Caterpillar specalog, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/420E%20Backhoe%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New extendible stick and wear pads",
+      "text": "The specalog lists a new extendible stick design and a new wear pad design as new features.",
+      "source": {
+        "title": "420E/420E IT Backhoe Loader specalog AEHQ5685-02 (11-07), new features pp. 2-3",
+        "publisher": "Caterpillar specalog, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/420E%20Backhoe%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Flow-sharing hydraulic valves",
+      "text": "The specalog lists new flow-sharing hydraulic valves to improve multi-function performance of the load-sensing system.",
+      "source": {
+        "title": "420E/420E IT Backhoe Loader specalog AEHQ5685-02 (11-07), new features pp. 2-3",
+        "publisher": "Caterpillar specalog, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/420E%20Backhoe%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Tilt-up hood and new axles",
+      "text": "The specalog names a new tilt-up hood for engine access and new Cat axles for higher roading speed.",
+      "source": {
+        "title": "420E/420E IT Backhoe Loader specalog AEHQ5685-02 (11-07), new features pp. 2-3",
+        "publisher": "Caterpillar specalog, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/420E%20Backhoe%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "C4.4 ACERT for Tier 3",
+      "text": "Specalog AEHQ6011 of 2008 lists the Cat C4.4 ACERT DIT as standard engine, meeting U.S. EPA Tier 3 and EU Stage IIIA.",
+      "source": {
+        "title": "420E/420E IT Backhoe Loaders specalog AEHQ6011 (09-2008), specifications pp. 11-13",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C444128",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No Parts Reference Guide with 420E part numbers is available. The 2015 F Series guide has battery and GET tables headed \"E and F Series\", but they name no model or prefix, so their numbers are not listed for the 420E.",
+    "Two specalogs exist: AEHQ5685-02 (2007) with the Tier 2 Cat 3054C DIT and AEHQ6011 (2008) with the Tier 3 Cat C4.4 ACERT DIT. Which prefix has which engine is documented only for HLS (3054C).",
+    "Specalog AEHQ5685-02 gives a 144 L fuel tank and AEHQ6011 gives 170 L; the sources do not explain the difference.",
+    "Caterpillar does not publish production years for the 420E."
+  ],
+  "summary": "The Cat® 420E is the E Series center-pivot backhoe loader documented in Caterpillar specalogs from 2007 and 2008. It was offered with the Cat 3054C DIT, rated 66 kW (89 hp) net for Tier 2, and later with the Cat C4.4 ACERT DIT, rated 69 kW (93 hp) net for Tier 3. MEK Parts supplies genuine Cat parts for the 420E and 420E IT, matched by serial number prefix.",
+  "intro": "The Cat® 420E followed the 420D. Caterpillar's specalog AEHQ5685-02 of November 2007 lists the 420E and 420E IT with the Cat 3054C DIT engine for U.S. EPA Tier 2 and names an all-new operator station, standard pilot joysticks, a new extendible stick, flow-sharing hydraulic valves, a tilt-up hood and new axles. The specalog AEHQ6011 of September 2008 replaces it and lists the Cat C4.4 ACERT DIT as standard engine for Tier 3, with 69 kW (93 hp) net, a 4360 mm standard dig depth and a 61.7 kN bucket dig force. The Operation and Maintenance Manual SEBU7687 covers the 420E with prefixes HLS and KMW, together with the 430E and the side-shift 432E, 434E, 442E and 444E. In November 2011 the 250,000th Cat backhoe loader, a 420E IT, was handed over at Desford. The F Series 420F followed; trade press described it as new in October 2012.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 420E?",
+      "a": "It depends on the build. Specalog AEHQ5685-02 of 2007 lists the Cat 3054C DIT (Tier 2), and specalog AEHQ6011 of 2008 lists the Cat C4.4 ACERT DIT (Tier 3) as standard. The parts manual for prefix HLS names the 3054C. Check the serial number before ordering engine parts."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 420E have?",
+      "a": "Operation and Maintenance Manual SEBU7687-10 lists HLS 1-Up and KMW 1-Up for the 420E. The 420E IT is not listed with a separate prefix on that cover."
+    },
+    {
+      "q": "What replaced the Cat 420E?",
+      "a": "The F Series 420F, with the Cat C4.4 ACERT engine and a diesel particulate filter for Tier 4 Interim. Construction Equipment described the 416F, 420F and 430F as new in October 2012."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 420E?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 420E and 420E IT, quoted per request. Send the full serial number so the engine version and prefix-dependent parts can be checked. Price, availability and lead time are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 420E Backhoe Loader: Specs, Serial Prefixes, Parts",
+    "description": "Cat 420E and 420E IT backhoe loader: 3054C and C4.4 engines, specs, serial prefixes HLS and KMW. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

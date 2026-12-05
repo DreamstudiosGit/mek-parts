@@ -1,0 +1,1148 @@
+{
+  "slug": "420f",
+  "family": "cat-420",
+  "machineType": "backhoe-loaders",
+  "designation": "420F",
+  "fullName": "Cat 420F Backhoe Loader",
+  "generation": "F Series",
+  "order": 30,
+  "aliases": [
+    "420F IT",
+    "420F ST",
+    "420 F",
+    "CAT 420 F",
+    "Cat 420F",
+    "420FIT",
+    "Caterpillar 420F"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2012,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Construction Equipment described the 416F, 420F and 430F as new on 26 October 2012. Caterpillar publishes no production years; the 420F2 specalog is dated December 2014, but no source dates the changeover.",
+    "sources": [
+      {
+        "title": "14-Foot Backhoe Loaders Enter Tier 4-I Territory (26 October 2012)",
+        "publisher": "Construction Equipment",
+        "url": "https://constructionequipment.com/14-foot-backhoe-loaders-enter-tier-4-i-territory",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "420F2/420F2 IT Backhoe Loader specalog AEHQ7379 (12-14)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10351698",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "420E",
+    "slug": "420e"
+  },
+  "successor": {
+    "designation": "420F2",
+    "slug": "420f2"
+  },
+  "variants": [
+    {
+      "name": "420F ST",
+      "text": "Single-tilt loader version; the Parts Reference Guide lists it as 420F ST with serial range SKR00001-UP.",
+      "region": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "420F IT",
+      "text": "Integrated toolcarrier loader version with quick coupler; the guide lists serial range JWJ00001-UP.",
+      "region": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "power": "69 kW (93 hp) net, SAE J1349; 70 kW (94 hp) ISO 9249/EEC 80/1269",
+      "displacement": "4.4 L (268 in³)",
+      "emissions": "U.S. EPA Tier 4 Interim / EU Stage IIIB",
+      "appliesTo": "420F/420F IT specalog (copy without a media number)",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "SKR",
+      "appliesTo": "420F ST",
+      "engine": null,
+      "note": "SKR00001-UP",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JWJ",
+      "appliesTo": "420F IT",
+      "engine": null,
+      "note": "JWJ00001-UP",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "6983 kg (15,395 lb), nominal",
+      "si": 6983,
+      "appliesTo": "GP loader bucket 0.96 m³, 610 mm heavy duty hoe bucket, 115 kg counterweight, operator, full fuel tank",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "69 kW (93 hp), SAE J1349",
+      "si": 69,
+      "appliesTo": "Cat C4.4 ACERT at 2200 rpm",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "76 kW (102 hp), SAE J1995",
+      "si": 76,
+      "appliesTo": "Cat C4.4 ACERT",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "4.4 L (268 in³)",
+      "si": 4.4,
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "4360 mm (14 ft 4 in)",
+      "si": 4360,
+      "appliesTo": "Backhoe, standard stick, SAE maximum",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "0.96 m³ (1.25 yd³)",
+      "si": 0.96,
+      "appliesTo": "Single-tilt loader, general purpose bucket",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "62 659 N (14,086 lb)",
+      "si": 62.659,
+      "appliesTo": "Backhoe bucket dig force, standard stick",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "40 km/h (25 mph)",
+      "si": 40,
+      "appliesTo": "Power shuttle transmission, forward 4th",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "163 L/min (43 gal/min)",
+      "si": 163,
+      "appliesTo": "At 2200 rpm",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "25 000 kPa (3,600 psi)",
+      "si": 25000,
+      "appliesTo": "Backhoe and loader",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "165 L (44 gal)",
+      "si": 165,
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "95.0 L (25.1 gal)",
+      "si": 95,
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 127 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net peak torque at 1400 rpm",
+      "value": "438 N·m (323 lb-ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net peak power at 1800 rpm, SAE J1349",
+      "value": "71 kW (95 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, maximum",
+      "value": "11 000 kg (24,251 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Digging depth, E-stick extended (SAE)",
+      "value": "5442 mm (17'11\")",
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Reach from swing pivot at ground line, standard stick",
+      "value": "5612 mm (18'5\")",
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick dig force, standard stick",
+      "value": "43 510 N (9,781 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Loader lift breakout force",
+      "value": "49 809 N (11,197 lb)",
+      "appliesTo": "Single-tilt loader, 0.96 m³ GP bucket",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Loader lift capacity at maximum height",
+      "value": "3283 kg (7,237 lb)",
+      "appliesTo": "Single-tilt loader, 0.96 m³ GP bucket",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "AutoShift (optional), forward 5th",
+      "value": "41 km/h (25 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil with filter",
+      "value": "8.8 L (2.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "40.0 L (10.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission, power shuttle",
+      "value": "18.5 L (4.9 gal)",
+      "appliesTo": "2WD and 4WD",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system with air conditioning",
+      "value": "22 L (5.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C4.4 ACERT for Tier 4 Interim",
+      "text": "The specalog states that the Cat C4.4 ACERT engine meets U.S. EPA Tier 4 Interim and EU Stage IIIB.",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), specifications pp. 11-16",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Passive regeneration",
+      "text": "Caterpillar lists passive regeneration of the aftertreatment that needs no input from the operator and does not disrupt work.",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), loader performance p. 8 and engine features p. 12",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New front loader arms",
+      "text": "The specalog describes new front loader arms with more reach, dump height and breakout.",
+      "source": {
+        "title": "420F/420F IT Backhoe Loaders specalog (media number not printed in hosted copy), loader performance p. 8 and engine features p. 12",
+        "publisher": "Caterpillar specalog, hosted by U Rent It",
+        "url": "https://www.urentit.com/wp-content/uploads/2019/03/CAT-420F-IT-SPEC-SHEET.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Net power unchanged",
+      "text": "Construction Equipment reported that net power of the 420F stayed at 93 hp, as on the predecessor.",
+      "source": {
+        "title": "14-Foot Backhoe Loaders Enter Tier 4-I Territory (26 October 2012)",
+        "publisher": "Construction Equipment",
+        "url": "https://constructionequipment.com/14-foot-backhoe-loaders-enter-tier-4-i-territory",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "7W-2326",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (500-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": "Listed with 8 L of DEO-ULS engine oil.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-6687",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (500-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-6688",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (1000-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": "Listed in the 1000- and 2000-hour kits, not in the 500-hour kit.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "363-6572",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (500-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8960",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (500-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "119-4740",
+      "name": "Transmission filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (500-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": "Listed with seal 5P-6718.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "362-1163",
+      "name": "Hydraulic filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (500-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": "Listed with two housing seals 6S-3002 and plug seal 2M-9780.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "211-2660",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (1000-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "211-2661",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (1000-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-3251",
+      "name": "Transmission breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours (1000-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "339-1048",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours (1500-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "283-4236",
+      "name": "Air conditioning receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (2000-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9R-9925",
+      "name": "Hydraulic tank breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours (2000-hour PM kit)",
+      "quantity": null,
+      "scope": "420F ST (SKR00001-UP) and 420F IT (JWJ00001-UP)",
+      "prefixes": [
+        "SKR",
+        "JWJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "331-7010",
+      "name": "Starter motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 4i\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The same number is listed for the 416F Tier 4i.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "321-8927",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 4i\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Cat Reman 20R-3601 is listed for the 416F, 420F and 430F.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-5683",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 4i\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "370-8363",
+      "name": "Fuel pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 4i\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed as \"Fuel Pump\"; the F2 guide lists this number as fuel injection pump.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "356-3519",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 4i\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "370-7287",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 4i\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Cat Reman 20R-2480 is listed for the 416F, 420F and 430F.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-0539",
+      "name": "Starter motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 2\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists Cat Reman 0R-4316 for Tier 2 machines.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "383-2557",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 2\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "355-2252",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 2\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-8993",
+      "name": "Fuel pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 2\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed as \"Fuel Pump\".",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-9153",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 2\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "315-3381",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Engine parts table, row \"420F, 430F Tier 2\"; no prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "230-6368",
+      "name": "Battery, 12 V, 880 CCA",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Battery table headed \"E and F Series\"; no model or prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "12 V, 880 CCA, wet type.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8215",
+      "name": "Cutting edge",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common GET table headed \"E and F Series\"; no model, prefix or bucket size given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed under bolt-on edge group 9R-5321.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "135-8203",
+      "name": "Tooth, Uni (double strap)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common GET table headed \"E and F Series\"; no model, prefix or bucket size given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed under bolt-on tooth group 9R-5866; single-strap tooth 132-4720 is listed as well.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5235",
+      "name": "Tip, penetration (DRS230)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common GET table headed \"E and F Series\"; no model, prefix or bucket size given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "DRS230 size; listed with pin 201-1238 and retainer assembly 201-1239.",
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-1239",
+      "name": "Retainer assembly (DRS230)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Common GET table headed \"E and F Series\"; no model, prefix or bucket size given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "F Series Backhoe Loader Parts Reference Guide (AEXQ1444-01, August 2015)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20150528-59996-41033",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "The Parts Reference Guide names only SKR (420F ST) and JWJ (420F IT). Other 420F prefixes, if any, are not covered here.",
+    "The guide lists separate engine parts for \"420F, 430F Tier 2\" and \"Tier 4i\" rows, without naming the Tier 2 engine or its prefixes. Confirm the engine before ordering engine parts.",
+    "Only one copy of the 420F specalog is available, hosted by a rental company; it has no back cover, so its media number and date are not known.",
+    "Caterpillar does not publish production years; no source dates the end of 420F production."
+  ],
+  "summary": "The Cat® 420F is the F Series center-pivot backhoe loader, reported as new in October 2012. It uses the Cat C4.4 ACERT engine rated 69 kW (93 hp) net and meeting U.S. EPA Tier 4 Interim, and was sold as 420F ST and 420F IT. MEK Parts supplies genuine Cat parts for the 420F, including the filters of the PM kits listed here by serial number prefix.",
+  "intro": "The Cat® 420F followed the 420E. Construction Equipment wrote in October 2012 that the new 416F, 420F and 430F use Cat C4.4 ACERT engines with a service-free diesel particulate filter, and that net power of the 420F stayed at 93 hp. Caterpillar's 420F specalog gives the Tier 4 Interim/Stage IIIB rating, lists passive regeneration and describes new front loader arms with more reach, dump height and breakout. Key figures are 6983 kg nominal operating weight, 4360 mm standard dig depth and a 163 L/min pump at 25 000 kPa. The F Series Parts Reference Guide lists the 420F ST with prefix SKR and the 420F IT with prefix JWJ, and gives PM kits at 500, 1000, 1500 and 2000 hours. It also lists engine parts for a Tier 2 420F, so the engine fitted must be checked by serial number. The 420F2 followed with a Tier 4 Final engine.",
+  "faqs": [
+    {
+      "q": "Which engine oil filter fits a Cat 420F?",
+      "a": "Caterpillar's F Series Parts Reference Guide lists 7W-2326 for the 420F ST (SKR) and 420F IT (JWJ), changed with every 500-hour PM kit together with 8 L of DEO-ULS oil."
+    },
+    {
+      "q": "What are the fuel filter numbers for a Cat 420F?",
+      "a": "Primary element 363-6572 and secondary element 360-8960 are listed for prefixes SKR and JWJ, both in the 500-hour PM kit."
+    },
+    {
+      "q": "What engine is in a Cat 420F?",
+      "a": "The specalog lists the Cat C4.4 ACERT, 4.4 L, rated 69 kW (93 hp) net and meeting U.S. EPA Tier 4 Interim/EU Stage IIIB. The Parts Reference Guide also lists engine parts for a Tier 2 420F, whose engine model it does not name."
+    },
+    {
+      "q": "Which serial prefixes does the Cat 420F have?",
+      "a": "The F Series Parts Reference Guide lists SKR00001-UP for the 420F ST and JWJ00001-UP for the 420F IT. The sources name no other 420F prefixes."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 420F?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 420F ST and 420F IT, quoted per request. Send the serial number so Tier 2 and Tier 4i engine parts are not mixed up. Price, availability and lead time are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 420F Backhoe Loader: Specs, Prefixes, Filter Numbers",
+    "description": "Cat 420F ST and 420F IT: C4.4 ACERT engine, specs, serial prefixes SKR and JWJ and genuine Cat filter numbers by PM kit. Request a quote."
+  },
+  "lastReviewed": "2026-12"
+}

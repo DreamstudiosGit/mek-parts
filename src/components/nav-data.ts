@@ -6,6 +6,8 @@ export type NavSection = {
   intro: string
   columns?: number
   links: { label: string; href: string }[]
+  /** look-up tools of the equipment reference, shown apart from the page list */
+  tools?: { label: string; href: string }[]
 }
 
 export const NAV: NavSection[] = [
@@ -15,6 +17,7 @@ export const NAV: NavSection[] = [
     intro: 'Genuine Cat parts by system — from filters to final drives.',
     columns: 2,
     links: PART_CATEGORIES.map((c) => ({ label: c.name, href: `/parts/${c.slug}/` })),
+    tools: [{ label: 'Part number register', href: '/part-numbers/' }],
   },
   {
     label: 'Engines',
@@ -29,6 +32,10 @@ export const NAV: NavSection[] = [
     intro: 'Parts for Cat machines, sorted by machine type and model.',
     columns: 2,
     links: MACHINE_TYPES.map((m) => ({ label: m.name, href: `/machines/${m.slug}/` })),
+    tools: [
+      { label: 'Model histories', href: '/machines/#model-histories' },
+      { label: 'Serial number prefix lookup', href: '/serial-number-prefixes/' },
+    ],
   },
   {
     label: 'Industries',

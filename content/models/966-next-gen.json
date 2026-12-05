@@ -1,0 +1,662 @@
+{
+  "slug": "966-next-gen",
+  "family": "cat-966",
+  "machineType": "wheel-loaders",
+  "designation": "966",
+  "fullName": "Cat 966 Wheel Loader (Next Gen)",
+  "generation": "Next Generation",
+  "order": 90,
+  "aliases": [
+    "966 Next Gen",
+    "Cat 966 2021",
+    "966 XE",
+    "CAT 966 XE",
+    "966XE",
+    "New 966"
+  ],
+  "status": "current",
+  "production": {
+    "from": 2021,
+    "to": null,
+    "ongoing": true,
+    "certainty": "third-party",
+    "basis": "Start year from the trade-press report of 8 November 2021 and the 2021 first edition of brochure AEXQ3314-00. A Caterpillar spec sheet of November 2026 shows the model still offered.",
+    "sources": [
+      {
+        "title": "Caterpillar 966, 972 Wheel Loaders (8 November 2021)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/wheel-loaders/product/10759222/caterpillar-inc-caterpillar-966-972-wheel-loaders",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ4419-00, 11-2026), Tier 4 Final / Stage V",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251120-522ce-9d714",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "966 XE",
+      "text": "Version with a Caterpillar continuously variable transmission (CVT); trade press reported up to 35 percent better fuel efficiency than the previous powershift models.",
+      "region": null,
+      "source": {
+        "title": "Cat Updates 966, 966 XE, 972 and 972 XE Wheel Loaders (2 December 2021)",
+        "publisher": "Rock Products",
+        "url": "https://rockproducts.com/2021/12/02/cat-updates-966-966-xe-972-and-972-xe-wheel-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Tier 3 / Stage IIIA equivalent",
+      "text": "C9.3B version meeting Brazil MAR-1, equivalent to Tier 3, Stage IIIA and China Nonroad Stage III, rated 226 kW net.",
+      "region": "Afr-ME, Eurasia, S Am excl. Chile and Colombia, Aus-NZ, SE Asia, Indonesia (spec sheet build 14B)",
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ3856-01, 1-2025), Tier 3 / Stage IIIA equivalent",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240602-d0465-7c4d6",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "966 Waste & Scrap Handler",
+      "text": "Waste and scrap handler configuration with its own section in the Caterpillar technical specifications.",
+      "region": null,
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ3856-01, 1-2025), Tier 3 / Stage IIIA equivalent",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240602-d0465-7c4d6",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "966 Forestry",
+      "text": "Forestry machine configuration with its own section, tires and fork specifications in the technical specifications.",
+      "region": null,
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ3856-01, 1-2025), Tier 3 / Stage IIIA equivalent",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240602-d0465-7c4d6",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "966 Corrosion Resistant",
+      "text": "Corrosion resistant configuration listed with its own features in the technical specifications.",
+      "region": null,
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ3856-01, 1-2025), Tier 3 / Stage IIIA equivalent",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240602-d0465-7c4d6",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "power": "226 kW (303 hp) net at 1,600 rpm, ISO 9249:2007 / SAE J1349:2011",
+      "displacement": "9.3 L",
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V, Korea Tier 4 Final, Japan 2014",
+      "appliesTo": "Brochure AEXQ3314-00 (2021, North America, Europe, Japan, South Korea)",
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "power": "222 kW (298 hp) net at 1,600 rpm, ISO 9249:2007 / SAE J1349:2011",
+      "displacement": "9.3 L",
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V, Korea Stage V, China Nonroad Stage IV, Japan 2014",
+      "appliesTo": "Spec sheet AEXQ4419-00 (11-2026, build 14C)",
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ4419-00, 11-2026), Tier 4 Final / Stage V",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251120-522ce-9d714",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "power": "226 kW (303 hp) net at 1,600 rpm, ISO 9249:2007 / SAE J1349:2011",
+      "displacement": "9.3 L",
+      "emissions": "Brazil MAR-1, equivalent to U.S. EPA Tier 3, EU Stage IIIA and China Nonroad Stage III",
+      "appliesTo": "Tier 3 / Stage IIIA equivalent version, spec sheet AEXQ3856-01",
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ3856-01, 1-2025), Tier 3 / Stage IIIA equivalent",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240602-d0465-7c4d6",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "EL8",
+      "appliesTo": "966 XE",
+      "engine": null,
+      "note": "EL8 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966 XE, 972 XE, 980 XE and 982 XE Wheel Loader, M0099989-08 (September 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0099989EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "HNP",
+      "appliesTo": "966 XE",
+      "engine": null,
+      "note": "HNP 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966 XE, 972 XE, 980 XE and 982 XE Wheel Loader, M0099989-08 (September 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0099989EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MZN",
+      "appliesTo": "966 XE",
+      "engine": null,
+      "note": "MZN 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966 XE, 972 XE, 980 XE and 982 XE Wheel Loader, M0099989-08 (September 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0099989EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "XSM",
+      "appliesTo": "966 XE",
+      "engine": null,
+      "note": "XSM 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 966 XE, 972 XE, 980 XE and 982 XE Wheel Loader, M0099989-08 (September 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0099989EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "23 196 kg (51,124 lb)",
+      "si": 23196,
+      "appliesTo": "Bridgestone 26.5R25 VJT L3 tires, ride control, 4.2 m³ general purpose bucket with BOCE",
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "226 kW (303 hp) at 1,600 rpm, ISO 9249",
+      "si": 226,
+      "appliesTo": "Brochure AEXQ3314-00 (2021)",
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "222 kW (298 hp) at 1,600 rpm, ISO 9249",
+      "si": 222,
+      "appliesTo": "Tier 4 Final / Stage V, spec sheet AEXQ4419-00 (2026)",
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ4419-00, 11-2026), Tier 4 Final / Stage V",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251120-522ce-9d714",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "242 kW (325 hp) at 1,600 rpm, SAE J1995",
+      "si": 242,
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "9.3 L",
+      "si": 9.3,
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ3856-01, 1-2025), Tier 3 / Stage IIIA equivalent",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240602-d0465-7c4d6",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "2.8-11.9 m³ (3.75-15.5 yd³)",
+      "si": 11.9,
+      "appliesTo": "Bucket range; si is the largest bucket",
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "14 849 kg (32,727 lb), full 37° turn, with tire deflection",
+      "si": 14849,
+      "appliesTo": "Configuration as defined for operating weight",
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "174 kN (38,999 lbf)",
+      "si": 174,
+      "appliesTo": "Brochure AEXQ3314-00; spec sheet AEXQ4419-00 prints 173 kN",
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "39.5 km/h (24.5 mph), forward 4",
+      "si": 39.5,
+      "appliesTo": "Empty bucket, standard L3 tires with 849 mm roll radius",
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "373 L/min (99 gal/min) at 2,275 rpm",
+      "si": 373,
+      "appliesTo": "Implement system",
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "31 000 kPa (4,496 psi)",
+      "si": 31000,
+      "appliesTo": "Implement system maximum operating pressure",
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "303 L (80.1 gal)",
+      "si": 303,
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Engine power at 1,600 rpm, ISO 14396",
+      "value": "239 kW (321 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net torque at 1,200 rpm, ISO 9249 / SAE J1349",
+      "value": "1702 N·m (1,255 lbf-ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "115 mm × 149 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ3856-01, 1-2025), Tier 3 / Stage IIIA equivalent",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240602-d0465-7c4d6",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, full 37° turn, no tire deflection",
+      "value": "15 981 kg (35,224 lb)",
+      "appliesTo": "Configuration as defined for operating weight",
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force",
+      "value": "173 kN (38,999 lbf)",
+      "appliesTo": "Spec sheet AEXQ4419-00 (11-2026)",
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ4419-00, 11-2026), Tier 4 Final / Stage V",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20251120-522ce-9d714",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Hydraulic cycle time, total",
+      "value": "10.1 s",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Optional 3rd and 4th function maximum flow at work tool",
+      "value": "240 L/min (63 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ3856-01, 1-2025), Tier 3 / Stage IIIA equivalent",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240602-d0465-7c4d6",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Optional 3rd and 4th function maximum pressure at work tool",
+      "value": "20 684 kPa (3,000 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ3856-01, 1-2025), Tier 3 / Stage IIIA equivalent",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240602-d0465-7c4d6",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Forward speeds, gears 1 / 2 / 3",
+      "value": "6.7 / 13.5 / 24.2 km/h",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse speeds, gears 1 / 2 / 3 / 4",
+      "value": "7.3 / 14.8 / 26.6 / 39.5 km/h",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Wheelbase",
+      "value": "3550 mm (11'8\")",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Hinge pin height at maximum lift",
+      "value": "4245 mm standard lift; 4804 mm high lift",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "26 L (6.9 gal)",
+      "appliesTo": "Tier 4 Final / Stage V version",
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "66 L (17.4 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "23 L (6.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "58.5 L (15.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives, front / rear",
+      "value": "57 / 57 L (15.1 / 15.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "114 L (30.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "966 Wheel Loader brochure (AEXQ3314-00, 2021, Build 14A)",
+        "publisher": "Caterpillar (hosted by Teknox Group)",
+        "url": "https://www.teknoxgroup.com/storage/app/uploads/public/638/f2e/20b/638f2e20b6b21519497709.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C9.3B engine",
+      "text": "Caterpillar's spec sheets list a 9.3 L Cat C9.3B with net power rated at 1,600 rpm and 1,702 N·m net torque at 1,200 rpm.",
+      "source": {
+        "title": "966 Wheel Loader Technical Specifications (AEXQ3856-01, 1-2025), Tier 3 / Stage IIIA equivalent",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240602-d0465-7c4d6",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "1,000-hour service intervals",
+      "text": "Trade press reported that the design extends maintenance intervals to 1,000 hours and eliminates the 500-hour service intervals.",
+      "source": {
+        "title": "Cat Updates 966, 966 XE, 972 and 972 XE Wheel Loaders (2 December 2021)",
+        "publisher": "Rock Products",
+        "url": "https://rockproducts.com/2021/12/02/cat-updates-966-966-xe-972-and-972-xe-wheel-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Maintenance cost",
+      "text": "Trade press reported up to 20 percent lower maintenance costs for the 966 and up to 25 percent for the 966 XE against previous models.",
+      "source": {
+        "title": "Cat Updates 966, 966 XE, 972 and 972 XE Wheel Loaders (2 December 2021)",
+        "publisher": "Rock Products",
+        "url": "https://rockproducts.com/2021/12/02/cat-updates-966-966-xe-972-and-972-xe-wheel-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Standard Payload with Assist",
+      "text": "All models carry Cat Payload with Assist as standard, with Autodig and Auto Set Tires for automated bucket loading.",
+      "source": {
+        "title": "Cat Updates 966, 966 XE, 972 and 972 XE Wheel Loaders (2 December 2021)",
+        "publisher": "Rock Products",
+        "url": "https://rockproducts.com/2021/12/02/cat-updates-966-966-xe-972-and-972-xe-wheel-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "CVT on the 966 XE",
+      "text": "The 966 XE uses a Caterpillar continuously variable transmission, reported up to 35 percent more fuel efficient than previous powershift models.",
+      "source": {
+        "title": "Cat Updates 966, 966 XE, 972 and 972 XE Wheel Loaders (2 December 2021)",
+        "publisher": "Rock Products",
+        "url": "https://rockproducts.com/2021/12/02/cat-updates-966-966-xe-972-and-972-xe-wheel-loaders/",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Joystick steering",
+      "text": "Seat-mounted electrohydraulic joystick steering is standard, according to the launch coverage.",
+      "source": {
+        "title": "Caterpillar 966, 972 Wheel Loaders (8 November 2021)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/wheel-loaders/product/10759222/caterpillar-inc-caterpillar-966-972-wheel-loaders",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "This reference has no Caterpillar Parts Reference Guide for the Next Gen 966, so no part numbers are listed on this page.",
+    "Serial prefixes are confirmed only for the 966 XE (OMM M0099989-08). Prefixes for the powershift 966 are not documented in the sources used here.",
+    "Net power differs by document: 226 kW in the 2021 brochure and the Tier 3 spec sheet, 222 kW in the Tier 4 Final / Stage V spec sheet of November 2026.",
+    "Breakout force is printed as 174 kN in the 2021 brochure and the Tier 3 sheet and as 173 kN in the 2026 Tier 4 Final sheet.",
+    "Construction Equipment quoted 321 hp for the 966; that matches the ISO 14396 engine power, not the net power.",
+    "The 2021 launch reports compare the Next Gen 966 with \"previous models\" and \"predecessor models\" without naming them, so no predecessor is linked here."
+  ],
+  "summary": "The Cat® 966 Next Gen is the unlettered medium wheel loader reported by trade press in November 2021 and still offered by Caterpillar. It is powered by a Cat C9.3B engine rated 222 to 226 kW net, in Tier 4 Final / Stage V and Tier 3 equivalent versions, and is also sold as the 966 XE with a CVT. MEK Parts supplies genuine Cat parts for it, quoted by serial number.",
+  "intro": "The Next Gen Cat® 966 is sold without a letter suffix; Construction Equipment reported it, with the 966 XE, on 8 November 2021, comparing it with unnamed predecessor models. The engine is a Cat C9.3B rated at 1,600 rpm: 226 kW net in the 2021 brochure and the Tier 3 equivalent spec sheet, 222 kW in the Tier 4 Final / Stage V spec sheet of November 2026. Trade press reported up to 10 percent higher productivity from standard Payload with Assist, Autodig and Auto Set Tires, maintenance intervals extended to 1,000 hours with the 500-hour service dropped, and up to 20 percent lower maintenance costs, 25 percent for the XE. The 966 XE uses a continuously variable transmission. Caterpillar lists 23 196 kg operating weight with a 4.2 m³ bucket, 14 849 kg static tipping load at full turn and a 303 L fuel tank. Waste and scrap, forestry and corrosion resistant configurations are offered. The OMM M0099989-08 lists prefixes EL8, HNP, MZN and XSM for the 966 XE.",
+  "faqs": [
+    {
+      "q": "What engine is in the new Cat 966?",
+      "a": "It has a 9.3 L Cat C9.3B. The 2021 brochure and the Tier 3 equivalent spec sheet give 226 kW (303 hp) net at 1,600 rpm; the Tier 4 Final / Stage V spec sheet of November 2026 gives 222 kW (298 hp)."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 966 XE have?",
+      "a": "Operation and Maintenance Manual M0099989-08 lists EL8, HNP, MZN and XSM for the 966 XE. Prefixes for the powershift 966 are not documented in the sources used here, so read the machine plate."
+    },
+    {
+      "q": "What are the service intervals on the Next Gen 966?",
+      "a": "Trade press at the 2021 launch reported maintenance intervals extended to 1,000 hours, with the 500-hour service intervals eliminated. The machine's own Operation and Maintenance Manual remains the reference for each item."
+    },
+    {
+      "q": "What came before the Next Gen 966?",
+      "a": "The 2021 launch reports compare the new loaders with \"previous models\" in productivity, maintenance cost and, for the XE, fuel efficiency, but do not name them. The 966M was the last lettered 966 documented here."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a Next Gen 966?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 966 and 966 XE, quoted per request. Send the part number or the full serial number. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 966 Next Gen Wheel Loader: Specs, Prefixes",
+    "description": "Cat 966 and 966 XE Next Gen wheel loader (2021-): C9.3B engine, specifications and 966 XE serial prefixes. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

@@ -11,6 +11,7 @@ import {
   getMachineType,
   industryMeta,
 } from './content/load'
+import { getFamily, getModel, getPart, machineSingular } from './content/kb'
 
 export const ogPath = (pagePath: string) => `/og/${pagePath.replace(/^\/|\/$/g, '') || 'home'}.png`
 
@@ -26,6 +27,9 @@ const STATIC: Record<string, { eyebrow: string; title: string }> = {
   about: { eyebrow: 'About', title: 'Genuine Cat® parts, sourced independently' },
   contact: { eyebrow: 'Contact', title: 'Talk to MEK Parts' },
   faq: { eyebrow: 'FAQ', title: 'Questions buyers ask before ordering' },
+  'part-numbers': { eyebrow: 'Part number register', title: 'Cat® part numbers and the machines they fit' },
+  'serial-number-prefixes': { eyebrow: 'Lookup', title: 'Cat® serial number prefix lookup' },
+  'data-sources': { eyebrow: 'Reference', title: 'Sources and method of the Cat® equipment reference' },
 }
 
 /** Title and eyebrow for the social preview image of a page path (without leading/trailing slash). */
@@ -35,6 +39,16 @@ export function ogFor(p: string): { eyebrow: string; title: string } {
   if (s[0] === 'engines' && s[1]) {
     const e = getEngine(s[1])
     if (e) return { eyebrow: 'Engine', title: `${e.name} engine parts & components` }
+  }
+  if (s[0] === 'machines' && s[1] && s[2]) {
+    const model = s[3] ? getModel(s[3]) : undefined
+    if (model) return { eyebrow: `${model.generation} · ${machineSingular(model.machineType)}`, title: `Cat® ${model.designation}: specifications, serial number prefixes and parts` }
+    const family = getFamily(s[2])
+    if (family) return { eyebrow: 'Model history', title: `${family.name.replace(/^Cat /, 'Cat® ')} ${machineSingular(family.machineType)}: generations, serial number prefixes and part numbers` }
+  }
+  if (s[0] === 'part-numbers' && s[1]) {
+    const part = getPart(s[1])
+    if (part) return { eyebrow: 'Cat part number', title: `Cat® ${part.number} ${part.name}` }
   }
   if (s[0] === 'machines' && s[1]) {
     const m = getMachineType(s[1])

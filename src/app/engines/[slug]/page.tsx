@@ -5,6 +5,8 @@ import { AnswerBox, Breadcrumbs, citations, Cite, FactList, FaqList, SourceList,
 import { CtaBand, QuoteButtons } from '@/components/cta'
 import { Block, ChipList, DetailBody, Lead, LinkGrid } from '@/components/detail'
 import { JsonLd } from '@/components/json-ld'
+import { EngineModelList } from '@/components/kb/reference-links'
+import { modelsWithEngine } from '@/lib/content/kb'
 import { PartNumberTable } from '@/components/verified-blocks'
 import { partNumbersFor } from '@/lib/verified'
 import { PageHeader, Section, Container } from '@/components/ui'
@@ -105,7 +107,7 @@ export default async function EnginePage({ params }: Props) {
 
         {models.length > 0 && (
           <Block id="machines" eyebrow="Applications" title={`Cat machines with the ${short} engine`}>
-            <div className="overflow-x-auto border border-line bg-card">
+            <div className="relative overflow-x-auto border border-line bg-card">
               <table className="table-spec">
                 <thead>
                   <tr>
@@ -134,6 +136,15 @@ export default async function EnginePage({ params }: Props) {
                 </tbody>
               </table>
             </div>
+          </Block>
+        )}
+
+        {modelsWithEngine(e.slug).length > 0 && (
+          <Block id="model-generations" eyebrow="Model reference" title={`Model generations with the ${short} engine`}>
+            <p className="mb-5 max-w-3xl leading-relaxed text-ink-2">
+              Each generation page lists production years, serial number prefixes, specifications and the genuine Cat part numbers documented for it.
+            </p>
+            <EngineModelList models={modelsWithEngine(e.slug)} />
           </Block>
         )}
 

@@ -1,0 +1,532 @@
+{
+  "slug": "140-gc",
+  "family": "cat-140",
+  "machineType": "motor-graders",
+  "designation": "140 GC",
+  "fullName": "Cat 140 GC Motor Grader",
+  "generation": "GC",
+  "order": 70,
+  "aliases": [
+    "140GC",
+    "Cat 140 GC",
+    "140 GC AWD",
+    "CAT 140-GC"
+  ],
+  "status": "current",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": true,
+    "certainty": "unknown",
+    "basis": "Caterpillar publishes no launch year for the 140 GC. The earliest spec sheet available is a revision, AEXQ2498-01 of May 2020, and the parts manual M0098899-20 is dated March 2021; a 2024 spec sheet shows it still offered.",
+    "sources": [
+      {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ2498-01 (05-2020)",
+        "publisher": "Caterpillar (hosted by Avesco, Cat dealer)",
+        "url": "https://www.avesco-cat.com/fileadmin/unsorted/140_GC_SPECS.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Parts Manual 140 GC Motor Grader, M0098899-20 (March 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0098899EN-US.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "Tier 4 Final / Stage V",
+      "text": "C7.1 version meeting U.S. EPA Tier 4 Final, EU Stage V and China Nonroad Stage IV; build 02A of spec sheet AEXQ3873-00.",
+      "region": "North America, Europe, Chile, China, Colombia, Türkiye",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Tier 3 / Stage IIIA equivalent",
+      "text": "C7.1 version listed as equivalent to U.S. EPA Tier 3 / EU Stage IIIA in spec sheet AEXQ2498-01 of 2020.",
+      "region": "Africa-Middle East, Australia-New Zealand, CIS, China, India, Indonesia, South America, South-East Asia, Türkiye",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ2498-01 (05-2020)",
+        "publisher": "Caterpillar (hosted by Avesco, Cat dealer)",
+        "url": "https://www.avesco-cat.com/fileadmin/unsorted/140_GC_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "140 GC AWD",
+      "text": "All-wheel-drive version rated 147 kW with closed-center hydraulics for the AWD system.",
+      "region": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "14 ft moldboard",
+      "text": "Optional 4.3 m (14 ft) moldboard, 659 mm high, in place of the standard 3.7 m blade.",
+      "region": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024), p. 5",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "131 kW (176 hp) net, ISO 9249:2007/SAE J1349; range 131-147 kW",
+      "displacement": "7.01 L (427.8 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage V and China Nonroad Stage IV",
+      "appliesTo": "Spec sheet AEXQ3873-00 (2024)",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "131 kW (176 hp) base net, ISO 9249/SAE J1349; range 131-147 kW",
+      "displacement": "7.01 L (427.8 in³)",
+      "emissions": "U.S. EPA Tier 3 / EU Stage IIIA equivalent",
+      "appliesTo": "Spec sheet AEXQ2498-01 (2020)",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ2498-01 (05-2020)",
+        "publisher": "Caterpillar (hosted by Avesco, Cat dealer)",
+        "url": "https://www.avesco-cat.com/fileadmin/unsorted/140_GC_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "W92",
+      "appliesTo": "140 GC",
+      "engine": "C7.1 (engine prefix E7A1-UP)",
+      "note": "W921-UP (Machine) on the cover of parts manual M0098899-20",
+      "source": {
+        "title": "Parts Manual 140 GC Motor Grader, M0098899-20 (March 2021), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0098899EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "17 565 kg (38,725 lb)",
+      "si": 17565,
+      "appliesTo": "Stage V, typically equipped: push block, rear ripper, 17.5-25 bias tires on MP rims",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "18 280 kg (40,301 lb)",
+      "si": 18280,
+      "appliesTo": "Tier 4 Final, typically equipped: push block, rear ripper, 17.5R25 tires on MP rims",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "17 390 kg (38,338 lb)",
+      "si": 17390,
+      "appliesTo": "Tier 3 equivalent (2020 sheet), typically equipped with ROPS closed cab",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ2498-01 (05-2020)",
+        "publisher": "Caterpillar (hosted by Avesco, Cat dealer)",
+        "url": "https://www.avesco-cat.com/fileadmin/unsorted/140_GC_SPECS.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "131 kW (176 hp), ISO 9249:2007/SAE J1349",
+      "si": 131,
+      "appliesTo": "C7.1, base power",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.01 L (427.8 in³)",
+      "si": 7.01,
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3.7 m (12 ft)",
+      "si": 3700,
+      "appliesTo": "Standard moldboard",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024), p. 5",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "41.7 km/h (25.9 mph) forward",
+      "si": 41.7,
+      "appliesTo": "14.00R24 or 14.00-24 tires, no slip",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "0-155 L/min (0-40.9 gal/min)",
+      "si": 155,
+      "appliesTo": "Variable piston pump, system flow",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "295 L (77.9 gal)",
+      "si": 295,
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "45 L (11.9 gal)",
+      "si": 45,
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Power range, net",
+      "value": "131-147 kW (176-196 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine power, AWD",
+      "value": "147 kW (196 hp)",
+      "appliesTo": "140 GC AWD",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 135 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum torque",
+      "value": "835 N·m (616 lb-ft), ISO 9249:2007",
+      "appliesTo": "Tier 4 Final / Stage V, 2024 spec sheet",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Rated speed",
+      "value": "2,200 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Base machine weight",
+      "value": "14 620 kg (32,231 lb)",
+      "appliesTo": "Open canopy, 14.0R24 tires on SP rims",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, typically equipped",
+      "value": "18 305 kg (40,356 lb)",
+      "appliesTo": "140 GC AWD, Stage V",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, typically equipped",
+      "value": "19 020 kg (41,932 lb)",
+      "appliesTo": "140 GC AWD, Tier 4 Final",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Countershaft torque converter powershift, 6 forward / 3 reverse",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Top speed, reverse",
+      "value": "24.0 km/h (14.9 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Service brakes",
+      "value": "Multiple oil disc, 4 brakes, dual-circuit hydraulic",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hydraulic type",
+      "value": "Open center; closed center on AWD",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Cutting edge",
+      "value": "152 mm (6 in) standard; 203.2 mm (8 in) on options",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024), p. 5",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "End bit",
+      "value": "152 mm (6 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024), p. 5",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum depth of cut",
+      "value": "715 mm (28.1 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024), p. 5",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "21 L (5.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "40 L (10.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid",
+      "value": "16 L (4.2 gal)",
+      "appliesTo": "Tier 4 Final / Stage V",
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "18 L (4.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differential group",
+      "value": "33 L (8.7 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "140 GC Motor Grader Technical Specifications, AEXQ3873-00 (07-2024)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240730-adffb-c1425",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [],
+  "dataGaps": [
+    "Caterpillar does not publish a launch year for the 140 GC; the earliest available document is a May 2020 spec sheet revision.",
+    "Only one serial number prefix, W92, is confirmed, from the parts manual cover. Other build regions may use other prefixes.",
+    "No Caterpillar Parts Reference Guide for the 140 GC is available, so no part numbers are listed yet.",
+    "The 140 GC is not described by Caterpillar as the successor of a particular earlier 140 model, so no predecessor is named."
+  ],
+  "summary": "The Cat® 140 GC is a motor grader in Caterpillar's GC range, on sale by 2020 and still listed in 2024. It is powered by a Cat C7.1 engine of 7.01 L rated 131 kW (176 hp) net, with a countershaft powershift transmission and a 3.7 m moldboard. Tier 4 Final / Stage V and Tier 3 equivalent versions exist. MEK Parts supplies genuine Cat parts for the 140 GC, quoted per request.",
+  "intro": "The Cat® 140 GC sits beside the 140 in Caterpillar's motor grader line. Its Cat C7.1 engine is rated 131 kW (176 hp) net with a power range up to 147 kW, and the AWD version is rated 147 kW. Unlike the direct-drive M Series and unlettered 140, the 140 GC uses a countershaft torque-converter powershift transmission with 6 forward and 3 reverse gears and a top speed of 41.7 km/h. The 2024 spec sheet AEXQ3873-00 lists versions meeting U.S. EPA Tier 4 Final, EU Stage V and China Nonroad Stage IV, a 295 L fuel tank, a 3.7 m (12 ft) standard moldboard with a 4.3 m option and 17 565 to 19 020 kg typically equipped operating weight depending on emission version and AWD. A 2020 spec sheet AEXQ2498-01 lists a C7.1 version equivalent to Tier 3 / Stage IIIA. The parts manual M0098899-20 covers serial prefix W92 with engine prefix E7A.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 140 GC?",
+      "a": "The 140 GC uses a Cat C7.1, a 7.01 L six-cylinder engine with 105 mm bore and 135 mm stroke. Caterpillar rates it 131 kW (176 hp) net with a range up to 147 kW (196 hp). The parts manual lists engine prefix E7A."
+    },
+    {
+      "q": "What serial number prefix does the 140 GC have?",
+      "a": "Parts manual M0098899-20 (March 2021) covers 140 GC machines W921-UP, which is serial prefix W92. No other prefix is confirmed."
+    },
+    {
+      "q": "How does the 140 GC differ from the Cat 140?",
+      "a": "The 140 GC uses a countershaft torque-converter powershift with 6 forward gears and a 41.7 km/h top speed, and its C7.1 is rated 131-147 kW. The Build 15B Cat 140 has a C9.3 engine rated 133-172 kW and a direct-drive powershift with 8 forward gears."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 140 GC?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 140 GC, quoted per request. No part numbers are listed on this page yet, so send the part number or the full serial number. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 140 GC Motor Grader: Specs, Serial Prefix",
+    "description": "Cat 140 GC motor grader: C7.1 engine, Tier 4 Final and Tier 3 versions, specs and serial prefix W92. Request a quote for genuine Cat parts from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

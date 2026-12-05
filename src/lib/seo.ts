@@ -191,3 +191,132 @@ export function articleLd({
 export function graph(...nodes: Array<Record<string, unknown> | null | undefined>) {
   return { '@context': 'https://schema.org', '@graph': nodes.filter(Boolean) }
 }
+
+/* ------------------------------------------------- equipment reference (KB) */
+
+const CAT_BRAND = { '@type': 'Brand', name: 'Caterpillar' }
+
+/** Stable @id of a model generation page, so parts and families can point at it. */
+export const modelLdId = (path: string) => `${absoluteUrl(path)}#model`
+
+/**
+ * A model generation as schema.org ProductModel: years, predecessor/successor and specifications as
+ * PropertyValue. No offer — these pages describe the machine, they do not sell it.
+ */
+export function productModelLd({
+  path,
+  name,
+  description,
+  alternateNames,
+  category,
+  productionFrom,
+  familyName,
+  familyPath,
+  predecessorPath,
+  successorPath,
+  properties,
+}: {
+  path: string
+  name: string
+  description: string
+  alternateNames?: string[]
+  category: string
+  productionFrom?: number | null
+  familyName?: string
+  familyPath?: string
+  predecessorPath?: string
+  successorPath?: string
+  properties: { name: string; value: string }[]
+}) {
+  return {
+    '@type': 'ProductModel',
+    '@id': modelLdId(path),
+    name,
+    description,
+    alternateName: alternateNames?.length ? alternateNames : undefined,
+    category,
+    url: absoluteUrl(path),
+    brand: CAT_BRAND,
+    manufacturer: { '@type': 'Organization', name: 'Caterpillar Inc.' },
+    productionDate: productionFrom ? String(productionFrom) : undefined,
+    isVariantOf: familyName && familyPath ? { '@type': 'ProductGroup', name: familyName, url: absoluteUrl(familyPath), brand: CAT_BRAND } : undefined,
+    predecessorOf: successorPath ? { '@id': modelLdId(successorPath) } : undefined,
+    successorOf: predecessorPath ? { '@id': modelLdId(predecessorPath) } : undefined,
+    additionalProperty: properties.map((p) => ({ '@type': 'PropertyValue', name: p.name, value: p.value })),
+  }
+}
+
+/** A genuine Cat part number with the machines it is documented for. */
+export function partLd({
+  path,
+  number,
+  compact,
+  name,
+  category,
+  description,
+  fits,
+}: {
+  path: string
+  number: string
+  compact: string
+  name: string
+  category: string
+  description: string
+  fits: { name: string; path: string }[]
+}) {
+  return {
+    '@type': 'Product',
+    '@id': `${absoluteUrl(path)}#part`,
+    name: `Cat ${number} ${name}`,
+    description,
+    mpn: number,
+    sku: compact,
+    category,
+    url: absoluteUrl(path),
+    brand: CAT_BRAND,
+    manufacturer: { '@type': 'Organization', name: 'Caterpillar Inc.' },
+    isAccessoryOrSparePartFor: fits.map((f) => ({ '@type': 'ProductModel', '@id': modelLdId(f.path), name: f.name, url: absoluteUrl(f.path) })),
+  }
+}
+
+/** Reference article wrapper (TechArticle) for family, model and part pages. */
+export function techArticleLd({
+  title,
+  description,
+  path,
+  dateModified,
+  aboutId,
+  citations,
+}: {
+  title: string
+  description: string
+  path: string
+  /** YYYY-MM or YYYY-MM-DD */
+  dateModified: string
+  aboutId?: string
+  citations?: { title: string; url: string; publisher: string }[]
+}) {
+  return {
+    '@type': 'TechArticle',
+    '@id': `${absoluteUrl(path)}#article`,
+    headline: title,
+    description,
+    mainEntityOfPage: absoluteUrl(path),
+    image: [absoluteUrl(ogPath(path))],
+    dateModified: dateModified.length === 7 ? `${dateModified}-01` : dateModified,
+    author: { '@id': ORG_ID },
+    publisher: { '@id': ORG_ID },
+    inLanguage: 'en',
+    about: aboutId ? { '@id': aboutId } : undefined,
+    citation: citations?.slice(0, 40).map((c) => ({ '@type': 'CreativeWork', name: c.title, url: c.url, publisher: { '@type': 'Organization', name: c.publisher } })),
+  }
+}
+
+export function itemListLd(name: string, items: { name: string; path: string }[]) {
+  return {
+    '@type': 'ItemList',
+    name,
+    numberOfItems: items.length,
+    itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: absoluteUrl(it.path) })),
+  }
+}

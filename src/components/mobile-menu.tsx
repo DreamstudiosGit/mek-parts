@@ -112,6 +112,13 @@ export function MobileMenu({ nav, whatsapp }: { nav: NavSection[]; whatsapp: str
                           </Link>
                         </li>
                       ))}
+                      {s.tools?.map((l) => (
+                        <li key={l.href}>
+                          <Link href={l.href} className="flex items-center gap-2 py-2.5 font-medium text-ink">
+                            {l.label} <ArrowRight size={14} className="text-line-2" />
+                          </Link>
+                        </li>
+                      ))}
                     </ul>
                   </details>
                 </li>

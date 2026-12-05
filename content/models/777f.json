@@ -1,0 +1,1087 @@
+{
+  "slug": "777f",
+  "family": "cat-777",
+  "machineType": "off-highway-trucks",
+  "designation": "777F",
+  "fullName": "Cat 777F Off-Highway Truck",
+  "generation": "F Series",
+  "order": 50,
+  "aliases": [
+    "777 F",
+    "CAT 777F",
+    "CAT 777 F",
+    "777F OEM",
+    "777F OHT",
+    "777F truck"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": 2012,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar does not publish production years, and no launch date is documented. The specalog cited here is dated July 2010; the end year is taken from the 2012 trade-press presentation of the successor 777G.",
+    "sources": [
+      {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), back cover p. 28",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Caterpillar 777G Haul Truck (3 April 2012)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/rigid-frame-trucks-off-highway/product/10727672/caterpillar-inc-caterpillar-777g-haul-truck",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "777D",
+    "slug": "777d"
+  },
+  "successor": {
+    "designation": "777G",
+    "slug": "777g"
+  },
+  "variants": [
+    {
+      "name": "777F OEM",
+      "text": "Listed by Caterpillar as 777F OEM, with its own parts manual, SEBP5024, machine prefix JXP and C32 engine prefix LJW.",
+      "region": null,
+      "source": {
+        "title": "Parts Manual 777F OEM Off-Highway Truck, SEBP5024-51 (October 2018), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5024.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C32 ACERT",
+      "engineSlug": "c32",
+      "power": "700 kW (938 hp) net, SAE J1349; 758 kW (1,016 hp) gross, SAE J1995",
+      "displacement": "32.1 L (1,959 in³)",
+      "emissions": "U.S. EPA Tier 2 and EU Stage II",
+      "appliesTo": "777F specalog AEHQ5749-02",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "JRP",
+      "appliesTo": "777F",
+      "engine": "C32; engine prefixes FTW, LJW",
+      "note": "JRP1-UP (Machine), FTW1-UP and LJW1-UP (Engine); parts manual SEBP4305-248 (July 2026)",
+      "source": {
+        "title": "Parts Manual 777F Off-Highway Truck, SEBP4305-248 (July 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP4305.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JXP",
+      "appliesTo": "777F OEM",
+      "engine": "C32; engine prefix LJW",
+      "note": "JXP1-UP (Machine), LJW1-UP (Engine); parts manual SEBP5024-51 (October 2018)",
+      "source": {
+        "title": "Parts Manual 777F OEM Off-Highway Truck, SEBP5024-51 (October 2018), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBP5024.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "rated-payload",
+      "value": "90.7 tonnes (100 tons)",
+      "si": 90.7,
+      "appliesTo": "Nominal payload class, specalog AEHQ5749-02",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "163 293 kg (360,000 lb)",
+      "si": 163293,
+      "appliesTo": "Target gross machine operating weight (loaded)",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "700 kW (938 hp), SAE J1349",
+      "si": 700,
+      "appliesTo": "C32 ACERT at 1,750 rpm",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "758 kW (1,016 hp), SAE J1995",
+      "si": 758,
+      "appliesTo": "C32 ACERT at 1,750 rpm",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "32.1 L (1,959 in³)",
+      "si": 32.1,
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "64.5 km/h (40.1 mph)",
+      "si": 64.5,
+      "appliesTo": "Top speed loaded, standard 27.00R49 (E4) tyres",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "1136 L (300 gal)",
+      "si": 1136,
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Cylinders",
+      "value": "12",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "145 mm (5.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "162 mm (6.4 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Peak torque",
+      "value": "4716 N·m (3,478 lb ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Fuel system",
+      "value": "MEUI mechanically actuated electronic unit injection, ADEM A4 controller",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), Power Train – Engine p. 4",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Altitude capability",
+      "value": "No derate to 3658 m (12,000 ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Chassis weight",
+      "value": "48 008 kg (105,839 lb)",
+      "appliesTo": "With 100% fuel, hoist, body mounting group, rims and tyres",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Body weight",
+      "value": "16 420 kg (36,200 lb)",
+      "appliesTo": "Dual slope body; varies with equipment",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Empty operating weight",
+      "value": "67 210 kg (148,173 lb)",
+      "appliesTo": "Dual slope body without liner",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), weight/payload calculation p. 21",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Target payload",
+      "value": "96 083 kg (211,827 lb)",
+      "appliesTo": "Dual slope body without liner",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), weight/payload calculation p. 21",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Target payload",
+      "value": "90 316 kg (199,115 lb)",
+      "appliesTo": "Dual slope body with 16 mm steel liner",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), weight/payload calculation p. 21",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "60.2 m³ (78.8 yd³)",
+      "appliesTo": "Dual slope body",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, struck",
+      "value": "41.9 m³ (54.8 yd³)",
+      "appliesTo": "Dual slope body",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body raise time, high idle",
+      "value": "15 seconds",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hoist pump flow, high idle",
+      "value": "492 L/min (130 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hoist relief valve setting, raise",
+      "value": "18 950 kPa (2,750 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Seven-speed planetary power shift with lock-up torque converter",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), Power Train – Transmission p. 5",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Total reduction ratio",
+      "value": "19.16:1 (differential 2.74:1, planetary 7.00:1)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse speed",
+      "value": "12.1 km/h (7.5 mph)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface, front",
+      "value": "40 225 cm² (6,235 in²)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Brake surface, rear",
+      "value": "102 116 cm² (15,828 in²)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard tyre",
+      "value": "27.00R49 (E4)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Turning diameter, front",
+      "value": "25.3 m (83 ft)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Steer angle",
+      "value": "30.5°",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "232 L (61 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "114 L (30 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Differentials and final drives",
+      "value": "264 L (70 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Steering system (includes tank)",
+      "value": "57 L (15 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Torque converter/brake/hoist system (includes tank)",
+      "value": "504 L (133 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission system (includes sump tank)",
+      "value": "246 L (65 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), specifications pp. 18–19",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C32 ACERT engine",
+      "text": "The 777F uses a twelve-cylinder Cat C32 with ACERT Technology meeting U.S. EPA Tier 2 and EU Stage II; the 777D specalogs list the eight-cylinder 3508B.",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), Power Train – Engine p. 4",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Longer engine service interval",
+      "text": "The specalog cites 500-hour engine service intervals, 250 hours more than the 777D.",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), feature overview pp. 2–3",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Hydraulically controlled brakes",
+      "text": "The oil-cooled multiple disc brakes are now hydraulically controlled, according to the specalog.",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), feature overview pp. 2–3",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New operator station",
+      "text": "Caterpillar describes an all-new operator station with more space and better visibility.",
+      "source": {
+        "title": "777F Off-Highway Truck specalog AEHQ5749-02 (7-10), feature overview pp. 2–3",
+        "publisher": "Caterpillar (hosted by Kelly Tractor; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20260215172047/https://www.kellytractor.com/eng/images/pdf/earthmoving/offhighway_trucks/777F.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "777F prefix JRP and engine prefix LJW1-UP",
+      "prefixes": [
+        "JRP"
+      ],
+      "supersession": [],
+      "note": "The guide lists 244-4484 as the Ultra High Efficiency alternative. It is listed under JRP1-UP and engine prefix LJW1-UP, not under JXP.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0755",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F prefix JRP and engine prefix LJW1-UP",
+      "prefixes": [
+        "JRP"
+      ],
+      "supersession": [],
+      "note": "The guide lists 422-7587 as the Ultra High Efficiency alternative. It is listed under JRP1-UP and engine prefix LJW1-UP, not under JXP.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-9570",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "246-5009",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "246-5010",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "328-3655",
+      "name": "Transmission oil filter (Advanced Efficiency)",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "343-4465",
+      "name": "Transmission oil filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "777F serials JRP2759-UP and JXP187-UP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0778",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": "The guide does not say which hydraulic circuit each hydraulic filter serves.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9T-8578",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": "The guide lists 144-0832 as the Ultra High Efficiency alternative.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "134-0964",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": "The guide lists 4C-6860 as the Ultra High Efficiency alternative.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "155-6061",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "173-0159",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-3132",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "777F serials JRP1-2758 and JXP1-186 only",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0741",
+      "name": "Hydraulic oil filter cartridge",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serials JRP1-2758 and JXP1-186 only",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": "The guide lists 132-8876 as the Ultra High Efficiency alternative.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "149-1912",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": "Listed as \"Air - Cab\"; the guide lists 220-8800 as the Ultra High Efficiency alternative.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "220-8800",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": "Listed as \"Air - Cab\".",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "107-0266",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": "Listed as \"Air - Cab\".",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "282-5339",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": "Listed as \"Air - Cab\".",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "175-2841",
+      "name": "Cab air filter (Ultra High Efficiency)",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "777F serial number prefix JRP and 777F OEM prefix JXP",
+      "prefixes": [
+        "JRP",
+        "JXP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Off-Highway Trucks, 777F, pp. 583–584",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "No launch date for the 777F is documented. The end year comes only from the 2012 trade-press report of the 777G.",
+    "Part numbers come only from Caterpillar's 2015 Filter and Fluid Application Guide, which lists fitment by serial number prefix. It gives no service intervals and does not say which circuit each hydraulic filter serves.",
+    "The guide lists filter 293-3645 under \"Engine Oil\" for JRP1-UP, JXP1-UP and WTK1-UP without stating its function, so it is left out here; WTK is not explained in the guide.",
+    "Engine prefix FTW appears on the cover of parts manual SEBP4305 but not in the filter guide; no filter data is confirmed for it."
+  ],
+  "summary": "The Cat® 777F is the F Series 100-ton (90.7-tonne) class off-highway truck that followed the 777D. It is powered by a Cat C32 ACERT engine rated 700 kW (938 hp) net and meeting U.S. EPA Tier 2 and EU Stage II. Caterpillar lists machine prefixes JRP for the 777F and JXP for the 777F OEM. MEK Parts supplies genuine Cat parts for the 777F, including the filters listed here by serial number prefix.",
+  "intro": "The Cat® 777F followed the 3508B-powered 777D with a twelve-cylinder C32 engine with ACERT Technology, rated 758 kW (1,016 hp) gross and 700 kW (938 hp) net and meeting U.S. EPA Tier 2 and EU Stage II. The 2010 specalog AEHQ5749-02 gives a nominal payload class of 90.7 tonnes, a target gross machine operating weight of 163 293 kg, a loaded top speed of 64.5 km/h and a 1136 L fuel tank. Caterpillar lists 500-hour engine service intervals, 250 hours more than the 777D, hydraulically controlled oil-cooled brakes and an all-new operator station. The frame keeps the box-section design of the 777D. Parts manuals list machine prefix JRP for the 777F and JXP for the 777F OEM, both with C32 engine prefix LJW. In 2012 trade press presented the 777G as its successor, with 7 percent more torque than the F Series.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 777F?",
+      "a": "The 777F uses the Cat C32 with ACERT Technology, a twelve-cylinder 32.1 L engine with 145 mm bore and 162 mm stroke. Specalog AEHQ5749-02 rates it 758 kW (1,016 hp) gross and 700 kW (938 hp) net and states U.S. EPA Tier 2 and EU Stage II compliance."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 777F have?",
+      "a": "Parts manual SEBP4305 lists machine prefix JRP with engine prefixes FTW and LJW. The 777F OEM has its own parts manual, SEBP5024, with machine prefix JXP and engine prefix LJW."
+    },
+    {
+      "q": "Which engine oil and fuel filters fit a Cat 777F?",
+      "a": "Caterpillar's 2015 Filter and Fluid Application Guide lists two 1R-1808 engine oil filters and secondary fuel filter 1R-0755 under prefix JRP and engine prefix LJW, and fuel/water separator elements 174-9570 and 326-1644 under JRP and JXP. Confirm against the serial number before ordering."
+    },
+    {
+      "q": "What replaced the Cat 777F?",
+      "a": "The 777G, which Construction Equipment reported in April 2012 with a Tier 4 Final diesel and 7 percent more torque than the F Series predecessor."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 777F?",
+      "a": "Yes. MEK Parts can quote genuine Cat parts for the 777F. Send the part number or the full serial number, as transmission and hydraulic filters change at serial breaks such as JRP2759 and JXP187. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 777F Off-Highway Truck: Specs, Prefixes, Parts",
+    "description": "Cat 777F truck: C32 ACERT engine, specs, serial prefixes JRP and JXP, genuine Cat filter numbers by prefix. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

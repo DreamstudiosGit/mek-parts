@@ -1,0 +1,566 @@
+{
+  "slug": "d6-next-gen",
+  "family": "cat-d6",
+  "machineType": "dozers",
+  "designation": "D6",
+  "fullName": "Cat D6 Dozer (Next Generation, incl. D6 XE)",
+  "generation": "Next Generation",
+  "order": 50,
+  "aliases": [
+    "Cat D6 Next Gen",
+    "D6 Next Generation",
+    "New Cat D6",
+    "D6 XE",
+    "D6XE",
+    "D6 LGP",
+    "D6 VPAT",
+    "CAT D6 2019"
+  ],
+  "status": "current",
+  "production": {
+    "from": 2018,
+    "to": null,
+    "ongoing": true,
+    "certainty": "third-party",
+    "basis": "The start year is the date of the first edition of Caterpillar's D6/D6 XE technical specifications, AEXQ2470 of November 2018; Heavy Equipment Guide also dates the D6 XE introduction to 2018, and trade press reported the launch in January 2019. Caterpillar's 2024 specifications still list it.",
+    "sources": [
+      {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Cat's high-drive electric-drive dozer is built to push and engineered to save (15 September 2025)",
+        "publisher": "Heavy Equipment Guide",
+        "url": "https://www.heavyequipmentguide.ca/article/43642/cats-high-drive-electric-drive-dozer-is-built-to-push-and-engineered-to-save",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "New CAT D6 debuts world's first high drive electric drive dozer (29 January 2019)",
+        "publisher": "Canadian Mining & Energy",
+        "url": "https://www.miningandenergy.ca/read/new-cat-d6-debuts-worlds-first-high-drive-electric-drive-dozer",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "D6T",
+    "slug": "d6t"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "D6 XE",
+      "text": "Electric drive (715 V nominal) without gears; adds 273 kg and 0.7 kPa ground pressure to the published D6 figures.",
+      "region": null,
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6 VPAT",
+      "text": "Variable pitch angle tilt blade arrangement, 22 240 kg operating weight in Build 20A.",
+      "region": null,
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6 LGP (30 in / 36 in)",
+      "text": "Low ground pressure arrangements with 760 or 915 mm shoes; 22 740 kg and 23 866 kg in Build 20A.",
+      "region": null,
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6 LGP Folding VPAT (30 in)",
+      "text": "Folding VPAT version listed for the EU only in the 2018 technical specifications.",
+      "region": "EU",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Build 20C (Tier 3 equivalent)",
+      "text": "C9.3B meeting Brazil MAR-1 and UN ECE R96 Stage IIIA, with the same 161 kW net rating.",
+      "region": "Aus-NZ, South America excl. Chile and Colombia",
+      "source": {
+        "title": "D6 Dozer specifications AEXQ4170-00, Build Number 20C (Aus-NZ, South America excl. Chile and Colombia)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241218-a7372-80d25",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "power": "161 kW (215 hp) net, ISO 9249/SAE J1349 (D6 at 2,200 rpm, D6 XE at 1,700 rpm)",
+      "displacement": "9.3 L (567 in³)",
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V, Korea Tier 4 Final",
+      "appliesTo": "D6 and D6 XE, Build 20A (AEXQ2470)",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C9.3B",
+      "engineSlug": "c9-3",
+      "power": "161 kW (215 hp) net, ISO 9249/SAE J1349 at 2,200 rpm",
+      "displacement": null,
+      "emissions": "Brazil MAR-1 / UN ECE R96 Stage IIIA, equivalent to U.S. EPA Tier 3 / EU Stage IIIA",
+      "appliesTo": "D6 Build 20C (AEXQ4170-00)",
+      "source": {
+        "title": "D6 Dozer specifications AEXQ4170-00, Build Number 20C (Aus-NZ, South America excl. Chile and Colombia)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241218-a7372-80d25",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "22 000 kg (48,500 lb)",
+      "si": 22000,
+      "appliesTo": "D6, standard undercarriage, 6 SU blade, Build 20A; D6 XE adds 273 kg",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "23 866 kg (52,615 lb)",
+      "si": 23866,
+      "appliesTo": "D6 LGP (36 in), Build 20A",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "22 130 kg (48,788 lb)",
+      "si": 22130,
+      "appliesTo": "D6 push arm, SU blade, 610 mm shoes, Build 20C",
+      "source": {
+        "title": "D6 Dozer specifications AEXQ4170-00, Build Number 20C (Aus-NZ, South America excl. Chile and Colombia)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241218-a7372-80d25",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "161 kW (215 hp), ISO 9249/SAE J1349",
+      "si": 161,
+      "appliesTo": "D6 at 2,200 rpm and D6 XE at 1,700 rpm, C9.3B",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "187 kW (251 hp), ISO 14396 at 1,200 rpm",
+      "si": 187,
+      "appliesTo": "D6 maximum engine power, Build 20A",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "9.3 L (567 in³)",
+      "si": 9.3,
+      "appliesTo": "C9.3B",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "5.7 m³ (7.5 yd³), ISO 9246",
+      "si": 5.7,
+      "appliesTo": "6 SU blade, D6/D6 XE standard",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3312 mm (10 ft 10.4 in) across end bits",
+      "si": 3312,
+      "appliesTo": "6 SU blade, D6/D6 XE standard",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "11.7 km/h (7.2 mph) forward, 3.0",
+      "si": 11.7,
+      "appliesTo": "D6 and D6 XE",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "212 L/min (56 gal/min), implement pump maximum flow",
+      "si": 212,
+      "appliesTo": "D6 and D6 XE",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "341 L (90 gal)",
+      "si": 341,
+      "appliesTo": "D6 and D6 XE",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "115 mm × 149 mm (4.5 in × 5.9 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum engine power, ISO 14396",
+      "value": "177 kW (237 hp) at 1,400 rpm",
+      "appliesTo": "D6 XE",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Power train",
+      "value": "Fully automatic 4-speed transmission with lock-up clutch torque divider",
+      "appliesTo": "D6",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Power train",
+      "value": "Electric drive, 715 V nominal system voltage",
+      "appliesTo": "D6 XE",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Maximum drawbar power",
+      "value": "114 kW (153 hp) D6; 119 kW (160 hp) D6 XE",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight",
+      "value": "19 060 kg (42,020 lb)",
+      "appliesTo": "D6, standard undercarriage",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, VPAT",
+      "value": "22 240 kg (49,030 lb)",
+      "appliesTo": "D6 VPAT, Build 20A",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, LGP (30 in)",
+      "value": "22 740 kg (50,130 lb)",
+      "appliesTo": "D6 LGP 30 in, Build 20A",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "6A blade capacity / width across end bits",
+      "value": "4.2 m³ (5.5 yd³) / 4389 mm",
+      "appliesTo": "D6/D6 XE standard",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "6 SU landfill blade capacity",
+      "value": "11.2 m³ (14.6 yd³)",
+      "appliesTo": "D6/D6 XE standard",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Undercarriage (standard)",
+      "value": "42 sections with 7 bottom rollers",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge / maximum shoe width",
+      "value": "1930 mm / 610 mm",
+      "appliesTo": "D6/D6 XE standard",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure (ISO 16754)",
+      "value": "54 kPa (7.9 psi)",
+      "appliesTo": "D6 standard, 6 SU",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Implement relief pressure",
+      "value": "27 600 ± 500 kPa (4,000 ± 73 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Steering pump maximum flow",
+      "value": "198 L/min D6; 240 L/min D6 XE",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Steering system maximum relief",
+      "value": "47 800 ± 1000 kPa (6,938 ± 145 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C9.3B engine without EGR",
+      "text": "The C9.3B has a new high pressure common rail fuel system, simplified electronics and no exhaust gas recirculation system.",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Four-speed automatic or electric drive",
+      "text": "The D6 uses a fully automatic 4-speed power shift transmission; the D6 XE an electric drive with no gears to shift.",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Higher implement relief pressure",
+      "text": "Caterpillar states that implement relief pressure was increased over prior D6 tractors and advises checking older or third-party implements.",
+      "source": {
+        "title": "Technical Specifications D6/D6 XE Track-Type Tractors, AEXQ2470 (11-2018), Build Number 20A",
+        "publisher": "Caterpillar (hosted by Hawthorne Cat)",
+        "url": "http://www.hawthornecat.com/wp-content/uploads/2021/03/Technical-Specs-D6-and-D6-XE-Dozers.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Fuel efficiency against the D6T",
+      "text": "Trade press quotes Caterpillar with up to 20 percent better fuel efficiency for the D6 and up to 35 percent for the D6 XE against the 3-speed D6T.",
+      "source": {
+        "title": "New CAT D6 debuts world's first high drive electric drive dozer (29 January 2019)",
+        "publisher": "Canadian Mining & Energy",
+        "url": "https://www.miningandenergy.ca/read/new-cat-d6-debuts-worlds-first-high-drive-electric-drive-dozer",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Lower service and maintenance costs",
+      "text": "Caterpillar targets up to 12 percent lower service and maintenance costs, with longer service intervals and fewer scheduled tasks, per the January 2019 report.",
+      "source": {
+        "title": "New CAT D6 debuts world's first high drive electric drive dozer (29 January 2019)",
+        "publisher": "Canadian Mining & Energy",
+        "url": "https://www.miningandenergy.ca/read/new-cat-d6-debuts-worlds-first-high-drive-electric-drive-dozer",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Common cab across D5 to D8",
+      "text": "The redesigned Next Generation cab is shared across the D5 through D8 dozers, according to the 2024 brochure.",
+      "source": {
+        "title": "D6 Dozer specifications AEXQ4170-00, Build Number 20C (Aus-NZ, South America excl. Chile and Colombia)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241218-a7372-80d25",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No Caterpillar Parts Reference Guide for the current D6 is documented in the sources used, so no part numbers are listed yet.",
+    "Serial number prefixes for the D6 and D6 XE are not documented from a Caterpillar publication cover.",
+    "A D6 GC was not documented in the sources used here.",
+    "Weights and ratings differ by build number and region (20A for North America, Europe, ANZ, Türkiye and Korea; 20C for Aus-NZ and South America)."
+  ],
+  "summary": "The Cat® D6 of the Next Generation is the current medium dozer, documented by Caterpillar from November 2018 and reported by trade press to replace the D6T. It uses a Cat C9.3B engine rated 161 kW (215 hp) net, with a four-speed automatic transmission or, as D6 XE, electric drive. MEK Parts supplies genuine Cat parts for the D6 and D6 XE on request by serial number.",
+  "intro": "The current Cat® D6 followed the D6T. Caterpillar's technical specifications AEXQ2470 of November 2018 cover two power trains: the D6 with a fully automatic four-speed transmission and lock-up clutch torque divider, and the D6 XE with electric drive. Both use the Cat C9.3B, a 9.3 L engine with high pressure common rail injection and no exhaust gas recirculation, rated 161 kW (215 hp) net and meeting U.S. EPA Tier 4 Final and EU Stage V in Build 20A. The standard D6 weighs 22 000 kg with the 5.7 m³ semi-universal blade; VPAT and LGP versions follow. Trade press in January 2019 quoted up to 20 percent better fuel efficiency for the D6 and up to 35 percent for the D6 XE against the 3-speed D6T. Caterpillar showed the machine at bauma in April 2019. A Build 20C version with a Tier 3 equivalent engine is listed for Australia-New Zealand and South America. Highways Today reported in 2020 that D6 and D6 XE dozers are built in East Peoria, Illinois, and Grenoble, France.",
+  "faqs": [
+    {
+      "q": "What engine is in the new Cat D6?",
+      "a": "The current D6 and D6 XE use the Cat C9.3B, 9.3 L, rated 161 kW (215 hp) net. Build 20A meets U.S. EPA Tier 4 Final, EU Stage V and Korea Tier 4 Final; Build 20C for Australia-New Zealand and South America is equivalent to Tier 3/Stage IIIA."
+    },
+    {
+      "q": "What is the difference between the D6 and the D6 XE?",
+      "a": "The D6 has a fully automatic four-speed power shift transmission. The D6 XE has an electric drive with no gears, a larger steering pump and in-gear counter-rotation; it adds 273 kg to the published weights."
+    },
+    {
+      "q": "What does the Cat D6 weigh?",
+      "a": "Caterpillar's 2018 specifications give 22 000 kg for the standard D6 with semi-universal blade, 22 240 kg for VPAT and up to 23 866 kg for the 36 in LGP. The 2024 Build 20C sheet lists 22 130 kg for the push arm version."
+    },
+    {
+      "q": "Which serial number prefixes does the new D6 have?",
+      "a": "No serial number prefix list from a Caterpillar publication is documented for this page. The prefix is on the machine's product identification plate; MEK Parts uses the full serial number to match parts."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a D6 or D6 XE?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the D6 and D6 XE, quoted per request. Send the part number or the full serial number. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat D6 and D6 XE Dozer (2018-): Specs and Parts",
+    "description": "Current Cat D6 and D6 XE: C9.3B engine, 161 kW, weights, blade data and what changed from the D6T. Genuine Cat parts on request from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}
