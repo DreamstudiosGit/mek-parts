@@ -1,0 +1,305 @@
+{
+  "nomenclature": "Harmonized System (HS) six-digit subheadings; eight-digit codes are the EU Combined Nomenclature (CN)",
+  "groups": [
+    {
+      "id": "machines",
+      "label": "Earthmoving machinery",
+      "short": "Machines",
+      "heading": "8429",
+      "definition": "HS heading 8429: self-propelled bulldozers, angledozers, graders, levellers, scrapers, mechanical shovels, excavators, shovel loaders, tamping machines and road rollers. New and used machines are not separated.",
+      "sumOf": [
+        "842911",
+        "842919",
+        "842920",
+        "842930",
+        "842940",
+        "842951",
+        "842952",
+        "842959"
+      ]
+    },
+    {
+      "id": "dumpers",
+      "label": "Off-highway dumpers",
+      "short": "Dumpers",
+      "heading": "870410",
+      "definition": "HS subheading 8704.10: dumpers designed for off-highway use. The subheading covers rigid and articulated haul trucks as well as small site dumpers.",
+      "sumOf": [
+        "870410"
+      ]
+    },
+    {
+      "id": "other-machinery",
+      "label": "Other earthmoving, boring and mining machinery",
+      "short": "Other machinery",
+      "heading": "8430",
+      "definition": "HS heading 8430: other moving, grading, levelling, scraping, excavating, tamping, compacting, extracting or boring machinery for earth, minerals or ores; pile-drivers and pile-extractors; snowploughs and snowblowers. Includes machinery that is not self-propelled.",
+      "sumOf": [
+        "843010",
+        "843020",
+        "843031",
+        "843039",
+        "843041",
+        "843049",
+        "843050",
+        "843061",
+        "843069"
+      ]
+    },
+    {
+      "id": "parts",
+      "label": "Parts for cranes, earthmoving and mining machinery",
+      "short": "Parts",
+      "heading": null,
+      "definition": "HS subheadings 8431.41, 8431.42 and 8431.49: buckets, shovels, grabs and grips; bulldozer and angledozer blades; other parts of machinery of headings 8426, 8429 and 8430. Heading 8426 is cranes, so crane parts are included. Engine parts (heading 8409) and oil and air filters (heading 8421) have their own headings and are not included.",
+      "sumOf": [
+        "843141",
+        "843142",
+        "843149"
+      ]
+    },
+    {
+      "id": "drilling-parts",
+      "label": "Parts for boring and sinking machinery",
+      "short": "Drilling parts",
+      "heading": "843143",
+      "definition": "HS subheading 8431.43: parts for boring or sinking machinery of subheadings 8430.41 and 8430.49.",
+      "sumOf": [
+        "843143"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "code": "842911",
+      "label": "Track-type bulldozers and angledozers",
+      "short": "Track-type dozers",
+      "machineType": "dozers",
+      "cn8": [
+        "84291100"
+      ]
+    },
+    {
+      "code": "842919",
+      "label": "Wheeled bulldozers and angledozers",
+      "short": "Wheel dozers",
+      "machineType": "dozers",
+      "cn8": [
+        "84291900"
+      ]
+    },
+    {
+      "code": "842920",
+      "label": "Graders and levellers",
+      "short": "Graders",
+      "machineType": "motor-graders",
+      "cn8": [
+        "84292000"
+      ]
+    },
+    {
+      "code": "842930",
+      "label": "Scrapers",
+      "short": "Scrapers",
+      "machineType": "wheel-tractor-scrapers",
+      "cn8": [
+        "84293000"
+      ]
+    },
+    {
+      "code": "842940",
+      "label": "Tamping machines and road rollers",
+      "short": "Compactors and rollers",
+      "machineType": "compactors",
+      "cn8": [
+        "84294010",
+        "84294030",
+        "84294090"
+      ]
+    },
+    {
+      "code": "842951",
+      "label": "Front-end shovel loaders",
+      "short": "Front-end loaders",
+      "machineType": "wheel-loaders",
+      "cn8": [
+        "84295110",
+        "84295191",
+        "84295199"
+      ]
+    },
+    {
+      "code": "842952",
+      "label": "Excavators and shovels with a 360° revolving superstructure",
+      "short": "Excavators (360°)",
+      "machineType": "excavators",
+      "cn8": [
+        "84295210",
+        "84295290"
+      ]
+    },
+    {
+      "code": "842959",
+      "label": "Other mechanical shovels, excavators and shovel loaders",
+      "short": "Other shovels and loaders",
+      "machineType": null,
+      "cn8": [
+        "84295900"
+      ]
+    },
+    {
+      "code": "870410",
+      "label": "Dumpers designed for off-highway use",
+      "short": "Off-highway dumpers",
+      "machineType": "off-highway-trucks",
+      "cn8": [
+        "87041010",
+        "87041090"
+      ]
+    },
+    {
+      "code": "843010",
+      "label": "Pile-drivers and pile-extractors",
+      "short": "Pile-drivers",
+      "machineType": null,
+      "cn8": []
+    },
+    {
+      "code": "843020",
+      "label": "Snowploughs and snowblowers",
+      "short": "Snowploughs",
+      "machineType": null,
+      "cn8": []
+    },
+    {
+      "code": "843031",
+      "label": "Self-propelled coal or rock cutters and tunnelling machinery",
+      "short": "Tunnelling machinery, self-propelled",
+      "machineType": null,
+      "cn8": []
+    },
+    {
+      "code": "843039",
+      "label": "Coal or rock cutters and tunnelling machinery, not self-propelled",
+      "short": "Tunnelling machinery, other",
+      "machineType": null,
+      "cn8": []
+    },
+    {
+      "code": "843041",
+      "label": "Self-propelled boring or sinking machinery",
+      "short": "Drilling rigs, self-propelled",
+      "machineType": null,
+      "cn8": []
+    },
+    {
+      "code": "843049",
+      "label": "Boring or sinking machinery, not self-propelled",
+      "short": "Drilling machinery, other",
+      "machineType": null,
+      "cn8": []
+    },
+    {
+      "code": "843050",
+      "label": "Other self-propelled earthmoving and extracting machinery",
+      "short": "Other self-propelled machinery",
+      "machineType": null,
+      "cn8": []
+    },
+    {
+      "code": "843061",
+      "label": "Tamping or compacting machinery, not self-propelled",
+      "short": "Compaction, not self-propelled",
+      "machineType": null,
+      "cn8": []
+    },
+    {
+      "code": "843069",
+      "label": "Other machinery of heading 8430, not self-propelled",
+      "short": "Other, not self-propelled",
+      "machineType": null,
+      "cn8": []
+    },
+    {
+      "code": "843141",
+      "label": "Buckets, shovels, grabs and grips",
+      "short": "Buckets, shovels, grabs",
+      "machineType": null,
+      "cn8": []
+    },
+    {
+      "code": "843142",
+      "label": "Bulldozer and angledozer blades",
+      "short": "Dozer blades",
+      "machineType": null,
+      "cn8": []
+    },
+    {
+      "code": "843149",
+      "label": "Other parts of machinery of headings 8426, 8429 and 8430",
+      "short": "Other parts",
+      "machineType": null,
+      "cn8": [
+        "84314920",
+        "84314980"
+      ]
+    },
+    {
+      "code": "843143",
+      "label": "Parts for boring or sinking machinery",
+      "short": "Drilling parts",
+      "machineType": null,
+      "cn8": []
+    }
+  ],
+  "cn8": [
+    {
+      "code": "84294010",
+      "label": "Vibratory road rollers"
+    },
+    {
+      "code": "84294030",
+      "label": "Road rollers, not vibratory"
+    },
+    {
+      "code": "84294090",
+      "label": "Tamping machines"
+    },
+    {
+      "code": "84295110",
+      "label": "Front-end loaders specially designed for underground use"
+    },
+    {
+      "code": "84295191",
+      "label": "Crawler shovel loaders"
+    },
+    {
+      "code": "84295199",
+      "label": "Other front-end shovel loaders"
+    },
+    {
+      "code": "84295210",
+      "label": "Track-laying excavators"
+    },
+    {
+      "code": "84295290",
+      "label": "Other machinery with a 360° revolving superstructure (not track-laying)"
+    },
+    {
+      "code": "84314920",
+      "label": "Parts of cast iron or cast steel"
+    },
+    {
+      "code": "84314980",
+      "label": "Other parts"
+    },
+    {
+      "code": "87041010",
+      "label": "Dumpers with a diesel or spark-ignition engine"
+    },
+    {
+      "code": "87041090",
+      "label": "Dumpers with another type of engine"
+    }
+  ]
+}

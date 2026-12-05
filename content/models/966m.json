@@ -636,9 +636,71 @@
       }
     }
   ],
-  "parts": [],
+  "parts": [
+    {
+      "number": "614-9495",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, lift arm to frame",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 966M T3, 966M T4 and 966M XE; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: lift arm to frame. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "614-9485",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, lift arm to bucket",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 966M T3, 966M T4 and 966M XE; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: lift arm to bucket. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "614-9479",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, tilt link to bucket",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 966M T3, 966M T4 and 966M XE; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: tilt link to bucket. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
-    "This reference has no Caterpillar Parts Reference Guide for the 966M, so no part numbers are listed on this page.",
+    "Caterpillar's list of Parts Reference Guides had no guide for the 966M in November 2026, and the 2015 filter guide has no 966M heading. No service filters or ground engaging tools are documented.",
+    "The only part numbers listed are three linkage pin kits from Caterpillar's 2023 application guide. It prints the machines as \"966M T3\", \"966M T4\" and \"966M XE\" and gives no serial number prefixes.",
     "Two Operation and Maintenance Manuals list different 966M prefixes (SEBU9053-19 and SEBU9317-05); neither cover says which engine version or XE build each prefix belongs to.",
     "Serial prefixes of the 966M XE are not separately confirmed by the sources used here.",
     "Power ratings differ by emissions version and source: 206 kW, 207 kW, and 233 kW for the 966M XE.",
@@ -662,6 +724,10 @@
     {
       "q": "Which Cat 966 came after the 966M?",
       "a": "No source names a successor of the 966M. Trade press reported the unlettered Next Gen Cat 966 and 966 XE in November 2021, with a Cat C9.3B engine and maintenance intervals extended to 1,000 hours. The reports compare them with \"previous models\" but do not name the 966M."
+    },
+    {
+      "q": "Which linkage pin kits are listed for the Cat 966M?",
+      "a": "Caterpillar's 2023 application guide lists three: 614-9495 (lift arm to frame), 614-9485 (lift arm to bucket) and 614-9479 (tilt link to bucket). They are given for the 966M T3, T4 and XE as the guide prints them, without serial number prefixes."
     },
     {
       "q": "Can MEK Parts supply genuine Cat parts for a 966M?",

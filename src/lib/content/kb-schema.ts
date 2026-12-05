@@ -300,13 +300,13 @@ export const ModelSchema = z.object({
     )
     .max(12),
   engines: z.array(ModelEngineSchema).min(1).max(8),
-  serialPrefixes: z.array(SerialPrefixSchema).max(60),
+  serialPrefixes: z.array(SerialPrefixSchema).max(80),
   keyFigures: z.array(KeyFigureSchema).min(2).max(17),
   specs: z.array(SpecSchema).min(4).max(60),
   /** what changed against the predecessor — each point from a source */
   changes: z.array(z.object({ title: z.string().min(3).max(70), text: prose(8, 70), source: SourceSchema })).max(10),
   /** documented genuine Cat part numbers for this generation */
-  parts: z.array(ModelPartSchema).max(120),
+  parts: z.array(ModelPartSchema).max(150),
   /** open or contradictory points, stated plainly for the reader */
   dataGaps: z.array(prose(6, 70)).max(8),
   summary: prose(35, 90),

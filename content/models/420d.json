@@ -138,6 +138,66 @@
         "url": "https://catpublications.com/previews/SEBU7821.pdf",
         "accessed": "2026-12"
       }
+    },
+    {
+      "prefix": "C2C",
+      "appliesTo": "420D",
+      "engine": null,
+      "note": "Listed under the 420D heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, p. 243",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "C2L",
+      "appliesTo": "420D",
+      "engine": null,
+      "note": "Listed under the 420D heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "C4T",
+      "appliesTo": "420D",
+      "engine": null,
+      "note": "Listed under the 420D heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, p. 244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "C4Y",
+      "appliesTo": "420D",
+      "engine": null,
+      "note": "Listed under the 420D heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, p. 244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "C8A",
+      "appliesTo": "420D",
+      "engine": null,
+      "note": "Listed under the 420D heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, p. 244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
     }
   ],
   "keyFigures": [
@@ -512,13 +572,1869 @@
       }
     }
   ],
-  "parts": [],
+  "parts": [
+    {
+      "number": "7W-2326",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": "Also in the 1,000 and 2,000 hour kits.",
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-4053",
+      "name": "Air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "227-7449",
+      "name": "Air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 1,000 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "361-9554",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "119-4740",
+      "name": "Transmission filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-6718",
+      "name": "Transmission filter seal",
+      "position": "Transmission filter seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6506",
+      "name": "Hydraulic filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "206-7514",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 1,000 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "170-7272",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 1,000 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "186-6190",
+      "name": "AC receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 2,000 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9R-9925",
+      "name": "Hydraulic tank breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 2,000 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-3251",
+      "name": "Transmission breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 2,000 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "055-1990",
+      "name": "Front axle breather element",
+      "position": "Front axle breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 2,000 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5F-5434",
+      "name": "Rear axle breather element",
+      "position": "Rear axle breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 2,000 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Prime Application Grease",
+      "position": "Lubricate machine (grease)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "197-0017",
+      "name": "Rear differential additive",
+      "position": "Rear differential additive",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 1,000 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6V-6228",
+      "name": "O-ring, differential and final drive",
+      "position": "Differential / final drive O-ring",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 1,000 service hours",
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-0539",
+      "name": "Starting motor, new",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-4316",
+      "name": "Starting motor, remanufactured",
+      "position": "Starting motor (reman)",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "105-2812",
+      "name": "Alternator, new, 55 A",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-9273",
+      "name": "Alternator, remanufactured, 55 A",
+      "position": "Alternator (reman)",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "105-2813",
+      "name": "Alternator, new, 90 A",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-9274",
+      "name": "Alternator, remanufactured, 90 A",
+      "position": "Alternator (reman)",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "383-2557",
+      "name": "Alternator, new, 120 A",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "239-6142",
+      "name": "Water pump, new",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-8745",
+      "name": "Water pump gasket set",
+      "position": "Water pump gasket set",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "220-2748",
+      "name": "Thermostat",
+      "position": "Thermostat",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "354-1672",
+      "name": "Water pump, new",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "247-0144",
+      "name": "Water pump gasket set",
+      "position": "Water pump gasket set",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "254-2267",
+      "name": "Thermostat",
+      "position": "Thermostat",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4N-8597",
+      "name": "Auxiliary drive belt, with AC",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7W-3896",
+      "name": "Auxiliary drive belt, without AC",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1W-2934",
+      "name": "Auxiliary drive belt, with AC",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5L-3308",
+      "name": "Auxiliary drive belt, without AC",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "197-3901",
+      "name": "Fuel pump, new",
+      "position": "Fuel pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "170-2387",
+      "name": "Fuel injector, new",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-0327",
+      "name": "Fuel injector, remanufactured",
+      "position": "Fuel injector (reman)",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "219-9773",
+      "name": "Turbocharger, new",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefixes BKC, BLN, BMC and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "249-9226",
+      "name": "Fuel pump, new",
+      "position": "Fuel pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-9721",
+      "name": "Fuel pump, remanufactured",
+      "position": "Fuel pump (reman)",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "236-1674",
+      "name": "Fuel injector, new",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-0471",
+      "name": "Fuel injector, remanufactured",
+      "position": "Fuel injector (reman)",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "237-3786",
+      "name": "Turbocharger, new",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-9577",
+      "name": "Turbocharger, remanufactured",
+      "position": "Turbocharger (reman)",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420D prefix MBH",
+      "prefixes": [
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "230-6368",
+      "name": "Battery, 12 V, 880 CCA",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8215",
+      "name": "Edge group, bolt-on / cutting edge",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "135-8203",
+      "name": "Tooth group, bolt-on, uni, double strap",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-4720",
+      "name": "Tooth, uni, single strap",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-1238",
+      "name": "Pin, GET (DRS230 size)",
+      "position": "Bucket tooth pin",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-1239",
+      "name": "Retainer assembly (DRS230 size)",
+      "position": "Bucket tooth retainer",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5235",
+      "name": "Tip, penetration (DRS230 size)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5232",
+      "name": "Tip, chisel (DRS230 size)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5234",
+      "name": "Tip, soil (DRS230 size)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5236",
+      "name": "Tip, long (DRS230 size)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5237",
+      "name": "Tip, twin sharp (DRS230 size)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5239",
+      "name": "Tip, sharp (DRS230 size)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5240",
+      "name": "Tip, wide (DRS230 size)",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-1234",
+      "name": "Adapter, weld-on, for rock buckets",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-0234",
+      "name": "Adapter, 25 mm, soil excavation edges",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-1235",
+      "name": "Adapter, weld-on",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D Series Backhoe Loader Parts Reference Guide (AEXQ2119-00, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170926-51094-35519",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7W-2326",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BKC, BLN, BMC, C2C, C2L, C4T, C4Y, C8A, FDP and MBH; also engine prefix CRS; also engine serial range 7BJ19000-UP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "C2C",
+        "C2L",
+        "C4T",
+        "C4Y",
+        "C8A",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "138-3096",
+      "name": "Fuel filter",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D section, engine prefix 7BJ",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "159-6102",
+      "name": "Fuel filter, secondary",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BKC and FDP; also engine prefix 7BJ",
+      "prefixes": [
+        "BKC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "131-1812",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BKC, BLN, BMC, C2C, C2L, C4T, C4Y, C8A and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "C2C",
+        "C2L",
+        "C4T",
+        "C4Y",
+        "C8A",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "228-9130",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BMC and MBH; also serial ranges BKC920-UP, BLN10300-UP and FDP18400-UP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "361-9554",
+      "name": "Water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefix BMC; also serial ranges BKC920-UP, BLN12986-UP and FDP25538-UP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1804",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D section, engine prefix CRS",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6326",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BKC, BLN, BMC, C2C, C2L, C4T, C4Y, C8A and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "C2C",
+        "C2L",
+        "C4T",
+        "C4Y",
+        "C8A",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-4053",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BLN and MBH; also serial ranges BKC920-UP and BMC1060-UP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "227-7448",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefix MBH; also serial ranges BLN10300-UP and FDP18400-UP",
+      "prefixes": [
+        "BLN",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6331",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BKC, BLN, BMC, C2C, C2L, C4T, C4Y, C8A and FDP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "C2C",
+        "C2L",
+        "C4T",
+        "C4Y",
+        "C8A",
+        "FDP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "227-7449",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BLN and MBH; also serial ranges BKC920-UP, BMC1060-UP and FDP18400-UP",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "119-4740",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BKC, BLN, BMC, C2C, C2L, C4T, C4Y, C8A, FDP and MBH",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "C2C",
+        "C2L",
+        "C4T",
+        "C4Y",
+        "C8A",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": "The guide lists 221-1026 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "134-3014",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BLN, FDP and MBH",
+      "prefixes": [
+        "BLN",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": "The guide marks this row 'Hydraulic - FR' without explaining the abbreviation.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "108-1153",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D serial ranges BKC502-UP and BMC611-UP",
+      "prefixes": [
+        "BKC",
+        "BMC"
+      ],
+      "supersession": [],
+      "note": "The guide lists 126-1817 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "170-7272",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BKC, BLN, BMC, C2C, C2L, C4T, C4Y, C8A, FDP and MBH; also engine prefix 7BJ",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "C2C",
+        "C2L",
+        "C4T",
+        "C4Y",
+        "C8A",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "206-7514",
+      "name": "Cab recirculation air filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420D prefixes BKC, BLN, BMC, C2L, C4T, C4Y, C8A, FDP and MBH; also engine prefix 7BJ",
+      "prefixes": [
+        "BKC",
+        "BLN",
+        "BMC",
+        "C2L",
+        "C4T",
+        "C4Y",
+        "C8A",
+        "FDP",
+        "MBH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420D, pp. 243–244",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
-    "No Caterpillar Parts Reference Guide for the 420D is available, so no genuine part numbers are listed for this generation.",
     "The specalog of 2004 names the Cat 3054C DIT, while parts manuals for prefix BLN name the Cat 3054. Which engine a machine has depends on the serial number.",
     "The Operation and Maintenance Manual SEBU7821 lists BKC, BLN, BMC and FDP only from a mid-range serial number upward; earlier serials of these prefixes are covered by other manuals.",
     "Caterpillar does not publish production years for the 420D, and no source dates the changeover to the 420E.",
-    "No source names the model the 420D replaced. The 2001 trade report only compares the D Series with its unnamed C Series predecessor."
+    "No source names the model the 420D replaced. The 2001 trade report only compares the D Series with its unnamed C Series predecessor.",
+    "The D Series Parts Reference Guide lists no hydraulic pump, drivetrain or tyre parts. Sixteen of its entries (battery, bucket teeth, cutting edge and adapters) stand in tables that name the D Series but no single model.",
+    "The D Series guide covers prefixes BKC, BLN, BMC, FDP and MBH. C2C, C2L, C4T, C4Y and C8A come only from the 2015 filter guide, which names no arrangement for them, so only filters are listed for these five.",
+    "The 2015 Filter and Fluid Application Guide shows what was current in 2015 and gives no service intervals. It lists some engine filters by engine serial number prefix, 7BJ or CRS, instead of the machine prefix.",
+    "Part 119-4740 is the transmission filter element in the D Series guide and the hydraulic oil filter in the 2015 filter guide. Both entries are listed and this page does not decide between them."
   ],
   "summary": "The Cat® 420D is the D Series center-pivot backhoe loader that trade press reported as new in January 2001. Caterpillar's 2004 specalog lists a Cat 3054C DIT engine rated 66 kW (89 hp) net and meeting U.S. EPA Tier 2, with 7150 kg nominal operating weight. MEK Parts supplies genuine Cat parts for the 420D and 420D IT, matched by serial number prefix.",
   "intro": "The Cat® 420D came with Caterpillar's D Series backhoe loaders, reported by Rental Equipment Register in January 2001. The report highlights standard pilot-operated joystick controls on the 420D and 430D and a backhoe bucket rotation of 205 degrees, 40 degrees more than the C Series it followed. The specalog AEHQ5577-01 of 2004 covers the 420D and the 420D IT with integrated toolcarrier loader. It lists the Cat 3054C DIT engine, which Caterpillar describes as new and Tier 2 compliant, with 66 kW (89 hp) net power, a 4390 mm standard dig depth, a 0.96 m³ general purpose loader bucket and a 163 L/min load-sensing pump. Caterpillar parts manuals for the early prefix BLN name the Cat 3054 instead, so the engine depends on the serial number. The Operation and Maintenance Manual SEBU7821 lists five 420D prefixes: MBH, FDP, BKC, BLN and BMC. The 420E followed as the next generation.",
@@ -529,15 +2445,19 @@
     },
     {
       "q": "Which serial number prefixes does the Cat 420D have?",
-      "a": "Operation and Maintenance Manual SEBU7821-08 lists MBH 1-UP, FDP 18400-UP, BKC 920-UP, BLN 10300-UP and BMC 1060-UP for the 420D. Parts manuals add the earlier BLN serial ranges 1-4543 and 4544-10299."
+      "a": "Operation and Maintenance Manual SEBU7821-08 lists MBH 1-UP, FDP 18400-UP, BKC 920-UP, BLN 10300-UP and BMC 1060-UP for the 420D. Parts manuals add the earlier BLN serial ranges 1-4543 and 4544-10299. The 2015 filter guide adds C2C, C2L, C4T, C4Y and C8A under its 420D heading without naming the arrangement."
     },
     {
       "q": "How deep does a Cat 420D dig?",
       "a": "Caterpillar's specalog gives 4390 mm (14 ft 5 in) with the standard stick and 5510 mm (18 ft 1 in) with the E-stick extended."
     },
     {
+      "q": "Which filters does the Cat 420D take?",
+      "a": "For prefixes BKC, BLN, BMC, FDP and MBH, Caterpillar's D Series guide lists engine oil filter 7W-2326 and primary air filter 293-4053 every 500 service hours, and secondary air filter 227-7449 every 1,000 hours. Fuel, hydraulic and cab filters are on this page by serial number prefix; check the prefix first."
+    },
+    {
       "q": "Can MEK Parts supply genuine Cat parts for a 420D?",
-      "a": "Yes. MEK Parts supplies genuine Cat parts for the 420D and 420D IT, quoted per request. Because the engine and many parts depend on the serial prefix, send the full serial number with the request. Price, availability and lead time are confirmed in the quote."
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 420D and 420D IT, quoted per request. Because the engine and many parts depend on the serial number prefix, send the full serial number with the request. Price, availability and lead time are confirmed in the quote."
     }
   ],
   "seo": {

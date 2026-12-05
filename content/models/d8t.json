@@ -1996,17 +1996,636 @@
         "url": "https://www.petersoncat.com/sites/cat/files/downloads/CM20201222-8768e-8b23d.pdf",
         "accessed": "2026-12"
       }
+    },
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefixes J8B and KPZ; also engine prefixes ENG, L4X, LHX, TXG and TXL",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": "The guide lists 244-4484 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0716",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T section, engine prefixes LHX and TXG",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists 1R-1808 as the Advanced Efficiency option and 244-4484 as the Ultra High Efficiency option. Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0762",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefix KPZ; also engine prefixes LHX and TXG",
+      "prefixes": [
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0749",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "D8T section, engine prefixes ENG, L4X and TXL; also engine serial range TXG6392-UP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists 416-1225 as the Ultra High Efficiency option. Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefixes J8B and KPZ; also engine prefixes LHX and TXG",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1643",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T section, engine prefixes ENG, L4X and TXL",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-9570",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T section, engine prefixes LHX and TXG",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "231-0167",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefixes FCT, FMC, J8B, KPZ and MLN",
+      "prefixes": [
+        "FCT",
+        "FMC",
+        "J8B",
+        "KPZ",
+        "MLN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "420-5282",
+      "name": "Engine air filter, primary element (Ultra High Efficiency)",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefix FMC; also serial ranges FCT1013-UP and MLN1500-UP",
+      "prefixes": [
+        "FCT",
+        "FMC",
+        "MLN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "238-0479",
+      "name": "Air filter element",
+      "position": "Air filter (type not named)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T serial ranges J8B1-1882 and KPZ1-3235",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": "The guide describes this element only as 'Air'.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0777",
+      "name": "Hydraulic oil filter cartridge (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefixes FCT, J8B, KPZ and MLN",
+      "prefixes": [
+        "FCT",
+        "J8B",
+        "KPZ",
+        "MLN"
+      ],
+      "supersession": [],
+      "note": "The guide lists 139-1537 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6506",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefixes FCT, FMC and MLN; also serial range J8B4500-UP",
+      "prefixes": [
+        "FCT",
+        "FMC",
+        "J8B",
+        "MLN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-3132",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T serial ranges J8B1-1425 and KPZ1-2453",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8876",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T serial ranges J8B1-1425 and KPZ1-2453",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "104-6931",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefix KPZ; also serial range J8B1-2548",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": "The guide marks this row 'Hydraulic - FR' without explaining the abbreviation.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "156-0214",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefix KPZ; also serial range J8B1-4499",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": "The guide marks this row 'Hydraulic - FR' without explaining the abbreviation.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6502",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefix KPZ; also serial range J8B1-4499",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "126-1813",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefix KPZ; also serial range J8B1-4499",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0778",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T serial range J8B1-1425",
+      "prefixes": [
+        "J8B"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T serial range J8B1-4499",
+      "prefixes": [
+        "J8B"
+      ],
+      "supersession": [],
+      "note": "The guide lists 465-6502 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "337-5270",
+      "name": "Transmission oil filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefixes FCT, FMC and MLN; also serial range J8B4500-UP",
+      "prefixes": [
+        "FCT",
+        "FMC",
+        "J8B",
+        "MLN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "328-3655",
+      "name": "Transmission oil filter (Advanced Efficiency)",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T serial ranges J8B1914-4499 and KPZ3294-UP",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "343-4465",
+      "name": "Transmission oil filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T serial range KPZ1-2453",
+      "prefixes": [
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-7963",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefixes FCT, FMC, J8B, KPZ and MLN",
+      "prefixes": [
+        "FCT",
+        "FMC",
+        "J8B",
+        "KPZ",
+        "MLN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-8243",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefixes FCT, FMC and MLN",
+      "prefixes": [
+        "FCT",
+        "FMC",
+        "MLN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "319-7944",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefix J8B; also serial range KPZ1-3235",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "209-8217",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8T prefixes J8B and KPZ",
+      "prefixes": [
+        "J8B",
+        "KPZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8T, pp. 834–836",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
     }
   ],
   "dataGaps": [
-    "Caterpillar does not publish D8T production years; the catalogue tags of 2005 and 2014 are model-year labels, not confirmed launch dates.",
-    "None of the sources used here states which model the D8T replaced, so no predecessor is named.",
-    "Prefixes MB8, JJ5 and AW4 come only from the 2020 Parts Reference Guide. AW4 uses newer numbers than all other D8T prefixes; whether it is the machine later sold as D8 is not documented.",
+    "Caterpillar does not publish D8T production years; the catalogue tags of 2005 and 2014 are model-year labels, not confirmed launch dates. No document used here states which model the D8T replaced, so no predecessor is named.",
+    "Prefixes MB8, JJ5 and AW4 come only from the 2020 Parts Reference Guide, and the 2015 filter guide has no filters for them. AW4 uses newer numbers than all other D8T prefixes; whether it is the machine later sold as D8 is not documented.",
     "In the guide's maintenance table the lower rows for MB8, JJ5 and AW4 are visibly shifted (part numbers in oil volume columns), so their fuel, steering, power train, breather, air and AC filter entries are left out.",
-    "The guide's maintenance table leaves many cells empty, for example no engine oil filter for KPZ. A blank cell is not a statement that a part does not fit.",
-    "For J8B the guide splits the transmission filter at serial 1425 and 1914, so J8B 1426 to 1913 is not covered.",
-    "Cab air filter numbers are not listed because the guide prints two columns both headed 'Recirculation'.",
-    "Undercarriage and GET tables in the guide have no machine prefix split. GET is listed by blade serial number and applies to D8R, D8T and D8."
+    "The 2020 guide's maintenance table leaves many cells empty, for example no engine oil filter for KPZ, which the 2015 filter guide lists. A blank cell is not a statement that a part does not fit.",
+    "For J8B the 2020 guide splits the transmission filter at serial 1425 and 1914, so J8B 1426 to 1913 is not covered by it.",
+    "The 2020 guide's cab air filter numbers are not listed because it prints two columns both headed 'Recirculation'. Cab air filters from the 2015 filter guide are listed.",
+    "Undercarriage and GET tables in the guide have no machine prefix split. GET is listed by blade serial number and applies to D8R, D8T and D8.",
+    "Filters from Caterpillar's 2015 filter guide cover J8B, KPZ, MLN, FCT and FMC. The guide gives no service intervals, shows what was current in 2015, so later replacements are missing, and lists engine filters by engine serial number prefix."
   ],
   "summary": "The Cat® D8T is the T Series track-type tractor of the D8 line, later renamed D8. It is powered by a Cat C15 ACERT engine, rated 231 kW (310 hp) net in the Tier 3 specalog of 2007. MEK Parts supplies genuine Cat parts for the D8T, including the filters, ground engaging tools, undercarriage and engine components listed here by serial number prefix.",
   "intro": "The Cat® D8T has a C15 engine, where D8R manuals name the 3406 family. The April 2007 specalog AEHQ5590-01 lists the C15 ACERT at 231 kW (310 hp) net for U.S. EPA Tier 3 and EU Stage IIIa, an ADEM A4 controller, electro-hydraulic implement controls and a three-speed power shift transmission. It gives 38 488 kg operating weight with SU blade and single-shank ripper and an 8.7 m³ SU blade. The 2015 specalog AEHQ7251-02 covers the Tier 4 Final version at 233 kW rated net with a 24 L DEF tank. Caterpillar parts manuals list machine prefixes J8B, KPZ, MLN, FCT and FMC, and the 2020 Parts Reference Guide adds MB8, JJ5 and AW4. Caterpillar's D8 brochure compares the current D8 with 'D8T Build 20 (SN Prefix FMC)' and states that the D8T was renamed D8 when dozer names dropped the series letters.",
@@ -2021,7 +2640,7 @@
     },
     {
       "q": "Which engine oil filter fits a Cat D8T?",
-      "a": "The 2020 Parts Reference Guide lists 1R-1808 for MLN, FCT and FMC, 1R-0716 for J8B, 1R-0716 standard or 1R-1808 high efficiency for MB8 and JJ5, and 500-0483 for AW4. It is part of PM kit B every 500 hours."
+      "a": "The 2020 Parts Reference Guide lists 1R-1808 for MLN, FCT and FMC, 1R-0716 for J8B, 1R-0716 standard or 1R-1808 high efficiency for MB8 and JJ5, and 500-0483 for AW4. It is part of PM kit B every 500 hours. The 2015 filter guide lists 1R-1808 for J8B and KPZ, which differs from the 2020 guide's 1R-0716 for J8B."
     },
     {
       "q": "What are the D8T fuel filter numbers?",

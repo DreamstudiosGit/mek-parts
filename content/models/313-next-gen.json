@@ -1,0 +1,436 @@
+{
+  "slug": "313-next-gen",
+  "family": "cat-313",
+  "machineType": "excavators",
+  "designation": "313",
+  "fullName": "Cat 313 Hydraulic Excavator",
+  "generation": "Current unlettered 313",
+  "order": 40,
+  "aliases": [
+    "313 excavator",
+    "Cat 313",
+    "CAT 313"
+  ],
+  "status": "current",
+  "production": {
+    "from": 2020,
+    "to": null,
+    "ongoing": true,
+    "certainty": "third-party",
+    "basis": "Start: Caterpillar's technical specification AEHJ0201 is dated February 2020, and KHL Group reported on 28 July 2020 that Caterpillar was set to launch the 313 in Europe. Ongoing: Caterpillar's technical specification AEXQ4102-01 is dated September 2026.",
+    "sources": [
+      {
+        "title": "Cat 313 Hydraulic Excavator, Technical Specifications AEHJ0201 (02-2020)",
+        "publisher": "Caterpillar (hosted by Zeppelin)",
+        "url": "https://www.zeppelin-cat.com/application/files/6216/0578/0417/CM20200221-cd205-3d717.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Cat's 313 excavator features next gen tech (28 July 2020)",
+        "publisher": "KHL Group",
+        "url": "https://www.khl.com/news/cat-s-313-excavator-features-next-gen-tech/1145263.article",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "313 for Indonesia and Southeast Asia",
+      "text": "Technical specification AEXQ3528-01 of November 2023 for Indonesia and Southeast Asia lists a 313 with 70.6 kW net, emitting equivalent to China Nonroad Stage III, U.S. EPA Tier 3 and EU Stage IIIA.",
+      "region": "Indonesia, Southeast Asia",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ3528-01 (11-2023), Indonesia, Southeast Asia",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231120-adc0b-3344c",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C3.6",
+      "engineSlug": null,
+      "power": "81 kW (108 hp) net, ISO 9249; 82 kW (110 hp) ISO 14396",
+      "displacement": "3.6 L (220 in³)",
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V and Japan 2014",
+      "appliesTo": "313, specification AEXQ4102-01 (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C3.6",
+      "engineSlug": null,
+      "power": "70.6 kW (95 hp) net, ISO 9249; 74.4 kW (100 hp) ISO 14396",
+      "displacement": "3.6 L (220 in³)",
+      "emissions": "Equivalent to China Nonroad Stage III, U.S. EPA Tier 3 and EU Stage IIIA",
+      "appliesTo": "313, specification AEXQ3528-01 (Indonesia, Southeast Asia)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ3528-01 (11-2023), Indonesia, Southeast Asia",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231120-adc0b-3344c",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "13 800 kg (30,400 lb)",
+      "si": 13800,
+      "appliesTo": "313, long undercarriage, reach boom, R3.0 stick, GD 0.53 m³ bucket, 700 mm shoes, 2470 kg counterweight",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "81 kW (108 hp)",
+      "si": 81,
+      "appliesTo": "313 with Cat C3.6, ISO 9249 (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "70.6 kW (95 hp)",
+      "si": 70.6,
+      "appliesTo": "313 with Cat C3.6, ISO 9249 (Indonesia, Southeast Asia)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ3528-01 (11-2023), Indonesia, Southeast Asia",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231120-adc0b-3344c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "3.6 L (220 in³)",
+      "si": 3.6,
+      "appliesTo": "313 with Cat C3.6",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "0.53 m³ (0.69 yd³)",
+      "si": 0.53,
+      "appliesTo": "313, General Duty bucket",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "6040 mm (19'9\")",
+      "si": 6040,
+      "appliesTo": "313, reach boom 4.65 m, R3.0 stick, GD 0.53 m³ bucket (AEHJ0201)",
+      "source": {
+        "title": "Cat 313 Hydraulic Excavator, Technical Specifications AEHJ0201 (02-2020)",
+        "publisher": "Caterpillar (hosted by Zeppelin)",
+        "url": "https://www.zeppelin-cat.com/application/files/6216/0578/0417/CM20200221-cd205-3d717.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "8660 mm (28'4\")",
+      "si": 8660,
+      "appliesTo": "313, reach boom 4.65 m, R3.0 stick, at ground line (AEHJ0201)",
+      "source": {
+        "title": "Cat 313 Hydraulic Excavator, Technical Specifications AEHJ0201 (02-2020)",
+        "publisher": "Caterpillar (hosted by Zeppelin)",
+        "url": "https://www.zeppelin-cat.com/application/files/6216/0578/0417/CM20200221-cd205-3d717.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5.4 km/h (3.4 mph)",
+      "si": 5.4,
+      "appliesTo": "313 (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "247 L/min (65 gal/min)",
+      "si": 247,
+      "appliesTo": "313, main system maximum flow, implement (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "35 000 kPa (5,075 psi)",
+      "si": 35000,
+      "appliesTo": "313, equipment, normal (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "258 L (68.2 gal)",
+      "si": 258,
+      "appliesTo": "313 (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "85 L (22.5 gal)",
+      "si": 85,
+      "appliesTo": "313, including tank (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore and stroke",
+      "value": "98 mm x 120 mm (4 in x 5 in)",
+      "appliesTo": "313 with Cat C3.6",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Biodiesel capability",
+      "value": "Up to B20",
+      "appliesTo": "313, specification AEXQ4102-01",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed",
+      "value": "11.5 rpm",
+      "appliesTo": "313 (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum swing torque",
+      "value": "35 kN·m (25,741 lbf·ft)",
+      "appliesTo": "313 (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum drawbar pull",
+      "value": "117 kN (26,303 lbf)",
+      "appliesTo": "313, long undercarriage (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Boom cylinder bore and stroke",
+      "value": "105 mm x 1026 mm",
+      "appliesTo": "313 (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Stick cylinder bore and stroke",
+      "value": "115 mm x 1147 mm",
+      "appliesTo": "313 (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing radius",
+      "value": "2190 mm (7'2\")",
+      "appliesTo": "313, specification AEHJ0201",
+      "source": {
+        "title": "Cat 313 Hydraulic Excavator, Technical Specifications AEHJ0201 (02-2020)",
+        "publisher": "Caterpillar (hosted by Zeppelin)",
+        "url": "https://www.zeppelin-cat.com/application/files/6216/0578/0417/CM20200221-cd205-3d717.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "1990 mm (6'6\")",
+      "appliesTo": "313, specification AEHJ0201",
+      "source": {
+        "title": "Cat 313 Hydraulic Excavator, Technical Specifications AEHJ0201 (02-2020)",
+        "publisher": "Caterpillar (hosted by Zeppelin)",
+        "url": "https://www.zeppelin-cat.com/application/files/6216/0578/0417/CM20200221-cd205-3d717.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "8 L (2.1 gal)",
+      "appliesTo": "313 (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "70 L (18.5 gal)",
+      "appliesTo": "313 (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid tank",
+      "value": "21 L (5.6 gal)",
+      "appliesTo": "313 (North America)",
+      "source": {
+        "title": "Technical Specifications 313 Hydraulic Excavator AEXQ4102-01 (09-2026)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20241113-02f17-f057a",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Productivity against the 313F",
+      "text": "Caterpillar's February 2020 specification claims up to five percent more productivity than the 313F.",
+      "source": {
+        "title": "Cat 313 Hydraulic Excavator, Technical Specifications AEHJ0201 (02-2020)",
+        "publisher": "Caterpillar (hosted by Zeppelin)",
+        "url": "https://www.zeppelin-cat.com/application/files/6216/0578/0417/CM20200221-cd205-3d717.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Swing torque",
+      "text": "Caterpillar's February 2020 specification claims 10 percent more swing torque for the 313.",
+      "source": {
+        "title": "Cat 313 Hydraulic Excavator, Technical Specifications AEHJ0201 (02-2020)",
+        "publisher": "Caterpillar (hosted by Zeppelin)",
+        "url": "https://www.zeppelin-cat.com/application/files/6216/0578/0417/CM20200221-cd205-3d717.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No cited Caterpillar document ties a serial number prefix to the unlettered 313, so none is listed.",
+    "No Caterpillar Parts Reference Guide for the unlettered 313 is cited here, so this page lists no part numbers.",
+    "The 313 GC has no page of its own; the cited technical specification sheets cover the 313 for North America and for Indonesia and Southeast Asia.",
+    "Caterpillar's sheets differ by region: North America lists 81 kW net with a diesel exhaust fluid tank, while the Indonesia and Southeast Asia sheet lists 70.6 kW net and a Tier 3 equivalent engine.",
+    "Caterpillar does not state a release date for the 313; the start year rests on a February 2020 specification and a July 2020 trade report.",
+    "A 2020 brochure compares the 313 with the 313F, but no source states that it replaced the 313F, so predecessor is empty."
+  ],
+  "summary": "The Cat® 313 without a letter is Caterpillar's current 13-tonne class hydraulic excavator. Caterpillar specifications from February 2020 name the Cat C3.6 engine; the September 2026 sheet for North America lists 81 kW net power and a 13 800 kg operating weight. A Southeast Asia sheet lists 70.6 kW. MEK Parts supplies genuine Cat parts for the 313, matched by serial number prefix.",
+  "intro": "The Cat® 313 without a series letter is documented from February 2020, when Caterpillar issued technical specification AEHJ0201 for North America, Europe, Australia/New Zealand and Japan. It names the Cat C3.6 engine meeting U.S. EPA Tier 4 Final, EU Stage V and Japan 2014, and claims up to five percent more productivity than the 313F and 10 percent more swing torque. KHL Group reported on 28 July 2020 that Caterpillar was set to launch the 313 in Europe. Caterpillar's technical specification AEXQ4102-01 of September 2026 lists 81 kW net power and a 13 800 kg operating weight for North America, while a November 2023 sheet for Indonesia and Southeast Asia lists a 313 with 70.6 kW. No cited Caterpillar document lists a serial number prefix for it.",
+  "faqs": [
+    {
+      "q": "What engine does the current Cat 313 have?",
+      "a": "Caterpillar's specification AEXQ4102-01 names the Cat C3.6 with 3.6 L displacement and 81 kW net power under ISO 9249, meeting U.S. EPA Tier 4 Final and EU Stage V. The Southeast Asia sheet lists the same engine at 70.6 kW net."
+    },
+    {
+      "q": "How heavy is a Cat 313?",
+      "a": "The North American specification gives 13 800 kg for the long undercarriage, reach boom, R3.0 stick, 0.53 m³ bucket, 700 mm triple grouser shoes and a 2470 kg counterweight. Other shoe and blade configurations are listed in the sheet."
+    },
+    {
+      "q": "What is the difference between the Cat 313 and the 313F?",
+      "a": "Caterpillar's February 2020 specification for the 313 claims up to five percent more productivity and 10 percent more swing torque than the 313F, and names the Cat C3.6 engine instead of the Cat C3.4B. It does not state a replacement."
+    },
+    {
+      "q": "Which serial number prefix does the unlettered Cat 313 have?",
+      "a": "No cited Caterpillar document lists a serial number prefix for the 313 without a letter. Check the serial plate on the machine before ordering parts."
+    }
+  ],
+  "seo": {
+    "title": "Cat 313 Excavator: Specs, Engine, Serial Prefixes",
+    "description": "Current Cat 313 excavator with the C3.6 engine: 81 kW net, 13 800 kg and regional versions from Caterpillar specifications. Request genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

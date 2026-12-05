@@ -1,0 +1,1640 @@
+{
+  "slug": "d6n-tier-4-final",
+  "family": "cat-d6n",
+  "machineType": "dozers",
+  "lastReviewed": "2026-12",
+  "serialPrefixes": [
+    {
+      "prefix": "NJN",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "NJN 1-UP; PRG PEDJ1211 lists it with DEF parts; M0072166 cover: C7.1",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9220, cover: D6N prefixes NJN, GB6, SGG, MG5 (April 2022 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9220.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GB6",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "GB6 1-UP; PRG PEDJ1211 lists it with DEF parts; SEBP7208 cover: C7.1",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9220, cover: D6N prefixes NJN, GB6, SGG, MG5 (April 2022 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9220.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "SGG",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "SGG 1-UP; PRG PEDJ1211 lists it with DEF parts; M0072166 cover: C7.1",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9220, cover: D6N prefixes NJN, GB6, SGG, MG5 (April 2022 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9220.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MG5",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "MG5 1-UP; PRG PEDJ1211 lists it with DEF parts; SEBP7208 cover: C7.1",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9220, cover: D6N prefixes NJN, GB6, SGG, MG5 (April 2022 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9220.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "329-3243",
+      "name": "Cab recirculation filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 50 service hours",
+      "quantity": "2",
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": "Printed as quantity 2; clean/inspect/replace",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "525-6205",
+      "name": "Fuel in-line filter",
+      "position": "Fuel filter (in-line)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 250 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG; initial change",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "525-6205",
+      "name": "Fuel in-line filter",
+      "position": "Fuel filter (in-line)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-3908",
+      "name": "Engine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 250 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": "Printed as inspect/replace; also printed every 3,000 hours",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-1171",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": "Oil quantity 4.5 gal (17 L)",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "483-0995",
+      "name": "Fuel filter, primary",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-0344",
+      "name": "Fuel filter, secondary",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-7735",
+      "name": "Fuel cap filter",
+      "position": "Fuel cap filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": "Same number is also printed in the Strainer column",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "169-4019",
+      "name": "Hydraulic filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "339-1048",
+      "name": "Engine crankcase breather filter",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "337-5270",
+      "name": "Transmission filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": "Printed under Power Train",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-3908",
+      "name": "Engine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG; 3,000-hour interval",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": "Printed as belt in the 3,000-hour engine group",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "497-3990",
+      "name": "Thermostat",
+      "position": "Thermostat",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "378-3187",
+      "name": "DEF filter",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": "Printed under Diesel Exhaust Fluid (DEF)",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "460-9257",
+      "name": "DEF injector",
+      "position": "DEF injector",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": "Printed under Diesel Exhaust Fluid (DEF), injector column",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "257-3226",
+      "name": "Refrigerant dryer",
+      "position": "AC receiver dryer",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every year",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "381-4538",
+      "name": "Seat belt",
+      "position": "Seat belt",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3 years",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "396-7087",
+      "name": "Cab fresh air filter",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": "Printed as fresh air filter under Cabin Air",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "528-7222",
+      "name": "Air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "529-0132",
+      "name": "Air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "345-1237",
+      "name": "Radiator cap",
+      "position": "Radiator cap",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "D6N prefixes GB6, MG5, NJN, SGG",
+      "prefixes": [
+        "GB6",
+        "MG5",
+        "NJN",
+        "SGG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-9379",
+      "name": "End bit, level cut 19 in (482 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 8E-9378 as the Right/Left pair; 4 bolts each",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-9378",
+      "name": "End bit, level cut 19 in (482 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 8E-9379 as the Right/Left pair; 4 bolts each",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "323-4279",
+      "name": "End bit, level cut 25 in (635 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 323-4280 as the Right/Left pair",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "323-4280",
+      "name": "End bit, level cut 25 in (635 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 323-4279 as the Right/Left pair",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3G-4285",
+      "name": "End bit, level cut reversible 19 in (482 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as 2 required",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "140-6787",
+      "name": "End bit, GP (HC) 22 in (559 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 140-6788 as the Right/Left pair",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "140-6788",
+      "name": "End bit, GP (HC) 22 in (559 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 140-6787 as the Right/Left pair",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-4828",
+      "name": "End bit, performance 24 in (609 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 462-4829 as the Right/Left pair",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-4829",
+      "name": "End bit, performance 24 in (609 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 462-4828 as the Right/Left pair",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "473-9970",
+      "name": "End bit, A.R.M. 19 in (482 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 473-9971 as the Right/Left pair",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "473-9971",
+      "name": "End bit, A.R.M. 19 in (482 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 473-9970 as the Right/Left pair",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3G-4282",
+      "name": "Cutting edge, 19 in (482 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for D6N XL VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2; 7 bolts each",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9U-8057",
+      "name": "Cutting edge, 19 in (482 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for D6N XL SU blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2; 4 bolts each",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-6659",
+      "name": "Cutting edge, 19 in (482 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N XL SU blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 1; 7 bolts",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-2315",
+      "name": "Cutting edge, 19 in (482 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for D6N LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2; 10 bolts each",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "327-7911",
+      "name": "Cutting edge, 25 in (635 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for D6N LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2; 10 bolts each; listed against 25 in end bits",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5J-4773",
+      "name": "Bolt, 3/4-10 x 2-1/2",
+      "position": "Blade bolt",
+      "category": "seals-gaskets-and-hardware",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 22 (XL VPAT), 23 (XL SU), 28 (LGP VPAT)",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "2J-3506",
+      "name": "Nut, 3/4-10",
+      "position": "Blade nut",
+      "category": "seals-gaskets-and-hardware",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 22 (XL VPAT), 23 (XL SU), 28 (LGP VPAT)",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-8248",
+      "name": "Washer, 3/4 in",
+      "position": "Blade washer",
+      "category": "seals-gaskets-and-hardware",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 22 (XL VPAT), 23 (XL SU), 28 (LGP VPAT)",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-9502",
+      "name": "Edge support, blade repair",
+      "position": "Blade edge support",
+      "category": "ground-engaging-tools",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N XL VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 1",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9U-8440",
+      "name": "Edge support, blade repair",
+      "position": "Blade edge support",
+      "category": "ground-engaging-tools",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for D6N XL SU blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9U-8439",
+      "name": "Edge support, blade repair",
+      "position": "Blade edge support",
+      "category": "ground-engaging-tools",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N XL SU blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 1",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "112-7615",
+      "name": "Edge support, blade repair",
+      "position": "Blade edge support",
+      "category": "ground-engaging-tools",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 1",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6Y-0352",
+      "name": "Ripper tip, R350 pin-on, centerline",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as intermediate tip for tip size R350/CR350",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "159-0355",
+      "name": "Ripper tip, R350 pin-on, A.R.M.",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as intermediate tip for tip size R350/CR350",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6Y-0359",
+      "name": "Ripper tip, R350 pin-on, penetration",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as intermediate tip for tip size R350/CR350",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "159-0356",
+      "name": "Ripper tip, R350 pin-on, A.R.M.",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as intermediate tip for tip size R350/CR350",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "114-0358",
+      "name": "Ripper tip pin retainer",
+      "position": "Ripper tip pin retainer",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as pin retainer, quantity 1, with 114-0359",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "114-0359",
+      "name": "Ripper tip pin retainer",
+      "position": "Ripper tip pin retainer",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as pin retainer, quantity 1, with 114-0358",
+      "source": {
+        "title": "D6N Medium Dozer Parts Reference Guide (PEDJ1211, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-106c4-ead1c",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "designation": "D6N",
+  "fullName": "Cat D6N Track-Type Tractor (Tier 4 Final)",
+  "generation": "D6N, C7.1 ACERT, Tier 4 Final",
+  "order": 40,
+  "aliases": [
+    "D6N Tier 4 Final",
+    "D6N T4F",
+    "D6N Stage IV",
+    "CAT D6N",
+    "Cat D6N XL",
+    "Cat D6N LGP",
+    "D6N C7.1"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2015,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "The start year is the date of the model's own specalog, AEHQ7486 of July 2015. A trade report of October 2019 states that the D5 replaces the D6N in the US; no end year is given for other markets.",
+    "sources": [
+      {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "New Cat D5 dozer delivers next gen performance and productivity-boosting tech (30 October 2019)",
+        "publisher": "Highways Today",
+        "url": "https://highways.today/2019/10/30/cat-d5-dozer-tech/",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": {
+    "designation": "D5",
+    "slug": null
+  },
+  "variants": [
+    {
+      "name": "D6N XL",
+      "text": "Extra-long SystemOne undercarriage with 610 mm shoes, 40 shoes per side and 7 track rollers per side.",
+      "region": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6N LGP",
+      "text": "Low ground pressure SystemOne undercarriage with 840 mm shoes, 46 shoes per side and 8 track rollers per side.",
+      "region": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C7.1 ACERT",
+      "engineSlug": "c7-1",
+      "power": "124 kW (166 hp) net at 1,800 rpm, ISO 9249/SAE J1349",
+      "displacement": "7.1 L (433 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage IV / Korea Tier 4",
+      "appliesTo": "Specalog AEHQ7486 (07-2015)",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "16 757 kg (36,943 lb)",
+      "si": 16757,
+      "appliesTo": "XL undercarriage; EROPS, A/C, VPAT dozer, 100% fuel and operator included",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "124 kW (166 hp) at 1,800 rpm, ISO 9249/SAE J1349",
+      "si": 124,
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "136 kW (182 hp) maximum at 2,200 rpm, SAE J1995",
+      "si": 136,
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.1 L (433 in³)",
+      "si": 7.1,
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "3.3 m³ (4.3 yd³)",
+      "si": 3.3,
+      "appliesTo": "XL VPAT blade",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3272 mm (10.75 ft)",
+      "si": 3272,
+      "appliesTo": "XL VPAT blade",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "12.2 km/h (7.6 mph)",
+      "si": 12.2,
+      "appliesTo": "Gear 3.0 reverse; forward 9.8 km/h (6.1 mph)",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "127 L/min (33.5 gal/min)",
+      "si": 127,
+      "appliesTo": "Implement pump",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "25 100 kPa (3,640 psi)",
+      "si": 25100,
+      "appliesTo": "Maximum implement operating pressure",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "277 L (73.2 gal)",
+      "si": 277,
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "weights",
+      "label": "Operating weight",
+      "value": "18 346 kg (40,446 lb)",
+      "appliesTo": "LGP undercarriage",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight",
+      "value": "16 399 kg (36,153 lb)",
+      "appliesTo": "XL undercarriage",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight",
+      "value": "17 844 kg (39,339 lb)",
+      "appliesTo": "LGP undercarriage",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 135 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine power, ISO 14396",
+      "value": "133 kW (178 hp) at 2,200 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum steering operating pressure",
+      "value": "45 200 kPa (6,556 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Steering pump output",
+      "value": "137 L/min (36.2 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Maximum drawbar pull",
+      "value": "320 kN (71,939 lbf) in gear 1.0 forward",
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track on ground",
+      "value": "2605 mm (102.6 in)",
+      "appliesTo": "XL",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track on ground",
+      "value": "3110 mm (122.4 in)",
+      "appliesTo": "LGP",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure, ISO 16754",
+      "value": "46.1 kPa (6.7 psi)",
+      "appliesTo": "XL",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure, ISO 16754",
+      "value": "31.2 kPa (4.5 psi)",
+      "appliesTo": "LGP",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "19 L (5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "40 L (10.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "17 L (4.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Power train",
+      "value": "160 L (42.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "29.5 L (7.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Lock-up clutch torque converter",
+      "text": "Caterpillar's specalog describes a new transmission with a lock-up clutch torque converter, with up to 10 percent more productivity compared with the previous D6N model.",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), pp. 2-4",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Fuel efficiency",
+      "text": "The specalog states a 10 to 15 percent improvement in fuel efficiency compared with the previous D6N model.",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), pp. 2-4",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Cat C7.1 ACERT engine with DEF",
+      "text": "The specalog lists a Cat C7.1 ACERT engine for Tier 4 Final and a 19 L diesel exhaust fluid tank for the selective catalytic reduction system.",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ7486 (07-2015), specifications pp. 14-16",
+        "publisher": "Caterpillar specalog, hosted by L. Lynch",
+        "url": "https://l-lynch.com/uploads/Product%20Specification%20Sheets/Lynch_Dozer-CAT-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "The specalog compares the machine with \"the previous D6N model\" without naming it, so no predecessor link is set.",
+    "The trade report names the D5 as the D6N's replacement in the US only. No end year is stated, and Caterpillar's manual SEBU9220 was revised as late as April 2022.",
+    "The specalog gives gear 3.0 for the highest speed. Older specalogs use gear 3.5, so travel speeds are not comparable between generations.",
+    "The prefixes NJN, GB6, SGG and MG5 are placed here because Parts Reference Guide PEDJ1211 lists them with diesel exhaust fluid parts and the covers of Parts Manuals SEBP7208 (GB6, MG5) and M0072166 (NJN, SGG) print Powered By C7.1 Engine. No cover prints an emission stage.",
+    "The cover of manual SEBU9218 prints SC6 as \"SC6 1-Up (TT750)\". The cover of SEBU9338 prints P5T, P5S and P5W as D6N, and Parts Manual M0080346 prints \"Powered By C7.1 Engine\" and \"D6N XL\" for P5S. No document states their emission stage, so they are not placed.",
+    "Cutting edges, end bits and edge supports are listed by blade type (XL VPAT, XL SU, LGP VPAT) and blade serial number, not by machine prefix. Ripper tips carry no prefix. The fit has to be checked against the blade on the machine.",
+    "No undercarriage, hydraulic, fuel system, drivetrain or electrical components are listed. The numbers cover ground engaging tools, filters, belts, engine parts, seals and hardware, and one cab part."
+  ],
+  "summary": "The Cat D6N Tier 4 Final is the medium track-type tractor with the 7.1 L Cat C7.1 ACERT engine, rated 124 kW net and meeting U.S. EPA Tier 4 Final and EU Stage IV. Caterpillar's specalog dates from July 2015, and the D5 later replaced the D6N in the US. Part numbers come from Caterpillar's D6N Medium Dozer Parts Reference Guide PEDJ1211. MEK Parts supplies genuine Cat parts for it, quoted by serial number prefix.",
+  "intro": "Caterpillar's specalog AEHQ7486 of July 2015 describes a D6N with a Cat C7.1 ACERT engine and diesel exhaust fluid aftertreatment, meeting U.S. EPA Tier 4 Final, EU Stage IV and Korea Tier 4. Compared with the previous D6N model, it has a new transmission with a lock-up clutch torque converter, which Caterpillar credits with up to 10 percent more productivity and 10 to 15 percent better fuel efficiency. The XL weighs 16 757 kg and the LGP 18 346 kg. Highways Today reported on 30 October 2019 that the new D5 replaces the D6N in the US. Caterpillar's Parts Reference Guide PEDJ1211 lists the prefixes GB6, MG5, NJN and SGG for the D6N, with diesel exhaust fluid parts.",
+  "faqs": [
+    {
+      "q": "What engine is in the Cat D6N Tier 4 Final?",
+      "a": "A 7.1 L Cat C7.1 ACERT engine. Caterpillar's specalog AEHQ7486 lists 124 kW (166 hp) net at 1,800 rpm and 136 kW (182 hp) maximum at 2,200 rpm, with a 19 L diesel exhaust fluid tank."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat D6N Tier 4 Final have?",
+      "a": "Caterpillar's Operation and Maintenance Manual SEBU9220 and Parts Reference Guide PEDJ1211 list NJN, GB6, SGG and MG5. Parts Manual covers for them print Powered By C7.1 Engine, and the guide lists diesel exhaust fluid parts for them."
+    },
+    {
+      "q": "What replaced the Cat D6N?",
+      "a": "Highways Today reported in October 2019 that the new D5 dozer replaces the D6N in the US. Cleveland Brothers, a Cat dealer, stated in July 2020 that the D5 replaces the D6N, and Highways Today says letter suffixes were dropped from the dozer names."
+    },
+    {
+      "q": "How heavy is the Cat D6N Tier 4 Final?",
+      "a": "The specalog lists 16 757 kg (36,943 lb) for the XL and 18 346 kg (40,446 lb) for the LGP, including EROPS, air conditioning, a VPAT dozer, a full fuel tank and an operator."
+    },
+    {
+      "q": "Which filters does the Cat D6N Tier 4 Final take?",
+      "a": "Caterpillar's Parts Reference Guide PEDJ1211 lists the engine oil filter 462-1171, the primary fuel filter 483-0995, the primary air filter 528-7222, the hydraulic oil filter 169-4019 and the in-line fuel filter 525-6205. All are listed for the prefixes GB6, MG5, NJN and SGG, most with service intervals."
+    }
+  ],
+  "seo": {
+    "title": "Cat D6N Tier 4 Final Dozer: Specs, C7.1, Prefixes",
+    "description": "Cat D6N Tier 4 Final track-type tractor with C7.1 ACERT engine: 124 kW net, XL and LGP weights, specs and serial prefixes. Genuine Cat parts via MEK Parts."
+  }
+}

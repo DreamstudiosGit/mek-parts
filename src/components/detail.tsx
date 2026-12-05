@@ -24,7 +24,7 @@ export function Block({ id, title, eyebrow, children, className }: { id?: string
   return (
     <section aria-labelledby={id} className={className}>
       {eyebrow && <p className="eyebrow text-accent-2">{eyebrow}</p>}
-      <h2 id={id} className="mt-2 text-[1.7rem] leading-tight font-bold text-ink sm:text-[2rem]">
+      <h2 id={id} className="mt-2 scroll-mt-28 text-[1.7rem] leading-tight font-bold text-ink sm:text-[2rem]">
         {title}
       </h2>
       <div className="mt-6">{children}</div>

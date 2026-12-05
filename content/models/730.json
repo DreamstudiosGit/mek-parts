@@ -1,0 +1,3113 @@
+{
+  "slug": "730",
+  "family": "cat-730",
+  "machineType": "articulated-trucks",
+  "designation": "730",
+  "fullName": "Cat 730 Articulated Truck",
+  "generation": "Earlier 730 (AGF, B1M, B1W)",
+  "order": 10,
+  "aliases": [
+    "CAT 730",
+    "730 ADT",
+    "730 articulated dump truck",
+    "730 Ejector",
+    "Cat 730 Ejector",
+    "730 EJ",
+    "730 B1M",
+    "730 AGF"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "Caterpillar publishes no production years. Specalog AEHQ5647-03 of May 2007 replaces edition -02, so the model was documented before that date, but no document states a start or end year for prefixes AGF, B1M or B1W.",
+    "sources": []
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "730 Ejector",
+      "text": "Ejector version with its own Operation and Maintenance Manual SEBU8016 and serial number prefix B1W. Caterpillar's 2023 Parts Reference Guide PEDJ1290 lists B1W as 730 EJ.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8016-13 (April 2024), cover: 730 EJECTOR Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8016.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C11 ACERT",
+      "engineSlug": "c11",
+      "power": "242 kW (325 hp) gross, SAE J1995; 237 kW (317 hp) net, SAE J1349",
+      "displacement": "11.15 L (680 in³)",
+      "emissions": "EPA Tier 3 / EU Stage 3a for the U.S. and Europe through 2010",
+      "appliesTo": "730; specalog AEHQ6046 (2009), identical engine data in AEHQ5647-03 (2007); prefix not named",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C11 ACERT",
+      "engineSlug": "c11",
+      "power": "242 kW (325 hp) gross, SAE J1995; 237 kW (317 hp) net, SAE J1349",
+      "displacement": "11.15 L (680 in³)",
+      "emissions": "EPA Tier 3 / EU Stage 3a for the U.S. and Europe through 2010",
+      "appliesTo": "730 Ejector; specalog AEHQ6053 (2009); prefix not named",
+      "source": {
+        "title": "730 Ejector Articulated Truck specalog AEHQ6053 (06-2009), specifications p. 13",
+        "publisher": "Caterpillar (hosted by Machine.Market)",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--off-highway-ejector-trucks-spec-23ed8f.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "AGF",
+      "appliesTo": "730",
+      "engine": null,
+      "note": "AGF1-UP (730); the same manual covers the 725 under prefix AFX1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7347-11 (May 2020), cover: 725, 730 Articulated Trucks",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7347.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "B1M",
+      "appliesTo": "730",
+      "engine": null,
+      "note": "B1M1-UP (730); the same manual covers the 725 under prefix B1L1-UP. Parts Reference Guide PEDJ1290 lists B1M as sales model 730",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7814-17 (May 2020), cover: 725, 730 Articulated Trucks",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU7814.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "B1W",
+      "appliesTo": "730 Ejector",
+      "engine": null,
+      "note": "B1W1-UP; the cover reads \"730 EJECTOR Articulated Truck\". Parts Reference Guide PEDJ1290 lists B1W as sales model 730 EJ",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8016-13 (April 2024), cover: 730 EJECTOR Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8016.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "22 850 kg (50,376 lb)",
+      "si": 22850,
+      "appliesTo": "Total empty, 730 (specalog AEHQ6046, same in AEHQ5647-03)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "50 970 kg (112,370 lb)",
+      "si": 50970,
+      "appliesTo": "Total loaded, 730 (specalog AEHQ6046, same in AEHQ5647-03)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "25 550 kg (56,328 lb)",
+      "si": 25550,
+      "appliesTo": "Total empty, 730 Ejector (specalog AEHQ6053)",
+      "source": {
+        "title": "730 Ejector Articulated Truck specalog AEHQ6053 (06-2009), specifications p. 13",
+        "publisher": "Caterpillar (hosted by Machine.Market)",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--off-highway-ejector-trucks-spec-23ed8f.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "53 670 kg (118,322 lb)",
+      "si": 53670,
+      "appliesTo": "Total loaded, 730 Ejector (specalog AEHQ6053)",
+      "source": {
+        "title": "730 Ejector Articulated Truck specalog AEHQ6053 (06-2009), specifications p. 13",
+        "publisher": "Caterpillar (hosted by Machine.Market)",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--off-highway-ejector-trucks-spec-23ed8f.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "237 kW (317 hp), SAE J1349",
+      "si": 237,
+      "appliesTo": "730 and 730 Ejector, 1,800 rpm",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "242 kW (325 hp), SAE J1995",
+      "si": 242,
+      "appliesTo": "730 and 730 Ejector, 1,800 rpm",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "11.15 L (680 in³)",
+      "si": 11.15,
+      "appliesTo": "Cat C11 ACERT",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "28.1 tonnes (31 tons)",
+      "si": 28.1,
+      "appliesTo": "730 and 730 Ejector",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "55 km/h (34 mph)",
+      "si": 55,
+      "appliesTo": "Forward 6, 23.5R25 tyres (specalog AEHQ6046)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "355 L (94 gal)",
+      "si": 355,
+      "appliesTo": "730 (specalog AEHQ6046); the 2007 specalog AEHQ5647-03 gives 360 L; 730 Ejector (AEHQ6053) 355 L",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "151 L (49 gal)",
+      "si": 151,
+      "appliesTo": "730 (specalog AEHQ6046); the 2007 specalog AEHQ5647-03 gives 100 L; 730 Ejector (AEHQ6053) 175 L",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore and stroke",
+      "value": "130 mm (5.1 in) bore, 140 mm (5.5 in) stroke",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Rated speed",
+      "value": "1,800 rpm",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, ISO 9249",
+      "value": "239 kW (321 hp)",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power with fan at maximum speed",
+      "value": "225 kW (302 hp), SAE reference conditions",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine derating",
+      "value": "No derating required below 3048 m (10,000 ft)",
+      "appliesTo": "730, specalog AEHQ5647-03 (2007)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ5647-03 (5-07), specifications p. 12",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C307072",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "16.9 m³ (22.1 yd³)",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, struck",
+      "value": "13.1 m³ (17.1 yd³)",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity with tailgate, heaped SAE 2:1",
+      "value": "18.5 m³ (24 yd³)",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "16.9 m³ (22.1 yd³); struck 13.5 m³ (17.7 yd³)",
+      "appliesTo": "730 Ejector, specalog AEHQ6053 (2009)",
+      "source": {
+        "title": "730 Ejector Articulated Truck specalog AEHQ6053 (06-2009), specifications p. 13",
+        "publisher": "Caterpillar (hosted by Machine.Market)",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--off-highway-ejector-trucks-spec-23ed8f.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body hoist, raise and lower time",
+      "value": "12 seconds raise, 8 seconds lower",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Ejector cycle times",
+      "value": "12 seconds eject, 15 seconds retract",
+      "appliesTo": "730 Ejector, specalog AEHQ6053 (2009)",
+      "source": {
+        "title": "730 Ejector Articulated Truck specalog AEHQ6053 (06-2009), specifications p. 13",
+        "publisher": "Caterpillar (hosted by Machine.Market)",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--off-highway-ejector-trucks-spec-23ed8f.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Total rated load",
+      "value": "28 120 kg (61,994 lb)",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Six-speed electronically controlled; forward speeds 8, 15, 22, 34, 47 and 55 km/h",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse speed",
+      "value": "9 km/h (5 mph)",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard tyres",
+      "value": "Six 23.5R25 radial",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Steer angle and SAE turning radius",
+      "value": "45° left and right; 7254 mm (286 in)",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Fuel tank",
+      "value": "360 L (95 gal)",
+      "appliesTo": "730, specalog AEHQ5647-03 (2007)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ5647-03 (5-07), specifications p. 12",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C307072",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic system",
+      "value": "100 L (26.4 gal)",
+      "appliesTo": "730, specalog AEHQ5647-03 (2007)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ5647-03 (5-07), specifications p. 12",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C307072",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Fuel tank",
+      "value": "355 L (94 gal)",
+      "appliesTo": "730 Ejector, specalog AEHQ6053 (2009)",
+      "source": {
+        "title": "730 Ejector Articulated Truck specalog AEHQ6053 (06-2009), specifications p. 13",
+        "publisher": "Caterpillar (hosted by Machine.Market)",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--off-highway-ejector-trucks-spec-23ed8f.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "67 L (18 gal)",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "41 L (11 gal)",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drives and differential",
+      "value": "164 L (43.3 gal)",
+      "appliesTo": "730, specalog AEHQ6046 (2009)",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Product Link listed as new in 2009",
+      "text": "Specalog AEHQ6046 of June 2009 marks Product Link, satellite technology that delivers machine data over the internet, as new against its predecessor sheet AEHQ5647-03.",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Mirror arrangement and rear view camera",
+      "text": "Specalog AEHQ6046 marks a new mirror arrangement and a rear view camera as new for improved visibility.",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Rear suspension mounts",
+      "text": "Specalog AEHQ6046 marks Caterpillar-designed and manufactured rear suspension mounts as new, for improved durability.",
+      "source": {
+        "title": "730 Articulated Truck specalog AEHQ6046 (06-2009), pp. 2, 12-14",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C514418",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "1R-0716",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W; Standard",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter, Advanced Efficiency",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "513-4490",
+      "name": "Fuel water separator filter element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0719",
+      "name": "Transmission oil filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W; Standard",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8875",
+      "name": "Transmission oil filter element, Ultra High",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4H-6112",
+      "name": "Transmission / transfer gear breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Same number listed for the transmission breather at 1,000 hours",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "230-7198",
+      "name": "Serpentine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Also listed under When Required",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8876",
+      "name": "Hydraulic system filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "144-6691",
+      "name": "Transfer case oil filter element",
+      "position": "Transfer case oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "160-5615",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "175-7162",
+      "name": "A/C receiver/dryer",
+      "position": "AC receiver dryer",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6U-1989",
+      "name": "Axle breather (front / rear)",
+      "position": "Axle breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6L-8617",
+      "name": "Cooling system pressure cap",
+      "position": "Radiator pressure cap",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0S-1604",
+      "name": "Drive shaft joint bolts",
+      "position": "Drive shaft joint bolts",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Listed under Drive Shaft Joints",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "222-0345",
+      "name": "Seat belt",
+      "position": "Seat belt",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3 years",
+      "quantity": null,
+      "scope": "Guide row reads ALL sales models and ALL prefixes",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1339",
+      "name": "Engine air filter, primary",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1404",
+      "name": "Engine air filter, secondary",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "259-3222",
+      "name": "Cabin air filter",
+      "position": "Cabin air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Guide lists 259-3222 or 266-7765 as interchangeable",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "266-7765",
+      "name": "Cabin air filter",
+      "position": "Cabin air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Guide lists 259-3222 or 266-7765 as interchangeable",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7N-0296",
+      "name": "Ether starting aid cylinder",
+      "position": "Ether starting aid cylinder",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W; models sold into North America",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "187-4851",
+      "name": "Ether starting aid cylinder",
+      "position": "Ether starting aid cylinder",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "730 prefix B1M and 730 EJ prefix B1W; models sold into Europe, Africa and Middle East",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "292-9283",
+      "name": "Engine, complete",
+      "position": "Engine",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Guide asks to confirm with a Cat dealer against serial number and location",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-1792",
+      "name": "Engine, complete, Cat Reman",
+      "position": "Engine",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-9210",
+      "name": "Engine short block, Cat Reman",
+      "position": "Engine",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-3913",
+      "name": "Engine long block, Cat Reman",
+      "position": "Engine",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "611-3867",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-2129",
+      "name": "Water pump, Cat Reman",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "190-8970",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Guide row reads ALL sales models and ALL prefixes",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "384-8612",
+      "name": "Fuel transfer pump",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Guide row reads ALL sales models and ALL prefixes",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-1525",
+      "name": "Fuel transfer pump, Cat Reman",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Guide row reads ALL sales models and ALL prefixes",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "249-0713",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-3262",
+      "name": "Fuel injector, Cat Reman",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "233-5220",
+      "name": "Engine oil pump",
+      "position": "Engine oil pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-2296",
+      "name": "Engine oil pump, Cat Reman",
+      "position": "Engine oil pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "234-6757",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Two numbers are printed in one cell; the guide does not say how they differ",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "255-8862",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Two numbers are printed in one cell; the guide does not say how they differ",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-1931",
+      "name": "Turbocharger, Cat Reman",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Two numbers are printed in one cell; the guide does not say how they differ",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-8970",
+      "name": "Turbocharger, Cat Reman",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Two numbers are printed in one cell; the guide does not say how they differ",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "357-7354",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-9815",
+      "name": "Starting motor, Cat Reman",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "200-2232",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-9940",
+      "name": "Alternator, Cat Reman",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "240-2647",
+      "name": "Piston pump, steering and implement",
+      "position": "Steering and implement pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 per system",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "The guide prints the same number for the piston steering pump and the piston implement pump.",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "240-2647",
+      "name": "Brake and hydraulic fan piston pump",
+      "position": "Brake and fan piston pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-6688",
+      "name": "Brake and hydraulic fan piston pump, Cat Reman",
+      "position": "Brake and fan piston pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "234-5597",
+      "name": "Brake and hydraulic fan piston pump",
+      "position": "Brake and fan piston pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 EJ prefix B1W",
+      "prefixes": [
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "173-8787",
+      "name": "Secondary steering pump, serial B1M00001 to B1M00340",
+      "position": "Secondary steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M; serial B1M00001 to B1M00340",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-8095",
+      "name": "Secondary steering pump, serial B1M00341 to B1M99999",
+      "position": "Secondary steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M; serial B1M00341 to B1M99999",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "173-8787",
+      "name": "Secondary steering pump, serial B1W00001 to B1W00172",
+      "position": "Secondary steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 EJ prefix B1W; serial B1W00001 to B1W00172",
+      "prefixes": [
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-8095",
+      "name": "Secondary steering pump, serial B1W00173 to B1W99999",
+      "position": "Secondary steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 EJ prefix B1W; serial B1W00173 to B1W99999",
+      "prefixes": [
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "250-7651",
+      "name": "Transmission gear pump",
+      "position": "Transmission gear pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "240-6746",
+      "name": "Hydraulic fan motor",
+      "position": "Hydraulic fan motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Guide row reads ALL sales models and ALL prefixes",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Two numbers are printed in one cell; the guide does not say how they differ",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-6517",
+      "name": "Hydraulic fan motor",
+      "position": "Hydraulic fan motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Guide row reads ALL sales models and ALL prefixes",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Two numbers are printed in one cell; the guide does not say how they differ",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "233-0222",
+      "name": "Transmission",
+      "position": "Transmission",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-8426",
+      "name": "Transmission, Cat Reman",
+      "position": "Transmission",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "229-9334",
+      "name": "Output transfer gear",
+      "position": "Output transfer gear",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "282-6916",
+      "name": "Differential, front and rear",
+      "position": "Differential (front and rear)",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 front, 1 rear",
+      "scope": "730 prefix B1M",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": "The guide prints the same number for the front and the rear differential.",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "282-6924",
+      "name": "Differential, front and rear",
+      "position": "Differential (front and rear)",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 front, 1 rear",
+      "scope": "730 EJ prefix B1W",
+      "prefixes": [
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "The guide prints the same number for the front and the rear differential.",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "320-1111",
+      "name": "Center differential",
+      "position": "Center differential",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Listed as 320-1111 or 371-1063 for the 730",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "371-1063",
+      "name": "Center differential",
+      "position": "Center differential",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": "Listed as 320-1111 or 371-1063 for the 730",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "322-7323",
+      "name": "Final drive, front and center",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 per position",
+      "scope": "730 prefix B1M",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": "Printed in both the front and the center final drive rows",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "322-7324",
+      "name": "Final drive, front and rear",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 per position",
+      "scope": "730 EJ prefix B1W",
+      "prefixes": [
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Printed in both the front and the rear final drive rows",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-9431",
+      "name": "Final drive, front and rear, Cat Reman",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 per position",
+      "scope": "730 EJ prefix B1W",
+      "prefixes": [
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Printed in both the front and the rear final drive rows",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "147-5225",
+      "name": "Final drive, center",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 EJ prefix B1W",
+      "prefixes": [
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-3268",
+      "name": "Final drive, rear",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-0084",
+      "name": "Driveshaft, transmission to output transfer gear",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "200-7735",
+      "name": "Driveshaft, output transfer gear to front axle",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "172-4454",
+      "name": "Driveshaft, output transfer gear to hitch",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-0080",
+      "name": "Driveshaft, hitch to center axle",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "200-7736",
+      "name": "Driveshaft, center to rear axle",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "341-4122",
+      "name": "Front suspension cylinder, left/right",
+      "position": "Suspension cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "416-0092",
+      "name": "Front suspension cylinder kit",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Listed in the Kit column",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "285-4032",
+      "name": "Hoist cylinder",
+      "position": "Hoist cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-9527",
+      "name": "Hoist cylinder, Cat Reman",
+      "position": "Hoist cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "270-4484",
+      "name": "Ejector cylinder",
+      "position": "Ejector cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 EJ prefix B1W",
+      "prefixes": [
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "203-7847",
+      "name": "Tailgate cylinder",
+      "position": "Tailgate cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 EJ prefix B1W",
+      "prefixes": [
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "439-8573",
+      "name": "Tailgate cylinder kit",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 EJ prefix B1W",
+      "prefixes": [
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "Listed in the Kit column",
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "273-3267",
+      "name": "Steering cylinder, right",
+      "position": "Steering cylinder (right)",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "273-3266",
+      "name": "Steering cylinder, left",
+      "position": "Steering cylinder (left)",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M and 730 EJ prefix B1W",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-0501",
+      "name": "Dump body liner, location A",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-0502",
+      "name": "Dump body liner, location B",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-0503",
+      "name": "Dump body liner, location C",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-0504",
+      "name": "Dump body liner, location D",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-0505",
+      "name": "Dump body liner, location E",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-0506",
+      "name": "Dump body liner, location F",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-0507",
+      "name": "Dump body liner, location G",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-0508",
+      "name": "Dump body liner, location H",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-1674",
+      "name": "Dump body liner, location I",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-1675",
+      "name": "Dump body liner, location J",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-3022",
+      "name": "Dump body liner, location K",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "232-3023",
+      "name": "Dump body liner, location L",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "234-9456",
+      "name": "Dump body liner, location M",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefix B1M; liner table lists 725 and 730 only; no 730 EJ row",
+      "prefixes": [
+        "B1M"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, A Series 725, 730, 730 EJ, 735, 740, 740 EJ Parts Reference Guide (PEDJ1290, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-31c2c-14a07",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "196-5540",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix AGF; also serial ranges B1M1-391 and B1W1-184",
+      "prefixes": [
+        "AGF",
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0716",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 section, engine prefix 5ED; also engine serial range RSX1-1762",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists 1R-1808 as the Advanced Efficiency option and 244-4484 as the Ultra High Efficiency option. Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 section, engine prefixes RSX and TXE",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists 244-4484 as the Ultra High Efficiency option. Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0762",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 section, engine prefixes 5ED, RSX and TXE",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "133-5673",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix AGF; also serial ranges B1M1-1674 and B1W1-298",
+      "prefixes": [
+        "AGF",
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-9570",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 serial ranges B1M1675-UP and B1W299-UP",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 serial ranges B1M1675-UP and B1W299-UP",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1339",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefixes AGF, B1M and B1W",
+      "prefixes": [
+        "AGF",
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "The guide lists 220-0453 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1404",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefixes AGF, B1M and B1W",
+      "prefixes": [
+        "AGF",
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "144-6691",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix AGF; also serial ranges B1M1-410 and B1W1-184",
+      "prefixes": [
+        "AGF",
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "The guide lists 126-1815 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8876",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "730 prefixes B1M and B1W; also serial range AGF1092-UP",
+      "prefixes": [
+        "AGF",
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "139-1536",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefixes B1M and B1W; also serial range AGF1492-UP; also transmission prefixes JRH and KYP; also transmission serial range DNN970-UP",
+      "prefixes": [
+        "AGF",
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 serial ranges B1M411-UP and B1W185-UP",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "The guide lists 465-6502 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "139-1537",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix AGF; also transmission prefixes DNN and MTA; also transmission serial ranges 4ZY500-UP and 9SY500-UP",
+      "prefixes": [
+        "AGF"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0741",
+      "name": "Hydraulic oil filter cartridge",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 serial range AGF1-1091",
+      "prefixes": [
+        "AGF"
+      ],
+      "supersession": [],
+      "note": "The guide lists 132-8876 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-8145",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefix AGF; also serial ranges B1M1-630 and B1W1-196",
+      "prefixes": [
+        "AGF",
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "266-7765",
+      "name": "Cab air filter (Ultra High Efficiency)",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefixes AGF, B1M and B1W",
+      "prefixes": [
+        "AGF",
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "259-3222",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefixes AGF, B1M and B1W",
+      "prefixes": [
+        "AGF",
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "The guide lists 266-7765 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "119-3355",
+      "name": "Cab air filter, air conditioning",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 prefixes AGF and B1M; also serial range B1W1-196",
+      "prefixes": [
+        "AGF",
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": "The guide lists 233-8359 as the Ultra High Efficiency option. The guide describes this row as 'Air - Cab A/C'.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "233-8359",
+      "name": "Cab air filter (Ultra High Efficiency)",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "730 serial ranges B1M379-630 and B1W179-196",
+      "prefixes": [
+        "B1M",
+        "B1W"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Articulated Dump Trucks, 730, pp. 209–210",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar publishes no production years for the 730, and no document states a start or end year. The two specalogs are dated May 2007 and June 2009.",
+    "The specalogs name no serial number prefix, so it is not documented whether they describe AGF, B1M or both. The 2007 and 2009 sheets differ on fuel tank (360 L and 355 L), hydraulic system (100 L and 151 L), cooling system (86 L and 67 L), crankcase (37 L and 41 L) and final drives (132 L and 164 L).",
+    "No Caterpillar document states what separates the AGF trucks from the B1M trucks. The 2015 Filter and Fluid Application Guide lists AGF, B1M and B1W under the heading 730 without naming the arrangement, and also holds a prefix WWB there that no document used here ties to a sales model; its filters are not on this page.",
+    "The 730 Ejector specalog names no prefix. It is linked to B1W only through the manual title \"730 EJECTOR Articulated Truck\" and the model name in the Parts Reference Guide.",
+    "No Caterpillar document names the model that preceded or followed the 730, so no predecessor or successor is set.",
+    "Parts Reference Guide PEDJ1290 lists parts for B1M and B1W only and has no entry for AGF. Part numbers for AGF come only from the 2015 Filter and Fluid Application Guide and are limited to filters.",
+    "Filter numbers from the 2015 Filter and Fluid Application Guide show what was current in 2015 and give no service intervals. The guide lists engine and transmission filters by engine or transmission serial number prefix, so those must be checked against the engine or transmission plate.",
+    "Parts Reference Guide PEDJ1290 lists the fuel transfer pumps 384-8612 and 20R-1525 for all sales models and all prefixes, not for the 730 alone. Check the fit against the machine before ordering."
+  ],
+  "summary": "The Cat® 730 is a three-axle articulated truck with a 28.1-tonne (31-ton) rated payload. This page covers the earlier 730 and 730 Ejector, which Caterpillar's manuals list under serial number prefixes AGF, B1M and B1W and its specalogs of 2007 and 2009 describe with a Cat C11 ACERT rated 237 kW (317 hp) net. MEK Parts supplies genuine Cat parts for these trucks, quoted against the serial number prefix. Part numbers come from Parts Reference Guide PEDJ1290 (B1M, B1W) and the 2015 Filter and Fluid Application Guide (also AGF).",
+  "intro": "The earlier Cat® 730 and the 730 Ejector are the trucks of the 730 line before the C Series. Caterpillar's Operation and Maintenance Manuals list the 730 under prefixes AGF (with the 725 under AFX) and B1M (with the 725 under B1L), and the 730 Ejector under B1W. The specalogs AEHQ5647-03 of May 2007 and AEHQ6046 of June 2009 describe the 730 with a Cat C11 ACERT engine rated 242 kW (325 hp) gross and 237 kW (317 hp) net, a 28.1-tonne rated payload and a 16.9 m³ heaped body. The 2009 sheet marks Product Link, a new mirror arrangement with rear view camera and new rear suspension mounts as new. A separate 2009 specalog covers the 730 Ejector, which empties the body with an ejector blade instead of tipping. The specalogs name no serial number prefix, and Caterpillar publishes no production years.",
+  "faqs": [
+    {
+      "q": "What engine is in the earlier Cat 730 articulated truck?",
+      "a": "Caterpillar's specalogs of May 2007 and June 2009 list the Cat C11 ACERT, 11.15 L, rated 242 kW (325 hp) gross and 237 kW (317 hp) net at 1,800 rpm, for EPA Tier 3 and EU Stage 3a through 2010. The specalogs name no serial number prefix, so read the engine plate for the engine serial number prefix."
+    },
+    {
+      "q": "Which serial number prefixes does the earlier Cat 730 have?",
+      "a": "Caterpillar's Operation and Maintenance Manuals list AGF (SEBU7347) and B1M (SEBU7814) for the 730, and B1W (SEBU8016) for the 730 Ejector. Parts Reference Guide PEDJ1290 lists B1M as 730 and B1W as 730 EJ. No Caterpillar document states what separates AGF from B1M."
+    },
+    {
+      "q": "What is the payload and weight of the earlier Cat 730?",
+      "a": "The specalogs give a rated payload of 28.1 tonnes (31 tons), a 16.9 m³ heaped body, 22 850 kg empty and 50 970 kg loaded. The 730 Ejector is listed at 25 550 kg empty and 53 670 kg loaded."
+    },
+    {
+      "q": "What is a Cat 730 Ejector?",
+      "a": "The 730 Ejector is the version with an ejector body: its blade pushes the load out, with an eject time of 12 seconds and a retract time of 15 seconds in specalog AEHQ6053. It has its own manual, SEBU8016, and prefix B1W."
+    },
+    {
+      "q": "What replaced the earlier Cat 730?",
+      "a": "No source names a successor to the AGF and B1M trucks. Caterpillar later documented the 730C and 730C EJ with a Cat C13 ACERT, reported in November 2013, but no source states that they replaced the earlier 730."
+    },
+    {
+      "q": "Which filters does the earlier Cat 730 take?",
+      "a": "For prefixes B1M and B1W, Parts Reference Guide PEDJ1290 lists engine oil filters 1R-0716 and 1R-1808, transmission filters 1R-0719 and 132-8875 and fuel/water separator 513-4490, each with a 500-hour service interval. For AGF the page lists filter numbers only from the 2015 Filter and Fluid Application Guide, such as engine oil filter 196-5540. The page shows each number with its serial number prefix."
+    }
+  ],
+  "seo": {
+    "title": "Cat 730 Articulated Truck: Specs, Serial Prefixes",
+    "description": "Cat 730 and 730 Ejector articulated trucks, prefixes AGF, B1M and B1W: C11 ACERT engine, payload, weights and serial prefixes. Request a quote."
+  },
+  "lastReviewed": "2026-12"
+}

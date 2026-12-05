@@ -130,6 +130,54 @@
         "url": "https://catpublications.com/previews/M0098899EN-US.pdf",
         "accessed": "2026-12"
       }
+    },
+    {
+      "prefix": "W93",
+      "appliesTo": "140 GC",
+      "engine": null,
+      "note": "Printed for 140 GC in the planned maintenance table; no serial range given.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 30 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "W94",
+      "appliesTo": "140 GC",
+      "engine": null,
+      "note": "Printed for 140 GC in the planned maintenance table; no serial range given.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 30 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "W95",
+      "appliesTo": "140 GC",
+      "engine": null,
+      "note": "Printed for 140 GC in the planned maintenance table; no serial range given.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 30 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "W9E",
+      "appliesTo": "140 GC",
+      "engine": null,
+      "note": "Printed for 140 GC in the planned maintenance table; no serial range given.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 30 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
     }
   ],
   "keyFigures": [
@@ -497,11 +545,1569 @@
     }
   ],
   "changes": [],
-  "parts": [],
+  "parts": [
+    {
+      "number": "462-1171",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93 W94 W95 W9E",
+      "prefixes": [
+        "W92",
+        "W93",
+        "W94",
+        "W95",
+        "W9E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-6375",
+      "name": "Primary air filter element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93 W9E",
+      "prefixes": [
+        "W92",
+        "W93",
+        "W9E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-6376",
+      "name": "Secondary air filter element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93 W9E",
+      "prefixes": [
+        "W92",
+        "W93",
+        "W9E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-6694",
+      "name": "Primary air filter element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W94 W95",
+      "prefixes": [
+        "W94",
+        "W95"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-6693",
+      "name": "Secondary air filter element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W94 W95",
+      "prefixes": [
+        "W94",
+        "W95"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "439-5037",
+      "name": "Primary fuel filter element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93",
+      "prefixes": [
+        "W92",
+        "W93"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-4135",
+      "name": "Primary fuel filter element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W94 W95",
+      "prefixes": [
+        "W94",
+        "W95"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "441-5111",
+      "name": "Primary fuel filter element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W9E",
+      "prefixes": [
+        "W9E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8960",
+      "name": "Secondary fuel filter element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93 W94 W95",
+      "prefixes": [
+        "W92",
+        "W93",
+        "W94",
+        "W95"
+      ],
+      "supersession": [],
+      "note": "Printed with quantity 2 for W92 and W93 and quantity 1 for W94 and W95.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "435-6493",
+      "name": "Secondary fuel filter element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": "2",
+      "scope": "140 GC prefixes W9E",
+      "prefixes": [
+        "W9E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "525-6205",
+      "name": "Tertiary fuel filter element",
+      "position": "Fuel filter (tertiary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W94 W95",
+      "prefixes": [
+        "W94",
+        "W95"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "522-1860",
+      "name": "Transmission tandem breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93 W94 W95 W9E",
+      "prefixes": [
+        "W92",
+        "W93",
+        "W94",
+        "W95",
+        "W9E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "183-3873",
+      "name": "Transmission filler tube breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93 W94 W95 W9E",
+      "prefixes": [
+        "W92",
+        "W93",
+        "W94",
+        "W95",
+        "W9E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "554-4809",
+      "name": "Transmission / lower power train filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93",
+      "prefixes": [
+        "W92",
+        "W93"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-1085",
+      "name": "Transmission / lower power train filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W94 W95 W9E",
+      "prefixes": [
+        "W94",
+        "W95",
+        "W9E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-1079",
+      "name": "All-wheel-drive filter element",
+      "position": "Hydraulic oil filter (AWD)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93",
+      "prefixes": [
+        "W92",
+        "W93"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-7358",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93 W94 W95 W9E",
+      "prefixes": [
+        "W92",
+        "W93",
+        "W94",
+        "W95",
+        "W9E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "231-4487",
+      "name": "Cab recirculation filter element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": "2",
+      "scope": "140 GC prefixes W92 W93 W94 W95 W9E",
+      "prefixes": [
+        "W92",
+        "W93",
+        "W94",
+        "W95",
+        "W9E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0774",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93 W94 W95 W9E",
+      "prefixes": [
+        "W92",
+        "W93",
+        "W94",
+        "W95",
+        "W9E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "380-9615",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W92 W93",
+      "prefixes": [
+        "W92",
+        "W93"
+      ],
+      "supersession": [],
+      "note": "The catalogue prints this number in the engine crankcase breather column and also in the tertiary fuel filter column for W92 and W93.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "339-1048",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W94 W95",
+      "prefixes": [
+        "W94",
+        "W95"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "378-3187",
+      "name": "DEF filter element",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W94 W95",
+      "prefixes": [
+        "W94",
+        "W95"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "495-1028",
+      "name": "DEF in-tank filter",
+      "position": "DEF filter (in tank)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W94 W95",
+      "prefixes": [
+        "W94",
+        "W95"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "506-5818",
+      "name": "DEF manifold assembly",
+      "position": "DEF manifold assembly",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W94 W95",
+      "prefixes": [
+        "W94",
+        "W95"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "558-9050",
+      "name": "DPF group",
+      "position": "DPF group",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 GC prefixes W94 W95",
+      "prefixes": [
+        "W94",
+        "W95"
+      ],
+      "supersession": [],
+      "note": "Printed under the heading 'DPF Group' in the catalogue.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "589-1719",
+      "name": "Left and right lean bar pin",
+      "position": "Left and right lean bar pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 each",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "2G-8609",
+      "name": "Lean cylinder mount pin",
+      "position": "Lean cylinder mount pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "589-1718",
+      "name": "Upper and lower king pin",
+      "position": "Upper and lower king pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 each",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "589-1721",
+      "name": "Oscillation (bolster) pin",
+      "position": "Oscillation (bolster) pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "589-1720",
+      "name": "Lean pin",
+      "position": "Lean pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "257-2758",
+      "name": "Steering cylinder pin",
+      "position": "Steering cylinder pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "146-1842",
+      "name": "King pin bushing",
+      "position": "King pin bushing",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 upper, 2 lower",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "131-4428",
+      "name": "Oscillation pin bushing",
+      "position": "Oscillation pin bushing",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "531-3364",
+      "name": "Blade tip pin (HE)",
+      "position": "Blade tip pin (HE)",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 49 (circle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "531-3365",
+      "name": "Blade tip pin (RE)",
+      "position": "Blade tip pin (RE)",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 49 (circle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "535-9378",
+      "name": "Sideshift cylinder pin",
+      "position": "Sideshift cylinder pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 (RE), 1 (HE)",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 49 (circle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "535-8192",
+      "name": "Moldboard pivot pin",
+      "position": "Moldboard pivot pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 49 (circle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "535-8193",
+      "name": "Moldboard pivot pin bushing",
+      "position": "Moldboard pivot pin bushing",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "8",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 49 (circle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "538-3413",
+      "name": "Upper hitch pin",
+      "position": "Upper hitch pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 51 (articulation pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "538-3106",
+      "name": "Upper hitch bearing",
+      "position": "Upper hitch bearing",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 51 (articulation pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "545-7409",
+      "name": "Lower hitch pin",
+      "position": "Lower hitch pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 51 (articulation pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "538-3119",
+      "name": "Lower hitch bearing",
+      "position": "Lower hitch bearing",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 51 (articulation pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "599-4572",
+      "name": "Articulation cylinder pin",
+      "position": "Articulation cylinder pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 (HE), 2 (RE)",
+      "scope": "Listed for 140 GC; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 51 (articulation pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9J-3660",
+      "name": "Cutting edge, curved standard 6 in, 13 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9J-3657",
+      "name": "Cutting edge, curved standard 6 in, 16 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9J-7701",
+      "name": "Cutting edge, curved standard 8 in, 16 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7D-1576",
+      "name": "Cutting edge, curved standard 8 in, 19 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-2231",
+      "name": "Cutting edge, curved standard 8 in, 25 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-1637",
+      "name": "Cutting edge, curved general duty 6 in, 16 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-1639",
+      "name": "Cutting edge, curved general duty 8 in, 16 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-1638",
+      "name": "Cutting edge, curved general duty 8 in, 19 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "399-2791",
+      "name": "Cutting edge, curved serrated 8 in 36x25, 19 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-2971",
+      "name": "Cutting edge, flat standard 8 in, 16 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-3033",
+      "name": "Cutting edge, flat standard 8 in, 19 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-3493",
+      "name": "Cutting edge, flat standard 8 in, 25 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-6502",
+      "name": "Cutting edge, flat standard 10 in, 25 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes, 6 ft edge, 2 per blade)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "138-0857",
+      "name": "Cutting edge, curved serrated 8 in 62x40, 2 ft, 25 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "138-0859",
+      "name": "Cutting edge, curved serrated 8 in 62x40, 3 ft, 25 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-3600",
+      "name": "Cutting edge, flat serrated 8 in 12x62, 4 ft, 25 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-8863",
+      "name": "Cutting edge, curved tungsten carbide 4.75 in, 2 ft",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "217-4698",
+      "name": "Cutting edge, curved tungsten carbide 4.75 in, 3 ft",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "195-7266",
+      "name": "Cutting edge, curved tungsten carbide 6.75 in, 2 ft",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "195-7267",
+      "name": "Cutting edge, curved tungsten carbide 6.75 in, 3 ft",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-8866",
+      "name": "Cutting edge, curved tungsten carbide 6.75 in, 4 ft",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-8865",
+      "name": "Cutting edge, curved tungsten carbide serrated 6.75 in 62x40, 2 ft",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "217-4697",
+      "name": "Cutting edge, curved tungsten carbide serrated 6.75 in 62x40, 3 ft",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "283-1063",
+      "name": "Cutting edge, flat carbide insert 5 in, 4 ft",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "330-9491",
+      "name": "Cutting edge, flat carbide insert 6 in, 3 ft",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "286-3148",
+      "name": "Cutting edge, flat carbide insert 6 in, 4 ft",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes), shorter edge lengths",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-5529",
+      "name": "End bit",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes. The same end bit is listed for the carbide edges.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5J-4773",
+      "name": "Cutting edge bolt, 3/4-10 x 2-1/2",
+      "position": "Cutting edge bolt",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes. 26 per blade for standard edges; also used for end bits (10).",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "2J-3506",
+      "name": "Cutting edge nut",
+      "position": "Cutting edge nut",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-8248",
+      "name": "Cutting edge washer",
+      "position": "Cutting edge washer",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 140 GC with 12 ft blade (3/4 in bolt holes)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "For 12 ft blades with 3/4 in bolt holes.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 41 (12 ft blades, 3/4 in bolt holes)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
     "Caterpillar does not publish a launch year for the 140 GC; the earliest available document is a May 2020 spec sheet revision.",
-    "Only one serial number prefix, W92, is confirmed, from the parts manual cover. Other build regions may use other prefixes.",
-    "No Caterpillar Parts Reference Guide for the 140 GC is available, so no part numbers are listed yet.",
+    "Prefix W92 comes from the parts manual cover. The Rig Out Catalog also prints W93, W94, W95 and W9E for the 140 GC, without serial ranges or engines.",
+    "Caterpillar's list of Parts Reference Guides had no guide for the 140 GC in November 2026. The part numbers come from the Motor Grader Rig Out Catalog, which gives filters without hour intervals.",
+    "Pins and bushings carry no serial range, and cutting edges are listed for the 12 ft blade only. Ripper tips, engine parts and drivetrain parts are not listed.",
     "The 140 GC is not described by Caterpillar as the successor of a particular earlier 140 model, so no predecessor is named."
   ],
   "summary": "The Cat® 140 GC is a motor grader in Caterpillar's GC range, on sale by 2020 and still listed in 2024. It is powered by a Cat C7.1 engine of 7.01 L rated 131 kW (176 hp) net, with a countershaft powershift transmission and a 3.7 m moldboard. Tier 4 Final / Stage V and Tier 3 equivalent versions exist. MEK Parts supplies genuine Cat parts for the 140 GC, quoted per request.",
@@ -512,16 +2118,20 @@
       "a": "The 140 GC uses a Cat C7.1, a 7.01 L six-cylinder engine with 105 mm bore and 135 mm stroke. Caterpillar rates it 131 kW (176 hp) net with a range up to 147 kW (196 hp). The parts manual lists engine prefix E7A."
     },
     {
-      "q": "What serial number prefix does the 140 GC have?",
-      "a": "Parts manual M0098899-20 (March 2021) covers 140 GC machines W921-UP, which is serial prefix W92. No other prefix is confirmed."
+      "q": "Which serial number prefixes does the 140 GC have?",
+      "a": "Parts manual M0098899-20 (March 2021) covers 140 GC machines W921-UP, which is serial number prefix W92. The Rig Out Catalog's planned maintenance table also prints W93, W94, W95 and W9E for the 140 GC, without serial ranges."
     },
     {
       "q": "How does the 140 GC differ from the Cat 140?",
       "a": "The 140 GC uses a countershaft torque-converter powershift with 6 forward gears and a 41.7 km/h top speed, and its C7.1 is rated 131-147 kW. The Build 15B Cat 140 has a C9.3 engine rated 133-172 kW and a direct-drive powershift with 8 forward gears."
     },
     {
+      "q": "Which cutting edges are listed for the Cat 140 GC?",
+      "a": "The Rig Out Catalog lists curved and flat edges for the 12 ft blade with 3/4 in bolt holes, for example 9J-3660 (curved standard, 6 in, 13 mm) and 9J-7701 (curved standard, 8 in, 16 mm). It also lists bolt 5J-4773, nut 2J-3506, washer 5P-8248 and end bit 8E-5529. None are listed for the 4.3 m blade."
+    },
+    {
       "q": "Can MEK Parts supply genuine Cat parts for a 140 GC?",
-      "a": "Yes. MEK Parts supplies genuine Cat parts for the 140 GC, quoted per request. No part numbers are listed on this page yet, so send the part number or the full serial number. Price, availability, lead time and delivery terms are confirmed in the quote."
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 140 GC, quoted per request. Send the part number or the full serial number so the prefix can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
     }
   ],
   "seo": {

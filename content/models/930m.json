@@ -1,0 +1,2389 @@
+{
+  "slug": "930m",
+  "family": "cat-930",
+  "machineType": "wheel-loaders",
+  "designation": "930M",
+  "fullName": "Cat 930M Wheel Loader",
+  "generation": "M Series",
+  "order": 40,
+  "aliases": [
+    "930 M",
+    "CAT 930M",
+    "CAT 930 M",
+    "930M wheel loader"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2014,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "The start year is the date of the first 930M specalog opened, AEHQ7362 of November 2014; a Cat dealer's report of March 2015 describes the M Series as new. No end year is documented.",
+    "sources": [
+      {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Cat M Series small wheel loaders have new options, operator features and improved fuel efficiency (11 March 2015)",
+        "publisher": "Finning (Cat dealer)",
+        "url": "https://finning.com/en_IE/company/news-events/product-customer-stories/cat-m-series-small-wheel-loaders-have-new-options-operator-features-and-improved-fuel-efficiency.html",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "930K",
+    "slug": "930k"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "Standard and high lift",
+      "text": "Specalog AEHQ7362 lists operating weights of 13 994 kg for standard lift and 14 226 kg for high lift.",
+      "region": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C7.1 ACERT",
+      "engineSlug": "c7-1",
+      "power": "115 kW (154 hp) at 1,600 rpm; 117 kW (157 hp) at 1,800 rpm, SAE J1349 net",
+      "displacement": "7.01 L (427 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage IV",
+      "appliesTo": "Specalog AEHQ7362 (11-14)",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "F5K",
+      "appliesTo": "930M",
+      "engine": null,
+      "note": "F5K1-UP (930M) on the cover of manual M0102414-08; also in Parts Reference Guide AEXQ2071-04",
+      "source": {
+        "title": "Operation and Maintenance Manual M0102414-08 (June 2024), cover: 926M, 930M, 938M Small Wheel Loader",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/M0102414EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "J5K",
+      "appliesTo": "930M",
+      "engine": null,
+      "note": "J5K1-UP (930M) on the cover of manual M0102414-08; also in Parts Reference Guide AEXQ2071-04",
+      "source": {
+        "title": "Operation and Maintenance Manual M0102414-08 (June 2024), cover: 926M, 930M, 938M Small Wheel Loader",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/M0102414EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "HEY",
+      "appliesTo": "930M",
+      "engine": null,
+      "note": "HEY1-UP (930M) on the cover of manual SEBU9245-20; also in Parts Reference Guide AEXQ2071-04",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9245-20 (December 2025), cover: 926M, 930M, 938M Wheel Loaders",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9245.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "KTG",
+      "appliesTo": "930M",
+      "engine": null,
+      "note": "KTG1-UP (930M) on the cover of manual SEBU9245-20; also in Parts Reference Guide AEXQ2071-04",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9245-20 (December 2025), cover: 926M, 930M, 938M Wheel Loaders",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9245.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "13 994 kg (30,852 lb)",
+      "si": 13994,
+      "appliesTo": "Standard lift, 2.1 m³ general purpose Fusion bucket, heavy counterweights, additional guarding, 20.5 R25 (L-3) tires",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "115 kW (154 hp) at 1,600 rpm, SAE J1349",
+      "si": 115,
+      "appliesTo": "Standard mode",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "119 kW (160 hp), ISO 14396",
+      "si": 119,
+      "appliesTo": "Standard mode",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.01 L (427 in³)",
+      "si": 7.01,
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "2.1-2.7 m³ (2.7-3.5 yd³)",
+      "si": 2.1,
+      "appliesTo": "General purpose; light material buckets 3.1-5.0 m³",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "8474 kg (18,683 lb)",
+      "si": 8474,
+      "appliesTo": "Full turn, ISO 14397-1, standard lift",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "40 km/h (25 mph)",
+      "si": 40,
+      "appliesTo": "Forward and reverse, Range 4",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "190 L/min (50 gal/min)",
+      "si": 190,
+      "appliesTo": "Implement pump",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "25 000 kPa (3,626 psi)",
+      "si": 25000,
+      "appliesTo": "Implement pump, maximum working pressure",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "195 L (51.5 gal)",
+      "si": 195,
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "165 L (43.6 gal)",
+      "si": 165,
+      "appliesTo": "Including tank",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Maximum net torque",
+      "value": "768 N·m (566 lbf-ft), SAE J1349",
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, Performance Mode",
+      "value": "117 kW (157 hp) at 1,800 rpm, SAE J1349",
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, high lift",
+      "value": "14 226 kg (31,363 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, 2016 brochure",
+      "value": "14 007 kg (30,879 lb)",
+      "appliesTo": "Brochure AEHQ7475-01 (06-2016)",
+      "source": {
+        "title": "926M, 930M, 938M Wheel Loaders brochure AEHQ7475-01 (06-2016), p. 1",
+        "publisher": "Caterpillar brochure, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/1436373033.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, straight",
+      "value": "9946 kg (21,928 lb)",
+      "appliesTo": "Standard lift",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force",
+      "value": "12 366 kg (27,263 lb), as printed in kg",
+      "appliesTo": "Standard lift",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Overall length",
+      "value": "7530 mm standard lift; 8324 mm high lift",
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Wheel base",
+      "value": "3000 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Total hydraulic cycle time",
+      "value": "10.1 s at 1,600 rpm; 9.3 s at 1,800 rpm",
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Hydrostatic with electronic control, Ranges 1 to 4",
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard tires",
+      "value": "20.5 R25 radial (L-3)",
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid tank",
+      "value": "19 L (5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "30 L (7.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "20 L (5.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C7.1 ACERT with aftertreatment",
+      "text": "The specalog lists the C7.1 ACERT with a diesel particulate filter and selective catalytic reduction, stated to meet U.S. EPA Tier 4 Final and EU Stage IV.",
+      "source": {
+        "title": "930M Wheel Loader specalog AEHQ7362 (11-14), specifications pp. 1-4",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/default/files/products/documents/18459420.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "More power and higher tip loads",
+      "text": "A Cat dealer's report states that the 926M, 930M and 938M have increased engine power and higher tipping loads than the K Series.",
+      "source": {
+        "title": "Cat M Series small wheel loaders have new options, operator features and improved fuel efficiency (11 March 2015)",
+        "publisher": "Finning (Cat dealer)",
+        "url": "https://finning.com/en_IE/company/news-events/product-customer-stories/cat-m-series-small-wheel-loaders-have-new-options-operator-features-and-improved-fuel-efficiency.html",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "New secondary display and options",
+      "text": "The same report states that the M Series has a larger secondary display, Perfect Parallelism, and an optional radar Object Detection System.",
+      "source": {
+        "title": "Cat M Series small wheel loaders have new options, operator features and improved fuel efficiency (11 March 2015)",
+        "publisher": "Finning (Cat dealer)",
+        "url": "https://finning.com/en_IE/company/news-events/product-customer-stories/cat-m-series-small-wheel-loaders-have-new-options-operator-features-and-improved-fuel-efficiency.html",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "462-1171",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 500 service hours and every 1000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": "Printed under Initial 500 Hours and Every 1,000 Hours; footnote: the change may be extended to 1,000 hours if S-O-S sampling is done every 250 hours and Cat oil and filters are used, otherwise every 500 hours",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Grease cartridge, prime application",
+      "position": "Machine grease cartridge",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": "Listed under Lubricate Machine",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-4131",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8960",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "364-8305",
+      "name": "Alternator air foam element",
+      "position": "Alternator air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": "If equipped",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "222-9020",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "222-9021",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "365-7606",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "353-5058",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "339-1048",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-2829",
+      "name": "Hydraulic tank breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-5481",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4F-4097",
+      "name": "O-ring, hydraulic filter",
+      "position": "Hydraulic filter O-ring",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": "2",
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": "Table lists two O-rings for the hydraulic filter change",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8C-3082",
+      "name": "O-ring, hydraulic filter",
+      "position": "Hydraulic filter O-ring",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": "Table lists two O-rings for the hydraulic filter change",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-8742",
+      "name": "Serpentine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "144-6691",
+      "name": "Transmission oil filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3K-0360",
+      "name": "Transmission seal",
+      "position": "Transmission filter seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours",
+      "quantity": "2",
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "378-3187",
+      "name": "Diesel exhaust fluid filter element",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": "Listed as Filter Element under Diesel Exhaust Filter (DEF)",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "119-5152",
+      "name": "Cat Extended Life Coolant Extender",
+      "position": "Coolant extender",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 6000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-9891",
+      "name": "Axle oil additive",
+      "position": "Axle oil additive",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K, HEY, J5K and KTG",
+      "prefixes": [
+        "F5K",
+        "HEY",
+        "J5K",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": "Listed for front and rear differential oil change",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "460-9257",
+      "name": "DEF injector",
+      "position": "DEF injector",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes KTG and HEY",
+      "prefixes": [
+        "KTG",
+        "HEY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "529-7539",
+      "name": "DEF injector",
+      "position": "DEF injector",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes F5K and J5K",
+      "prefixes": [
+        "F5K",
+        "J5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "425-0385",
+      "name": "DEF manifold filter element",
+      "position": "DEF manifold filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 10000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes HEY and KTG",
+      "prefixes": [
+        "HEY",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "584-8135",
+      "name": "DEF manifold filter element",
+      "position": "DEF manifold filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 10000 service hours",
+      "quantity": null,
+      "scope": "930M prefixes J5K and F5K",
+      "prefixes": [
+        "J5K",
+        "F5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "115-2422",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 (standard), 4 (heavy duty)",
+      "scope": "Batteries table headed M Series only; no model or prefix named",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5081",
+      "name": "Alternator, 115 A",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Engine Parts table headed M Series; Sales Model and Serial Number Prefix read All",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "272-1889",
+      "name": "Alternator, 150 A",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Engine Parts table headed M Series; Sales Model and Serial Number Prefix read All",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "370-7282",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "Engine Parts table headed M Series; Sales Model and Serial Number Prefix read All",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "368-9041",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Engine Parts table headed M Series; Sales Model and Serial Number Prefix read All",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-5684",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Engine Parts table headed M Series; Sales Model and Serial Number Prefix read All",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "354-5671",
+      "name": "Starter motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Engine Parts table headed M Series; Sales Model and Serial Number Prefix read All",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "497-3990",
+      "name": "Engine coolant thermostat with gasket",
+      "position": "Engine coolant thermostat",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Engine Parts table headed M Series; Sales Model and Serial Number Prefix read All",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "367-8509",
+      "name": "Thermostat plug seal",
+      "position": "Engine coolant thermostat seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Engine Parts table headed M Series; Sales Model and Serial Number Prefix read All",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-2871",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930M prefixes HEY and KTG",
+      "prefixes": [
+        "HEY",
+        "KTG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "556-7933",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930M prefixes F5K and J5K",
+      "prefixes": [
+        "F5K",
+        "J5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-3252",
+      "name": "Bucket tip, general duty (long), J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Bucket tip, general duty (long)",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9J-4259",
+      "name": "Bucket tip, penetration, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Bucket tip, penetration",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9N-4253",
+      "name": "Bucket tip, heavy abrasion, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Bucket tip, heavy abrasion",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9N-4252",
+      "name": "Bucket tip, heavy duty, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Bucket tip, heavy duty",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5254",
+      "name": "Bucket tip, wide, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Bucket tip, wide",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8258",
+      "name": "Bucket tip, sharp corner, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Bucket tip, sharp corner",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8259",
+      "name": "Bucket tip, sharp center, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Bucket tip, sharp center",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "135-8258",
+      "name": "Bucket tip, twin sharp, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Bucket tip, twin sharp",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-3251",
+      "name": "Bucket tip, short, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Bucket tip, short",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-4763",
+      "name": "Tip pin, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Tip pin",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "149-5733",
+      "name": "Tip retainer, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Tip retainer",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-0257",
+      "name": "Adapter, center, J250",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "Table headed M Series only, no model named; J250 column; row: Adapter, center",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-9250",
+      "name": "Adapter, left, J250",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Adapter, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-9251",
+      "name": "Adapter, right, J250",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Adapter, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "116-9713",
+      "name": "Bolt-on adapters, set of 8, with hardware, J250",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Bolt-on adapters, set of 8, with hardware",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8142",
+      "name": "Long tips, set of 8, without hardware, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Long tips, set of 8, without hardware",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8143",
+      "name": "Short tips, set of 8, without hardware, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Short tips, set of 8, without hardware",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-0060",
+      "name": "Corner guard, right",
+      "position": "Corner guard",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Corner guard, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-0061",
+      "name": "Corner guard, left",
+      "position": "Corner guard",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; J250 column; row: Corner guard, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-4567",
+      "name": "Cutting edge, 4-piece, standard section",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: Cutting edge, 4-piece, standard section",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-8091",
+      "name": "End bit, 4-piece edge",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: End bit, 4-piece edge",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-4566",
+      "name": "Cutting edge, 4-piece bolt-on, with standard and end sections",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: Cutting edge, 4-piece bolt-on, with standard and end sections",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1464",
+      "name": "Cutting edge, 3-piece, center section",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: Cutting edge, 3-piece, center section",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1463",
+      "name": "End bit, 3-piece edge",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: End bit, 3-piece edge",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1465",
+      "name": "Cutting edge, 3-piece bolt-on, with standard and end sections",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: Cutting edge, 3-piece bolt-on, with standard and end sections",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-4569",
+      "name": "Cutting edge, segmented",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "7",
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: Cutting edge, segmented",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "135-6728",
+      "name": "Abrasion resistant cutting edge, right",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: Abrasion resistant cutting edge, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "135-6729",
+      "name": "Abrasion resistant cutting edge, left",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: Abrasion resistant cutting edge, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3481",
+      "name": "Abrasion resistant end bit, right",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: Abrasion resistant end bit, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3482",
+      "name": "Abrasion resistant end bit, left",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: Abrasion resistant end bit, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "251-5418",
+      "name": "Rubber cutting edge, 2-piece bolt-on",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2550 mm / 8'4\"; row: Rubber cutting edge, 2-piece bolt-on",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-4711",
+      "name": "Cutting edge, 4-piece, standard section",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: Cutting edge, 4-piece, standard section",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-8091",
+      "name": "End bit, 4-piece edge",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: End bit, 4-piece edge",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "345-2758",
+      "name": "Cutting edge, 4-piece bolt-on, with standard and end sections",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: Cutting edge, 4-piece bolt-on, with standard and end sections",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1467",
+      "name": "Cutting edge, 3-piece, center section",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: Cutting edge, 3-piece, center section",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1466",
+      "name": "End bit, 3-piece edge",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: End bit, 3-piece edge",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1468",
+      "name": "Cutting edge, 3-piece bolt-on, with standard and end sections",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: Cutting edge, 3-piece bolt-on, with standard and end sections",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-6695",
+      "name": "Cutting edge, segmented",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "7",
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: Cutting edge, segmented",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "123-9195",
+      "name": "Abrasion resistant cutting edge, right",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: Abrasion resistant cutting edge, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "123-9196",
+      "name": "Abrasion resistant cutting edge, left",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: Abrasion resistant cutting edge, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3481",
+      "name": "Abrasion resistant end bit, right",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: Abrasion resistant end bit, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3482",
+      "name": "Abrasion resistant end bit, left",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: Abrasion resistant end bit, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "444-1522",
+      "name": "Rubber cutting edge, 2-piece bolt-on",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 2750 mm / 9'0\"; row: Rubber cutting edge, 2-piece bolt-on",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-0593",
+      "name": "Cutting edge, 4-piece, standard section",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table headed M Series only, no model named; bucket width 3060 mm / 10'0\"; row: Cutting edge, 4-piece, standard section",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "233-1852",
+      "name": "End bit, 4-piece edge, right",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 3060 mm / 10'0\"; row: End bit, 4-piece edge (Right)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "233-1853",
+      "name": "End bit, 4-piece edge, left",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 3060 mm / 10'0\"; row: End bit, 4-piece edge (Left)",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1470",
+      "name": "Cutting edge, 3-piece, center section",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 3060 mm / 10'0\"; row: Cutting edge, 3-piece, center section",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1469",
+      "name": "End bit, 3-piece edge",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table headed M Series only, no model named; bucket width 3060 mm / 10'0\"; row: End bit, 3-piece edge",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Part number does not include hardware",
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1471",
+      "name": "Cutting edge, 3-piece bolt-on, with standard and end sections",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 3060 mm / 10'0\"; row: Cutting edge, 3-piece bolt-on, with standard and end sections",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "123-0336",
+      "name": "Abrasion resistant cutting edge, right",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 3060 mm / 10'0\"; row: Abrasion resistant cutting edge, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "123-0337",
+      "name": "Abrasion resistant cutting edge, left",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 3060 mm / 10'0\"; row: Abrasion resistant cutting edge, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3477",
+      "name": "Abrasion resistant end bit, right",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 3060 mm / 10'0\"; row: Abrasion resistant end bit, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3478",
+      "name": "Abrasion resistant end bit, left",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 3060 mm / 10'0\"; row: Abrasion resistant end bit, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "398-6760",
+      "name": "Rubber cutting edge, 2-piece bolt-on",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed M Series only, no model named; bucket width 3060 mm / 10'0\"; row: Rubber cutting edge, 2-piece bolt-on",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "M Series Small Wheel Loader Parts Reference Guide (AEXQ2071-04, April 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160715-33261-35313",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Two Caterpillar manuals list the 930M: M0102414-08 (F5K, J5K) and SEBU9245-20 (HEY, KTG). No Caterpillar document states what separates the two groups.",
+    "No end year is documented. The 2026 specalog of the current 930 compares it with previous M Series models in general, so no end date and no successor link is given for the 930M.",
+    "The operating weight is 13 994 kg in specalog AEHQ7362 and 14 007 kg in the 2016 brochure AEHQ7475-01; the documents do not say whether the machine changed.",
+    "Many entries in the M Series guide are headed M Series only or read All for model and prefix, among them cutting edges, end bits, teeth and adapters, which are listed by tip system or bucket width. Check the fit against the machine and its bucket.",
+    "No part numbers for undercarriage, hydraulic components or drivetrain are listed."
+  ],
+  "summary": "The Cat® 930M is a small wheel loader of about 14 tonnes with the Cat C7.1 ACERT engine, rated 115 kW net in standard mode, for Tier 4 Final and Stage IV. Caterpillar documents it from November 2014. Manual covers list serial number prefixes F5K, J5K, HEY and KTG. The page lists part numbers from Caterpillar's M Series Parts Reference Guide. MEK Parts supplies genuine Cat parts for the 930M, quoted per request.",
+  "intro": "The 930M, documented in specalog AEHQ7362 of November 2014, followed the 930K. A Cat dealer's report of 11 March 2015 says the M Series builds on the K-Series predecessor models and has new engines meeting Stage IV. The 930M uses the 7.01 L Cat C7.1 ACERT with a diesel particulate filter and selective catalytic reduction, rated 115 kW net at 1,600 rpm in standard mode and 117 kW in performance mode. The hydrostatic drive with four speed ranges is retained, and operating weight is 13 994 kg in standard lift. The cover of manual M0102414-08 lists prefixes F5K and J5K for the 930M, and the cover of manual SEBU9245-20 lists HEY and KTG. The part numbers on this page come from the M Series Parts Reference Guide (AEXQ2071-04), which names all four prefixes. Caterpillar's 2026 specalog of the current 930 compares it with previous M Series models in general.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 930M?",
+      "a": "The 7.01 L Cat C7.1 ACERT with diesel particulate filter and selective catalytic reduction. Specalog AEHQ7362 rates it 115 kW (154 hp) net at 1,600 rpm in standard mode and states Tier 4 Final and EU Stage IV."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 930M have?",
+      "a": "Manual M0102414-08 lists F5K and J5K, and manual SEBU9245-20 lists HEY and KTG for the 930M. The M Series Parts Reference Guide lists all four. No document states what separates them."
+    },
+    {
+      "q": "What replaced the Cat 930M?",
+      "a": "No source names the successor of the 930M. Caterpillar's 2026 specalog of the 930 sold without a letter compares it with previous M Series models in general."
+    },
+    {
+      "q": "Which filters does the Cat 930M take?",
+      "a": "For prefixes F5K, J5K, HEY and KTG the M Series Parts Reference Guide lists engine oil filter 462-1171 (initial 500 hours, then every 1000), primary fuel filter 479-4131 and secondary fuel filter 360-8960 (each every 500 hours), and hydraulic oil filter 421-5481 (every 2000 hours). The DEF manifold filter differs by prefix: 425-0385 for HEY and KTG, 584-8135 for J5K and F5K."
+    }
+  ],
+  "seo": {
+    "title": "Cat 930M Wheel Loader: Specs, Serial Prefixes, Parts",
+    "description": "Cat 930M wheel loader with C7.1 ACERT engine: specifications, serial number prefixes F5K, HEY, J5K, KTG and genuine Cat parts. Quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

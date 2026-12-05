@@ -1,0 +1,545 @@
+{
+  "slug": "730c2",
+  "family": "cat-730",
+  "machineType": "articulated-trucks",
+  "designation": "730C2",
+  "fullName": "Cat 730C2 Articulated Truck",
+  "generation": "C2 Series",
+  "order": 30,
+  "aliases": [
+    "730C2",
+    "CAT 730C2",
+    "730 C2",
+    "730C2 EJ",
+    "Cat 730C2 EJ",
+    "730C2 ADT",
+    "730C2 articulated dump truck"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2016,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar publishes no production years. The start year rests on Construction Equipment's report of 18 March 2016; specalog AEHQ7761-01 is dated March 2016. The end of production is not documented; specalog AEHQ8130-02 says the unlettered 730 updates the 730C2.",
+    "sources": [
+      {
+        "title": "Cat C2 Series Articulated Trucks (18 March 2016)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/articulated-dump-trucks-off-highway/product/10751515/caterpillar-inc-cat-c2-series-articulated-trucks",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "730 Articulated Truck specalog AEHQ8130-02 (03-2019), pp. 3, 18-19",
+        "publisher": "Caterpillar (hosted by Zeppelin Cat Denmark)",
+        "url": "https://zeppelin-cat.dk/wp-content/uploads/2023/02/730_-Brochure__Specifications_2019_115.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "730C",
+    "slug": "730c"
+  },
+  "successor": {
+    "designation": "730",
+    "slug": "730-next-gen"
+  },
+  "variants": [
+    {
+      "name": "730C2 EJ",
+      "text": "Ejector version with its own Operation and Maintenance Manual M0064768 and serial number prefixes 2T5 and 2L8; specalog AEHQ7790 of April 2016.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual M0064768-06 (September 2018), cover: 730C2 EJECTOR Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0064768EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C13 ACERT",
+      "engineSlug": "c13",
+      "power": "280 kW (375 hp) gross, SAE J1995; 274 kW (367 hp) net, SAE J1349",
+      "displacement": "12.5 L (762.8 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage IV (Japan 2014 and Korea Tier 4 Final included)",
+      "appliesTo": "730C2 and 730C2 EJ",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "2T4",
+      "appliesTo": "730C2",
+      "engine": null,
+      "note": "2T4 1-UP (730C2)",
+      "source": {
+        "title": "Operation and Maintenance Manual M0064766-07 (September 2018), cover: 730C2 Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0064766EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "2L7",
+      "appliesTo": "730C2",
+      "engine": null,
+      "note": "2L7 1-UP (730C2)",
+      "source": {
+        "title": "Operation and Maintenance Manual M0064766-07 (September 2018), cover: 730C2 Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0064766EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "2T5",
+      "appliesTo": "730C2 EJ",
+      "engine": null,
+      "note": "2T5 1-UP (730C2)",
+      "source": {
+        "title": "Operation and Maintenance Manual M0064768-06 (September 2018), cover: 730C2 EJECTOR Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0064768EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "2L8",
+      "appliesTo": "730C2 EJ",
+      "engine": null,
+      "note": "2L8 1-UP (730C2)",
+      "source": {
+        "title": "Operation and Maintenance Manual M0064768-06 (September 2018), cover: 730C2 EJECTOR Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0064768EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "23 725 kg (52,305 lb)",
+      "si": 23725,
+      "appliesTo": "Total empty, 730C2, AEHQ7761-01 (03-2016)",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "51 725 kg (114,034 lb)",
+      "si": 51725,
+      "appliesTo": "Total loaded, 730C2, AEHQ7761-01 (03-2016)",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "26 395 kg (58,190 lb)",
+      "si": 26395,
+      "appliesTo": "Total empty, 730C2 EJ, AEHQ7790 (04-2016)",
+      "source": {
+        "title": "730C2 EJ Articulated Truck specalog AEHQ7790 (04-2016), pp. 19-20",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10881896",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "54 515 kg (120,186 lb)",
+      "si": 54515,
+      "appliesTo": "Total loaded, 730C2 EJ, AEHQ7790 (04-2016)",
+      "source": {
+        "title": "730C2 EJ Articulated Truck specalog AEHQ7790 (04-2016), pp. 19-20",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10881896",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "274 kW (367 hp), SAE J1349",
+      "si": 274,
+      "appliesTo": "730C2 and 730C2 EJ, 1,800 rpm",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "280 kW (375 hp), SAE J1995",
+      "si": 280,
+      "appliesTo": "730C2 and 730C2 EJ, 1,800 rpm",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "12.5 L (762.8 in³)",
+      "si": 12.5,
+      "appliesTo": "Cat C13 ACERT",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "28 tonnes (31 tons)",
+      "si": 28,
+      "appliesTo": "730C2 and 730C2 EJ",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "55 km/h (34 mph)",
+      "si": 55,
+      "appliesTo": "Forward 6",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "412 L (108.8 gal)",
+      "si": 412,
+      "appliesTo": "730C2 and 730C2 EJ",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "110 L (29.1 gal)",
+      "si": 110,
+      "appliesTo": "730C2 and 730C2 EJ",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore and stroke",
+      "value": "130 mm (5.1 in) bore, 157 mm (6.2 in) stroke",
+      "appliesTo": "Cat C13 ACERT",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, ISO 14396",
+      "value": "276 kW (370 hp)",
+      "appliesTo": "Cat C13 ACERT",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Peak torque, gross SAE J1995",
+      "value": "2141 N·m (1,579 lbf-ft) at 1,200 rpm",
+      "appliesTo": "Cat C13 ACERT",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine derating",
+      "value": "No derating below 3810 m (12,500 ft)",
+      "appliesTo": "Cat C13 ACERT",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "17.5 m³ (23 yd³); struck 13.3 m³ (17.4 yd³)",
+      "appliesTo": "730C2",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity with tailgate, heaped SAE 2:1",
+      "value": "18.8 m³ (24.6 yd³); struck 13.9 m³ (18.2 yd³)",
+      "appliesTo": "730C2",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "16.9 m³ (22.1 yd³); struck 13.5 m³ (17.7 yd³)",
+      "appliesTo": "730C2 EJ",
+      "source": {
+        "title": "730C2 EJ Articulated Truck specalog AEHQ7790 (04-2016), pp. 19-20",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10881896",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body hoist, raise and lower time",
+      "value": "12 seconds raise, 8 seconds lower",
+      "appliesTo": "730C2",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Eject and retract time",
+      "value": "12 seconds eject, 15 seconds retract",
+      "appliesTo": "730C2 EJ",
+      "source": {
+        "title": "730C2 EJ Articulated Truck specalog AEHQ7790 (04-2016), pp. 19-20",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10881896",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Interior sound level",
+      "value": "76 dB(A), ANSI/SAE J1166",
+      "appliesTo": "730C2",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Total rated load",
+      "value": "28 000 kg (61,729 lb)",
+      "appliesTo": "730C2",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Forward speeds",
+      "value": "8, 15, 22, 34, 47 and 55 km/h in gears 1 to 6",
+      "appliesTo": "730C2 and 730C2 EJ",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Reverse speed",
+      "value": "9 km/h (6 mph)",
+      "appliesTo": "730C2 and 730C2 EJ",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "DEF tank",
+      "value": "20 L (5.2 gal)",
+      "appliesTo": "730C2 and 730C2 EJ",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "83 L (21.9 gal)",
+      "appliesTo": "730C2 and 730C2 EJ",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "38 L (10 gal)",
+      "appliesTo": "730C2 and 730C2 EJ",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "47 L (12.4 gal)",
+      "appliesTo": "730C2 and 730C2 EJ",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drives and differential",
+      "value": "125 L (33 gal)",
+      "appliesTo": "730C2 and 730C2 EJ",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), pp. 2, 18-19",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "All-axle wet brakes",
+      "text": "Construction Equipment reported on 18 March 2016 that all-axle wet brakes are new for the C2 range.",
+      "source": {
+        "title": "Cat C2 Series Articulated Trucks (18 March 2016)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/articulated-dump-trucks-off-highway/product/10751515/caterpillar-inc-cat-c2-series-articulated-trucks",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Update of the 730C",
+      "text": "Specalog AEHQ7761-01 states that updating the 730C to include all axle enclosed wet brakes makes the 730C2 a more attractive proposition, and lists a wide tire option among the 730C2 features.",
+      "source": {
+        "title": "730C2 Articulated Truck specalog AEHQ7761-01 (03-2016), p. 3",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10873749",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Engine compression brake",
+      "text": "The 2016 report states that the 730C2 and 730C2 EJ employ an engine-compression brake that provides 60 percent more retarding force than previous models.",
+      "source": {
+        "title": "Cat C2 Series Articulated Trucks (18 March 2016)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/articulated-dump-trucks-off-highway/product/10751515/caterpillar-inc-cat-c2-series-articulated-trucks",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "Caterpillar publishes no production years. The start rests on a March 2016 trade report; no end year is documented.",
+    "Specalog AEHQ7761-01 names the 730C as the machine updated; the 2016 trade report names no predecessor.",
+    "The specalogs name no serial number prefix, so their figures are tied to the 730C2 and 730C2 EJ by designation. The manual covers for 2T4, 2L7, 2T5 and 2L8 do not say what separates T from L prefixes.",
+    "Neither Caterpillar Parts Reference Guide PEDJ1290 nor AEXQ3497 covers the 730C2 or 730C2 EJ, so this page lists no part numbers for prefixes 2T4, 2L7, 2T5 and 2L8."
+  ],
+  "summary": "The Cat® 730C2 is the C2 Series three-axle articulated truck with a 28-tonne (31-ton) rated payload, powered by a Cat C13 ACERT rated 274 kW (367 hp) net for Tier 4 Final and Stage IV, reported in March 2016. The 730C2 EJ is its ejector version. MEK Parts supplies genuine Cat parts for these trucks, quoted against the serial number prefix.",
+  "intro": "The Cat® 730C2 and 730C2 EJ were reported by Construction Equipment on 18 March 2016 as part of the C2 Series, with all-axle wet brakes new to the range and an engine compression brake giving 60 percent more retarding force than previous models. Specalog AEHQ7761-01 lists a Cat C13 ACERT of 12.5 L rated 280 kW (375 hp) gross and 274 kW (367 hp) net, meeting U.S. EPA Tier 4 Final and EU Stage IV, with a 28-tonne payload, 23 725 kg empty weight and 51 725 kg loaded. Caterpillar publishes manuals for prefixes 2T4 and 2L7 (730C2) and 2T5 and 2L8 (730C2 EJ). Specalog AEHQ8130-02 of March 2019 states that the unlettered 730 updates the 730C2 with a new cab.",
+  "faqs": [
+    {
+      "q": "What engine is in the Cat 730C2?",
+      "a": "Specalog AEHQ7761-01 lists the Cat C13 ACERT, 12.5 L, rated 280 kW (375 hp) gross and 274 kW (367 hp) net at 1,800 rpm, meeting U.S. EPA Tier 4 Final and EU Stage IV. The 730C2 EJ uses the same engine."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 730C2 have?",
+      "a": "Caterpillar's manual covers list 2T4 and 2L7 for the 730C2 and 2T5 and 2L8 for the 730C2 EJ. No Caterpillar document states what separates the T prefixes from the L prefixes."
+    },
+    {
+      "q": "What replaced the Cat 730C2?",
+      "a": "Caterpillar's specalog AEHQ8130-02 states that updating the 730C2 with the new cab design makes the 730 a more attractive proposition. The unlettered 730 is therefore documented as the update of the 730C2."
+    }
+  ],
+  "seo": {
+    "title": "Cat 730C2 Articulated Truck: Specs, Serial Prefixes",
+    "description": "Cat 730C2 and 730C2 EJ articulated trucks: C13 ACERT engine, payload, weights and serial prefixes 2T4, 2L7, 2T5, 2L8. Request a quote."
+  },
+  "lastReviewed": "2026-12"
+}

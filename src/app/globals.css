@@ -33,6 +33,12 @@
   /* amber on dark backgrounds and for fills */
   --color-accent-bright: #faa921;
   --color-accent-soft: #fdf0d6;
+  /* chart series, in fixed order. Checked against --color-card for lightness band, chroma, colour-vision
+     deficiency separation (worst adjacent pair ΔE 9.6, deutan) and 3:1 contrast. Change them only together. */
+  --color-chart-1: #1b6b96;
+  --color-chart-2: #cc7a00;
+  --color-chart-3: #0f8f77;
+  --color-chart-4: #b5462d;
   --color-ok: #1d7448;
   --color-whatsapp: #25d366;
   --color-whatsapp-ink: #073b1f;
@@ -373,6 +379,38 @@
   .table-spec tbody tr:hover td,
   .table-spec tbody tr:hover th {
     background: rgb(255 255 255 / 0.55);
+  }
+  /* Tables whose cells hold sentences: on narrow screens each row becomes a block, so the text is
+     read downwards and nothing has to be scrolled sideways. Column headings stay available to
+     screen readers; cells that need a label on small screens carry it in the markup. */
+  @media (max-width: 639px) {
+    .table-stack thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    .table-stack tbody tr {
+      display: block;
+      padding: 0.9rem 1rem;
+      border-bottom: 1px solid var(--color-line);
+    }
+    .table-stack tbody tr:last-child {
+      border-bottom: 0;
+    }
+    .table-stack tbody th,
+    .table-stack tbody td {
+      display: block;
+      width: auto;
+      padding: 0;
+      border: 0;
+      text-align: left;
+    }
+    .table-stack tbody td {
+      margin-top: 0.5rem;
+    }
   }
 }
 

@@ -1,0 +1,1259 @@
+{
+  "slug": "262d",
+  "family": "cat-262",
+  "machineType": "compact-loaders",
+  "designation": "262D",
+  "fullName": "Cat 262D Skid Steer Loader",
+  "generation": "D Series",
+  "order": 40,
+  "aliases": [
+    "262D",
+    "262 D",
+    "CAT 262D",
+    "Cat 262D skid steer",
+    "262D SSL"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": 2013,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar publishes no production years. Landscape Management reported the D Series introduction with the 262D on 20 November 2013, and spec sheet AEHQ7007 carries the date July 2013; no end date is known.",
+    "sources": [
+      {
+        "title": "Caterpillar debuts D Series skid-steer loaders (20 November 2013)",
+        "publisher": "Landscape Management",
+        "url": "https://www.landscapemanagement.net/caterpillar-debuts-d-series-skid-steer-loaders/",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "262D Skid Steer Loader, specifications AEHQ7007 (07-13)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/machines/262D_Specs.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "High Flow XPS",
+      "text": "Optional hydraulic system with up to 121 L/min at 28,000 kPa, in place of the standard 86 L/min at 23,000 kPa.",
+      "region": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Two-speed option",
+      "text": "Optional second travel speed range, listed at 17.7 km/h against 12.5 km/h with one speed.",
+      "region": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C3.3B DIT (turbo)",
+      "engineSlug": null,
+      "power": "55.4 kW (74.3 hp) gross SAE J1995; 54.4 kW (72.9 hp) net SAE 1349",
+      "displacement": "3.3 L (203 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage IIIB",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "DTB",
+      "appliesTo": "262D",
+      "engine": null,
+      "note": "Guide lists DTB00001-DTB10318 and DTB10319-DTB99999 in the 262D rows; manual cover prints DTB 1-UP",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, October 2021), sales model 262D",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RE5",
+      "appliesTo": "262D",
+      "engine": null,
+      "note": "Listed in the 262D row with DTB10319-DTB99999, no range given for RE5; manual cover prints RE5 1-UP",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, October 2021), sales model 262D",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AJ7",
+      "appliesTo": "262D",
+      "engine": null,
+      "note": "Printed as AJ7 1-UP (262D) on the manual cover; not listed in the Parts Reference Guide",
+      "source": {
+        "title": "Operation and Maintenance Manual, D-Series and D2-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, SEBU9084-25 (May 2024), cover",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9084.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "KTS",
+      "appliesTo": "262D",
+      "engine": null,
+      "note": "Printed as KTS 1-UP (262D) on the manual cover; not listed in the Parts Reference Guide",
+      "source": {
+        "title": "Operation and Maintenance Manual, D-Series and D2-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, SEBU9084-25 (May 2024), cover",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9084.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LST",
+      "appliesTo": "262D",
+      "engine": null,
+      "note": "Printed as LST 1-UP (262D) on the manual cover; not listed in the Parts Reference Guide",
+      "source": {
+        "title": "Operation and Maintenance Manual, D-Series and D2-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, SEBU9084-25 (May 2024), cover",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9084.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "3634 kg (8,011 lb)",
+      "si": 3634,
+      "appliesTo": "OROPS, one speed, 1676 mm dirt bucket, no counterweight, 75 kg operator",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "54.4 kW (72.9 hp), SAE 1349",
+      "si": 54.4,
+      "appliesTo": "Cat C3.3B DIT",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "55.4 kW (74.3 hp), SAE J1995",
+      "si": 55.4,
+      "appliesTo": "Cat C3.3B DIT",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "3.3 L (203 in³)",
+      "si": 3.3,
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "1225 kg (2,700 lb)",
+      "si": 1.225,
+      "appliesTo": "Rated operating capacity, no counterweight",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "2449 kg (5,400 lb)",
+      "si": 2449,
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "12.5 km/h (7.7 mph)",
+      "si": 12.5,
+      "appliesTo": "One speed",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "17.7 km/h (11.0 mph)",
+      "si": 17.7,
+      "appliesTo": "Two-speed option",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "86 L/min (23 gal/min)",
+      "si": 86,
+      "appliesTo": "Standard flow, loader hydraulics",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "121 L/min (32 gal/min)",
+      "si": 121,
+      "appliesTo": "High Flow XPS, maximum loader flow",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "23 000 kPa (3,336 psi)",
+      "si": 23000,
+      "appliesTo": "Standard flow, loader hydraulics",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "28 000 kPa (4,061 psi)",
+      "si": 28000,
+      "appliesTo": "High Flow XPS, maximum loader pressure",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "94 L (24.8 gal)",
+      "si": 94,
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "52 L (13.7 gal)",
+      "si": 52,
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "94 mm (3.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "120 mm (4.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, ISO 9249",
+      "value": "54.9 kW (73.7 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Rated operating capacity with optional counterweight",
+      "value": "1338 kg (2,950 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hydraulic power, standard flow (calculated)",
+      "value": "33 kW (44 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hydraulic power, High Flow XPS (calculated)",
+      "value": "57 kW (76 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Wheelbase",
+      "value": "1249 mm (49.2 in)",
+      "appliesTo": "Spec-sheet basis: 1676 mm dirt bucket, Cat 12 x 16.5 tires",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Length without bucket",
+      "value": "2995 mm (117.9 in)",
+      "appliesTo": "Spec-sheet basis: 1676 mm dirt bucket, Cat 12 x 16.5 tires",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Length with bucket on ground",
+      "value": "3714 mm (146.2 in)",
+      "appliesTo": "Spec-sheet basis: 1676 mm dirt bucket, Cat 12 x 16.5 tires",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Height to top of cab",
+      "value": "2110 mm (83.1 in)",
+      "appliesTo": "Spec-sheet basis: 1676 mm dirt bucket, Cat 12 x 16.5 tires",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum overall height",
+      "value": "4008 mm (157.8 in)",
+      "appliesTo": "Spec-sheet basis: 1676 mm dirt bucket, Cat 12 x 16.5 tires",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Bucket pin height at maximum lift",
+      "value": "3172 mm (124.9 in)",
+      "appliesTo": "Spec-sheet basis: 1676 mm dirt bucket, Cat 12 x 16.5 tires",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Reach at maximum lift and dump",
+      "value": "786 mm (30.9 in)",
+      "appliesTo": "Spec-sheet basis: 1676 mm dirt bucket, Cat 12 x 16.5 tires",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Ground clearance",
+      "value": "226 mm (8.9 in)",
+      "appliesTo": "Spec-sheet basis: 1676 mm dirt bucket, Cat 12 x 16.5 tires",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Vehicle width over tires",
+      "value": "1676 mm (66 in)",
+      "appliesTo": "Spec-sheet basis: 1676 mm dirt bucket, Cat 12 x 16.5 tires",
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "ROPS / FOPS",
+      "value": "ISO 3471:2008 / ISO 3449:2005 Level I",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Sound level inside cab",
+      "value": "81 dB(A)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Chain box, each side",
+      "value": "12.7 L (3.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "14 L (3.7 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "11 L (3.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "39 L (10.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force, tilt cylinder",
+      "value": "3336 kg (7,355 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "Specalog for 226D/232D/236D/242D/246D/262D Skid Steer Loaders, AEHQ7212-03 (03-2017)",
+        "publisher": "Caterpillar specalog, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/18575870-32016.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Four new D Series models replace B3, C and C2 models",
+      "text": "The 2013 launch report calls the four newest D Series models replacements for the B3, C and C2 Series predecessors; the 262D is one of two new large frame models.",
+      "source": {
+        "title": "Caterpillar debuts D Series skid-steer loaders (20 November 2013)",
+        "publisher": "Landscape Management",
+        "url": "https://www.landscapemanagement.net/caterpillar-debuts-d-series-skid-steer-loaders/",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "377-6969",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262D DTB00001-DTB99999 and RE5",
+      "prefixes": [
+        "DTB",
+        "RE5"
+      ],
+      "supersession": [],
+      "note": "The guide lists 12 L (3.1 gal) of DEO-ULS engine oil with the filter change.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6326",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262D DTB00001-DTB99999 and RE5",
+      "prefixes": [
+        "DTB",
+        "RE5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6331",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262D DTB00001-DTB99999 and RE5",
+      "prefixes": [
+        "DTB",
+        "RE5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "416-5884",
+      "name": "Fuel filter, in-line element",
+      "position": "Fuel filter (in-line)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262D serial range DTB00001-DTB10318",
+      "prefixes": [
+        "DTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "363-5819",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262D serial range DTB00001-DTB10318",
+      "prefixes": [
+        "DTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "541-6956",
+      "name": "Fuel filter element",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262D DTB10319-DTB99999 and RE5",
+      "prefixes": [
+        "DTB",
+        "RE5"
+      ],
+      "supersession": [],
+      "note": "Shown as one cell under both fuel filter columns for this serial range.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Prime application grease cartridge",
+      "position": "Application grease cartridge",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262D DTB00001-DTB99999 and RE5",
+      "prefixes": [
+        "DTB",
+        "RE5"
+      ],
+      "supersession": [],
+      "note": "Listed in the guide under Lubricate Machine.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-2829",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262D DTB00001-DTB99999 and RE5",
+      "prefixes": [
+        "DTB",
+        "RE5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "265-6619",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262D DTB00001-DTB99999 and RE5",
+      "prefixes": [
+        "DTB",
+        "RE5"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, per the guide.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "265-6618",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262D DTB00001-DTB99999 and RE5",
+      "prefixes": [
+        "DTB",
+        "RE5"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, per the guide.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "198-8354",
+      "name": "A/C compressor belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262D DTB00001-DTB99999 and RE5",
+      "prefixes": [
+        "DTB",
+        "RE5"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, per the guide.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5L-3979",
+      "name": "Engine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262D DTB00001-DTB99999 and RE5",
+      "prefixes": [
+        "DTB",
+        "RE5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "348-1862",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262D serial range DTB00001-DTB04501",
+      "prefixes": [
+        "DTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-5479",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262D serial range DTB04502-DTB99999",
+      "prefixes": [
+        "DTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "095-1671",
+      "name": "Hydraulic filter housing seal",
+      "position": "Hydraulic filter housing seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262D serial range DTB00001-DTB04501",
+      "prefixes": [
+        "DTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4F-4097",
+      "name": "Hydraulic filter housing seal",
+      "position": "Hydraulic filter housing seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": "2",
+      "scope": "262D serial range DTB04502-DTB99999",
+      "prefixes": [
+        "DTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6V-5048",
+      "name": "Hydraulic filter plug seal",
+      "position": "Hydraulic filter plug seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262D serial range DTB00001-DTB04501",
+      "prefixes": [
+        "DTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "117-8804",
+      "name": "Hydraulic filter plug seal",
+      "position": "Hydraulic filter plug seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262D serial range DTB04502-DTB99999",
+      "prefixes": [
+        "DTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-1888",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "262D DTB00001-DTB99999 and RE5",
+      "prefixes": [
+        "DTB",
+        "RE5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "385-5044",
+      "name": "Starter motor",
+      "position": "Starting motor",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 236D, 242D, 246D, 257D, 259D, 262D, 277D, 279D, 287D and 289D; Tier 4 Final/Stage IIIB; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-9953",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 236D, 242D, 246D, 257D, 259D, 262D, 277D, 279D, 287D and 289D; Tier 4 Final/Stage IIIB; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "387-9903",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 236D, 242D, 246D, 257D, 259D, 262D, 277D, 279D, 287D and 289D; Tier 4 Final/Stage IIIB; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "436-1920",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 236D, 242D, 246D, 257D, 259D, 262D, 277D, 279D, 287D and 289D; Tier 4 Final/Stage IIIB; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "230-6368",
+      "name": "Battery, standard, 850 CCA",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the D/D2 Series loaders of the guide; table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Guide footnote: not compatible with XHP models.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "115-2422",
+      "name": "Battery, heavy duty, 1000 CCA",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the D/D2 Series loaders of the guide; table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Guide footnote: comes standard in XHP models; not available for 226D, 239D, 232D or 249D.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "324-3427",
+      "name": "Flexport tyre, 33x6x11 (12.00x16.5)",
+      "position": "Tyre",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Machine 262 (printed without letter) in the Flexport tyre table; table also lists 236, 246, 252",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed without Left/Right in a cell with 329-6784 Left and 329-6783 Right; tread options (OTR, smooth, construction) are not assigned to numbers.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "329-6785",
+      "name": "Flexport tyre, 33x6x11 (12.00x16.5)",
+      "position": "Tyre",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Machine 262 (printed without letter) in the Flexport tyre table; table also lists 236, 246, 252",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed without Left/Right in a cell with 329-6784 Left and 329-6783 Right; tread options (OTR, smooth, construction) are not assigned to numbers.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "329-6784",
+      "name": "Flexport tyre, 33x6x11 (12.00x16.5), left",
+      "position": "Tyre",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Machine 262 (printed without letter) in the Flexport tyre table; table also lists 236, 246, 252",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as \"329-6784 Left\"; tread options (OTR, smooth, construction) are not assigned to numbers.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "329-6783",
+      "name": "Flexport tyre, 33x6x11 (12.00x16.5), right",
+      "position": "Tyre",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Machine 262 (printed without letter) in the Flexport tyre table; table also lists 236, 246, 252",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as \"329-6783 Right\"; tread options (OTR, smooth, construction) are not assigned to numbers.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar's Parts Reference Guide lists DTB (ranges DTB00001-DTB10318 and DTB10319-DTB99999) and RE5 for the 262D, and the manual cover also prints AJ7, KTS and LST. No build years or differences between the prefixes are given.",
+    "Caterpillar publishes no production years. The start year rests on a 2013 launch report and the date of a spec sheet.",
+    "No source states which earlier 262 the 262D replaced, or that the 262D3 replaced the 262D.",
+    "No ground engaging tool, hydraulic pump, fuel system or drivetrain part number is listed on this page.",
+    "No part number on this page is tied to AJ7, KTS or LST, because the guide does not print these prefixes.",
+    "The starting motor, alternator, water pump and turbocharger are listed for ten D and D2 Series models together, and the batteries for the series without a model. The tyre table names machine 262 with 236, 246 and 252. The fit has to be checked against the machine.",
+    "The guide splits the hydraulic oil filter at DTB04501 and DTB04502 and the fuel filter at DTB10318 and DTB10319. It lists the hydraulic oil filters and filter seals for DTB only, none for RE5."
+  ],
+  "summary": "The Cat® 262D is the D Series vertical-lift skid steer loader, introduced in 2013, with a rated operating capacity of 1225 kg. Caterpillar's specalog AEHQ7212-03 lists a Cat C3.3B turbo diesel rated 54.4 kW net and an operating weight of 3634 kg. MEK Parts supplies genuine Cat parts for the 262D, identified by serial number prefix. The page lists maintenance, engine, battery and tyre part numbers from Caterpillar's D/D2 Series Parts Reference Guide.",
+  "intro": "The Cat® 262D was introduced with the D Series. Landscape Management reported on 20 November 2013 that the 246D and 262D were the new large frame models, rated at 975 kg and 1,225 kg, with an electronically controlled 3.3 L engine, and that the four newest D Series models replaced B3, C and C2 Series predecessors. The specalog AEHQ7212-03 of March 2017 lists a Cat C3.3B turbo diesel of 55.4 kW gross and 54.4 kW net, U.S. EPA Tier 4 Final with EU Stage IIIB, and an operating weight of 3634 kg. Tipping load is 2449 kg, standard loader flow 86 L/min and High Flow XPS up to 121 L/min. Caterpillar's D/D2 Series Parts Reference Guide AEXQ1852-06 lists serial number prefixes DTB, in two ranges, and RE5 for the 262D, and the cover of Operation and Maintenance Manual SEBU9084-25 also prints AJ7, KTS and LST. The part numbers on this page come from that guide and are listed by serial number range where it gives one. The 262D3 followed in the D3 Series.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 262D?",
+      "a": "Caterpillar's specalog AEHQ7212-03 lists a Cat C3.3B turbo diesel of 3.3 L, rated 55.4 kW (74.3 hp) gross and 54.4 kW (72.9 hp) net, with U.S. EPA Tier 4 Final (EU Stage IIIB)."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 262D have?",
+      "a": "Caterpillar's D/D2 Series Parts Reference Guide AEXQ1852-06 lists DTB00001-DTB10318, DTB10319-DTB99999 and RE5 for the 262D, and the cover of manual SEBU9084-25 also prints AJ7, KTS and LST. Neither gives build years or says what separates the prefixes."
+    },
+    {
+      "q": "When was the Cat 262D introduced?",
+      "a": "Landscape Management reported the D Series introduction, including the 262D, on 20 November 2013. Caterpillar publishes no production years, and no source gives an end year for the 262D."
+    },
+    {
+      "q": "Which filters does the Cat 262D take?",
+      "a": "Caterpillar's guide AEXQ1852-06 lists engine oil filter 377-6969 and primary air filter 110-6326 for DTB and RE5, each every 500 service hours. The fuel filter depends on the serial number: 416-5884 and 363-5819 for DTB00001-DTB10318, and 541-6956 for DTB10319-DTB99999 and RE5."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 262D?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 262D, quoted per request. Send the part number or the full serial number so the parts can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 262D Skid Steer Loader: Specs and Serial Prefixes",
+    "description": "Cat 262D skid steer loader: Cat C3.3B engine, weights, hydraulics, capacities and serial number prefixes DTB, RE5, AJ7. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

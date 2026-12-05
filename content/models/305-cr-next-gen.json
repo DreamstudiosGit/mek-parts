@@ -88,7 +88,44 @@
       }
     }
   ],
-  "serialPrefixes": [],
+  "serialPrefixes": [
+    {
+      "prefix": "5G5",
+      "appliesTo": "305 CR",
+      "engine": null,
+      "note": "5G5 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 304, 305 SR, 305 CR, and 305.5 CR Mini Hydraulic Excavator, M0118365-18, cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0118365EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "5C5",
+      "appliesTo": "305 CR",
+      "engine": null,
+      "note": "5C5 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 304, 305 SR, 305 CR, and 305.5 CR Mini Hydraulic Excavator, M0118365-18, cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0118365EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "5X5",
+      "appliesTo": "305 CR",
+      "engine": null,
+      "note": "5X5 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual 304, 305 SR, 305 CR, and 305.5 CR Mini Hydraulic Excavator, M0118365-18, cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0118365EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "keyFigures": [
     {
       "key": "operating-weight",
@@ -189,7 +226,7 @@
     {
       "key": "max-travel-speed",
       "value": "5.0 km/h (3.1 mph)",
-      "si": 5.0,
+      "si": 5,
       "appliesTo": "High speed",
       "source": {
         "title": "305 CR Mini Excavator specifications AEHQ8394-05 (09-2025), build 07A (Europe, Turkey, Australia/New Zealand)",
@@ -603,8 +640,8 @@
   ],
   "parts": [],
   "dataGaps": [
-    "The Caterpillar sources used here give no serial number prefix for the Next Generation 305 CR, so none is listed.",
-    "The 2018 and 2019 Mini Excavator Parts Reference Guides predate this model, and no newer guide is available, so no part numbers are listed.",
+    "Three serial number prefixes (5G5, 5C5 and 5X5) come from the cover of Operation and Maintenance Manual M0118365-18, which also covers the 304, 305 SR and 305.5 CR.",
+    "Caterpillar's list of Parts Reference Guides had no guide for the current 305 CR in November 2026, and the 2018 and 2019 mini excavator guides predate it, so no part numbers are listed.",
     "Production years rest on a trade-press launch report of November 2021; Caterpillar's own launch date was not verified."
   ],
   "summary": "The Cat® 305 CR Next Generation is a 5-tonne mini hydraulic excavator with compact radius design that followed the 305E2 CR in November 2021 and is still listed in Caterpillar's 2025 spec sheets. It is powered by a Cat C1.7 Turbo engine rated 33.6 kW (45 hp) net, meeting U.S. EPA Tier 4 Final and EU Stage V. MEK Parts supplies genuine Cat parts for it on request, identified by serial number.",
@@ -623,8 +660,8 @@
       "a": "Caterpillar's spec sheet lists 3420 mm with the standard stick and 3670 mm with the long stick. Maximum reach at ground level is 5590 mm and 5835 mm."
     },
     {
-      "q": "Which serial number prefix does the Next Generation 305 CR have?",
-      "a": "Caterpillar sources give no prefix for this generation, so none is listed here. The serial number on the machine plate identifies the generation and the correct parts."
+      "q": "Which serial number prefixes does the Next Generation 305 CR have?",
+      "a": "Operation and Maintenance Manual M0118365-18 lists 5G5, 5C5 and 5X5 for the 305 CR. The serial number on the machine plate identifies the generation and the correct parts."
     },
     {
       "q": "Can MEK Parts supply genuine Cat parts for a 305 CR?",

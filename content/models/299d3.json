@@ -1,0 +1,1551 @@
+{
+  "slug": "299d3",
+  "family": "cat-299",
+  "machineType": "compact-loaders",
+  "designation": "299D3",
+  "fullName": "Cat 299D3 Compact Track Loader",
+  "generation": "D3 Series",
+  "order": 40,
+  "aliases": [
+    "299D3",
+    "299 D3",
+    "CAT 299D3",
+    "299D3 XE",
+    "299 D3 XE",
+    "299D3XE",
+    "Caterpillar 299D3",
+    "299D3 CTL",
+    "299D3 XE Land Management"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": 2019,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar publishes no production years. The start year is the August 2019 launch report of the D3 series and the date of spec sheets AEHQ8203-01 and AEHQ8204-01 (08-2019). No end date is documented.",
+    "sources": [
+      {
+        "title": "Caterpillar rolls out new Cat D3 Series skid steer and compact track loaders (26 August 2019)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/caterpillar-rolls-out-new-cat-d3-series-skid-steer-and-compact-track-loaders/45874",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "299D3 XE",
+      "text": "High-output version with 80 kW net, a Cat C3.8 and an XE hydraulic system of up to 150 L/min with Cat 400 Series work tools; the XE badge replaced the XHP identifier.",
+      "region": null,
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "299D3 XE Land Management",
+      "text": "Vegetation-management version of the 299D3 XE with a Cat C3.8 rated 110 hp gross, a 40 gpm high-flow system and a 58.1 gallon fuel tank, about 80 percent larger than the standard XE tank.",
+      "region": null,
+      "source": {
+        "title": "Caterpillar rolls out new Cat D3 Series skid steer and compact track loaders (26 August 2019)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/caterpillar-rolls-out-new-cat-d3-series-skid-steer-and-compact-track-loaders/45874",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C3.8 DIT (turbo)",
+      "engineSlug": null,
+      "power": "71 kW (95 hp) net, ISO 9249; 73 kW (98 hp) gross, SAE J1995",
+      "displacement": "3.8 L (232 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage IV",
+      "appliesTo": "299D3",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C3.8 DIT (turbo)",
+      "engineSlug": null,
+      "power": "80 kW (107 hp) net, ISO 9249; 82 kW (110 hp) gross, SAE J1995",
+      "displacement": "3.8 L (232 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage IV",
+      "appliesTo": "299D3 XE",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "DY9",
+      "appliesTo": "299D3",
+      "engine": null,
+      "note": "DY9 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "CY9",
+      "appliesTo": "299D3",
+      "engine": null,
+      "note": "CY9 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "P3R",
+      "appliesTo": "299D3",
+      "engine": null,
+      "note": "P3R 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JX3",
+      "appliesTo": "299D3",
+      "engine": null,
+      "note": "JX3 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BX9",
+      "appliesTo": "299D3 XE",
+      "engine": null,
+      "note": "BX9 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "B62",
+      "appliesTo": "299D3 XE",
+      "engine": null,
+      "note": "B62 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AN9",
+      "appliesTo": "299D3 XE",
+      "engine": null,
+      "note": "AN9 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GX9",
+      "appliesTo": "299D3 XE",
+      "engine": null,
+      "note": "GX9 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LB3",
+      "appliesTo": "299D3 XE",
+      "engine": null,
+      "note": "LB3 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "S38",
+      "appliesTo": "299D3 XE",
+      "engine": null,
+      "note": "S38 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "R23",
+      "appliesTo": "299D3 XE",
+      "engine": null,
+      "note": "R23 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "XES",
+      "appliesTo": "299D3 XE",
+      "engine": null,
+      "note": "XES 1-UP on the manual cover; also listed in Parts Reference Guide PEDJ0859 (page 4)",
+      "source": {
+        "title": "Operation and Maintenance Manual D3-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, M0091175-19 (August 2026), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "5200 kg (11,464 lb)",
+      "si": 5200,
+      "appliesTo": "299D3; Enclosed cab, 400 mm tracks, 2036 mm low profile bucket, standard flow, no counterweight, 75 kg operator",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "5333 kg (11,756 lb)",
+      "si": 5333,
+      "appliesTo": "299D3 XE; Enclosed cab with A/C, ride control, 400 mm tracks, 2036 mm low profile bucket, 75 kg operator",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "71 kW (95 hp) @ ISO 9249",
+      "si": 71,
+      "appliesTo": "299D3",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "80 kW (107 hp) @ ISO 9249",
+      "si": 80,
+      "appliesTo": "299D3 XE",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "73 kW (98 hp), SAE J1995",
+      "si": 73,
+      "appliesTo": "299D3",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "82 kW (110 hp), SAE J1995",
+      "si": 82,
+      "appliesTo": "299D3 XE",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "3.8 L (232 in³)",
+      "si": 3.8,
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "4520 kg (9,945 lb)",
+      "si": 4520,
+      "appliesTo": "299D3",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "4625 kg (10,170 lb)",
+      "si": 4625,
+      "appliesTo": "299D3 XE",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "13.5 km/h (8.4 mph)",
+      "si": 13.5,
+      "appliesTo": "Two speed, forward or reverse",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "86 L/min (23 gal/min)",
+      "si": 86,
+      "appliesTo": "Standard flow, 23 000 kPa",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "121 L/min (32 gal/min)",
+      "si": 121,
+      "appliesTo": "299D3, High Flow XPS, maximum",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "150 L/min (40 gal/min)",
+      "si": 150,
+      "appliesTo": "299D3 XE, XE hydraulics, with Cat 400 Series work tools",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "28 000 kPa (4,061 psi)",
+      "si": 28000,
+      "appliesTo": "Maximum loader hydraulic pressure, High Flow XPS and XE",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "120 L (31.7 gal)",
+      "si": 120,
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "55 L (14.5 gal)",
+      "si": 55,
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "performance",
+      "label": "Rated operating capacity at 35% tipping load",
+      "value": "1580 kg (3,480 lb)",
+      "appliesTo": "299D3",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Rated operating capacity at 35% tipping load",
+      "value": "1620 kg (3,560 lb)",
+      "appliesTo": "299D3 XE",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Rated operating capacity at 50% tipping load",
+      "value": "2255 kg (4,970 lb)",
+      "appliesTo": "299D3",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Rated operating capacity at 50% tipping load",
+      "value": "2315 kg (5,085 lb)",
+      "appliesTo": "299D3 XE",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Rated operating capacity with optional counterweight",
+      "value": "2380 kg (5,240 lb)",
+      "appliesTo": "299D3",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Rated operating capacity with optional counterweight",
+      "value": "2431 kg (5,360 lb)",
+      "appliesTo": "299D3 XE",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force, tilt cylinder",
+      "value": "3298 kg (7,270 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force, lift cylinder",
+      "value": "2795 kg (6,162 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Ground pressure",
+      "value": "36.4 kPa (5.3 psi)",
+      "appliesTo": "299D3, 400 mm tracks",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Ground pressure",
+      "value": "37.3 kPa (5.4 psi)",
+      "appliesTo": "299D3 XE, 400 mm tracks",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hydraulic power, standard flow (calculated)",
+      "value": "33 kW (44 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hydraulic power, High Flow XPS (calculated)",
+      "value": "57 kW (76 hp)",
+      "appliesTo": "299D3",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hydraulic power, XE (calculated)",
+      "value": "70 kW (94 hp)",
+      "appliesTo": "299D3 XE",
+      "source": {
+        "title": "299D3 XE Compact Track Loader, specifications AEHQ8204-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59791.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Length with bucket on ground",
+      "value": "3931 mm (154.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Height to top of cab",
+      "value": "2125 mm (83.6 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Bucket pin height at maximum lift",
+      "value": "3208 mm (126.3 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Length of track on ground",
+      "value": "1767 mm (69.6 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Vehicle width",
+      "value": "1931 mm (76.0 in)",
+      "appliesTo": "400 mm tracks",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "13 L (3.5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid (DEF) tank",
+      "value": "19 L (5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "39 L (10.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Sound level inside cab",
+      "value": "83 dB(A)",
+      "appliesTo": "ISO 6396:2008",
+      "source": {
+        "title": "299D3 Compact Track Loader, specifications AEHQ8203-01 (08-2019)",
+        "publisher": "Caterpillar spec sheet, hosted by Peterson Cat",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/-59786.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "XE badge replaces XHP",
+      "text": "Caterpillar's D3 launch report states that the XE badge replaces the XHP performance model identifier previously used with the 272 and 299 models.",
+      "source": {
+        "title": "Caterpillar rolls out new Cat D3 Series skid steer and compact track loaders (26 August 2019)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/caterpillar-rolls-out-new-cat-d3-series-skid-steer-and-compact-track-loaders/45874",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "350-9510",
+      "name": "Final drive oil, Cat Syn GO (1 L)",
+      "position": "Final drive oil",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 250 and every 500 service hours",
+      "quantity": "2",
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": "Printed in both the Initial 250 Hours and the 500 Hours final drive oil columns; quantity 2 (1 L)",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "377-6969",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6326",
+      "name": "Engine air filter element, primary",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6331",
+      "name": "Engine air filter element, secondary",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "541-6956",
+      "name": "Fuel filter element",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES; printed for in-line and primary element",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": "One number printed across the in-line and primary element columns",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Grease cartridge, Cat Prime Application Grease (390 g)",
+      "position": "Machine lubrication grease",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": "Listed under Lubricate Machine; the guide's grease table gives 452-6006 as the 390 g cartridge of Cat Prime Application Grease.",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-2829",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "265-6619",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES; closed cab machines only",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "265-6618",
+      "name": "Cab recirculating air filter element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES; closed cab machines only",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "488-5278",
+      "name": "A/C compressor belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES; closed cab machines only",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": "Printed in the cabin air column, A/C compressor belt",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "482-8388",
+      "name": "Engine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-5479",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4F-4097",
+      "name": "Hydraulic filter housing seal",
+      "position": "Hydraulic oil filter",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": "2",
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": "Printed as Seal (Housing), quantity 2",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "117-8804",
+      "name": "Hydraulic filter plug seal",
+      "position": "Hydraulic oil filter",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": "Printed as Seal (Plug)",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "471-3172",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "299D3 prefixes DY9, CY9, P3R and JX3; 299D3 XE prefixes BX9, B62, AN9, GX9, LB3, S38, R23 and XES",
+      "prefixes": [
+        "DY9",
+        "CY9",
+        "P3R",
+        "JX3",
+        "BX9",
+        "B62",
+        "AN9",
+        "GX9",
+        "LB3",
+        "S38",
+        "R23",
+        "XES"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "377-6967",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 299D3 and 299D3 XE (row 272D3, 299D3 and row 272D3 XE, 299D3 XE; Tier 4 Final/Stage V); no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "377-6966",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 299D3 and 299D3 XE (row 272D3, 299D3 and row 272D3 XE, 299D3 XE; Tier 4 Final/Stage V); no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-5309",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 299D3 and 299D3 XE (row 272D3, 299D3 and row 272D3 XE, 299D3 XE; Tier 4 Final/Stage V); no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "482-8480",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 299D3 and 299D3 XE (row 272D3, 299D3 and row 272D3 XE, 299D3 XE; Tier 4 Final/Stage V); no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "592-5830",
+      "name": "Rubber track 450 mm, heavy duty block",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 299, series D3 and D3 XE; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "592-5829",
+      "name": "Rubber track 400 mm, heavy duty block",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 299, series D3 and D3 XE; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "584-7124",
+      "name": "Rubber track 450 mm, general duty",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 299, series D3 and D3 XE; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed together with 608-7331 in one cell (584-7124 above 608-7331); the guide does not say how they differ",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "608-7331",
+      "name": "Rubber track 450 mm, general duty",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 299, series D3 and D3 XE; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed together with 584-7124 in one cell (584-7124 above 608-7331); the guide does not say how they differ",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "561-5500",
+      "name": "Rubber track 450 mm, heavy duty bar",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 299, series D3 and D3 XE; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3551",
+      "name": "Double flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 279/289/299, series D3 and D3 XE; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3550",
+      "name": "Single flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 279/289/299, series D3 and D3 XE; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3549",
+      "name": "Triple flange roller",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 279/289/299, series D3 and D3 XE; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3552",
+      "name": "Triple flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 279/289/299, series D3 and D3 XE; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "304-1916",
+      "name": "Sprocket, standard",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 279/289/299, series D3 and D3 XE; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "601-3160",
+      "name": "Sprocket, hardened",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 279/289/299, series D3 and D3 XE; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "The manual cover and Parts Reference Guide PEDJ0859 list the same twelve prefixes; neither says what separates the prefixes of one model.",
+    "Caterpillar publishes no production years. The start year rests on the August 2019 launch report; no end year is documented.",
+    "No source names a predecessor or successor. The 2024 launch article compares the 275 and 275 XE with the 299D3 but does not call them successors.",
+    "No Caterpillar document states whether the 299D3 is still offered, so its status is undocumented.",
+    "Serial number prefixes of the 299D3 XE Land Management are not listed separately in the sources.",
+    "Maintenance parts from Parts Reference Guide PEDJ0859 are tied to all twelve prefixes. Track groups, idlers, sprockets and engine parts are listed for machine 299 or 279/289/299 without a prefix; check the fit against the machine.",
+    "The guide lists no ground engaging tools, hydraulic components, fuel system components or drivetrain parts for the 299D3, so the page shows none."
+  ],
+  "summary": "The Cat® 299D3 is a vertical-lift compact track loader with a Cat C3.8 turbo diesel rated 71 kW net; the 299D3 XE is the high-output version at 80 kW net. Caterpillar's spec sheets for both are dated August 2019. Operating weight is 5,200 kg for the 299D3 and 5,333 kg for the XE in the sheets' reference configuration. MEK Parts supplies genuine Cat parts for both, quoted by serial number prefix. The page lists maintenance, wear and repair part numbers from Parts Reference Guide PEDJ0859.",
+  "intro": "The 299D3 belongs to the D3 series that Caterpillar introduced in August 2019, according to Construction Equipment Guide. The same report states that the XE badge replaced the XHP identifier used with the 272 and 299 models. Both machines use a Cat C3.8 for U.S. EPA Tier 4 Final and EU Stage IV. The 299D3 offers 86 L/min standard flow or 121 L/min High Flow XPS; the XE reaches 150 L/min with Cat 400 Series work tools. Operation and Maintenance Manual M0091175-19 and Parts Reference Guide PEDJ0859 list four serial number prefixes for the 299D3 and eight for the 299D3 XE. Caterpillar's 2024 launch of the 275 and 275 XE compares them with the 299D3, but no source states that they replace it.",
+  "faqs": [
+    {
+      "q": "What engine does the Cat 299D3 have?",
+      "a": "The 299D3 spec sheet lists a Cat C3.8 DIT turbo diesel of 3.8 L, rated 73 kW gross and 71 kW net (ISO 9249) for the 299D3. The 299D3 XE uses the same engine at 82 kW gross and 80 kW net. Both meet U.S. EPA Tier 4 Final and EU Stage IV."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 299D3 use?",
+      "a": "Caterpillar's D3 manual M0091175-19 and Parts Reference Guide PEDJ0859 list DY9, CY9, P3R and JX3 for the 299D3, and BX9, B62, AN9, GX9, LB3, S38, R23 and XES for the 299D3 XE. They do not say what separates the prefixes of one model."
+    },
+    {
+      "q": "What is the difference between the 299D3 and the 299D3 XE?",
+      "a": "The XE has more engine and hydraulic output: 80 kW net against 71 kW, and up to 150 L/min loader flow against 121 L/min with High Flow XPS on the 299D3. Caterpillar's launch report says the XE badge replaced the earlier XHP identifier."
+    },
+    {
+      "q": "What does a Cat 299D3 weigh?",
+      "a": "Caterpillar's spec sheets give 5,200 kg for the 299D3 and 5,333 kg for the 299D3 XE. The 299D3 figure is for an enclosed cab, 400 mm tracks and a low profile bucket; the XE figure adds air conditioning and ride control."
+    },
+    {
+      "q": "Which filters does the Cat 299D3 take?",
+      "a": "Parts Reference Guide PEDJ0859 lists engine oil filter 377-6969, primary air filter 110-6326, secondary air filter 110-6331 and fuel filter 541-6956 for the prefixes of the 299D3 and 299D3 XE, each every 500 service hours. The hydraulic oil filter is 421-5479, every 1000 service hours."
+    }
+  ],
+  "seo": {
+    "title": "Cat 299D3 and 299D3 XE: Specs, Serial Prefixes, Parts",
+    "description": "Cat 299D3 and 299D3 XE compact track loaders: Cat C3.8 engine, key figures and serial number prefixes by model. Genuine Cat parts quoted by MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

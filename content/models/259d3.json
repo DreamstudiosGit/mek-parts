@@ -1,0 +1,1320 @@
+{
+  "slug": "259d3",
+  "family": "cat-259",
+  "machineType": "compact-loaders",
+  "designation": "259D3",
+  "fullName": "Cat 259D3 Compact Track Loader",
+  "generation": "D3 Series",
+  "order": 30,
+  "aliases": [
+    "259 D3",
+    "CAT 259D3",
+    "259D3 CTL",
+    "Cat 259D3 track loader",
+    "Caterpillar 259D3"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2019,
+    "to": 2023,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "The 259D3 appears in a trade report of 25 August 2019 on the D3 Series launch. A trade report of 8 October 2023 states that the Cat 255 replaces the 259D3, so 2023 is the successor's launch year, not a Caterpillar statement.",
+    "sources": [
+      {
+        "title": "Video: Caterpillar rolls out new D3 Series compact loaders (25 August 2019)",
+        "publisher": "HeavyQuip Magazine",
+        "url": "https://www.heavyquipmag.com/2019/08/25/video-caterpillar-rolls-out-new-d3-series-compact-loaders/",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Caterpillar introduces new compact track loaders (8 October 2023)",
+        "publisher": "ARA news",
+        "url": "https://news.ararental.org/caterpillar-introduces-new-compact-track-loaders",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": {
+    "designation": "255",
+    "slug": null
+  },
+  "variants": [
+    {
+      "name": "High flow hydraulics",
+      "text": "Optional high flow hydraulic system with a maximum loader flow of 112 L/min, against 76 L/min for standard flow; loader pressure is 23 000 kPa in both.",
+      "region": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "400 mm tracks",
+      "text": "Caterpillar lists ground pressure and vehicle width for 320 mm and 400 mm tracks; the 400 mm tracks give 1755 mm vehicle width and 34.0 kPa ground pressure.",
+      "region": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C3.3B DIT (Turbo)",
+      "engineSlug": null,
+      "power": "54.6 kW (73.2 hp) net, SAE J1349:2011; 55.4 kW gross",
+      "displacement": "3.3 L (203 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage V",
+      "appliesTo": "Large specalog AEHQ8269-03 (Am North, EU, APD, ANZP, HRC)",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C3.3B DIT (turbo)",
+      "engineSlug": null,
+      "power": "53.8 kW (72.1 hp) net, SAE 1349; 54.2 kW for MAR-1/China engine",
+      "displacement": "3.3 L (203 in³)",
+      "emissions": "Brazil MAR-1 and China Nonroad Stage III engine: equivalent to U.S. EPA Tier 4 Interim",
+      "appliesTo": "Small specalog AEHQ8219 (S Am, AME, CIS, APD-LRC)",
+      "source": {
+        "title": "Small Specalog for Cat 259D3 Compact Track Loader, AEHQ8219-00 (07-2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "CW9",
+      "appliesTo": "259D3",
+      "engine": null,
+      "note": "Listed for 259D3 in the guide's planned maintenance table; no serial range is given",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide, PEDJ0859 (October 2021), model and prefix table",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MC9",
+      "appliesTo": "259D3",
+      "engine": null,
+      "note": "MC9 1-UP; manual M0091175 (D3-Series). Not listed in the Parts Reference Guide PEDJ0859",
+      "source": {
+        "title": "Operation and Maintenance Manual M0091175, cover: 259D3 prefixes CW9, MC9, TLS, TE9 (revision 19, August 2026)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TLS",
+      "appliesTo": "259D3",
+      "engine": null,
+      "note": "TLS 1-UP; manual M0091175 (D3-Series). Not listed in the Parts Reference Guide PEDJ0859",
+      "source": {
+        "title": "Operation and Maintenance Manual M0091175, cover: 259D3 prefixes CW9, MC9, TLS, TE9 (revision 19, August 2026)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/M0091175EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TE9",
+      "appliesTo": "259D3",
+      "engine": null,
+      "note": "Listed for 259D3 in the guide's planned maintenance table; no serial range is given",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide, PEDJ0859 (October 2021), model and prefix table",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "4076 kg (8,987 lb)",
+      "si": 4076,
+      "appliesTo": "320 mm tracks, 1730 mm low profile bucket, OROPS, two speed, standard flow",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "54.6 kW (73.2 hp), SAE J1349:2011",
+      "si": 54.6,
+      "appliesTo": "Cat C3.3B DIT, AEHQ8269-03",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "55.1 kW (73.9 hp), ISO 9249:2007",
+      "si": 55.1,
+      "appliesTo": "Cat C3.3B DIT, AEHQ8269-03",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "55.4 kW (74.3 hp), SAE J1995:2014",
+      "si": 55.4,
+      "appliesTo": "Cat C3.3B DIT",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "3.3 L (203 in³)",
+      "si": 3.3,
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "915 kg (2,010 lb)",
+      "si": 0.915,
+      "appliesTo": "Rated operating capacity at 35% tipping load",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "1305 kg (2,870 lb)",
+      "si": 1.305,
+      "appliesTo": "Rated operating capacity at 50% tipping load",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "2610 kg (5,745 lb)",
+      "si": 2610,
+      "appliesTo": "320 mm tracks, 1730 mm low profile bucket, OROPS, two speed, standard flow",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "13.7 km/h (8.5 mph)",
+      "si": 13.7,
+      "appliesTo": "Two speed, forward or reverse",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "76 L/min (20 gal/min)",
+      "si": 76,
+      "appliesTo": "Standard flow loader hydraulics",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "112 L/min (30 gal/min)",
+      "si": 112,
+      "appliesTo": "High flow loader hydraulics, maximum",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "23 000 kPa (3,336 psi)",
+      "si": 23000,
+      "appliesTo": "Loader hydraulic pressure",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "94 L (24.8 gal)",
+      "si": 94,
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "50 L (13.2 gal)",
+      "si": 50,
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "94 mm (3.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "120 mm (4.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Peak torque at 1,600 rpm, SAE J1995",
+      "value": "265 N·m (195 lbf-ft)",
+      "appliesTo": "Cat C3.3B DIT, AEHQ8219",
+      "source": {
+        "title": "Small Specalog for Cat 259D3 Compact Track Loader, AEHQ8219-00 (07-2019)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Rated operating capacity with optional counterweight",
+      "value": "1390 kg (3,060 lb)",
+      "appliesTo": "At 50% tipping load",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force, tilt cylinder",
+      "value": "2252 kg (4,965 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Lift linkage",
+      "value": "Vertical lift",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Travel speed, one speed",
+      "value": "9.5 km/h (5.9 mph)",
+      "appliesTo": "Forward or reverse",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure",
+      "value": "41.8 kPa (6.1 psi)",
+      "appliesTo": "320 mm (12.6 in) tracks",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure",
+      "value": "34.0 kPa (4.9 psi)",
+      "appliesTo": "400 mm (15.7 in) tracks",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground contact area",
+      "value": "0.96 m² (1,483 in²)",
+      "appliesTo": "320 mm (12.6 in) tracks",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground contact area",
+      "value": "1.19 m² (1,848 in²)",
+      "appliesTo": "400 mm (15.7 in) tracks",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Length of track on ground",
+      "value": "1499 mm (59.0 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Height to top of cab",
+      "value": "2111 mm (83.1 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum overall height",
+      "value": "3915 mm (154.1 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Bucket pin height at maximum lift",
+      "value": "3075 mm (121.0 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Vehicle width",
+      "value": "1676 mm (66.0 in)",
+      "appliesTo": "320 mm (12.6 in) tracks",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Vehicle width",
+      "value": "1755 mm (69.0 in)",
+      "appliesTo": "400 mm (15.7 in) tracks",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Ground clearance",
+      "value": "226 mm (8.9 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "14 L (3.7 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "11 L (3.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "39 L (10.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Sound pressure level inside cab",
+      "value": "83 dB(A)",
+      "appliesTo": "ISO 6396:2008",
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "ROPS / FOPS",
+      "value": "ISO 3471:2008 / ISO 3449:2005 Level I",
+      "appliesTo": null,
+      "source": {
+        "title": "259D3 specifications in Large Specalog AEHQ8269-03 (09-2021) for 239D3 to 299D3 XE Compact Track Loaders",
+        "publisher": "Caterpillar specalog, hosted by Zeppelin",
+        "url": "https://www.zeppelin.cz/fileadmin/helios_files/JPG/ToM/SSL/239D3_249D3_259D3_279D3_289D3_299D3_299D3_XE_AEHQ8269-03_Large_Specalog_EN.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "350-9510",
+      "name": "Final drive oil, Cat Syn GO (1 L)",
+      "position": "Final drive oil",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 250 and every 500 service hours",
+      "quantity": "2",
+      "scope": "259D3 prefixes CW9 and TE9",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": "Printed in both the Initial 250 Hours and the 500 Hours final drive oil columns; quantity 2 (1 L)",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "377-6969",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6326",
+      "name": "Engine air filter element, primary",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6331",
+      "name": "Engine air filter element, secondary",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "541-6956",
+      "name": "Fuel filter element",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9; printed for in-line and primary element",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": "One number printed across the in-line and primary element columns",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Grease cartridge, Cat Prime Application Grease (390 g)",
+      "position": "Machine lubrication grease",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": "Listed under Lubricate Machine; the guide's grease table gives 452-6006 as the 390 g cartridge of Cat Prime Application Grease.",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-2829",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "265-6619",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9; closed cab machines only",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "265-6618",
+      "name": "Cab recirculating air filter element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9; closed cab machines only",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "198-8354",
+      "name": "A/C compressor belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9; closed cab machines only",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": "Printed in the cabin air column, A/C compressor belt",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5L-3979",
+      "name": "Engine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-5479",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4F-4097",
+      "name": "Hydraulic filter housing seal",
+      "position": "Hydraulic oil filter",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": "2",
+      "scope": "259D3 prefixes CW9 and TE9",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": "Printed as Seal (Housing), quantity 2",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "117-8804",
+      "name": "Hydraulic filter plug seal",
+      "position": "Hydraulic oil filter",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": "Printed as Seal (Plug)",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-1888",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "259D3 prefixes CW9 and TE9",
+      "prefixes": [
+        "CW9",
+        "TE9"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "385-5044",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259D3 in the Tier 4 Final and Stage 5 rows; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-9953",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259D3 in the Tier 4 Final and Stage 5 rows; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "387-9903",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259D3 in the Tier 4 Final and Stage 5 rows; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "436-1920",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259D3 in the Tier 4 Final and Stage 5 rows; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "592-5445",
+      "name": "Rubber track 320 mm, heavy duty block",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "592-5827",
+      "name": "Rubber track 400 mm, heavy duty block",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "561-5498",
+      "name": "Rubber track 400 mm, heavy duty bar",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "584-7121",
+      "name": "Rubber track 320 mm, general duty",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed together with 608-7327 in one cell (584-7121 above 608-7327); the guide does not say how they differ",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "608-7327",
+      "name": "Rubber track 320 mm, general duty",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed together with 584-7121 in one cell (584-7121 above 608-7327); the guide does not say how they differ",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "593-2029",
+      "name": "Rubber track 400 mm, general duty",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed together with 608-7328 in one cell (593-2029 above 608-7328); the guide does not say how they differ",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "608-7328",
+      "name": "Rubber track 400 mm, general duty",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed together with 593-2029 in one cell (593-2029 above 608-7328); the guide does not say how they differ",
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3551",
+      "name": "Double flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3550",
+      "name": "Single flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3549",
+      "name": "Triple flange roller",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3552",
+      "name": "Triple flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "304-1870",
+      "name": "Sprocket, standard",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "601-3153",
+      "name": "Sprocket, hardened",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 259, series D3; no serial prefix given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D3 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEDJ0859, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211022-fbb27-6c0ba",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar's two 259D3 specalogs differ on net power: AEHQ8219 of July 2019 lists 53.8 kW (SAE 1349), AEHQ8269-03 of September 2021 lists 54.6 kW (SAE J1349:2011). Both sheets give the same operating weight.",
+    "Prefixes MC9 and TLS appear on the cover of the D3-Series Operation and Maintenance Manual but not in the Parts Reference Guide, so no part number is tied to them. No document gives serial ranges or says how CW9, MC9, TLS and TE9 differ.",
+    "No source states which 259 model the 259D3 followed, so no predecessor is named. The 259D3 sheets carry no list of changes against the 259D.",
+    "Caterpillar does not publish production years. Both years rest on trade reports, and the end year is the launch year of the 255.",
+    "Maintenance parts in Parts Reference Guide PEDJ0859 are tied to CW9 and TE9. Track groups, sprockets, idlers and the starting motor, alternator, water pump and turbocharger are listed for the 259D3 or machine 259 without a prefix; check the fit against the machine.",
+    "The guide lists no ground engaging tools, hydraulic components, fuel system components or drivetrain parts for the 259D3, so the page shows none."
+  ],
+  "summary": "The Cat® 259D3 is a vertical lift compact track loader of the D3 Series, reported at launch in August 2019. It has a Cat C3.3B DIT turbo engine rated 54.6 kW net and weighs 4076 kg. A trade report of 2023 states that the Cat 255 replaces it. MEK Parts supplies genuine Cat parts for the 259D3, identified by serial number prefix (CW9, MC9, TLS or TE9). The page lists maintenance, wear and repair part numbers from Caterpillar's Parts Reference Guide PEDJ0859.",
+  "intro": "The Cat® 259D3 is the mid-size vertical lift model among the compact track loaders of Caterpillar's D3 Series, announced in August 2019 together with the 239D3, 249D3, 279D3, 289D3 and 299D3. Caterpillar's specalog AEHQ8269-03 of September 2021 lists a Cat C3.3B DIT turbo engine rated 54.6 kW (73.2 hp) net and 55.4 kW gross, an operating weight of 4076 kg, a rated operating capacity of 915 kg at 35 percent and 1305 kg at 50 percent of tipping load, and a 94 L fuel tank. Loader hydraulics deliver 76 L/min, or 112 L/min with the high flow option. The Parts Reference Guide PEDJ0859 lists the serial number prefixes CW9 and TE9 for the 259D3; the cover of the Operation and Maintenance Manual M0091175 also lists MC9 and TLS. A trade report of October 2023 states that the Cat 255 replaces the 259D3. Caterpillar's sheets do not state which 259 model preceded it.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 259D3?",
+      "a": "Caterpillar's specalog lists a Cat C3.3B DIT turbo engine with 3.3 L displacement, rated 54.6 kW (73.2 hp) net per SAE J1349:2011 and 55.4 kW gross. The specalog says it meets U.S. EPA Tier 4 Final and EU Stage V."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 259D3 have?",
+      "a": "Caterpillar's Parts Reference Guide PEDJ0859 lists CW9 and TE9 for the 259D3. The cover of Operation and Maintenance Manual M0091175 lists CW9, MC9, TLS and TE9, each as 1-UP. No document says what separates them."
+    },
+    {
+      "q": "How much does a Cat 259D3 weigh and what can it lift?",
+      "a": "The specalog gives an operating weight of 4076 kg with 320 mm tracks. Rated operating capacity is 915 kg at 35 percent and 1305 kg at 50 percent of tipping load; tipping load is 2610 kg."
+    },
+    {
+      "q": "What replaced the Cat 259D3?",
+      "a": "A trade report of 8 October 2023 states that the Cat 255 replaces the 259D3. Caterpillar's own spec sheets for the 259D3 do not name a successor."
+    },
+    {
+      "q": "Which filters does the Cat 259D3 take?",
+      "a": "Parts Reference Guide PEDJ0859 lists engine oil filter 377-6969, primary air filter 110-6326, secondary air filter 110-6331 and fuel filter 541-6956 for prefixes CW9 and TE9, each every 500 service hours. The hydraulic oil filter is 421-5479, every 1000 service hours."
+    }
+  ],
+  "seo": {
+    "title": "Cat 259D3 Compact Track Loader: Specs, Prefixes",
+    "description": "Cat 259D3 compact track loader: Cat C3.3B engine, 4076 kg, hydraulics and serial number prefixes CW9, MC9, TLS, TE9. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

@@ -12,6 +12,8 @@
     "typecheck": "tsc --noEmit",
     "validate:content": "node scripts/validate-content.ts",
     "check:site": "node scripts/check-site.mjs",
+    "market:trade": "node scripts/market/fetch-comext.mjs",
+    "market:indicators": "node scripts/market/fetch-eurostat.mjs",
     "indexnow": "node scripts/indexnow.mjs",
     "render:video": "node scripts/render-hero-video.mjs"
   },

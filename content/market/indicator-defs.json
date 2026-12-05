@@ -1,0 +1,113 @@
+{
+  "note": "Indicators read from the Eurostat dissemination API by scripts/market/fetch-eurostat.mjs. `params` are passed to the API as they are; `geo` and the start year are added by the script.",
+  "indicators": [
+    {
+      "id": "construction-production",
+      "dataset": "sts_copr_a",
+      "params": { "indic_bt": "PRD", "nace_r2": "F", "s_adj": "CA", "unit": "I21" },
+      "label": "Production in construction",
+      "unit": "Index, 2021 = 100",
+      "decimals": 1,
+      "definition": "Volume index of production in construction (NACE Rev. 2 section F), calendar adjusted, 2021 = 100."
+    },
+    {
+      "id": "construction-production-buildings",
+      "dataset": "sts_copr_a",
+      "params": { "indic_bt": "PRD", "nace_r2": "F41", "s_adj": "CA", "unit": "I21" },
+      "label": "Production in construction of buildings",
+      "unit": "Index, 2021 = 100",
+      "decimals": 1,
+      "definition": "Volume index of production in the construction of buildings (NACE Rev. 2 division F41), calendar adjusted, 2021 = 100."
+    },
+    {
+      "id": "construction-production-civil",
+      "dataset": "sts_copr_a",
+      "params": { "indic_bt": "PRD", "nace_r2": "F42", "s_adj": "CA", "unit": "I21" },
+      "label": "Production in civil engineering",
+      "unit": "Index, 2021 = 100",
+      "decimals": 1,
+      "definition": "Volume index of production in civil engineering (NACE Rev. 2 division F42), calendar adjusted, 2021 = 100."
+    },
+    {
+      "id": "construction-gva",
+      "dataset": "nama_10_a10",
+      "params": { "na_item": "B1G", "nace_r2": "F", "unit": "CP_MEUR" },
+      "label": "Gross value added of construction",
+      "unit": "EUR million, current prices",
+      "decimals": 0,
+      "definition": "Gross value added of construction (NACE Rev. 2 section F) in the national accounts, current prices."
+    },
+    {
+      "id": "construction-gva-share",
+      "dataset": "nama_10_a10",
+      "params": { "na_item": "B1G", "nace_r2": "F", "unit": "PC_TOT" },
+      "label": "Construction share of total gross value added",
+      "unit": "% of total gross value added",
+      "decimals": 1,
+      "definition": "Gross value added of construction as a percentage of the gross value added of all activities, current prices."
+    },
+    {
+      "id": "construction-gva-volume",
+      "dataset": "nama_10_a10",
+      "params": { "na_item": "B1G", "nace_r2": "F", "unit": "CLV_I20" },
+      "label": "Gross value added of construction, volume",
+      "unit": "Chain-linked volume index, 2020 = 100",
+      "decimals": 1,
+      "definition": "Gross value added of construction in chain-linked volumes, index 2020 = 100 (price changes removed)."
+    },
+    {
+      "id": "gfcf-dwellings",
+      "dataset": "nama_10_an6",
+      "params": { "asset10": "N111G", "unit": "CP_MEUR" },
+      "label": "Gross fixed capital formation: dwellings",
+      "unit": "EUR million, current prices",
+      "decimals": 0,
+      "definition": "Gross fixed capital formation in dwellings, total economy, current prices."
+    },
+    {
+      "id": "gfcf-other-structures",
+      "dataset": "nama_10_an6",
+      "params": { "asset10": "N112G", "unit": "CP_MEUR" },
+      "label": "Gross fixed capital formation: other buildings and structures",
+      "unit": "EUR million, current prices",
+      "decimals": 0,
+      "definition": "Gross fixed capital formation in other buildings and structures (non-residential buildings and civil engineering works), total economy, current prices."
+    },
+    {
+      "id": "construction-employment",
+      "dataset": "nama_10_a10_e",
+      "params": { "na_item": "EMP_DC", "nace_r2": "F", "unit": "THS_PER" },
+      "label": "Employment in construction",
+      "unit": "Thousand persons",
+      "decimals": 1,
+      "definition": "Total employment in construction (NACE Rev. 2 section F), domestic concept, national accounts."
+    },
+    {
+      "id": "building-permits-dwellings",
+      "dataset": "sts_cobp_a",
+      "params": { "indic_bt": "BPRM_DW", "cpa2_1": "CPA_F41001_X_410014", "s_adj": "NSA", "unit": "THS" },
+      "label": "Building permits: dwellings",
+      "unit": "Thousand dwellings",
+      "decimals": 1,
+      "definition": "Number of dwellings in residential buildings (except residences for communities) for which a building permit was granted."
+    },
+    {
+      "id": "mining-gva",
+      "dataset": "nama_10_a64",
+      "params": { "na_item": "B1G", "nace_r2": "B", "unit": "CP_MEUR" },
+      "label": "Gross value added of mining and quarrying",
+      "unit": "EUR million, current prices",
+      "decimals": 0,
+      "definition": "Gross value added of mining and quarrying (NACE Rev. 2 section B) in the national accounts, current prices."
+    },
+    {
+      "id": "mining-production",
+      "dataset": "sts_inpr_a",
+      "params": { "indic_bt": "PRD", "nace_r2": "B", "s_adj": "CA", "unit": "I21" },
+      "label": "Production in mining and quarrying",
+      "unit": "Index, 2021 = 100",
+      "decimals": 1,
+      "definition": "Volume index of production in mining and quarrying (NACE Rev. 2 section B), calendar adjusted, 2021 = 100."
+    }
+  ]
+}

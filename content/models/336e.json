@@ -223,6 +223,66 @@
         "url": "https://www.gawest.com/assets/uploads/CAT-336E.pdf",
         "accessed": "2026-12"
       }
+    },
+    {
+      "prefix": "GNY",
+      "appliesTo": "336E",
+      "engine": null,
+      "note": "Listed under the 336E heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, p. 438",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "HDW",
+      "appliesTo": "336E",
+      "engine": null,
+      "note": "Listed under the 336E heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, p. 439",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JEA",
+      "appliesTo": "336E",
+      "engine": null,
+      "note": "Listed under the 336E heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, p. 439",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RZA",
+      "appliesTo": "336E",
+      "engine": null,
+      "note": "Listed under the 336E heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 439–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "SSL",
+      "appliesTo": "336E",
+      "engine": null,
+      "note": "Listed under the 336E heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, p. 440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
     }
   ],
   "keyFigures": [
@@ -713,14 +773,802 @@
       }
     }
   ],
-  "parts": [],
+  "parts": [
+    {
+      "number": "367-5696",
+      "name": "Hydraulic kit, control group, tool control, joystick, one or two pump flow",
+      "position": "Attachment hydraulic kit, control group",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336E prefixes JRJ, FJH, YEP, BZY, YCE",
+      "prefixes": [
+        "JRJ",
+        "FJH",
+        "YEP",
+        "BZY",
+        "YCE"
+      ],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part. Serial limits as printed: JRJ00000-00210, FJH00000-00344, YEP00000-00294, BZY00000-01204, YCE00000-00317",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "367-6330",
+      "name": "Hydraulic kit, control group, medium pressure (rotate), joystick",
+      "position": "Attachment hydraulic kit, control group",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336E prefixes JRJ, FJH, YEP, BZY, YCE",
+      "prefixes": [
+        "JRJ",
+        "FJH",
+        "YEP",
+        "BZY",
+        "YCE"
+      ],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part. Serial limits as printed: JRJ00000-00210, FJH00000-00344, YEP00000-00294, BZY00000-01204, YCE00000-00317",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-1147",
+      "name": "Hydraulic kit, control group, tool control, joystick, one or two pump flow",
+      "position": "Attachment hydraulic kit, control group",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336E prefixes TEG, BMH, JRJ, FJH, YEP, BZY, YCE, DPX",
+      "prefixes": [
+        "TEG",
+        "BMH",
+        "JRJ",
+        "FJH",
+        "YEP",
+        "BZY",
+        "YCE",
+        "DPX"
+      ],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part. Serial limits as printed: TEG, BMH and later serials of the other prefixes",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "362-5256",
+      "name": "Hydraulic kit, boom lines, high pressure, reach",
+      "position": "Attachment hydraulic kit, boom lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 336E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "369-5227",
+      "name": "Hydraulic kit, boom lines, medium pressure, reach",
+      "position": "Attachment hydraulic kit, boom lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 336E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "369-5226",
+      "name": "Hydraulic kit, stick lines, high pressure, 3.9 m",
+      "position": "Attachment hydraulic kit, stick lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 336E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "362-5261",
+      "name": "Hydraulic kit, stick lines, high pressure, 3.2 m",
+      "position": "Attachment hydraulic kit, stick lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 336E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "582-7934",
+      "name": "Hydraulic kit, drain line, for mulchers, any boom and stick",
+      "position": "Attachment hydraulic kit, drain line",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 336E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "343-8342",
+      "name": "Hydraulic kit, coupler, partial CPG/CW, boom and stick lines",
+      "position": "Attachment hydraulic kit, coupler",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "336E prefixes BZY, CMR, GTJ, KED, TEG",
+      "prefixes": [
+        "BZY",
+        "CMR",
+        "GTJ",
+        "KED",
+        "TEG"
+      ],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part. Serial limits as printed: BZY02537 and up, CMR00236, GTJ00149, KED00261, TEG00192 and up",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BMH, BZY, CMR, DPX, FJH, GNY, GTJ, HDW, JEA, JRJ, KED, RZA, SSL, TEG, TMZ, YCE and YEP",
+      "prefixes": [
+        "BMH",
+        "BZY",
+        "CMR",
+        "DPX",
+        "FJH",
+        "GNY",
+        "GTJ",
+        "HDW",
+        "JEA",
+        "JRJ",
+        "KED",
+        "RZA",
+        "SSL",
+        "TEG",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": "The guide lists 244-4484 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "196-6581",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes CMR, GTJ, KED and TEG",
+      "prefixes": [
+        "CMR",
+        "GTJ",
+        "KED",
+        "TEG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0749",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "336E section, engine prefixes MME and MYE",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists 416-1225 as the Ultra High Efficiency option. Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1643",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BMH, BZY, CMR, DPX, FJH, GNY, GTJ, HDW, JEA, JRJ, KED, RZA, SSL, TEG, TMZ, YCE and YEP",
+      "prefixes": [
+        "BMH",
+        "BZY",
+        "CMR",
+        "DPX",
+        "FJH",
+        "GNY",
+        "GTJ",
+        "HDW",
+        "JEA",
+        "JRJ",
+        "KED",
+        "RZA",
+        "SSL",
+        "TEG",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "438-5386",
+      "name": "Fuel/water separator element (Ultra High Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes FJH and JRJ",
+      "prefixes": [
+        "FJH",
+        "JRJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1339",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BMH, BZY, CMR, DPX, GNY, GTJ, HDW, JEA, KED, RZA, SSL, TEG, TMZ, YCE and YEP",
+      "prefixes": [
+        "BMH",
+        "BZY",
+        "CMR",
+        "DPX",
+        "GNY",
+        "GTJ",
+        "HDW",
+        "JEA",
+        "KED",
+        "RZA",
+        "SSL",
+        "TEG",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": "The guide lists 220-0453 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "220-0453",
+      "name": "Engine air filter, primary element (Ultra High Efficiency)",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BMH, BZY, CMR, DPX, GNY, GTJ, HDW, JEA, KED, RZA, SSL, TEG, TMZ, YCE and YEP",
+      "prefixes": [
+        "BMH",
+        "BZY",
+        "CMR",
+        "DPX",
+        "GNY",
+        "GTJ",
+        "HDW",
+        "JEA",
+        "KED",
+        "RZA",
+        "SSL",
+        "TEG",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1404",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BMH, BZY, CMR, DPX, GNY, GTJ, HDW, JEA, KED, RZA, SSL, TEG, TMZ, YCE and YEP",
+      "prefixes": [
+        "BMH",
+        "BZY",
+        "CMR",
+        "DPX",
+        "GNY",
+        "GTJ",
+        "HDW",
+        "JEA",
+        "KED",
+        "RZA",
+        "SSL",
+        "TEG",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "188-4142",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BMH, BZY, CMR, DPX, FJH, GNY, GTJ, HDW, JEA, JRJ, KED, RZA, SSL, TEG, TMZ, YCE and YEP",
+      "prefixes": [
+        "BMH",
+        "BZY",
+        "CMR",
+        "DPX",
+        "FJH",
+        "GNY",
+        "GTJ",
+        "HDW",
+        "JEA",
+        "JRJ",
+        "KED",
+        "RZA",
+        "SSL",
+        "TEG",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5I-8670",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BMH, BZY, CMR, DPX, FJH, GNY, GTJ, HDW, JEA, JRJ, KED, RZA, SSL, TEG, TMZ, YCE and YEP",
+      "prefixes": [
+        "BMH",
+        "BZY",
+        "CMR",
+        "DPX",
+        "FJH",
+        "GNY",
+        "GTJ",
+        "HDW",
+        "JEA",
+        "JRJ",
+        "KED",
+        "RZA",
+        "SSL",
+        "TEG",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "179-9806",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BMH, BZY, CMR, DPX, FJH, GNY, GTJ, HDW, JEA, JRJ, KED, RZA, SSL, TEG, TMZ, YCE and YEP",
+      "prefixes": [
+        "BMH",
+        "BZY",
+        "CMR",
+        "DPX",
+        "FJH",
+        "GNY",
+        "GTJ",
+        "HDW",
+        "JEA",
+        "JRJ",
+        "KED",
+        "RZA",
+        "SSL",
+        "TEG",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": "The guide describes this filter as 'Hydraulic - UHE' but prints the number in the Advanced column, with 126-2131 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "250-0728",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BZY, FJH, JRJ, TMZ, YCE and YEP",
+      "prefixes": [
+        "BZY",
+        "FJH",
+        "JRJ",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-2849",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BZY, TMZ, YCE and YEP",
+      "prefixes": [
+        "BZY",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "289-7789",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes CMR, GTJ, KED and TEG",
+      "prefixes": [
+        "CMR",
+        "GTJ",
+        "KED",
+        "TEG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "126-1813",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes FJH and JRJ",
+      "prefixes": [
+        "FJH",
+        "JRJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "093-7521",
+      "name": "Oil filter",
+      "position": "Oil filter (system not named)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BMH, BZY, CMR, DPX, FJH, GNY, GTJ, HDW, JEA, JRJ, KED, RZA, SSL, TEG, TMZ, YCE and YEP",
+      "prefixes": [
+        "BMH",
+        "BZY",
+        "CMR",
+        "DPX",
+        "FJH",
+        "GNY",
+        "GTJ",
+        "HDW",
+        "JEA",
+        "JRJ",
+        "KED",
+        "RZA",
+        "SSL",
+        "TEG",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": "The guide describes this filter only as 'Oil'; it does not name the system.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "363-9402",
+      "name": "Filter",
+      "position": "Filter (system not named)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BMH, BZY, CMR, DPX, FJH, GNY, GTJ, HDW, JEA, JRJ, KED, RZA, SSL, TEG, TMZ, YCE and YEP",
+      "prefixes": [
+        "BMH",
+        "BZY",
+        "CMR",
+        "DPX",
+        "FJH",
+        "GNY",
+        "GTJ",
+        "HDW",
+        "JEA",
+        "JRJ",
+        "KED",
+        "RZA",
+        "SSL",
+        "TEG",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": "The guide describes this part only as 'Filter'; it does not name the system.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "327-6618",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "336E prefixes BMH, BZY, CMR, DPX, GNY, GTJ, HDW, JEA, KED, RZA, SSL, TEG, TMZ, YCE and YEP",
+      "prefixes": [
+        "BMH",
+        "BZY",
+        "CMR",
+        "DPX",
+        "GNY",
+        "GTJ",
+        "HDW",
+        "JEA",
+        "KED",
+        "RZA",
+        "SSL",
+        "TEG",
+        "TMZ",
+        "YCE",
+        "YEP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 336E, pp. 437–440",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
-    "No part numbers are listed for this generation, because no Caterpillar Parts Reference Guide for the 336E is available.",
+    "Caterpillar's list of Parts Reference Guides had no guide for the 336E in November 2026. The filters listed come from the 2015 filter guide, which gives no service intervals and shows what was current in 2015; later replacements are not in it.",
+    "The nine hydraulic kit entries come from Caterpillar's specification sheet GEJQ9315-02 (2022). They are retrofit kits for adding attachment hydraulics, not service parts. No undercarriage, ground engaging tools, pumps or engine parts are documented.",
+    "Five prefixes (GNY, HDW, JEA, RZA, SSL) come only from the 336E heading of the 2015 filter guide, which names no arrangement for them.",
     "No production years are given: Caterpillar does not publish them, and none of the publications used here dates the 336E.",
-    "The 336E H hybrid version is not described here, because none of the publications used documents it.",
+    "The 336E H hybrid version is not described here; no publication cited documents it.",
     "Weights and working ranges come from the 336E L specalog; values for the 336E and 336E LN are not given."
   ],
-  "summary": "The Cat® 336E is the E Series 36-tonne class hydraulic excavator, documented by a Caterpillar specalog of April 2013. It is powered by a Cat C9.3 ACERT rated 224 kW (300 hp) net and meeting U.S. EPA Tier 4 Interim. It was sold as 336E, 336E L and 336E LN under twelve serial prefixes. MEK Parts supplies genuine Cat parts for the 336E on request.",
+  "summary": "The Cat® 336E is the E Series 36-tonne class hydraulic excavator, documented by a Caterpillar specalog of April 2013. It is powered by a Cat C9.3 ACERT rated 224 kW (300 hp) net and meeting U.S. EPA Tier 4 Interim. It was sold as 336E, 336E L and 336E LN under the twelve serial number prefixes of its manual. The page lists filters from Caterpillar's 2015 filter guide and attachment hydraulic kits. MEK Parts supplies genuine Cat parts for the 336E on request.",
   "intro": "Caterpillar's 336E L specalog calls the 336E the first model of the new E Series. It followed the D Series 336D and has a 9.3 L C9.3 ACERT engine and Clean Emissions Module for U.S. EPA Tier 4 Interim, rated 224 kW (300 hp) net. Caterpillar states that the 336E has 11% more horsepower, moves 5% more material and burns 2% less fuel than the D Series machine. Hydraulic changes include a new one-piece main control valve, an electric boom regeneration valve and an electric swing priority valve; total main pump flow is 578 L/min. The specalog lists 36 100 to 39 100 kg operating weight. Operation and Maintenance Manual SEBU8559-16 covers twelve prefixes across 336E, 336E L and 336E LN. The 336F followed with a C9.3 engine for U.S. EPA Tier 4 Final.",
   "faqs": [
     {
@@ -729,7 +1577,7 @@
     },
     {
       "q": "Which serial number prefixes does the 336E have?",
-      "a": "Operation and Maintenance Manual SEBU8559-16 lists CMR, TEG and KED for the 336E, TMZ for the 336E LN, and GTJ, BZY, YEP, YCE, FJH, JRJ, BMH and DPX for the 336E L."
+      "a": "Operation and Maintenance Manual SEBU8559-16 lists CMR, TEG and KED for the 336E, TMZ for the 336E LN, and GTJ, BZY, YEP, YCE, FJH, JRJ, BMH and DPX for the 336E L. Caterpillar's 2015 filter guide adds GNY, HDW, JEA, RZA and SSL under its 336E heading without naming the arrangement."
     },
     {
       "q": "What changed from the 336D to the 336E?",
@@ -737,7 +1585,7 @@
     },
     {
       "q": "Which filters fit a Cat 336E?",
-      "a": "This page lists no filter numbers for the 336E, because no Caterpillar Parts Reference Guide for it is available. Send the full serial number with a quote request so that the correct filter numbers can be confirmed."
+      "a": "Caterpillar's 2015 filter guide lists, for example, engine oil filter 1R-1808, fuel/water separator element 326-1643, primary air filter 142-1339, secondary air filter 142-1404 and hydraulic oil filter 179-9806, by serial number prefix; the page shows which prefixes. The guide gives no service intervals, and later replacements are not in it. Send the full serial number with a quote request so that the number can be confirmed."
     },
     {
       "q": "Can MEK Parts supply genuine Cat parts for a 336E?",
@@ -746,7 +1594,7 @@
   ],
   "seo": {
     "title": "Cat 336E Excavator: Specs, Engine, Serial Prefixes",
-    "description": "Cat 336E, 336E L and 336E LN: C9.3 ACERT engine, specifications and all twelve serial prefixes. Request a quote for genuine Cat parts from MEK Parts."
+    "description": "Cat 336E, 336E L and 336E LN: C9.3 ACERT engine, specifications and serial number prefixes. Request a quote for genuine Cat parts from MEK Parts."
   },
   "lastReviewed": "2026-12"
 }

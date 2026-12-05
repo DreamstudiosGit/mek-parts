@@ -240,6 +240,30 @@
         "url": "https://catpublications.com/previews/SEBP2876.pdf",
         "accessed": "2026-12"
       }
+    },
+    {
+      "prefix": "9EB",
+      "appliesTo": "D8R",
+      "engine": null,
+      "note": "Caterpillar's 2015 filter guide lists 9EB under both the D8N and the D8R heading; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, p. 832",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AKA",
+      "appliesTo": "D8R II",
+      "engine": null,
+      "note": "Listed under the D8R II heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
     }
   ],
   "keyFigures": [
@@ -2225,20 +2249,1191 @@
         "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201222-443e7-1fb52",
         "accessed": "2026-12"
       }
+    },
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefixes 6YZ, 7XM and 9EM; also engine prefixes 41Z, BET, TXC, TXG and TXJ",
+      "prefixes": [
+        "6YZ",
+        "7XM",
+        "9EM"
+      ],
+      "supersession": [],
+      "note": "The guide lists 244-4484 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefix AKA; also engine prefix BET",
+      "prefixes": [
+        "AKA"
+      ],
+      "supersession": [],
+      "note": "The guide lists 244-4484 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0716",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R section, engine prefixes 41Z, BET, LHX, TXC, TXG and TXJ",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists 1R-1808 as the Advanced Efficiency option and 244-4484 as the Ultra High Efficiency option. Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0716",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II section, engine prefix BET",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists 1R-1808 as the Advanced Efficiency option and 244-4484 as the Ultra High Efficiency option. Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4Q-5296",
+      "name": "Fuel filter",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefix 9EM; also serial range 7XM1-4879",
+      "prefixes": [
+        "7XM",
+        "9EM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1Q-3363",
+      "name": "Fuel filter group",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefixes 7XM and 9EM",
+      "prefixes": [
+        "7XM",
+        "9EM"
+      ],
+      "supersession": [],
+      "note": "The guide describes this part as 'Fuel Group'.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0749",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefixes 6YZ, 7XM and 9EM; also engine prefixes 41Z, BET, LHX, TXC, TXG and TXJ",
+      "prefixes": [
+        "6YZ",
+        "7XM",
+        "9EM"
+      ],
+      "supersession": [],
+      "note": "The guide lists 416-1225 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0749",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefix AKA; also engine prefix BET",
+      "prefixes": [
+        "AKA"
+      ],
+      "supersession": [],
+      "note": "The guide lists 416-1225 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "133-5673",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefix 7XM",
+      "prefixes": [
+        "7XM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1642",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefix 6YZ; also engine prefix BET",
+      "prefixes": [
+        "6YZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1642",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R section, engine prefixes 41Z, BET, TXC and TXJ",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "176-5618",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R section, engine prefixes 41Z, BET, TXC and TXJ",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-9570",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R section, engine prefixes LHX and TXG",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R section, engine prefixes LHX and TXG",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "133-5673",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II section, engine prefix BET",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "176-5618",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II section, engine prefix BET",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2505",
+      "name": "Engine air filter, primary element, radial seal",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefixes 7XM, 9EM and T5X",
+      "prefixes": [
+        "7XM",
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": "The guide lists 122-1675 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2505",
+      "name": "Engine air filter, primary element, radial seal",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": "The guide lists 122-1675 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2506",
+      "name": "Engine air filter, secondary element, axial seal",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefixes 7XM, 9EM and T5X",
+      "prefixes": [
+        "7XM",
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2506",
+      "name": "Engine air filter, secondary element, axial seal",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "104-6931",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefixes 7XM, 9EM and T5X",
+      "prefixes": [
+        "7XM",
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": "The guide marks this row 'Hydraulic - FR' without explaining the abbreviation.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0777",
+      "name": "Hydraulic oil filter cartridge (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefix T5X; also serial ranges 7XM3686-UP and 9EM1033-UP",
+      "prefixes": [
+        "7XM",
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": "The guide lists 139-1537 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0735",
+      "name": "Hydraulic oil filter cartridge",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefixes 9EM and T5X; also serial range 7XM3686-UP",
+      "prefixes": [
+        "7XM",
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": "The guide lists 1R-0777 as the Advanced Efficiency option and 139-1537 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-3131",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefix 9EM; also serial range 7XM1-4639",
+      "prefixes": [
+        "7XM",
+        "9EM"
+      ],
+      "supersession": [],
+      "note": "The guide marks this row 'Hydraulic - FR' without explaining the abbreviation.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-3132",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R serial ranges 7XM3686-UP and 9EM783-5801",
+      "prefixes": [
+        "7XM",
+        "9EM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0741",
+      "name": "Hydraulic oil filter cartridge",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R serial ranges 7XM3686-UP, 9EM6533-UP and 9EM783-5801",
+      "prefixes": [
+        "7XM",
+        "9EM"
+      ],
+      "supersession": [],
+      "note": "The guide lists 132-8876 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8876",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R serial ranges 7XM3686-UP and 9EM783-5801",
+      "prefixes": [
+        "7XM",
+        "9EM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6504",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-3132",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0778",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0777",
+      "name": "Hydraulic oil filter cartridge (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": "The guide lists 139-1537 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0735",
+      "name": "Hydraulic oil filter cartridge",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": "The guide lists 1R-0777 as the Advanced Efficiency option and 139-1537 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "156-0214",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": "The guide marks this row 'Hydraulic - FR' without explaining the abbreviation.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "104-6931",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": "The guide marks this row 'Hydraulic - FR' without explaining the abbreviation.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8876",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-0522",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R serial range 7XM1-3685",
+      "prefixes": [
+        "7XM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "2P-5834",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefix 9EB",
+      "prefixes": [
+        "9EB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "139-1537",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R serial ranges 9EM1-782 and 9EM1033-UP",
+      "prefixes": [
+        "9EM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0741",
+      "name": "Hydraulic oil filter cartridge",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefix 6YZ",
+      "prefixes": [
+        "6YZ"
+      ],
+      "supersession": [],
+      "note": "The guide lists 132-8876 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-3131",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefix 6YZ",
+      "prefixes": [
+        "6YZ"
+      ],
+      "supersession": [],
+      "note": "The guide marks this row 'Hydraulic - FR' without explaining the abbreviation.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "139-1537",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefix AKA",
+      "prefixes": [
+        "AKA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "343-4465",
+      "name": "Transmission oil filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefix T5X; also serial range 9EM5802-UP",
+      "prefixes": [
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8875",
+      "name": "Power train oil filter (Ultra High Efficiency)",
+      "position": "Power train filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefixes 7XM, 9EM and T5X",
+      "prefixes": [
+        "7XM",
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9T-8340",
+      "name": "Power train oil filter",
+      "position": "Power train filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R serial ranges 7XM1-4639 and 9EM1-897",
+      "prefixes": [
+        "7XM",
+        "9EM"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8875",
+      "name": "Power train oil filter (Ultra High Efficiency)",
+      "position": "Power train filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefix 6YZ",
+      "prefixes": [
+        "6YZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "108-5959",
+      "name": "Filter",
+      "position": "Filter (system not named)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefixes 7XM and 9EM; also engine prefixes 41Z, TXC and TXJ",
+      "prefixes": [
+        "7XM",
+        "9EM"
+      ],
+      "supersession": [],
+      "note": "The guide describes this part only as 'Filter'; it does not name the system.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "435-5142",
+      "name": "Coolant filter",
+      "position": "Coolant filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R serial range 7XM1-1141",
+      "prefixes": [
+        "7XM"
+      ],
+      "supersession": [],
+      "note": "The guide describes this part only as 'Coolant'.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6T-0988",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefixes 6YZ, 7XM, 9EM and T5X",
+      "prefixes": [
+        "6YZ",
+        "7XM",
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": "The guide lists 175-2831 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6T-5068",
+      "name": "Cab heater air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefixes 6YZ, 7XM, 9EM and T5X",
+      "prefixes": [
+        "6YZ",
+        "7XM",
+        "9EM",
+        "T5X"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6T-0988",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": "The guide lists 175-2831 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6T-5068",
+      "name": "Cab heater air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R II prefixes 6YZ and AKA",
+      "prefixes": [
+        "6YZ",
+        "AKA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R II, pp. 833–834",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "231-3781",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D8R prefix 6YZ",
+      "prefixes": [
+        "6YZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D8R, pp. 831–833",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
     }
   ],
   "dataGaps": [
-    "Caterpillar does not publish production years for the D8R or the D8R Series II, so none are given here.",
+    "Caterpillar does not publish production years for the D8R or the D8R Series II. No document used here states which model the D8R replaced or which replaced it, and no comparison with the D8N is documented.",
     "Specifications come from the 2014 specalog AEHQ7378 for the 3406C machine. Figures for the original 7XM machines, the Series II and the C15 prefixes JR8 and DWJ may differ.",
-    "Prefixes T5X, JR8 and DWJ appear only in the 2020 Parts Reference Guide; no parts manual cover is used for them.",
+    "Prefixes T5X, JR8 and DWJ come from the 2020 Parts Reference Guide; no parts manual cover lists them. T5X also appears in Caterpillar's 2015 filter guide.",
     "The guide gives no undercarriage split by prefix, and it prints the track roller numbers again in the carrier roller column. Confirm undercarriage numbers by serial number.",
-    "Part numbers are given only for the six prefixes in the 2020 guide, and none for 7XM or the Series II prefix 6YZ.",
-    "Service intervals here are those of the guide's PM kits. Engine oil change for 9EM, T5X, RJM and MEJ is in kit A at 250 hours.",
-    "None of the sources used here states which model the D8R replaced or which replaced it, and no sourced comparison with the D8N is documented.",
+    "The 2020 guide's part numbers cover only 9EM, T5X, RJM, MEJ, JR8 and DWJ. For 7XM, 6YZ, 9EB and AKA the only numbers are filters from the 2015 filter guide, with no undercarriage, engine parts or intervals.",
+    "Service intervals come only from the 2020 guide's PM kits; engine oil change for 9EM, T5X, RJM and MEJ is in kit A at 250 hours. The 2015 filter guide gives no intervals, shows what was current in 2015 and lists engine filters by engine serial number prefix.",
+    "Prefix 9EB stands under both the D8N and the D8R heading of the 2015 filter guide, and AKA under the D8R II heading. The guide names no arrangement for either.",
     "For JR8 and DWJ the guide prints starter '349-6350' with Reman 20R-1312, which Cat's D8T and D6R guides pair with 349-6530; the number is left out."
   ],
   "summary": "The Cat® D8R is the R Series track-type tractor of the D8 line. The 2014 specalog lists a 3406C DITA engine with 239 kW (320 hp) maximum net power; earlier machines used the 3406 and 3406E, and two late prefixes a C15. MEK Parts supplies genuine Cat parts for the D8R, including the filters, ground engaging tools and undercarriage listed here by serial number prefix.",
-  "intro": "The Cat® D8R is the R Series D8. Caterpillar's parts manuals document several versions of the model: prefix 7XM with the 3406 engine, prefix 9EM with the 3406C, the D8R Series II (prefix 6YZ) with the 3406E, and prefixes RJM and MEJ with the 3406C in manuals that catpublications.com tags as 2015 models for Africa-Middle East, CIS and Asia-Pacific markets. The December 2014 specalog AEHQ7378 describes this late D8R as a mechanical 3406C machine rated 239 kW (320 hp) maximum net, with a three-speed planetary power shift transmission, differential steering and a 70/30 torque divider. It lists 37 557 kg operating weight with SU blade and ripper, an 8.7 m³ SU blade and a 625 L fuel tank. Caterpillar's 2020 Parts Reference Guide covers prefixes 9EM, T5X, RJM, MEJ, JR8 and DWJ and names a C15 engine for JR8 and DWJ. Filters, engine parts and pumps differ between these prefixes, so the prefix decides the part.",
+  "intro": "The Cat® D8R is the R Series D8. Caterpillar's parts manuals document several versions of the model: prefix 7XM with the 3406 engine, prefix 9EM with the 3406C, the D8R Series II (prefix 6YZ) with the 3406E, and prefixes RJM and MEJ with the 3406C in manuals that catpublications.com tags as 2015 models for Africa-Middle East, CIS and Asia-Pacific markets. The December 2014 specalog AEHQ7378 describes this late D8R as a mechanical 3406C machine rated 239 kW (320 hp) maximum net, with a three-speed planetary power shift transmission, differential steering and a 70/30 torque divider. It lists 37 557 kg operating weight with SU blade and ripper, an 8.7 m³ SU blade and a 625 L fuel tank. Caterpillar's 2020 Parts Reference Guide covers prefixes 9EM, T5X, RJM, MEJ, JR8 and DWJ and names a C15 engine for JR8 and DWJ. Caterpillar's 2015 filter guide adds filter numbers for 7XM, 6YZ, 9EB and AKA. Filters, engine parts and pumps differ between these prefixes, so the prefix decides the part.",
   "faqs": [
     {
       "q": "What engine is in a Cat D8R?",
@@ -2246,11 +3441,11 @@
     },
     {
       "q": "Which serial number prefixes does the D8R have?",
-      "a": "Parts manual covers list 7XM, 9EM, RJM and MEJ for the D8R and 6YZ for the D8R Series II. The 2020 Parts Reference Guide adds T5X, JR8 and DWJ. Other prefixes may exist that are not documented here."
+      "a": "Parts manual covers list 7XM, 9EM, RJM and MEJ for the D8R and 6YZ for the D8R Series II. The 2020 Parts Reference Guide adds T5X, JR8 and DWJ. Caterpillar's 2015 filter guide adds 9EB, which it also lists under the D8N, and AKA, listed under D8R II. Other prefixes may exist that are not documented here."
     },
     {
       "q": "Which engine oil filter fits a Cat D8R?",
-      "a": "Caterpillar's Parts Reference Guide lists 1R-1808 for all six prefixes it covers (9EM, T5X, RJM, MEJ, JR8, DWJ). On 9EM, T5X, RJM and MEJ it is changed with PM kit A every 250 hours; on JR8 and DWJ with kit B every 500 hours."
+      "a": "Caterpillar's Parts Reference Guide lists 1R-1808 for all six prefixes it covers (9EM, T5X, RJM, MEJ, JR8, DWJ). On 9EM, T5X, RJM and MEJ it is changed with PM kit A every 250 hours; on JR8 and DWJ with kit B every 500 hours. Caterpillar's 2015 filter guide also lists 1R-1808 for 6YZ, 7XM, 9EM and AKA."
     },
     {
       "q": "What are the D8R fuel filter part numbers?",

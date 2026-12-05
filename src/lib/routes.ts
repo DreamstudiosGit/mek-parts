@@ -10,6 +10,7 @@ import {
   href,
 } from './content/load'
 import { getFamilies, getModels, getParts, kbHref } from './content/kb'
+import { getMarketCountry, marketCountries } from './market/load'
 
 let liveSet: Set<string> | null = null
 /** True if an internal path is a page that is actually generated (external links always pass). */
@@ -48,6 +49,12 @@ export function allRoutes(): RouteEntry[] {
     { path: '/legal/trademarks/', priority: 0.2, changeFrequency: 'yearly' },
     { path: '/legal/image-credits/', priority: 0.1, changeFrequency: 'yearly' },
   ]
+  // the method page of the market data exists as soon as one country carries a market analysis
+  const market = marketCountries()
+  if (market.length) {
+    const last = market.map((c) => getMarketCountry(c)!.lastReviewed).sort().pop()!
+    r.push({ path: '/market-data/', lastModified: ym(last), priority: 0.5, changeFrequency: 'monthly' })
+  }
   for (const x of getCategories()) r.push({ path: href.category(x.slug), lastModified: ym(x.lastReviewed), priority: 0.8, changeFrequency: 'monthly' })
   for (const x of getEngines()) r.push({ path: href.engine(x.slug), lastModified: ym(x.lastReviewed), priority: 0.8, changeFrequency: 'monthly' })
   for (const x of getMachineTypes()) r.push({ path: href.machine(x.slug), lastModified: ym(x.lastReviewed), priority: 0.7, changeFrequency: 'monthly' })
@@ -59,7 +66,12 @@ export function allRoutes(): RouteEntry[] {
   }
   for (const x of getIndustries()) r.push({ path: href.industry(x.slug), lastModified: ym(x.lastReviewed), priority: 0.7, changeFrequency: 'monthly' })
   for (const x of getContinents()) r.push({ path: href.continent(x.slug), lastModified: ym(x.lastReviewed), priority: 0.6, changeFrequency: 'monthly' })
-  for (const x of getCountries()) r.push({ path: href.country(x.slug), lastModified: ym(x.lastReviewed), priority: 0.7, changeFrequency: 'monthly' })
+  for (const x of getCountries()) {
+    // a market analysis is reviewed on its own schedule; the page counts as changed when either part was
+    const m = market.includes(x.slug) ? getMarketCountry(x.slug) : null
+    const last = m && m.lastReviewed > x.lastReviewed ? m.lastReviewed : x.lastReviewed
+    r.push({ path: href.country(x.slug), lastModified: ym(last), priority: m ? 0.8 : 0.7, changeFrequency: 'monthly' })
+  }
   for (const x of getLiveCombos())
     r.push({ path: href.combo(x.country, x.industry), lastModified: ym(x.lastReviewed), priority: 0.7, changeFrequency: 'monthly' })
   for (const x of getGuides()) r.push({ path: href.guide(x.slug), lastModified: x.dateModified, priority: 0.6, changeFrequency: 'monthly' })

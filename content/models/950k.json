@@ -420,9 +420,131 @@
       }
     }
   ],
-  "parts": [],
+  "parts": [
+    {
+      "number": "614-9472",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, steering cylinder to rear frame",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 950K; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: steering cylinder to rear frame. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "614-9466",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, steering cylinder to front frame",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 950K; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: steering cylinder to front frame. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "614-9494",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, lift arm to frame",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 950K; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: lift arm to frame. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "614-9477",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, tilt lever to tilt link",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 950K; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: tilt lever to tilt link. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "614-9487",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, lift arm to bucket",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 950K; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: lift arm to bucket. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "614-9481",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, tilt link to bucket",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 950K; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: tilt link to bucket. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
-    "This reference has no Parts Reference Guide for the 950K, so no part numbers are listed here.",
+    "Caterpillar's list of Parts Reference Guides had no guide for the 950K in November 2026, and the 2015 filter guide has no 950K heading. No service filters or ground engaging tools are documented.",
+    "The six part numbers are linkage pin kits from one application guide, PEBJ0221 of 2023. It gives no serial range, so the kits are not tied to the prefixes J5M and FER.",
     "Prefixes J5M and FER come from a parts manual and a custom product manual; other 950K prefixes may exist.",
     "Caterpillar does not state the production years; the end year 2014 is the 950M launch date, not a documented last build."
   ],
@@ -442,8 +564,12 @@
       "a": "Caterpillar's specalog gives 19 425 kg (42,811 lb) with a 3.1 m³ general purpose bucket with bolt-on cutting edge."
     },
     {
+      "q": "Which linkage pin kits are listed for the Cat 950K?",
+      "a": "Caterpillar's linkage pin kit application guide PEBJ0221 lists six kits for the 950K: 614-9472 steering cylinder to rear frame, 614-9466 steering cylinder to front frame, 614-9494 lift arm to frame, 614-9477 tilt lever to tilt link, 614-9487 lift arm to bucket and 614-9481 tilt link to bucket. No serial range is given."
+    },
+    {
       "q": "Can MEK Parts supply genuine Cat parts for a 950K?",
-      "a": "Yes. MEK Parts supplies genuine Cat parts for the 950K, quoted per request. This reference lists no 950K part numbers yet, so send the full serial number or the part numbers. Price, availability, lead time and delivery terms are confirmed in the quote."
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 950K, quoted per request. Only linkage pin kits are listed on this page, so send the full serial number or the part numbers. Price, availability, lead time and delivery terms are confirmed in the quote."
     }
   ],
   "seo": {

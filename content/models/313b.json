@@ -1,0 +1,543 @@
+{
+  "slug": "313b",
+  "family": "cat-313",
+  "machineType": "excavators",
+  "designation": "313B",
+  "fullName": "Cat 313B Hydraulic Excavator",
+  "generation": "B Series",
+  "order": 5,
+  "aliases": [
+    "313B CR",
+    "313 B",
+    "CAT 313B",
+    "313B SR",
+    "313BCR"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "Caterpillar's product data page lists the 313B CR as non-current, without a year and without a replacement. No dated document for the 313B fixes a start or end year.",
+    "sources": []
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "313B CR",
+      "text": "Compact radius version with a tail swing radius of 1460 mm and a one-piece boom, shown with 2.50 m or 3.00 m sticks.",
+      "region": null,
+      "source": {
+        "title": "313B CR Compact Radius Hydraulic Excavator, dimensions and working ranges sheet",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C046120",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "MMC 4D34-TE1 diesel",
+      "engineSlug": null,
+      "power": "66 kW (89 hp), ISO 9249, SAE J1349 and EEC 80/1269",
+      "displacement": "3.9 L (238 in³)",
+      "emissions": null,
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "BAS",
+      "appliesTo": "313B",
+      "engine": null,
+      "note": "BAS1-UP",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 313B",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "13 225 kg (29,155 lb)",
+      "si": 13225,
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "66 kW (89 hp)",
+      "si": 66,
+      "appliesTo": "313B CR, ISO 9249",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "69 kW (92 hp)",
+      "si": 69,
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "3.9 L (238 in³)",
+      "si": 3.9,
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "5450 mm (17'11\")",
+      "si": 5450,
+      "appliesTo": "313B CR, 2.50 m stick",
+      "source": {
+        "title": "313B CR Compact Radius Hydraulic Excavator, dimensions and working ranges sheet",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C046120",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "8100 mm (26'7\")",
+      "si": 8100,
+      "appliesTo": "313B CR, 2.50 m stick, at ground level",
+      "source": {
+        "title": "313B CR Compact Radius Hydraulic Excavator, dimensions and working ranges sheet",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C046120",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5.2 km/h (3.2 mph)",
+      "si": 5.2,
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "145 L (38 gal)",
+      "si": 145,
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "190 L (50 gal)",
+      "si": 190,
+      "appliesTo": "313B CR, including tank",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore and stroke",
+      "value": "104 mm x 115 mm (4 in x 5 in)",
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum drawbar pull",
+      "value": "97 kN (21,800 lbf)",
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Boom cylinder bore and stroke",
+      "value": "110 mm x 937 mm",
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Stick cylinder bore and stroke",
+      "value": "120 mm x 1197 mm",
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing radius",
+      "value": "1460 mm (4'9\")",
+      "appliesTo": "313B CR, 2.50 m stick, 500 mm shoes",
+      "source": {
+        "title": "313B CR Compact Radius Hydraulic Excavator, dimensions and working ranges sheet",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C046120",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Shipping length",
+      "value": "7170 mm (23'6\")",
+      "appliesTo": "313B CR, 2.50 m stick, 500 mm shoes",
+      "source": {
+        "title": "313B CR Compact Radius Hydraulic Excavator, dimensions and working ranges sheet",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C046120",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Stick digging force",
+      "value": "57 kN (12,900 lb)",
+      "appliesTo": "313B CR, 2.50 m stick",
+      "source": {
+        "title": "313B CR Compact Radius Hydraulic Excavator, dimensions and working ranges sheet",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C046120",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Bucket digging force",
+      "value": "77 kN (17,300 lb)",
+      "appliesTo": "313B CR, 2.50 m stick",
+      "source": {
+        "title": "313B CR Compact Radius Hydraulic Excavator, dimensions and working ranges sheet",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C046120",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "1990 mm (6'6\")",
+      "appliesTo": "313B CR, 500 mm shoes",
+      "source": {
+        "title": "313B CR Compact Radius Hydraulic Excavator, dimensions and working ranges sheet",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C046120",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "17 L (4.5 gal)",
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "17 L (4.5 gal)",
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "88 L (23 gal)",
+      "appliesTo": "313B CR",
+      "source": {
+        "title": "Cat 313B CR Small Excavators, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=752118&sc=US",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "135-8311",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "313B prefix BAS",
+      "prefixes": [
+        "BAS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 313B, p. 338",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "172-9662",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": null,
+      "scope": "313B prefix BAS",
+      "prefixes": [
+        "BAS"
+      ],
+      "supersession": [],
+      "note": "The guide prints quantity 0 for this row.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 313B, p. 338",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-6434",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "313B prefix BAS",
+      "prefixes": [
+        "BAS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 313B, p. 338",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "185-9158",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "313B prefix BAS",
+      "prefixes": [
+        "BAS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 313B, p. 338",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-6078",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "313B prefix BAS",
+      "prefixes": [
+        "BAS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 313B, p. 338",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5I-8670",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "313B prefix BAS",
+      "prefixes": [
+        "BAS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 313B, p. 338",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "094-3229",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "313B prefix BAS",
+      "prefixes": [
+        "BAS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 139-1539 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 313B, p. 338",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "150-2128",
+      "name": "Cab air filter, air conditioning",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "313B prefix BAS",
+      "prefixes": [
+        "BAS"
+      ],
+      "supersession": [],
+      "note": "The guide describes this row as 'Air - Cab A/C'.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 313B, p. 338",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar's product data page lists the 313B CR as non-current but gives no year and names no replacement, so the production years and the current status of the 313B are not documented.",
+    "The product data page and the dimensions sheet name the 313B CR only; no document for other 313B arrangements such as the SR, or for a 313B without CR, is cited here.",
+    "Only the 2015 Filter and Fluid Application Guide ties a serial number prefix, BAS from 1 up, to the 313B, and it prints the prefix under the heading 313B without naming an arrangement. No Operation and Maintenance Manual cover for the 313B is cited here.",
+    "The product data page prints no separate net power line; the figure given is its ISO 9249 rating of 66 kW.",
+    "No source names the machine that the 313B followed or the one that followed it.",
+    "The eight filter numbers show what was current in 2015 and give no service intervals. For engine oil filter 172-9662 the guide prints quantity 0.",
+    "The guide lists filters only. No undercarriage, hydraulic, engine, fuel system, drivetrain, electrical or ground engaging tool parts are listed for the 313B."
+  ],
+  "summary": "The Cat® 313B, listed by Caterpillar as the 313B CR compact radius excavator, is a 13-tonne class hydraulic excavator with an MMC 4D34-TE1 diesel rated 66 kW and a 13 225 kg operating weight. Caterpillar's 2015 filter guide lists serial number prefix BAS and eight filter numbers for the 313B, and its product page marks it non-current. MEK Parts supplies genuine Cat parts for the 313B, matched by serial number prefix.",
+  "intro": "Caterpillar's product data page lists the 313B CR with an MMC 4D34-TE1 diesel of 3.9 L, 66 kW under ISO 9249, a 13 225 kg operating weight and a 5.2 km/h travel speed, and marks it non-current. A Caterpillar dimensions sheet for the 313B CR shows a compact tail swing radius of 1460 mm and a one-piece boom with 2.50 m or 3.00 m sticks. The 2015 Filter and Fluid Application Guide lists the 313B under serial number prefix BAS from 1 up. No dated manual or specalog is cited, so neither the production years nor the succession to the 313C or 313D are documented. The serial number prefix is the reliable way to identify the machine when ordering parts.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 313B CR?",
+      "a": "Caterpillar's product data page lists an MMC 4D34-TE1 diesel with 3.9 L displacement, 66 kW under ISO 9249 and 69 kW gross."
+    },
+    {
+      "q": "Which serial number prefix does the Cat 313B have?",
+      "a": "Caterpillar's 2015 Filter and Fluid Application Guide lists the 313B under prefix BAS from serial number 1 up. It gives no further prefix for the 313B."
+    },
+    {
+      "q": "Which filters does the Cat 313B take?",
+      "a": "Caterpillar's 2015 Filter and Fluid Application Guide lists eight filter numbers for the 313B under prefix BAS: engine oil filters 135-8311 and 172-9662, primary air filter 6I-6434, four hydraulic oil filters and a cab air filter. The guide shows what was current in 2015 and gives no service intervals."
+    },
+    {
+      "q": "How heavy is a Cat 313B CR?",
+      "a": "Caterpillar's product data page gives an operating weight of 13 225 kg (29,155 lb). The page does not state the boom, stick, shoes or bucket for that figure."
+    },
+    {
+      "q": "Is the Cat 313B still sold?",
+      "a": "Caterpillar's product data page lists the 313B CR with the status non-current. It gives no year in which production ended and names no replacement."
+    }
+  ],
+  "seo": {
+    "title": "Cat 313B CR Excavator: Specs, Engine, Serial Prefix",
+    "description": "Cat 313B CR excavator: MMC 4D34-TE1 engine, 66 kW, 13 225 kg and serial number prefix BAS from Caterpillar documents. Request genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

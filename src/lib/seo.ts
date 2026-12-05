@@ -320,3 +320,90 @@ export function itemListLd(name: string, items: { name: string; path: string }[]
     itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: absoluteUrl(it.path) })),
   }
 }
+
+/* ------------------------------------------------------------- market data */
+
+/** The page itself, with its review date and the thing it is mainly about. */
+export function webPageLd({
+  path,
+  title,
+  description,
+  dateModified,
+  mainEntityId,
+  about,
+}: {
+  path: string
+  title: string
+  description: string
+  /** YYYY-MM or YYYY-MM-DD */
+  dateModified: string
+  mainEntityId?: string
+  about?: { type: 'Country' | 'Place'; name: string }
+}) {
+  return {
+    '@type': 'WebPage',
+    '@id': `${absoluteUrl(path)}#webpage`,
+    url: absoluteUrl(path),
+    name: title,
+    description,
+    isPartOf: { '@id': WEBSITE_ID },
+    publisher: { '@id': ORG_ID },
+    inLanguage: 'en',
+    dateModified: dateModified.length === 7 ? `${dateModified}-01` : dateModified,
+    about: about ? { '@type': about.type, name: about.name } : undefined,
+    mainEntity: mainEntityId ? { '@id': mainEntityId } : undefined,
+  }
+}
+
+/**
+ * A table of official statistics shown on a page, as schema.org Dataset. The figures stay the
+ * source's: `isBasedOn` and `creator` name the statistical office, MEK Parts is only the publisher
+ * of the extract. `distribution` is set only where the source's licence allows a download.
+ */
+export function datasetLd({
+  path,
+  name,
+  description,
+  country,
+  from,
+  to,
+  dateModified,
+  variables,
+  keywords,
+  source,
+  licenseUrl,
+  csvPath,
+}: {
+  path: string
+  name: string
+  description: string
+  country: string
+  from: number
+  to: number
+  /** date of the source data, YYYY-MM-DD */
+  dateModified: string
+  variables: string[]
+  keywords: string[]
+  source: { name: string; publisher: string; url: string }
+  licenseUrl?: string
+  csvPath?: string
+}) {
+  return {
+    '@type': 'Dataset',
+    '@id': `${absoluteUrl(path)}#dataset`,
+    name,
+    description,
+    url: `${absoluteUrl(path)}#trade`,
+    keywords,
+    temporalCoverage: `${from}/${to}`,
+    spatialCoverage: { '@type': 'Country', name: country },
+    variableMeasured: variables,
+    dateModified,
+    isAccessibleForFree: true,
+    license: licenseUrl,
+    creator: { '@type': 'Organization', name: source.publisher },
+    publisher: { '@id': ORG_ID },
+    isBasedOn: { '@type': 'Dataset', name: source.name, url: source.url, publisher: { '@type': 'Organization', name: source.publisher } },
+    distribution: csvPath ? [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: absoluteUrl(csvPath) }] : undefined,
+  }
+}

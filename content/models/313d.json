@@ -1,0 +1,416 @@
+{
+  "slug": "313d",
+  "family": "cat-313",
+  "machineType": "excavators",
+  "designation": "313D",
+  "fullName": "Cat 313D Hydraulic Excavator",
+  "generation": "D Series",
+  "order": 10,
+  "aliases": [
+    "313 D",
+    "CAT 313D",
+    "313D CR",
+    "313D L",
+    "313D LCR"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "No Caterpillar or dealer statement, dated launch report or first-edition date is available. Specalog AEHQ6627-01 of May 2012 replaces an earlier edition of unknown date, and the catalogue label \"2011, Tier 3, Mainland China\" on Caterpillar's product data page is not a production statement.",
+    "sources": [
+      {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "313D China",
+      "text": "Specalog AEHQ6627-01 is marked China only and describes the heavy duty application machine with the Cat C4.2 ACERT.",
+      "region": "China",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C4.2 ACERT",
+      "engineSlug": null,
+      "power": "67 kW net, SAE J1349; 72 kW gross",
+      "displacement": "4.25 L",
+      "emissions": "U.S. EPA Tier 3 and EU Stage IIIA",
+      "appliesTo": "313D, specalog AEHQ6627-01 (China only)",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "KXD",
+      "appliesTo": "313D",
+      "engine": null,
+      "note": "KXD 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8038-14 (March 2025), cover: 312D and 313D Excavator",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8038.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "WPK",
+      "appliesTo": "313D",
+      "engine": null,
+      "note": "WPK 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8038-14 (March 2025), cover: 312D and 313D Excavator",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8038.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "13 430 kg",
+      "si": 13430,
+      "appliesTo": "313D, standard undercarriage, 500 mm shoe, 2.5 m stick, 0.52 m³ bucket",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "67 kW",
+      "si": 67,
+      "appliesTo": "313D with Cat C4.2 ACERT, SAE J1349",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "72 kW",
+      "si": 72,
+      "appliesTo": "313D with Cat C4.2 ACERT",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "4.25 L",
+      "si": 4.25,
+      "appliesTo": "313D with Cat C4.2 ACERT",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "5580 mm",
+      "si": 5580,
+      "appliesTo": "313D, reach boom 4.65 m, 2.5 m stick, 0.63 m³ bucket",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "8220 mm",
+      "si": 8220,
+      "appliesTo": "313D, reach boom 4.65 m, 2.5 m stick, 0.63 m³ bucket",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5.5 km/h",
+      "si": 5.5,
+      "appliesTo": "313D",
+      "source": {
+        "title": "Cat 313D - 2011, Tier 3, Mainland China, product specifications",
+        "publisher": "Caterpillar (product comparison data)",
+        "url": "https://h-cpc.cat.com/cmms/v2?cid=406&f=product&gid=265&it=product&lid=en&nc=1&pid=18268952&sc=NACD",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "127 L/min (2x)",
+      "si": 127,
+      "appliesTo": "313D, main implement system maximum flow per pump",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "30 500 kPa",
+      "si": 30500,
+      "appliesTo": "313D, implements",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "250 L",
+      "si": 250,
+      "appliesTo": "313D",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "162 L",
+      "si": 162,
+      "appliesTo": "313D, including tank",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore and stroke",
+      "value": "102 mm x 130 mm",
+      "appliesTo": "313D, standard undercarriage",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed",
+      "value": "12.4 rpm",
+      "appliesTo": "313D, standard undercarriage",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing torque",
+      "value": "30 950 N·m",
+      "appliesTo": "313D, standard undercarriage",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum drawbar pull",
+      "value": "114 kN",
+      "appliesTo": "313D, standard undercarriage",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, travel",
+      "value": "35 000 kPa",
+      "appliesTo": "313D, standard undercarriage",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, swing",
+      "value": "23 000 kPa",
+      "appliesTo": "313D, standard undercarriage",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing radius",
+      "value": "2140 mm",
+      "appliesTo": "313D, standard undercarriage",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Shipping length",
+      "value": "7610 mm",
+      "appliesTo": "313D, reach boom, 2.5 m stick, 500 mm shoes",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "1990 mm",
+      "appliesTo": "313D, standard undercarriage",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure",
+      "value": "41.8 kPa",
+      "appliesTo": "313D, 500 mm triple grouser shoes",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "19.5 L",
+      "appliesTo": "313D, standard undercarriage",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "17.9 L",
+      "appliesTo": "313D, standard undercarriage",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "150 L",
+      "appliesTo": "313D, standard undercarriage",
+      "source": {
+        "title": "313D Heavy Duty Application Hydraulic Excavators specalog AEHQ6627-01 (05-2012)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C723879",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [],
+  "dataGaps": [
+    "Caterpillar does not state when production of the 313D began or ended. The specalog AEHQ6627-01 of May 2012 replaces an earlier edition, and Caterpillar's product data page carries the catalogue label \"2011, Tier 3, Mainland China, GCN1\", which is no production statement.",
+    "The manual SEBU8038-14 gives no engine per serial number prefix, and no cited document ties its two 313D prefixes to the China-only specalog AEHQ6627-01 or to another market.",
+    "No manual cover lists a prefix GCN, so the \"GCN1\" in the title of Caterpillar's product data page is not given as a serial number prefix.",
+    "Prefix GAP is listed on the 313D2 page: the cover of manual SEBU9268-21 prints it as 313D2 GC, while the Parts Reference Guide AEHJ0209 prints it as 313D in most tables and as 313D GC on its undercarriage page.",
+    "This page lists no part numbers. Parts Reference Guide AEHJ0209 prints its 313D columns for prefix GAP only, and those numbers are on the 313D2 page; the guide gives none for KXD or WPK.",
+    "No source names the machine that the 313D followed or the one that followed it."
+  ],
+  "summary": "The Cat® 313D is a 13-tonne class hydraulic excavator with the Cat C4.2 ACERT engine, rated 67 kW net. Caterpillar's specalog AEHQ6627-01 of May 2012, marked China only, gives an operating weight of 13 430 kg. Operation and Maintenance Manual SEBU8038-14 lists the serial number prefixes KXD and WPK. MEK Parts supplies genuine Cat parts for the 313D, matched by serial number prefix.",
+  "intro": "The Cat® 313D is documented in Caterpillar's literature for China. Specalog AEHQ6627-01 of May 2012, titled Heavy Duty Application Hydraulic Excavators and marked China only, names the Cat C4.2 ACERT with 72 kW gross and 67 kW net power, meeting U.S. EPA Tier 3 and EU Stage IIIA. Operating weight is 13 430 kg with the standard undercarriage, a 2.5 m stick and a 0.52 m³ bucket. Operation and Maintenance Manual SEBU8038-14 of March 2025 covers the 312D and 313D and lists serial number prefixes KXD and WPK for the 313D. The 313D Series 2, written 313D2, has its own documents with the 3054C or Cat C4.4 engines. No source states how the 313D relates to the 313D2 in time, and the start of its production is not documented.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 313D?",
+      "a": "Specalog AEHQ6627-01 names the Cat C4.2 ACERT with 4.25 L displacement, 72 kW gross and 67 kW net power. It meets U.S. EPA Tier 3 and EU Stage IIIA. The specalog is marked China only."
+    },
+    {
+      "q": "How heavy is a Cat 313D?",
+      "a": "The specalog gives an operating weight of 13 430 kg with the standard undercarriage, 500 mm shoes, a 2.5 m stick and a 0.52 m³ bucket. Other configurations are not given with a weight."
+    },
+    {
+      "q": "What is the difference between the Cat 313D and 313D2?",
+      "a": "Caterpillar publishes them in separate documents. The 313D specalog names the Cat C4.2 ACERT and is marked China only, while the 313D Series 2 documents name the 3054C or the Cat C4.4. No source states that one replaced the other."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 313D have?",
+      "a": "Manual SEBU8038-14 lists KXD 1-UP and WPK 1-UP for the 313D; its other prefixes belong to the 312D. Check the machine's serial plate before ordering."
+    }
+  ],
+  "seo": {
+    "title": "Cat 313D Excavator: Specs, Engine, Serial Prefixes",
+    "description": "Cat 313D excavator with the C4.2 ACERT engine: 67 kW net, 13 430 kg and dimensions from Caterpillar's 2012 specalog. Request genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

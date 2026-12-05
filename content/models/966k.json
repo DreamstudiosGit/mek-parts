@@ -406,9 +406,111 @@
       }
     }
   ],
-  "parts": [],
+  "parts": [
+    {
+      "number": "614-9472",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, steering cylinder to rear frame",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 966K and 966K XE; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: steering cylinder to rear frame. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "614-9466",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, steering cylinder to front frame",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 966K and 966K XE; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: steering cylinder to front frame. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "614-9489",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, lift arm to frame",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 966K and 966K XE; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: lift arm to frame. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "614-9485",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, lift arm to bucket",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 966K and 966K XE; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: lift arm to bucket. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "614-9479",
+      "name": "Linkage pin kit",
+      "position": "Linkage pin kit, tilt link to bucket",
+      "category": "structures-and-components",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 966K and 966K XE; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Pin joint: tilt link to bucket. Kit holds pin, sleeve bearings, seals and hardware.",
+      "source": {
+        "title": "Cat Medium Wheel Loaders Linkage Pin Kits application guide (PEBJ0221, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220922-fd174-aef80",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
-    "This reference has no Caterpillar Parts Reference Guide for the 966K, so no part numbers are listed on this page.",
+    "Caterpillar's list of Parts Reference Guides had no guide for the 966K in November 2026, and the 2015 filter guide has no 966K heading. No service filters or ground engaging tools are documented.",
+    "The only part numbers listed are five linkage pin kits from Caterpillar's 2023 Medium Wheel Loaders Linkage Pin Kits application guide, given for the 966K and 966K XE without serial number prefixes.",
     "Serial prefixes for the 966K XE are not confirmed by any Caterpillar source used here; Operation and Maintenance Manual SEBU8551-13 lists only PBG and TFS for the 966K.",
     "Production years are inferred from specalog dates and the 966M launch report; Caterpillar does not publish them.",
     "Specifications come from the North American specalog AEHQ6211-01 of July 2011; other markets and later builds may differ."
@@ -433,8 +535,12 @@
       "a": "The 966M, reported in November 2013 with a Tier 4 Final C9.3 ACERT engine and a lock-up clutch torque converter. It has its own page in this reference."
     },
     {
+      "q": "Which linkage pin kits are listed for the Cat 966K?",
+      "a": "Caterpillar's 2023 application guide lists five kits for the 966K and 966K XE: 614-9472 (steering cylinder to rear frame), 614-9466 (steering cylinder to front frame), 614-9489 (lift arm to frame), 614-9485 (lift arm to bucket) and 614-9479 (tilt link to bucket). The guide gives no serial number prefix."
+    },
+    {
       "q": "Can MEK Parts supply genuine Cat parts for a 966K?",
-      "a": "Yes. MEK Parts supplies genuine Cat parts for the 966K, quoted per request. No part numbers are listed on this page, so send the part number or the full serial number for a precise quote. Price, availability, lead time and delivery terms are confirmed in the quote."
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 966K, quoted per request. This page lists only linkage pin kits, so send the part number or the full serial number for a precise quote. Price, availability, lead time and delivery terms are confirmed in the quote."
     }
   ],
   "seo": {

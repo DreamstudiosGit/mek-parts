@@ -1,0 +1,2780 @@
+{
+  "slug": "740b",
+  "family": "cat-740",
+  "machineType": "articulated-trucks",
+  "designation": "740B",
+  "fullName": "Cat 740B Articulated Truck",
+  "generation": "B Series",
+  "order": 20,
+  "aliases": [
+    "740 B",
+    "CAT 740B",
+    "CAT 740 B",
+    "740B ADT",
+    "740B articulated truck",
+    "740B EJ",
+    "740B EJECTOR",
+    "740B Ejector"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "No Caterpillar or dealer statement, dated launch report or spec-sheet edition date for the 740B is available. An Internet Archive capture of 22 October 2012 shows only that a 740B catalogue existed by then.",
+    "sources": []
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "740B EJ",
+      "text": "Ejector arrangement with its own Operation and Maintenance Manual SEBU8346 and machine prefixes T4S and L4F.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8346-13 (May 2020), cover: 740B EJECTOR Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8346.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C15 ACERT",
+      "engineSlug": "c15",
+      "power": "361 kW (484 hp) net, ISO 14396; 365 kW (489 hp) gross, SAE J1995",
+      "displacement": null,
+      "emissions": "Tier 4 Interim",
+      "appliesTo": "740B, as printed on the catalogue cover",
+      "source": {
+        "title": "740B Articulated Truck catalogue, cover page text (Caterpillar brochure as hosted by DirectIndustry, captured 22 October 2012)",
+        "publisher": "Caterpillar (hosted by DirectIndustry; Internet Archive copy)",
+        "url": "http://web.archive.org/web/20121022174324/http://pdf.directindustry.com:80/pdf/caterpillar-equipment/740b-articulated-truck/19427-273325.html",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "T4R",
+      "appliesTo": "740B",
+      "engine": null,
+      "note": "T4R1-UP (Machine); manual SEBU8345-13 also covers T4P1-UP and L4D1-UP (735B)",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8345-13 (May 2020), cover: 735B, 740B Articulated Trucks",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8345.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "L4E",
+      "appliesTo": "740B",
+      "engine": null,
+      "note": "L4E1-UP (Machine); manual SEBU8345-13 also covers T4P1-UP and L4D1-UP (735B)",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8345-13 (May 2020), cover: 735B, 740B Articulated Trucks",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8345.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "T4S",
+      "appliesTo": "740B EJECTOR",
+      "engine": null,
+      "note": "T4S1-UP (Machine)",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8346-13 (May 2020), cover: 740B EJECTOR Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8346.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "L4F",
+      "appliesTo": "740B EJECTOR",
+      "engine": null,
+      "note": "L4F1-UP (Machine)",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8346-13 (May 2020), cover: 740B EJECTOR Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8346.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "rated-payload",
+      "value": "39.5 tonnes (43.5 tons)",
+      "si": 39.5,
+      "appliesTo": "740B standard arrangement, catalogue cover",
+      "source": {
+        "title": "740B Articulated Truck catalogue, cover page text (Caterpillar brochure as hosted by DirectIndustry, captured 22 October 2012)",
+        "publisher": "Caterpillar (hosted by DirectIndustry; Internet Archive copy)",
+        "url": "http://web.archive.org/web/20121022174324/http://pdf.directindustry.com:80/pdf/caterpillar-equipment/740b-articulated-truck/19427-273325.html",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "361 kW (484 hp), ISO 14396",
+      "si": 361,
+      "appliesTo": "Tier 4 Interim, catalogue cover",
+      "source": {
+        "title": "740B Articulated Truck catalogue, cover page text (Caterpillar brochure as hosted by DirectIndustry, captured 22 October 2012)",
+        "publisher": "Caterpillar (hosted by DirectIndustry; Internet Archive copy)",
+        "url": "http://web.archive.org/web/20121022174324/http://pdf.directindustry.com:80/pdf/caterpillar-equipment/740b-articulated-truck/19427-273325.html",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "365 kW (489 hp), SAE J1995",
+      "si": 365,
+      "appliesTo": "Tier 4 Interim, catalogue cover",
+      "source": {
+        "title": "740B Articulated Truck catalogue, cover page text (Caterpillar brochure as hosted by DirectIndustry, captured 22 October 2012)",
+        "publisher": "Caterpillar (hosted by DirectIndustry; Internet Archive copy)",
+        "url": "http://web.archive.org/web/20121022174324/http://pdf.directindustry.com:80/pdf/caterpillar-equipment/740b-articulated-truck/19427-273325.html",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "24 m³ (31.4 yd³)",
+      "appliesTo": "Standard arrangement, catalogue cover",
+      "source": {
+        "title": "740B Articulated Truck catalogue, cover page text (Caterpillar brochure as hosted by DirectIndustry, captured 22 October 2012)",
+        "publisher": "Caterpillar (hosted by DirectIndustry; Internet Archive copy)",
+        "url": "http://web.archive.org/web/20121022174324/http://pdf.directindustry.com:80/pdf/caterpillar-equipment/740b-articulated-truck/19427-273325.html",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Emission standard printed",
+      "value": "Tier 4 Interim",
+      "appliesTo": "Catalogue cover",
+      "source": {
+        "title": "740B Articulated Truck catalogue, cover page text (Caterpillar brochure as hosted by DirectIndustry, captured 22 October 2012)",
+        "publisher": "Caterpillar (hosted by DirectIndustry; Internet Archive copy)",
+        "url": "http://web.archive.org/web/20121022174324/http://pdf.directindustry.com:80/pdf/caterpillar-equipment/740b-articulated-truck/19427-273325.html",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power rating standard",
+      "value": "ISO 14396",
+      "appliesTo": "Catalogue cover",
+      "source": {
+        "title": "740B Articulated Truck catalogue, cover page text (Caterpillar brochure as hosted by DirectIndustry, captured 22 October 2012)",
+        "publisher": "Caterpillar (hosted by DirectIndustry; Internet Archive copy)",
+        "url": "http://web.archive.org/web/20121022174324/http://pdf.directindustry.com:80/pdf/caterpillar-equipment/740b-articulated-truck/19427-273325.html",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Gross power rating standard",
+      "value": "SAE J1995",
+      "appliesTo": "Catalogue cover",
+      "source": {
+        "title": "740B Articulated Truck catalogue, cover page text (Caterpillar brochure as hosted by DirectIndustry, captured 22 October 2012)",
+        "publisher": "Caterpillar (hosted by DirectIndustry; Internet Archive copy)",
+        "url": "http://web.archive.org/web/20121022174324/http://pdf.directindustry.com:80/pdf/caterpillar-equipment/740b-articulated-truck/19427-273325.html",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter, Advanced Efficiency",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "331-9604",
+      "name": "Serpentine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "571-5253",
+      "name": "Transmission oil filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1643",
+      "name": "Fuel water separator filter element, Advanced",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "438-5386",
+      "name": "Fuel water separator filter element, Ultra High",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0749",
+      "name": "Secondary fuel filter, Advanced",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": "2",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8X-4575",
+      "name": "Transmission / transfer case breather element",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": "Same number listed for the transfer case breather element",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8876",
+      "name": "Hoist/brake and steering oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": "Same number listed for hoist/brake and steering systems",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "130-3212",
+      "name": "Transfer case filter element",
+      "position": "Transfer case oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "157-7911",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "175-2524",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": "1",
+      "scope": "740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "320-0563",
+      "name": "A/C receiver/dryer",
+      "position": "AC receiver dryer",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-4690",
+      "name": "Fumes disposal filter element",
+      "position": "Fumes disposal filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": "Guide shows a dash for the L4 prefixes",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6U-1989",
+      "name": "Axle breather (front/center/rear)",
+      "position": "Axle breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": "3",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "183-3873",
+      "name": "Brake control valve breather",
+      "position": "Brake control valve breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "294-3342",
+      "name": "Cooling system pressure cap",
+      "position": "Radiator pressure cap",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "353-6193",
+      "name": "Seat belt",
+      "position": "Seat belt",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3 years",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1340",
+      "name": "Engine air filter, primary",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1403",
+      "name": "Engine air filter, secondary",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "153-5700",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": "2",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "259-3222",
+      "name": "Cabin air filter",
+      "position": "Cabin air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7N-0296",
+      "name": "Ether starting aid cylinder, 18 oz (510 g)",
+      "position": "Ether starting aid cylinder",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "130-8414",
+      "name": "Ether starting aid cylinder, 8 oz (225 g)",
+      "position": "Ether starting aid cylinder",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "365-3721",
+      "name": "Engine, complete",
+      "position": "Engine",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": "Guide asks to confirm with a Cat dealer against serial number and location",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-5503",
+      "name": "Engine, complete, Cat Reman",
+      "position": "Engine",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-5356",
+      "name": "Engine short block, Cat Reman",
+      "position": "Engine",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-5262",
+      "name": "Engine long block, Cat Reman",
+      "position": "Engine",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "343-8556",
+      "name": "Engine, complete",
+      "position": "Engine",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": "Guide asks to confirm with a Cat dealer against serial number and location",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-2513",
+      "name": "Engine, complete, Cat Reman",
+      "position": "Engine",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "603-1669",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "603-1668",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-8660",
+      "name": "Water pump, Cat Reman",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "161-4113",
+      "name": "Engine oil pump",
+      "position": "Engine oil pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-9449",
+      "name": "Engine oil pump, Cat Reman",
+      "position": "Engine oil pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "434-3167",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": "Guide prints the numbers in one cell without stating how they differ (with 361-5084)",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "361-5084",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": "Guide prints the numbers in one cell without stating how they differ (with 434-3167)",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "247-6050",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "388-7287",
+      "name": "Fuel transfer pump",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-1528",
+      "name": "Fuel transfer pump, Cat Reman",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "384-8612",
+      "name": "Fuel transfer pump",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-1525",
+      "name": "Fuel transfer pump, Cat Reman",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "359-4020",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-1301",
+      "name": "Fuel injector, Cat Reman",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-0616",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-3265",
+      "name": "Fuel injector, Cat Reman",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "450-0544",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-3864",
+      "name": "Turbocharger, Cat Reman",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "362-0853",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-3179",
+      "name": "Turbocharger, Cat Reman",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "338-3454",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": "Guide prints the numbers in one cell without stating how they differ (with 590-9161)",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "590-9161",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": "Guide prints the numbers in one cell without stating how they differ (with 338-3454)",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-9815",
+      "name": "Starting motor, Cat Reman",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "561-3002",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": "Guide prints the numbers in one cell without stating how they differ (with 344-5081; T4 prefixes)",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5081",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": "Guide prints the numbers in one cell without stating how they differ (with 561-3002 for T4 prefixes, with 200-2232 for L4 prefixes)",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "200-2232",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": "Guide prints the numbers in one cell without stating how they differ (with 344-5081; L4 prefixes)",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-0053",
+      "name": "Alternator, Cat Reman",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": "Guide prints the numbers in one cell without stating how they differ (with 20R-0958; T4 prefixes)",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-0958",
+      "name": "Alternator, Cat Reman",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": "Guide prints the numbers in one cell without stating how they differ (with 20R-0053 for T4 prefixes, with 0R-9940 for L4 prefixes)",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-9940",
+      "name": "Alternator, Cat Reman",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix L4E and 740B EJ prefix L4F",
+      "prefixes": [
+        "L4E",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": "Guide prints the numbers in one cell without stating how they differ (with 20R-0958; L4 prefixes)",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "362-8784",
+      "name": "Clean emission module",
+      "position": "Clean emission module",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefix T4R and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S"
+      ],
+      "supersession": [],
+      "note": "Guide shows a dash for the L4 prefixes",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-4095",
+      "name": "Piston steering pump",
+      "position": "Hydraulic steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-3312",
+      "name": "Piston steering pump, Cat Reman",
+      "position": "Hydraulic steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "188-4455",
+      "name": "Piston implement pump",
+      "position": "Hydraulic implement pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "187-9090",
+      "name": "Brake and hydraulic fan piston pump, brake",
+      "position": "Brake piston pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-6685",
+      "name": "Brake and hydraulic fan piston pump, brake, Cat Reman",
+      "position": "Brake piston pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "345-9962",
+      "name": "Brake and hydraulic fan piston pump, fan",
+      "position": "Fan piston pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "338-5721",
+      "name": "Fan motor",
+      "position": "Fan motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "340-0917",
+      "name": "Secondary steering pump",
+      "position": "Secondary steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "433-7514",
+      "name": "Engine mounted powertrain pump",
+      "position": "Powertrain pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-6720",
+      "name": "Engine mounted powertrain pump, Cat Reman",
+      "position": "Powertrain pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefix T4S",
+      "prefixes": [
+        "T4R",
+        "T4S",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "357-1663",
+      "name": "Engine mounted powertrain pump",
+      "position": "Powertrain pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B EJ prefix L4F",
+      "prefixes": [
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-7444",
+      "name": "Engine mounted powertrain pump, Cat Reman",
+      "position": "Powertrain pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B EJ prefix L4F",
+      "prefixes": [
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "303-2298",
+      "name": "Transmission",
+      "position": "Transmission",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-3955",
+      "name": "Transmission, Cat Reman",
+      "position": "Transmission",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "450-9233",
+      "name": "Output transfer gear",
+      "position": "Output transfer gear",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-9567",
+      "name": "Output transfer gear, Cat Reman",
+      "position": "Output transfer gear",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "356-4662",
+      "name": "Differential, front and rear",
+      "position": "Differential (front and rear)",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 front, 1 rear",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": "The guide prints the same number for the front and the rear differential.",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-9435",
+      "name": "Differential, front and rear, Cat Reman",
+      "position": "Differential (front and rear)",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 front, 1 rear",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": "The guide prints the same number for the front and the rear differential.",
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "356-4663",
+      "name": "Center differential",
+      "position": "Center differential",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "30R-0368",
+      "name": "Center differential, Cat Reman",
+      "position": "Center differential",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "371-0565",
+      "name": "Final drive, front and center",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-4632",
+      "name": "Final drive, front and center, Cat Reman",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "325-4665",
+      "name": "Final drive, rear",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-4631",
+      "name": "Final drive, rear, Cat Reman",
+      "position": "Travel motor / final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "335-3240",
+      "name": "Driveshaft, transmission to output transfer gear",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "315-6178",
+      "name": "Driveshaft, output transfer gear to front axle",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-8054",
+      "name": "Driveshaft, output transfer gear to hitch",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-8043",
+      "name": "Driveshaft, hitch to center axle",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "397-8061",
+      "name": "Driveshaft, hitch to center axle",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "184-6767",
+      "name": "Driveshaft, center to rear axle",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "341-4124",
+      "name": "Front suspension cylinder, left/right",
+      "position": "Suspension cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "285-4034",
+      "name": "Hoist cylinder",
+      "position": "Hoist cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "11R-0061",
+      "name": "Hoist cylinder, Cat Reman",
+      "position": "Hoist cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "224-1176",
+      "name": "Ejector cylinder",
+      "position": "Ejector cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "167-7329",
+      "name": "Tailgate cylinder",
+      "position": "Tailgate cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "223-1335",
+      "name": "Steering cylinder, left/right",
+      "position": "Steering cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-9633",
+      "name": "Steering cylinder, left/right, Cat Reman",
+      "position": "Steering cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740B prefixes T4R and L4E and 740B EJ prefixes T4S and L4F",
+      "prefixes": [
+        "T4R",
+        "L4E",
+        "T4S",
+        "L4F"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-4001",
+      "name": "Dump body liner, location A",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-4002",
+      "name": "Dump body liner, location B",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-4005",
+      "name": "Dump body liner, location C",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-4006",
+      "name": "Dump body liner, location D",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-4007",
+      "name": "Dump body liner, location E",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-4008",
+      "name": "Dump body liner, location F",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-4009",
+      "name": "Dump body liner, location G",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "233-6950",
+      "name": "Dump body liner, location H",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "233-6951",
+      "name": "Dump body liner, location I",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "455-4819",
+      "name": "Dump body liner, location J",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "26",
+      "scope": "740B prefixes T4R and L4E",
+      "prefixes": [
+        "T4R",
+        "L4E"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Articulated Trucks, B Series 735B, 740B, 740B EJ Parts Reference Guide (PEDJ1291, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230802-340c3-85065",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "No Caterpillar spec sheet with weights, capacities or dimensions for the 740B or 740B EJ is available, so only the figures printed on the catalogue cover are shown, and none for the ejector version.",
+    "Production years are not documented, and no source states which model the 740B replaced or which model replaced it.",
+    "Construction Equipment Guide reported in April 2015 that the C Series trucks replace their B Series predecessors, but it does not name the 740B EJ as the predecessor of the 740C EJ.",
+    "The parts reference guide and the manuals do not state what separates the T4 prefixes from the L4 prefixes.",
+    "The part numbers come from one document, Parts Reference Guide PEDJ1291, and cover T4R, L4E, T4S and L4F; no other Caterpillar document is used for them."
+  ],
+  "summary": "The Cat® 740B is the B Series articulated dump truck of the 40-ton class, with a Cat C15 ACERT engine rated 361 kW (484 hp) net under ISO 14396 and a 39.5-tonne payload. Caterpillar’s manuals list prefixes T4R and L4E for the truck and T4S and L4F for the 740B EJ. MEK Parts supplies genuine Cat parts for it; the serial number prefix decides the part. Its part numbers come from Parts Reference Guide PEDJ1291.",
+  "intro": "The Cat® 740B is the B Series 740. Caterpillar publishes one Operation and Maintenance Manual for the 735B and 740B (prefixes T4R and L4E for the 740B) and a separate one for the ejector version, the 740B EJ (T4S and L4F). The cover of a 740B catalogue, captured by the Internet Archive in October 2012, prints a Cat C15 ACERT meeting Tier 4 Interim at 361 kW net (ISO 14396), a rated payload of 39.5 tonnes and a heaped body capacity of 24 m³. Construction Equipment Guide reported in April 2015 that the new C Series trucks replace their B Series predecessors. No source used here gives the weights, dimensions or years of the 740B.",
+  "faqs": [
+    {
+      "q": "What engine is in the Cat 740B?",
+      "a": "The 740B catalogue cover names the Cat C15 ACERT with Tier 4 Interim emissions, rated 365 kW (489 hp) gross under SAE J1995 and 361 kW (484 hp) net under ISO 14396."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 740B have?",
+      "a": "Caterpillar’s manual SEBU8345 lists T4R and L4E for the 740B. The ejector version, the 740B EJ, has its own manual SEBU8346 with prefixes T4S and L4F. No document used here explains the difference between the T4 and L4 prefixes."
+    },
+    {
+      "q": "What payload does the Cat 740B carry?",
+      "a": "The catalogue cover prints a rated payload of 39.5 tonnes (43.5 tons) and a heaped body capacity of 24 m³ (31.4 yd³) for the standard 740B. No figure for the 740B EJ is documented here."
+    },
+    {
+      "q": "Which filters does the Cat 740B take?",
+      "a": "Parts Reference Guide PEDJ1291 lists engine oil filter 1R-1808, transmission filter 571-5253 and fuel/water separators 326-1643 and 438-5386 for T4R, L4E, T4S and L4F, each at 500 service hours. The hydraulic tank breather differs: 157-7911 for T4R and L4E, 175-2524 for T4S and L4F."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for the Cat 740B?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the Cat 740B, quoted per request. Send the part number, or the machine serial number with its prefix. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 740B Articulated Truck: Specs, Serial Prefixes",
+    "description": "Cat 740B and 740B EJ articulated trucks: C15 ACERT engine, 39.5-tonne payload and serial number prefixes T4R, L4E, T4S and L4F. Request a quote."
+  },
+  "lastReviewed": "2026-12"
+}

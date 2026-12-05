@@ -1,0 +1,401 @@
+{
+  "slug": "938-next-gen",
+  "family": "cat-938",
+  "machineType": "wheel-loaders",
+  "designation": "938",
+  "fullName": "Cat 938 Wheel Loader",
+  "generation": "Current unlettered 938",
+  "order": 60,
+  "aliases": [
+    "CAT 938",
+    "Cat 938 wheel loader",
+    "938 14A",
+    "Cat 938 small wheel loader"
+  ],
+  "status": "current",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": true,
+    "certainty": "unknown",
+    "basis": "Caterpillar's specalog AEHQ8453-01 is dated April 2026 and lists the 938 as build number 14A. It gives no launch year, and no dated launch report was opened.",
+    "sources": []
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "Handler arrangements",
+      "text": "The specalog lists waste handler, aggregate handler and, for North America only, agricultural handler arrangements.",
+      "region": "N Am, EU, ANZP, Chile, Turkey (specalog market list)",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Standard lift and high lift",
+      "text": "The specalog prints separate dimensions, tipping loads and operating weights for both linkage arrangements.",
+      "region": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "138 kW (185 hp) net, ISO 9249; 140 kW (188 hp) rated power, ISO 14396",
+      "displacement": "7.01 L (427 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage V off-highway / Japan 2014",
+      "appliesTo": "Automatic performance mode at 1,800 rpm, net power at minimum fan speed",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "16 115 kg (35,528 lb)",
+      "si": 16115,
+      "appliesTo": "Standard lift, 2.5 m³ general purpose Fusion bucket, heavy counterweights, additional guarding, 20.5 R25 (L-3) tires",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "138 kW (185 hp), ISO 9249",
+      "si": 138,
+      "appliesTo": "At minimum fan speed, 1,800 rpm",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "143 kW (191 hp), SAE J1995",
+      "si": 143,
+      "appliesTo": "At 1,800 rpm",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.01 L (427 in³)",
+      "si": 7.01,
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "2.5 m³ (3.2 yd³)",
+      "si": 2.5,
+      "appliesTo": "General purpose Fusion bucket used for the published figures; range 1.9-5.0 m³",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "10 112 kg (22,292 lb)",
+      "si": 10112,
+      "appliesTo": "Full turn, ISO 14397-1:2007, standard lift",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "40 km/h (25 mph)",
+      "si": 40,
+      "appliesTo": "Range 4",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "190 L/min (50 gal/min)",
+      "si": 190,
+      "appliesTo": "Implement pump, maximum flow",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "28 000 kPa (4,061 psi)",
+      "si": 28000,
+      "appliesTo": "Implement pump, maximum working pressure",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "195 L (51.5 gal)",
+      "si": 195,
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 135 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum net torque",
+      "value": "892 N·m at 1,400 rpm",
+      "appliesTo": "ISO 9249",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Diesel exhaust fluid tank",
+      "value": "19 L (5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Total hydraulic cycle time",
+      "value": "9.7 seconds",
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum flow, steering pump",
+      "value": "130 L/min (34 gal/min)",
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Axles",
+      "value": "Front fixed with locking differential; rear oscillating ±11°",
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard tire size",
+      "value": "20.5 R25, radial (L-3)",
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Height, ground to cab",
+      "value": "3340 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "30 L (7.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "20 L (5.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Axles, front / rear",
+      "value": "35 L / 35 L",
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "90 L (23.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Service intervals extended to 1000 hours",
+      "text": "The specalog states that extended service intervals to 1000 hours reduce fluid and filter use by up to 45% compared with previous M Series models.",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Stage V emissions",
+      "text": "The Cat C7.1 meets U.S. EPA Tier 4 Final, EU Stage V off-highway and Japan 2014 standards, where the M Series specalog states Tier 4 Final and Stage IV.",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Joystick steering and Cat Payload",
+      "text": "The specalog lists optional force feedback joystick steering and states that subscription-free Cat Payload is included.",
+      "source": {
+        "title": "938 Wheel Loader small specalog AEHQ8453-01 (04-2026), build number 14A, pp. 1-6",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231213-e6778-f52a1",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No launch year or production years are documented. Caterpillar's specalog is dated April 2026 and gives no launch date.",
+    "No serial number prefix is documented for this generation: no Operation and Maintenance Manual cover or Parts Reference Guide for it is listed in this reference.",
+    "No part numbers are listed for the unlettered 938. Caterpillar Parts Reference Guides for the 938H, 938K and 938M are used for those pages; no guide for the unlettered 938 is used.",
+    "The specalog prints breakout force in kilograms; no kilonewton figure is given here.",
+    "Caterpillar uses the designation 938 without a letter; the suffix \"next-gen\" in the page address is only a label.",
+    "The specalog compares the 938 with previous M Series models without naming the 938M, so no predecessor is linked."
+  ],
+  "summary": "The Cat® 938 is the current small wheel loader sold without a letter suffix, described in Caterpillar's specalog AEHQ8453-01 of April 2026. It has a 7.01 L Cat C7.1 rated 138 kW (185 hp) net for Tier 4 Final and Stage V and weighs 16 115 kg in the published configuration. MEK Parts supplies genuine Cat parts for it, quoted per request.",
+  "intro": "The Cat® 938 is sold without a letter suffix. Caterpillar's specalog AEHQ8453-01 of April 2026, build number 14A, compares its extended 1000-hour service intervals with previous M Series models and states that they cut fluid and filter use by up to 45%. The Cat C7.1 meets U.S. EPA Tier 4 Final, EU Stage V off-highway and Japan 2014 standards and is rated 138 kW (185 hp) net. The power train is hydrostatic with a top speed of 40 km/h. Options include force feedback joystick steering, and Cat Payload is included. Operating weight is 16 115 kg for a standard-lift machine with a 2.5 m³ general purpose Fusion bucket and heavy counterweights. The specalog lists waste handler, aggregate handler and agricultural handler arrangements.",
+  "faqs": [
+    {
+      "q": "What engine is in the current Cat 938?",
+      "a": "Caterpillar's April 2026 specalog lists the Cat C7.1, 7.01 L, rated 138 kW (185 hp) net at minimum fan speed. It meets U.S. EPA Tier 4 Final, EU Stage V off-highway and Japan 2014 standards."
+    },
+    {
+      "q": "How does the current Cat 938 differ from the M Series?",
+      "a": "Caterpillar states extended service intervals of 1000 hours, cutting fluid and filter use by up to 45% compared with previous M Series models. The engine moves from Tier 4 Final and Stage IV to Stage V, and optional force feedback joystick steering is offered."
+    },
+    {
+      "q": "Which serial number prefixes does the current Cat 938 have?",
+      "a": "No document in this reference lists serial number prefixes for the current 938. Read the full serial number from the machine plate and send it with the request, so the generation can be confirmed before ordering."
+    },
+    {
+      "q": "How heavy is the current Cat 938?",
+      "a": "The specalog gives 16 115 kg for a standard-lift machine with a 2.5 m³ general purpose Fusion bucket, heavy counterweights and additional guarding, and 16 425 kg for high lift."
+    }
+  ],
+  "seo": {
+    "title": "Cat 938 Wheel Loader: Specs, Engine, Parts",
+    "description": "Cat 938 small wheel loader without letter suffix: C7.1 engine for Tier 4 Final and Stage V, specifications and sourcing. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

@@ -104,6 +104,8 @@ python -I scripts/pdfpage.py png  <file.pdf> <page> <out.png> [scale] [crop l,t,
 
 Text extraction scrambles tables with merged cells. **For every table that assigns part numbers or values to models or serial prefixes, render the page to PNG and read it with the Read tool** — assign a number to a prefix only if you can see the cell borders that tie them together. If a cell is ambiguous, zoom (`crop`, higher `scale`) or leave the value out.
 
+**Part numbers: look in `docs/kb-parts-sources.md` first.** It holds Caterpillar's complete list of Parts Reference Guides with PDF addresses, the generations for which Caterpillar publishes no guide (do not search for those again), the other Caterpillar documents that carry part numbers by model (2015 filter guide, rig-out catalogues, kit sheets), and how the filter guide is read by script.
+
 ### What the 320 pilot taught (use these patterns)
 - **Parts Reference Guides also sit on Caterpillar's own content server** and download with curl: `https://s7d2.scene7.com/is/content/Caterpillar/CM<date>-<id>-<id>` (e.g. `CM20220210-03e3d-d7311` = 320 / 320 GC / 323, media number PEBJ0138-01). Find them with a search such as `"Parts Reference Guide" "<model>" filter pdf` with cat.com excluded from the results; the result title carries the guide name. The media number (AEHJ…, PEBJ…, PEDJ…) is printed on the last page — put it in the source `title`. Cite scene7 copies with publisher `Caterpillar`.
 - The same scene7 pattern serves current **Caterpillar spec sheets and brochures** (AEXQ…). Dealer copies: `petersoncat.com/sites/cat/files/products/documents/<id>.pdf`, zeppelin.cz, borusancat.com, westrac.com.au product pages.

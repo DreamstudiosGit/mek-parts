@@ -25,13 +25,23 @@ import type { Source } from './schema'
 import { MACHINE_TYPES } from './taxonomy'
 
 const CONTENT_DIR = path.join(process.cwd(), 'content')
-const cache = new Map<string, unknown>()
+/**
+ * Production builds read every folder once. In dev a result is reused for a short time only, so a
+ * new or edited content file shows up on the next page load while one page render (which asks for
+ * the same folder hundreds of times) does not read and validate it again on every call.
+ */
+const DEV_TTL_MS = 2000
+const cache = new Map<string, { at: number; value: unknown }>()
+const cached = (key: string): { value: unknown } | undefined => {
+  const hit = cache.get(key)
+  return hit && (process.env.NODE_ENV === 'production' || Date.now() - hit.at < DEV_TTL_MS) ? hit : undefined
+}
 
 function memo<T>(key: string, make: () => T): T {
-  // cache only in production builds; in dev new/edited content files must show up immediately
-  if (process.env.NODE_ENV === 'production' && cache.has(key)) return cache.get(key) as T
+  const hit = cached(key)
+  if (hit) return hit.value as T
   const v = make()
-  cache.set(key, v)
+  cache.set(key, { at: Date.now(), value: v })
   return v
 }
 

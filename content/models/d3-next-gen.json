@@ -1,0 +1,2267 @@
+{
+  "slug": "d3-next-gen",
+  "family": "cat-d5k",
+  "machineType": "dozers",
+  "designation": "D3",
+  "fullName": "Cat D3 Dozer",
+  "generation": "Unlettered D3 (2020 small dozer range)",
+  "order": 30,
+  "aliases": [
+    "D3 dozer",
+    "CAT D3",
+    "Cat D3 LGP",
+    "D3 small dozer"
+  ],
+  "status": "current",
+  "production": {
+    "from": 2020,
+    "to": null,
+    "ongoing": true,
+    "certainty": "third-party",
+    "basis": "The start year is the date of the trade press report of 5 May 2020 on the new D1, D2 and D3. Caterpillar's D3 specification sheet AEHQ8307-06 (09-2026, replacing -05) is the current edition on Caterpillar's server. Caterpillar publishes no production start.",
+    "sources": [
+      {
+        "title": "Cat Next-Gen Small Dozers Improve Visibility, Fuel Economy (5 May 2020)",
+        "publisher": "Government Fleet",
+        "url": "https://www.government-fleet.com/products/cat-next-gen-small-dozers-improve-visibility-fuel-economy",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "D5K2",
+    "slug": "d5k2"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "D3",
+      "text": "Standard track frame with 510 mm shoes and 1 600 mm gauge; 9 362 kg with enclosed cab, as printed on sheet AEHQ8307-06.",
+      "region": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D3 LGP",
+      "text": "Low ground pressure frame with 660 mm shoes and 1 750 mm gauge; a 762 mm shoe version has 1 860 mm gauge.",
+      "region": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Heavy Duty and Abrasion undercarriage",
+      "text": "The sheet offers a heavy duty undercarriage with 40 shoes per side and an abrasion undercarriage with 36.",
+      "region": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C3.6",
+      "engineSlug": null,
+      "power": "77.6 kW (104 hp) net, SAE J1349; 82.0 kW (110 hp) gross, ISO 14396",
+      "displacement": "3.6 L (220 in³)",
+      "emissions": "U.S. EPA Tier 4 Final, EU Stage V, Japan 2014 (Tier 4 Final), Korea Stage V",
+      "appliesTo": "Sheet AEHQ8307-06 (09-2026), N Am, Chile, Colombia, EU, Turkey, ANZP, Japan",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "XKW",
+      "appliesTo": "D3",
+      "engine": null,
+      "note": "Listed in the D3 row of the undercarriage tables of PEBJ0175 (November 2020)",
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide PEBJ0175 (November 2020), undercarriage tables pp. 4-5",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "XKY",
+      "appliesTo": "D3",
+      "engine": null,
+      "note": "Listed in the D3 row of the undercarriage tables of PEBJ0175 (November 2020)",
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide PEBJ0175 (November 2020), undercarriage tables pp. 4-5",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "XT5",
+      "appliesTo": "D3",
+      "engine": null,
+      "note": "Listed in the D3 row of the undercarriage tables of PEBJ0175 (November 2020)",
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide PEBJ0175 (November 2020), undercarriage tables pp. 4-5",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "9362 kg (20,640 lb)",
+      "si": 9362,
+      "appliesTo": "Standard, dozer blade, EROPS cab, full fuel tank",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "9693 kg (21,369 lb)",
+      "si": 9693,
+      "appliesTo": "LGP",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "77.6 kW (104 hp) at 2,200 rpm",
+      "si": 77.6,
+      "appliesTo": "SAE J1349 and ISO 9249",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "82.0 kW (110 hp) at 2,200 rpm, ISO 14396",
+      "si": 82,
+      "appliesTo": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "3.6 L (220 in³)",
+      "si": 3.6,
+      "appliesTo": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "2.19 m³ (2.86 yd³)",
+      "si": 2.19,
+      "appliesTo": "Standard blade",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "2782 mm (109.5 in)",
+      "si": 2782,
+      "appliesTo": "Standard blade",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "9 km/h (5.6 mph) forward, 10 km/h reverse",
+      "si": 9,
+      "appliesTo": "Forward",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "65 L/min (17.2 gal/min)",
+      "si": 65,
+      "appliesTo": "Implement hydraulics",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "20 600 kPa (2,988 psi)",
+      "si": 20600,
+      "appliesTo": "Implement relief valve setting",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "195 L (51.5 gal)",
+      "si": 195,
+      "appliesTo": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "undercarriage",
+      "label": "Rollers per side",
+      "value": "7",
+      "appliesTo": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoes per side",
+      "value": "40",
+      "appliesTo": "Heavy Duty undercarriage",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoes per side",
+      "value": "36",
+      "appliesTo": "Abrasion undercarriage",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "1 600 mm",
+      "appliesTo": "Standard",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "1 750 mm",
+      "appliesTo": "LGP",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure",
+      "value": "38.9 kPa",
+      "appliesTo": "Standard",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure",
+      "value": "31.2 kPa",
+      "appliesTo": "LGP",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Drive",
+      "value": "Hydrostatic; one drive pump, two track motors",
+      "appliesTo": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Drive relief valve setting",
+      "value": "48 500 kPa (7,033 psi)",
+      "appliesTo": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase and filter",
+      "value": "10.5 L (2.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "19 L (5.0 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission and hydraulic tank",
+      "value": "90 L (23.8 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid tank",
+      "value": "19 L (4.9 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Ripper",
+      "value": "Parallelogram, three shanks, 554 kg",
+      "appliesTo": null,
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), specifications pp. 2-4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Replaces the D5K2",
+      "text": "Trade press of May 2020 states that the D1, D2 and D3 replace the D3K2, D4K2 and D5K2 respectively.",
+      "source": {
+        "title": "Cat Next-Gen Small Dozers Improve Visibility, Fuel Economy (5 May 2020)",
+        "publisher": "Government Fleet",
+        "url": "https://www.government-fleet.com/products/cat-next-gen-small-dozers-improve-visibility-fuel-economy",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Cat C3.6 engine",
+      "text": "The same report names a Cat C3.6 diesel meeting U.S. EPA Tier 4 Final and up to 10 percent better fuel economy.",
+      "source": {
+        "title": "Cat Next-Gen Small Dozers Improve Visibility, Fuel Economy (5 May 2020)",
+        "publisher": "Government Fleet",
+        "url": "https://www.government-fleet.com/products/cat-next-gen-small-dozers-improve-visibility-fuel-economy",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Sloped hood",
+      "text": "The specification sheet states that the sloped hood gives better visibility to the work in front of the blade.",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), p. 1",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Optional touchscreen display",
+      "text": "The sheet lists an optional 254 mm colour touchscreen with rearview camera and Slope Indicate screens.",
+      "source": {
+        "title": "D3 Dozer specification sheet AEHQ8307-06 (09-2026), p. 1",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200806-eccff-7f5a8",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "266-7765",
+      "name": "Cabin fresh air filter element (A/C)",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": "Guide column: fresh air filter with A/C, alternative.",
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "476-7104",
+      "name": "Cabin fresh air filter element (with spark arrestor)",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "443-2127",
+      "name": "Cabin recirculating filter element (with and without A/C)",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "569-8036",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "526-3120",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": "Guide heading: clean or replace",
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "526-3124",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "523-6604",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8960",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "515-2097",
+      "name": "Drive belt, D2 and D3, with A/C",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "520-3849",
+      "name": "Drive belt, D2 and D3, without A/C",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-5481",
+      "name": "Hydraulic filter unit",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-5479",
+      "name": "Winch hydraulic filter, if equipped",
+      "position": "Winch hydraulic filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9R-9925",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours",
+      "quantity": "2",
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "378-3187",
+      "name": "DEF filter",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours",
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "515-4364",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "321-8965",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "533-5882",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "572-6424",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "551-2110",
+      "name": "Electric fuel pump and filter",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "553-8165",
+      "name": "High pressure fuel pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "553-8167",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "115-2422",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table headed D1/D2/D3, eight prefixes listed; names no single model. XKW, XKY, XT5 also stand in the D3 undercarriage row",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-8807",
+      "name": "Roller, single flange (SALT)",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "4 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), SALT undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "347-0406",
+      "name": "Roller, double flange (SALT)",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "3 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), SALT undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6K-9880",
+      "name": "Carrier roller (SALT)",
+      "position": "Carrier roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D3 (XKW, XKY, XT5), SALT undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "278-2358",
+      "name": "Segment (SALT)",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "3 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), SALT undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "278-2359",
+      "name": "Segment (SALT)",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "3 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), SALT undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "419-5476",
+      "name": "Idler group (SALT)",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D3 (XKW, XKY, XT5), SALT undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "399-0736",
+      "name": "Idler assembly (SALT)",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D3 (XKW, XKY, XT5), SALT undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "289-0270",
+      "name": "Link assembly (SALT)",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D3 (XKW, XKY, XT5), SALT undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9G-3110",
+      "name": "Track bolt (SALT)",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "156 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), SALT track, columns D3 and D3 LGP and D3 LGP (762 MM/30 IN)",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9G-8592",
+      "name": "Master track bolt (SALT)",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), SALT track, columns D3 and D3 LGP and D3 LGP (762 MM/30 IN)",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1M-1408",
+      "name": "Track nut (SALT)",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "156 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), SALT track, columns D3 and D3 LGP and D3 LGP (762 MM/30 IN)",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-9812",
+      "name": "Track shoe (SALT)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "40 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), SALT track, column D3",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-9573",
+      "name": "Track shoe (SALT)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "40 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), SALT track, column D3 LGP",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "216-6286",
+      "name": "Track shoe (SALT)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "40 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), SALT track, column D3 LGP (762 MM/30 IN)",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3T-8601",
+      "name": "Master track shoe (SALT)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), SALT track, columns D3 and D3 LGP and D3 LGP (762 MM/30 IN)",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "357-5368",
+      "name": "Roller, single flange (Abrasion)",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "7 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "362-0515",
+      "name": "Carrier roller (Abrasion)",
+      "position": "Carrier roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-9788",
+      "name": "Sprocket rings (Abrasion)",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "422-2588",
+      "name": "Idler (Abrasion)",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "422-2587",
+      "name": "Idler assembly (Abrasion)",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "561-1082",
+      "name": "Link assembly (Abrasion)",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion undercarriage",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "238-0472",
+      "name": "Track bolt (Abrasion)",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "140 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion track, columns D3 and D3 LGP and D3 LGP (762 MM/30 IN)",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "254-0227",
+      "name": "Master track bolt (Abrasion)",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "4 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion track, columns D3 and D3 LGP and D3 LGP (762 MM/30 IN)",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "238-0473",
+      "name": "Track nut (Abrasion)",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "140 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion track, columns D3 and D3 LGP and D3 LGP (762 MM/30 IN)",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "235-2554",
+      "name": "Track shoe (Abrasion)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "36 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion track, column D3",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "235-2555",
+      "name": "Track shoe (Abrasion)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "35 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion track, column D3 LGP",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "235-2534",
+      "name": "Track shoe (Abrasion)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "35 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion track, column D3 LGP (762 MM/30 IN)",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "260-6762",
+      "name": "Master track shoe (Abrasion)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion track, column D3 LGP",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "255-4182",
+      "name": "Master track shoe (Abrasion)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion track, column D3 LGP (762 MM/30 IN)",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "318-2486",
+      "name": "Master track link (Abrasion)",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 per side",
+      "scope": "Row D3 (XKW, XKY, XT5), Abrasion track, columns D3 and D3 LGP and D3 LGP (762 MM/30 IN)",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5J-4771",
+      "name": "Plow bolt",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "20",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), columns D3 and D3 Forestry; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "2J-3506",
+      "name": "Nut, full",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "20",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), columns D3 and D3 Forestry; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-8248",
+      "name": "Washer, hard",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "20",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), columns D3 and D3 Forestry; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-7079",
+      "name": "End bit, right",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), columns D3 and D3 Forestry; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-7078",
+      "name": "End bit, left",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), columns D3 and D3 Forestry; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "331-0162",
+      "name": "Cutting edge",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), columns D3 and D3 Forestry; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3F-5108",
+      "name": "Plow bolt",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "22",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), column D3 LGP; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4K-0367",
+      "name": "Nut, full",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "22",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), column D3 LGP; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-8247",
+      "name": "Washer, hard",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "22",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), column D3 LGP; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-8032",
+      "name": "End bit, right",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), column D3 LGP; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-8033",
+      "name": "End bit, left",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), column D3 LGP; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-8034",
+      "name": "Cutting edge",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), column D3 LGP; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-4119",
+      "name": "Cutting edge, extended wear life",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), column D3 LGP; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-4112",
+      "name": "End bit, right, extended wear life",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), column D3 LGP; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-4113",
+      "name": "End bit, left, extended wear life",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), column D3 LGP; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-1257",
+      "name": "Ripper shank",
+      "position": "Ripper shank",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), Ripper tooth group, column 'All'; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3B-4630",
+      "name": "Ripper cotter",
+      "position": "Ripper tip retention",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), Ripper tooth group, column 'All'; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3G-6049",
+      "name": "Ripper pin",
+      "position": "Ripper tip retention",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), Ripper tooth group, column 'All'; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9J-4259",
+      "name": "Ripper tip, penetration",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), Ripper tooth group, column 'All'; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-4763",
+      "name": "Ripper pin",
+      "position": "Ripper tip retention",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), Ripper tooth group, column 'All'; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "149-5733",
+      "name": "Ripper retainer assembly",
+      "position": "Ripper tip retention",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D1/D2/D3 (eight prefixes listed), Ripper tooth group, column 'All'; XKW, XKY, XT5 among them",
+      "prefixes": [
+        "XKW",
+        "XKY",
+        "XT5"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D1/D2/D3 Small Dozer Parts Reference Guide (PEBJ0175, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201201-0ef6e-6ca9c",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar's Parts Reference Guide PEBJ0175 is the only document that ties the prefixes XKW, XKY and XT5 to the D3; no Operation and Maintenance Manual cover for the D3 lists them.",
+    "The guide does not say which prefix belongs to the standard or the LGP arrangement.",
+    "Caterpillar publishes no production start; the year 2020 rests on the trade press report of May 2020.",
+    "22 of the 73 entries come from tables headed D1/D2/D3, which name no single model. XKW, XKY and XT5 also stand in the D3 undercarriage row. Check the fit against the machine.",
+    "The page lists no parts from the hydraulics or drivetrain groups."
+  ],
+  "summary": "The Cat® D3 is Caterpillar's current small dozer of the D1, D2 and D3 range, reported in May 2020 as the replacement for the D5K2. It has a 3.6 L Cat C3.6 engine rated 77.6 kW net for U.S. EPA Tier 4 Final and weighs 9 362 kg with an enclosed cab. MEK Parts supplies genuine Cat parts for the D3, quoted by serial number prefix.",
+  "intro": "Trade press reported the D1, D2 and D3 in May 2020 as replacements for the D3K2, D4K2 and D5K2. A Cat dealer page of April 2021 lists the D3 as the new model number for the D5K2 and the D5K. The D3 swaps the 4.4 L C4.4 ACERT for a 3.6 L Cat C3.6 that Caterpillar lists for U.S. EPA Tier 4 Final and EU Stage V, at 77.6 kW net. The current specification sheet AEHQ8307-06 of September 2026 prints an operating weight of 9 362 kg with an enclosed cab, a hydrostatic drive, a 195 L fuel tank, a sloped hood and a choice of Heavy Duty or Abrasion undercarriage. Caterpillar's Parts Reference Guide PEBJ0175 of November 2020 lists the D3 prefixes XKW, XKY and XT5 and the part numbers shown on this page.",
+  "faqs": [
+    {
+      "q": "What engine is in the Cat D3 dozer?",
+      "a": "A Cat C3.6 with 3.6 L displacement, rated 77.6 kW (104 hp) net at 2,200 rpm. The sheet lists U.S. EPA Tier 4 Final, EU Stage V, Japan 2014 and Korea Stage V."
+    },
+    {
+      "q": "Does the Cat D3 replace the D5K2?",
+      "a": "Trade press of May 2020 states that the D3 replaces the D5K2, and a Cat dealer page of April 2021 lists the D3 as the new model number for the D5K2 and the D5K."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat D3 have?",
+      "a": "Caterpillar's D1/D2/D3 Parts Reference Guide of November 2020 lists XKW, XKY and XT5 for the D3. The guide does not split them by arrangement."
+    },
+    {
+      "q": "Which filters does the Cat D3 take?",
+      "a": "Caterpillar's D1/D2/D3 Parts Reference Guide PEBJ0175 lists engine oil filter 569-8036, primary air filter 526-3120 and primary fuel filter 523-6604 for XKW, XKY and XT5, each every 500 service hours."
+    },
+    {
+      "q": "How heavy is a Cat D3?",
+      "a": "Sheet AEHQ8307-06 prints 9 362 kg for the standard D3 with enclosed cab, 9 693 kg for the LGP and 9 893 kg for the LGP with 762 mm shoes."
+    }
+  ],
+  "seo": {
+    "title": "Cat D3 Dozer: Specs, Serial Prefixes XKW XKY XT5",
+    "description": "Cat D3 small dozer: C3.6 engine, 77.6 kW net, weights and serial number prefixes XKW, XKY, XT5. Request genuine Cat parts from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

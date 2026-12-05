@@ -476,6 +476,18 @@
         "url": "https://catFD-gnf4gfhkeuddgwat.z01.azurefd.net/previews/SEBP2840.pdf",
         "accessed": "2026-12"
       }
+    },
+    {
+      "prefix": "6LS",
+      "appliesTo": "320B",
+      "engine": null,
+      "note": "Listed under the 320B heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, p. 354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
     }
   ],
   "keyFigures": [
@@ -903,10 +915,651 @@
     }
   ],
   "changes": [],
-  "parts": [],
+  "parts": [
+    {
+      "number": "107-6995",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 4XW, 5GW, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "4XW",
+        "5GW",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1807",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefix 9WS; also engine prefix 4TF",
+      "prefixes": [
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0739",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B section, engine prefix 7JK",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists 1R-1807 as the Advanced Efficiency option. Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5I-7951",
+      "name": "Fuel filter",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B section, engine prefix 7JK",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0751",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefix 9WS; also engine prefixes 4TF and 7JK",
+      "prefixes": [
+        "9WS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 364-5287 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0753",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefix 9WS; also engine prefix 4TF",
+      "prefixes": [
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "117-4089",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 4XW, 5GW, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "4XW",
+        "5GW",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "131-8822",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 4XW, 5BR, 5GW, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "4XW",
+        "5BR",
+        "5GW",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 134-0685 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2501",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 128-2686 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "134-0685",
+      "name": "Engine air filter, primary element (Ultra High Efficiency)",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefix 5BR",
+      "prefixes": [
+        "5BR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "131-8821",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 4XW, 5BR, 5GW, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "4XW",
+        "5BR",
+        "5GW",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2502",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-3741",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 4XW, 5GW, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "4XW",
+        "5GW",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-3948",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 4XW, 5GW, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "4XW",
+        "5GW",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 184-3931 as the Advanced Efficiency option and 126-1813 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "126-2081",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 4XW, 5GW, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "4XW",
+        "5GW",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 179-9806 as the Advanced Efficiency option and 126-2131 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "126-2075",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 4XW, 5GW, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "4XW",
+        "5GW",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "173-3511",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "184-3931",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 126-1813 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-2849",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9T-1817",
+      "name": "Power train oil filter",
+      "position": "Power train filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 5BR and 6LS",
+      "prefixes": [
+        "5BR",
+        "6LS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "093-7521",
+      "name": "Oil filter",
+      "position": "Oil filter (system not named)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 4XW, 5GW, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "4XW",
+        "5GW",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": "The guide describes this filter only as 'Oil'; it does not name the system.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "305-0329",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 4XW, 5GW, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "4XW",
+        "5GW",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "108-0688",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 1XS, 2AS, 3YZ, 5MS, 6LW, 7JR and 9WS",
+      "prefixes": [
+        "1XS",
+        "2AS",
+        "3YZ",
+        "5MS",
+        "6LW",
+        "7JR",
+        "9WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5I-3572",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "320B prefixes 4XW and 5GW",
+      "prefixes": [
+        "4XW",
+        "5GW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Excavators, 320B, pp. 352–354",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
     "No Caterpillar 320B specification sheet was available. All figures come from the Construction Equipment Guide database, which splits several values by sourcing region (Japan/Brazil or Belgium).",
-    "No genuine Cat part numbers are listed: no Caterpillar or Cat dealer parts list for 320B serial number prefixes was found. Confirm parts with the full serial number.",
+    "The 24 filter entries come from Caterpillar's 2015 Filter and Fluid Application Guide, heading \"320B\". They show what was current in 2015, give no service intervals, and list some engine filters by engine prefix (4TF, 7JK). Prefix 6LS stands there without an arrangement.",
+    "Filter numbers are listed for 11 of the 23 prefixes: 1XS, 2AS, 3YZ, 4XW, 5BR, 5GW, 5MS, 6LW, 6LS, 7JR and 9WS. No undercarriage, ground engaging tool, hydraulic or engine part numbers are listed for the 320B.",
+    "Caterpillar's list of Parts Reference Guides had no guide for the 320B in November 2026. Confirm parts with the full serial number.",
     "What changed against the first-generation 320 is not documented in the sources found.",
     "Prefix 4NR is listed as 320B in Operation and Maintenance Manual SEBU6975, but its parts manual XEBP7688 is titled 320B N.",
     "The 3116-engined prefixes (1XS, 2AS, 3YZ, 5MS, 6LW, 7JR, 9WS) are not assigned to single arrangements, and no cover checked names the engine for prefixes 9KR, 1DS, 8ES, AED and 9CS.",
@@ -937,7 +1590,7 @@
     },
     {
       "q": "Can MEK Parts supply genuine Cat parts for a 320B?",
-      "a": "Yes. Engine family and parts manual change with the prefix, so send the full serial number with your request. MEK Parts confirms price, availability and lead time in the quote."
+      "a": "Yes. Engine family and parts manual change with the prefix, so send the full serial number with your request. This page lists filter numbers from Caterpillar's 2015 filter guide for 11 prefixes, for example 107-6995 as the engine oil filter. MEK Parts confirms price, availability and lead time in the quote."
     }
   ],
   "seo": {

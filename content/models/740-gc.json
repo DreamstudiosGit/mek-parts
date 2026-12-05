@@ -1,0 +1,2722 @@
+{
+  "slug": "740-gc",
+  "family": "cat-740",
+  "machineType": "articulated-trucks",
+  "designation": "740 GC",
+  "fullName": "Cat 740 GC Articulated Truck",
+  "generation": "GC",
+  "order": 40,
+  "aliases": [
+    "740GC",
+    "740 GC",
+    "CAT 740 GC",
+    "CAT 740GC",
+    "740 GC ADT",
+    "740 GC articulated truck",
+    "740 GC dump truck"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": 2018,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Start year from Construction Equipment Guide’s report of 1 October 2018 on the introduction of the 740 GC. Caterpillar does not publish production years; no end year is documented.",
+    "sources": [
+      {
+        "title": "Cat 740 GC expands articulated truck lineup (1 October 2018)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-740-gc-expands-articulated-truck-lineup/42119",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "Body with tailgate",
+      "text": "The specalog lists a heaped capacity of 24.4 m³ (31.9 yd³) with tailgate against 22.7 m³ (29.7 yd³) without.",
+      "region": null,
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 18",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Regional engine configurations",
+      "text": "Construction Equipment Guide reports the C15 ACERT in configurations for highly regulated and less regulated countries; the specalog states the Tier 4 Final and Stage V rating.",
+      "region": null,
+      "source": {
+        "title": "Cat 740 GC expands articulated truck lineup (1 October 2018)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-740-gc-expands-articulated-truck-lineup/42119",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C15 ACERT",
+      "engineSlug": "c15",
+      "power": "327 kW (439 hp) net, SAE J1349; 337 kW (452 hp) gross, SAE J1995",
+      "displacement": "15.2 L (926 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage V",
+      "appliesTo": "As printed in specalog AEHQ8155-02 (03-2019)",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 18",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "3T8",
+      "appliesTo": "740 GC",
+      "engine": null,
+      "note": "3T8 1-UP (Machine)",
+      "source": {
+        "title": "Operation and Maintenance Manual M0086909-17 (September 2025), cover: 740 GC Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0086909EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "3F8",
+      "appliesTo": "740 GC",
+      "engine": null,
+      "note": "3F8 1-UP (Machine)",
+      "source": {
+        "title": "Operation and Maintenance Manual M0086909-17 (September 2025), cover: 740 GC Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/M0086909EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "rated-payload",
+      "value": "36.3 tonnes (40 tons)",
+      "si": 36.3,
+      "appliesTo": "Specalog AEHQ8155-02 (03-2019)",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 18",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "68 676 kg (151,405 lb)",
+      "si": 68676,
+      "appliesTo": "Total weight loaded (empty 32 376 kg), specalog AEHQ8155-02",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "327 kW (439 hp), SAE J1349",
+      "si": 327,
+      "appliesTo": "Rated speed 1,700 rpm; ISO 14396 net 333 kW (447 hp)",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 18",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "337 kW (452 hp), SAE J1995",
+      "si": 337,
+      "appliesTo": "Rated speed 1,700 rpm",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 18",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "15.2 L (926 in³)",
+      "si": 15.2,
+      "appliesTo": "Cat C15 ACERT",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 18",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "57.5 km/h (35.7 mph)",
+      "si": 57.5,
+      "appliesTo": "Forward 9",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 18",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "550 L (145.3 gal)",
+      "si": 550,
+      "appliesTo": "Service refill capacity",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "140 L (36.9 gal)",
+      "si": 140,
+      "appliesTo": "Steering/hoist hydraulic system",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "weights",
+      "label": "Empty weight",
+      "value": "32 376 kg (71,377 lb)",
+      "appliesTo": "Total weight empty",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Rated load",
+      "value": "36 300 kg (80,027 lb)",
+      "appliesTo": "Total weight at rated load",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "22.7 m³ (29.7 yd³)",
+      "appliesTo": "Without tailgate",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 18",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, struck",
+      "value": "17 m³ (22.2 yd³)",
+      "appliesTo": "Without tailgate",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 18",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Cat CX38B HDPS, nine forward and two reverse speeds",
+      "appliesTo": "Specalog AEHQ8155-02",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), p. 6",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Body hoist",
+      "value": "Raise 12 s, lower 12 s",
+      "appliesTo": "Specalog AEHQ8155-02",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Turning radius, SAE",
+      "value": "7698 mm (303 in)",
+      "appliesTo": "With 29.5R25 tyres",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), p. 21",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Overall length",
+      "value": "11 052 mm (36 ft 3 in)",
+      "appliesTo": "Without tailgate",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 20",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Track width",
+      "value": "2687 mm (8 ft 9 in)",
+      "appliesTo": "Specalog AEHQ8155-02",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 20",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Body plate thickness",
+      "value": "Front 7 mm, base 13 mm, side 11 mm",
+      "appliesTo": "Brinell HB450 wear-resistant steel",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "52 L (13.7 gal)",
+      "appliesTo": "Service refill capacity",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid tank",
+      "value": "25 L (6.5 gal)",
+      "appliesTo": "Service refill capacity",
+      "source": {
+        "title": "740 GC Articulated Truck specalog AEHQ8155-02 (03-2019), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Zeppelin Slovensko)",
+        "url": "https://zeppelin.sk/userfiles/dokumenty/740%20GC%202019.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1643",
+      "name": "Primary fuel filter, water separator",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0749",
+      "name": "Secondary fuel filter",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": "2",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "337-5270",
+      "name": "Transmission oil filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Also listed as transfer case filter element in the 1,000 hour table",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "331-9604",
+      "name": "Serpentine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours (inspect)",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Also listed under when required",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "183-3873",
+      "name": "Hydraulic system breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Also listed as hydraulic tank breather element in the 2,000 hour table",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8876",
+      "name": "Hydraulic system filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "355-1793",
+      "name": "A/C receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6U-1989",
+      "name": "Axle breather, front and rear",
+      "position": "Axle breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "378-3187",
+      "name": "DEF filter element",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 5000 service hours",
+      "quantity": null,
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": "The guide's table shows prefix 3T8 only",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "506-5818",
+      "name": "DEF manifold filter element",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 10000 service hours",
+      "quantity": null,
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": "The guide's table shows prefix 3T8 only",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "248-5513",
+      "name": "Thermostat / water temperature regulator",
+      "position": "Thermostat",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 6000 service hours",
+      "quantity": "2",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "341-1429",
+      "name": "Thermostat seal",
+      "position": "Thermostat seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 6000 service hours",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "566-5659",
+      "name": "Seat belt",
+      "position": "Seat belt",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3 years",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1340",
+      "name": "Air cleaner primary filter element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "142-1403",
+      "name": "Air cleaner secondary filter element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7N-0296",
+      "name": "Ether starting aid cylinder",
+      "position": "Ether starting aid cylinder",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "115-2422",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": "4",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "485-5433",
+      "name": "Cab air filter element, front",
+      "position": "Cab air filter, front",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "485-5435",
+      "name": "Cab air filter element, rear",
+      "position": "Cab air filter, rear",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Automatic lubrication grease cartridge",
+      "position": "Automatic lubrication grease cartridge",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "563-5880",
+      "name": "Engine assembly, new",
+      "position": "Engine assembly",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": "The guide says to confirm the number with the Cat dealer",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "550-4654",
+      "name": "Engine assembly, new",
+      "position": "Engine assembly",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": "Listed with 545-7788 in one cell. The guide says to confirm the number with the Cat dealer",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "545-7788",
+      "name": "Engine assembly, new",
+      "position": "Engine assembly",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": "Listed with 550-4654 in one cell. The guide says to confirm the number with the Cat dealer",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "545-7786",
+      "name": "Engine assembly, new",
+      "position": "Engine assembly",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3F8",
+      "prefixes": [
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Listed with 545-7787 in one cell. The guide says to confirm the number with the Cat dealer",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "545-7787",
+      "name": "Engine assembly, new",
+      "position": "Engine assembly",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3F8",
+      "prefixes": [
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Listed with 545-7786 in one cell. The guide says to confirm the number with the Cat dealer",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-2864",
+      "name": "Short block, Cat Reman",
+      "position": "Engine short block",
+      "category": "overhaul-kits",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": "Listed in the row of 563-5880",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-5259",
+      "name": "Long block, Cat Reman",
+      "position": "Engine long block",
+      "category": "overhaul-kits",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": "Listed in the rows of 563-5880 and 550-4654",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "374-4752",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-2814",
+      "name": "Water pump, Cat Reman",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "366-0168",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3F8",
+      "prefixes": [
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-0952",
+      "name": "Water pump, Cat Reman",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3F8",
+      "prefixes": [
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "361-5084",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "247-6050",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3F8",
+      "prefixes": [
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "161-4113",
+      "name": "Engine oil pump",
+      "position": "Engine oil pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-9449",
+      "name": "Engine oil pump, Cat Reman",
+      "position": "Engine oil pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "388-7287",
+      "name": "Fuel transfer pump",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-1528",
+      "name": "Fuel transfer pump, Cat Reman",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "384-8612",
+      "name": "Fuel transfer pump",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3F8",
+      "prefixes": [
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-1525",
+      "name": "Fuel transfer pump, Cat Reman",
+      "position": "Fuel transfer pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3F8",
+      "prefixes": [
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "450-0529",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "362-0853",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3F8",
+      "prefixes": [
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-3179",
+      "name": "Turbocharger, Cat Reman",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3F8",
+      "prefixes": [
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "371-8891",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-3455",
+      "name": "Fuel injector, Cat Reman",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "355-6110",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "740 GC prefix 3F8",
+      "prefixes": [
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-8047",
+      "name": "Fuel injector, Cat Reman",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "740 GC prefix 3F8",
+      "prefixes": [
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "338-3454",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-9815",
+      "name": "Starting motor, Cat Reman",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "344-5081",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-0958",
+      "name": "Alternator, Cat Reman",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-0559",
+      "name": "Compressor, refrigerant",
+      "position": "AC compressor",
+      "category": "cab-and-operator-station",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "545-5439",
+      "name": "Clean emissions module (CEM)",
+      "position": "Clean emissions module",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "11R-1713",
+      "name": "Clean emissions module (CEM), Cat Reman",
+      "position": "Clean emissions module",
+      "category": "overhaul-kits",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefix 3T8",
+      "prefixes": [
+        "3T8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "374-2567",
+      "name": "Piston steering pump",
+      "position": "Steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "374-2570",
+      "name": "Brake and hydraulic fan piston pump",
+      "position": "Brake and hydraulic fan pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "448-6796",
+      "name": "Fan motor",
+      "position": "Fan motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "369-7919",
+      "name": "Secondary steering pump",
+      "position": "Secondary steering pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "376-9744",
+      "name": "Engine mounted powertrain pump",
+      "position": "Powertrain pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "600-7716",
+      "name": "Transmission",
+      "position": "Transmission",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-9569",
+      "name": "Transmission, Cat Reman",
+      "position": "Transmission",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Listed with 11R-1297 in one cell",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "11R-1297",
+      "name": "Transmission, Cat Reman",
+      "position": "Transmission",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Listed with 20R-9569 in one cell",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-1500",
+      "name": "Output transfer gear",
+      "position": "Output transfer gear",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "504-1908",
+      "name": "Front differential",
+      "position": "Front differential",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "504-1909",
+      "name": "Center differential",
+      "position": "Center differential",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "504-1910",
+      "name": "Rear differential",
+      "position": "Rear differential",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-9436",
+      "name": "Front and rear differential, Cat Reman",
+      "position": "Front differential",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Listed as the Cat Reman number of both 504-1908 and 504-1910",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-9433",
+      "name": "Center differential, Cat Reman",
+      "position": "Center differential",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "558-3899",
+      "name": "Final drive, front, center and rear",
+      "position": "Final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-8269",
+      "name": "Final drive, Cat Reman",
+      "position": "Final drive",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "506-2962",
+      "name": "Driveshaft, transmission to output transfer gear",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "506-2963",
+      "name": "Driveshaft, output transfer gear to front axle",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "506-2964",
+      "name": "Driveshaft, output transfer gear to hitch",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "497-5007",
+      "name": "Driveshaft, hitch to center",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "506-2966",
+      "name": "Driveshaft, center to rear axle",
+      "position": "Driveshaft",
+      "category": "drivetrain",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "447-2272",
+      "name": "Front suspension cylinder, left or right",
+      "position": "Suspension cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "416-0092",
+      "name": "Reseal kit, front suspension cylinder",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "447-1582",
+      "name": "Hoist cylinder",
+      "position": "Hoist cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Table names 735 and 740 GC (prefixes 3T5, 3F5, 3T8, 3F8); no Cat Reman or reseal kit number printed",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "223-1335",
+      "name": "Steering cylinder, left or right",
+      "position": "Steering cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-9633",
+      "name": "Steering cylinder, left or right, Cat Reman",
+      "position": "Steering cylinder",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "217-9894",
+      "name": "Reseal kit, steering cylinder",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC prefixes 3T8 and 3F8",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "178-2211",
+      "name": "Fastener kit, general use",
+      "position": "Fastener kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all models; no prefixes given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed for all models and prefixes",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "606-0849",
+      "name": "Washer kit, general use",
+      "position": "Washer kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all models; no prefixes given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed for all models and prefixes",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "603-3605",
+      "name": "O-ring kit, general use",
+      "position": "O-ring kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all models; no prefixes given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed for all models and prefixes",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-4002",
+      "name": "Dump body liner, location A",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC serial numbers 3T800001-05400 and 3F800001-05100",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "233-6950",
+      "name": "Dump body liner, location B",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC serial numbers 3T800001-05400 and 3F800001-05100",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "233-6951",
+      "name": "Dump body liner, location C",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC serial numbers 3T800001-05400 and 3F800001-05100",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "301-4831",
+      "name": "Dump body liner, location D",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC serial numbers 3T800001-05400 and 3F800001-05100",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "398-9914",
+      "name": "Dump body liner, location E",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC serial numbers 3T800001-05400 and 3F800001-05100",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "398-9915",
+      "name": "Dump body liner, location F",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC serial numbers 3T800001-05400 and 3F800001-05100",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "435-5703",
+      "name": "Dump body liner, location G",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC serial numbers 3T800001-05400 and 3F800001-05100",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "435-5709",
+      "name": "Dump body liner, location H",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC serial numbers 3T800001-05400 and 3F800001-05100",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "545-5274",
+      "name": "Dump body liner, location I",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC serial numbers 3T800001-05400 and 3F800001-05100",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "609-3744",
+      "name": "Dump body liner, location A",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC serial numbers 3T805401-99999 and 3F805101-99999",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "609-3745",
+      "name": "Dump body liner, location B",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC serial numbers 3T805401-99999 and 3F805101-99999",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "609-3747",
+      "name": "Dump body liner, location C",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC serial numbers 3T805401-99999 and 3F805101-99999",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "609-3749",
+      "name": "Dump body liner, location D",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC serial numbers 3T805401-99999 and 3F805101-99999",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "609-3750",
+      "name": "Dump body liner, location E",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC serial numbers 3T805401-99999 and 3F805101-99999",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "609-3753",
+      "name": "Dump body liner, location F",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "740 GC serial numbers 3T805401-99999 and 3F805101-99999",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "609-3755",
+      "name": "Dump body liner, location G",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC serial numbers 3T805401-99999 and 3F805101-99999",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "609-3756",
+      "name": "Dump body liner, location H",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC serial numbers 3T805401-99999 and 3F805101-99999",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "609-3757",
+      "name": "Dump body liner, location I",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC serial numbers 3T805401-99999 and 3F805101-99999",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "609-3758",
+      "name": "Dump body liner, location J",
+      "position": "Dump body liner",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "740 GC serial numbers 3T805401-99999 and 3F805101-99999",
+      "prefixes": [
+        "3T8",
+        "3F8"
+      ],
+      "supersession": [],
+      "note": "Serial number range given in the guide; see scope",
+      "source": {
+        "title": "725, 730, 730 EJ, 735, 740 GC, 740 EJ, 745 Articulated Trucks Parts Reference Guide (AEXQ3497, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220802-197ca-96af8",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Production years are documented only as a start year from an October 2018 trade report; no end year is documented, and no source says whether Caterpillar still offers the 740 GC.",
+    "The sources used here do not say which model the 740 GC replaced or followed; the launch report only says it re-introduces the 40-ton class to the Cat articulated truck range.",
+    "The documents do not state what separates prefix 3T8 from prefix 3F8.",
+    "The specalog is dated 03-2019; later editions may print different figures.",
+    "The part numbers come from one document, Parts Reference Guide AEXQ3497, and cover prefixes 3T8 and 3F8.",
+    "Dump body liners are listed by serial number range within 3T8 and 3F8, for example 3T800001-05400 and 3T805401-99999. A fastener kit, a washer kit and an O-ring kit are listed for all models without prefixes, so the buyer has to check the fit."
+  ],
+  "summary": "The Cat® 740 GC is a 40-ton-class (36.3-tonne) articulated dump truck with a Cat C15 ACERT rated 327 kW (439 hp) net for Tier 4 Final and Stage V, reported in October 2018. Caterpillar’s manual lists prefixes 3T8 and 3F8. MEK Parts supplies genuine Cat parts for the 740 GC; the serial number prefix decides the part. Its part numbers come from Parts Reference Guide AEXQ3497.",
+  "intro": "The Cat® 740 GC is the 40-ton-class articulated truck that Construction Equipment Guide reported on 1 October 2018 as re-introducing the 40-ton size class to the Cat articulated truck range, with a Cat C15 ACERT engine and CX38B transmission. Caterpillar’s specalog AEHQ8155-02 of March 2019 prints 36.3 tonnes rated payload, 22.7 m³ heaped body capacity, 327 kW net and 68 676 kg loaded weight. Its engine meets Tier 4 Final and Stage V. Caterpillar publishes the Operation and Maintenance Manual M0086909 for prefixes 3T8 and 3F8 (revision of September 2025), and the 2022 parts reference guide AEXQ3497 lists the 740 GC next to the 740 EJ and 745. The sources do not say which model the 740 GC replaced.",
+  "faqs": [
+    {
+      "q": "What engine is in the Cat 740 GC?",
+      "a": "The 740 GC specalog of March 2019 names the Cat C15 ACERT with 15.2 L displacement, rated 327 kW (439 hp) net (SAE J1349) and 337 kW (452 hp) gross, meeting Tier 4 Final and Stage V."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 740 GC have?",
+      "a": "Caterpillar’s Operation and Maintenance Manual M0086909 lists 3T8 and 3F8 as machine prefixes for the 740 GC. No document used here explains what separates the two."
+    },
+    {
+      "q": "What is the payload of the Cat 740 GC?",
+      "a": "Caterpillar’s specalog gives a rated payload of 36.3 tonnes (40 tons) and a heaped body capacity of 22.7 m³ (29.7 yd³), or 24.4 m³ (31.9 yd³) with tailgate."
+    },
+    {
+      "q": "What is the difference between the 740 GC and the 740 EJ?",
+      "a": "In Caterpillar’s sheets the 740 GC has a C15 ACERT, a 36.3-tonne payload and a dump body; the 740 EJ has a C18, a 38-tonne payload and an ejector body. Each has its own manual and prefixes."
+    },
+    {
+      "q": "Which filters does the Cat 740 GC take?",
+      "a": "Parts Reference Guide AEXQ3497 lists engine oil filter 1R-1808, fuel filters 326-1643 (primary) and 1R-0749 (secondary) and transmission filter 337-5270 for 3T8 and 3F8, each at 500 service hours. The DEF filters 378-3187 and 506-5818 are listed for 3T8 only."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for the Cat 740 GC?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the Cat 740 GC, quoted per request. Send the part number, or the machine serial number with its prefix. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 740 GC Articulated Truck: Specs, Serial Prefixes",
+    "description": "Cat 740 GC articulated truck: C15 ACERT, 36.3-tonne payload, 3T8 and 3F8 serial number prefixes and key specs. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

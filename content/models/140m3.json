@@ -543,9 +543,897 @@
       }
     }
   ],
-  "parts": [],
+  "parts": [
+    {
+      "number": "1R-1808",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0483",
+      "name": "Engine oil filter element (canister style)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": "Canister-style filter; the catalogue marks it for machines already fitted with canister filters.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "386-2099",
+      "name": "Primary air filter element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "331-8108",
+      "name": "Secondary air filter element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1643",
+      "name": "Primary fuel filter element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "436-7077",
+      "name": "Primary fuel filter (canister style)",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": "Canister-style filter; the catalogue marks it for machines already fitted with canister filters.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "308-9679",
+      "name": "Secondary fuel filter element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": "Listed for both the secondary and the tertiary fuel filter position.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0480",
+      "name": "Secondary fuel filter (canister style)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": "Canister style; listed for secondary and tertiary position, for machines already fitted with canister filters.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4H-6112",
+      "name": "Transmission tandem breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": "2",
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9G-5127",
+      "name": "Transmission filler tube breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "337-5270",
+      "name": "Transmission / lower power train filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-1076",
+      "name": "Hydraulic pilot filter element",
+      "position": "Hydraulic pilot filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": "Also listed, 2 per change, as the all-wheel-drive filter element.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "149-1912",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "211-2660",
+      "name": "Cab recirculation filter element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "338-3540",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9R-9925",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-4689",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "378-3187",
+      "name": "DEF filter element",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "495-1030",
+      "name": "DEF in-tank filter",
+      "position": "DEF filter (in tank)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "506-5818",
+      "name": "DEF manifold assembly",
+      "position": "DEF manifold assembly",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-0679",
+      "name": "DPF group",
+      "position": "DPF group",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140M3 prefixes N9M, N9D, N9G and N9J; row shared with 12M3 and 160M3",
+      "prefixes": [
+        "N9M",
+        "N9D",
+        "N9G",
+        "N9J"
+      ],
+      "supersession": [],
+      "note": "Printed under the heading 'DPF Group' in the catalogue.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "279-4355",
+      "name": "Left lean bar pin",
+      "position": "Left lean bar pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "264-9726",
+      "name": "Lean cylinder mount pin",
+      "position": "Lean cylinder mount pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "279-4356",
+      "name": "Right lean bar pin",
+      "position": "Right lean bar pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "257-9799",
+      "name": "Upper and lower king pin",
+      "position": "Upper and lower king pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 each",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "264-1180",
+      "name": "Oscillation (bolster) pin",
+      "position": "Oscillation (bolster) pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "260-7486",
+      "name": "Lean pin",
+      "position": "Lean pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "257-2758",
+      "name": "Steering cylinder pin",
+      "position": "Steering cylinder pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "146-1842",
+      "name": "King pin bushing, upper",
+      "position": "King pin bushing, upper",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "146-1843",
+      "name": "King pin bushing, lower",
+      "position": "King pin bushing, lower",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "131-4428",
+      "name": "Oscillation pin bushing",
+      "position": "Oscillation pin bushing",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 47 (steering axle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-7547",
+      "name": "Blade tip pin (HE)",
+      "position": "Blade tip pin (HE)",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 49 (circle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-7546",
+      "name": "Blade tip pin (RE)",
+      "position": "Blade tip pin (RE)",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 49 (circle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "249-5643",
+      "name": "Sideshift cylinder pin (RE)",
+      "position": "Sideshift cylinder pin (RE)",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 49 (circle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "312-6156",
+      "name": "Sideshift cylinder pin (HE)",
+      "position": "Sideshift cylinder pin (HE)",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 49 (circle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "526-6468",
+      "name": "Lubricated moldboard pivot pin",
+      "position": "Moldboard pivot pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 49 (circle pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "252-1824",
+      "name": "Upper hitch pin",
+      "position": "Upper hitch pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 51 (articulation pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "276-3622",
+      "name": "Lower hitch pin",
+      "position": "Lower hitch pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 51 (articulation pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "305-3384",
+      "name": "Articulation cylinder pin",
+      "position": "Articulation cylinder pin",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 (HE), 2 (RE)",
+      "scope": "Listed for 140M3; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), p. 51 (articulation pins)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
-    "No Caterpillar Parts Reference Guide for the 140M3 is available, so no part numbers are listed yet.",
+    "Part numbers come from Caterpillar's Motor Grader Rig Out Catalog (January 2023). Caterpillar's list of Parts Reference Guides had no guide for the 140M3 in November 2026, and the 2015 filter guide has no 140M3 heading.",
+    "The catalogue gives the filters for N9M, N9D, N9G and N9J together, in rows shared with the 12M3 and 160M3, without hour intervals. Pins and bushings carry no serial range.",
+    "No cutting edges, ripper tips, engine parts or drivetrain parts are listed for the 140M3.",
     "Caterpillar does not publish production years; the start year rests on the January 2014 brochure date and no end year is known.",
     "The Operation and Maintenance Manual cover lists four 140M3 prefixes without saying which belong to the AWD version.",
     "Caterpillar later sold an unlettered 140 with a C9.3 engine, listed in the same manual; no source states that it replaced the 140M3.",
@@ -567,8 +1455,12 @@
       "a": "Yes. The M Series 3 adds Selective Catalytic Reduction to meet Tier 4 Final and Stage IV, so it needs diesel exhaust fluid meeting ISO 22241-1. The brochure lists a 22 L DEF tank."
     },
     {
+      "q": "Which filters does the Cat 140M3 take?",
+      "a": "The Rig Out Catalog lists engine oil filter 1R-1808 (canister style 500-0483), primary air filter 386-2099, secondary air filter 331-8108, primary fuel filter 326-1643 (canister style 436-7077) and secondary fuel filter 308-9679 (canister style 500-0480) for N9M, N9D, N9G and N9J. It gives no hour intervals."
+    },
+    {
       "q": "Can MEK Parts supply genuine Cat parts for a 140M3?",
-      "a": "Yes. MEK Parts supplies genuine Cat parts for the 140M3 and 140M3 AWD, quoted per request. No part numbers are listed on this page yet, so send the part number or full serial number. Price, availability, lead time and delivery terms are confirmed in the quote."
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 140M3 and 140M3 AWD, quoted per request. Send the part number or the full serial number so the prefix can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
     }
   ],
   "seo": {

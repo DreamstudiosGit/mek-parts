@@ -242,6 +242,78 @@
         "url": "https://catpublications.com/en-US/Search?category=Equipment&prodFamily=Excavators",
         "accessed": "2026-12"
       }
+    },
+    {
+      "prefix": "TNJ",
+      "appliesTo": "320E",
+      "engine": null,
+      "note": "Named for the 320E on the hydraulic kit sheet; the sheet gives no serial range for this prefix",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TEX",
+      "appliesTo": "320E",
+      "engine": null,
+      "note": "Named for the 320E on the hydraulic kit sheet; the sheet gives no serial range for this prefix",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "REE",
+      "appliesTo": "320E",
+      "engine": null,
+      "note": "Named for the 320E on the hydraulic kit sheet; the sheet gives no serial range for this prefix",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RAP",
+      "appliesTo": "320E",
+      "engine": null,
+      "note": "Named for the 320E on the hydraulic kit sheet; the sheet gives no serial range for this prefix",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "NAZ",
+      "appliesTo": "320E",
+      "engine": null,
+      "note": "Named for the 320E on the hydraulic kit sheet; the sheet gives no serial range for this prefix",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "WBK",
+      "appliesTo": "320E",
+      "engine": null,
+      "note": "Named for the 320E on the hydraulic kit sheet; the sheet gives no serial range for this prefix",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
     }
   ],
   "keyFigures": [
@@ -670,18 +742,377 @@
       }
     }
   ],
-  "parts": [],
+  "parts": [
+    {
+      "number": "383-6614",
+      "name": "Hydraulic kit, control group, tool control, joystick, one or two pump flow",
+      "position": "Attachment hydraulic kit, control group",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320E prefixes TNJ, TEX, REE, RAP, NAZ, WBK",
+      "prefixes": [
+        "TNJ",
+        "TEX",
+        "REE",
+        "RAP",
+        "NAZ",
+        "WBK"
+      ],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "383-6619",
+      "name": "Hydraulic kit, control group, medium pressure (rotate), joystick",
+      "position": "Attachment hydraulic kit, control group",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320E prefixes TNJ, TEX, REE, RAP, NAZ, WBK",
+      "prefixes": [
+        "TNJ",
+        "TEX",
+        "REE",
+        "RAP",
+        "NAZ",
+        "WBK"
+      ],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "384-2312",
+      "name": "Hydraulic kit, boom lines, high pressure, reach",
+      "position": "Attachment hydraulic kit, boom lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "384-2313",
+      "name": "Hydraulic kit, boom lines, medium pressure, reach",
+      "position": "Attachment hydraulic kit, boom lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "300-1194",
+      "name": "Hydraulic kit, stick lines, high pressure, 3.9 m",
+      "position": "Attachment hydraulic kit, stick lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "384-2314",
+      "name": "Hydraulic kit, stick lines, high pressure, 2.9 m",
+      "position": "Attachment hydraulic kit, stick lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "384-2315",
+      "name": "Hydraulic kit, stick lines, high pressure, 2.5 m",
+      "position": "Attachment hydraulic kit, stick lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "300-1195",
+      "name": "Hydraulic kit, stick lines, medium pressure, 3.9 m",
+      "position": "Attachment hydraulic kit, stick lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "384-2316",
+      "name": "Hydraulic kit, stick lines, medium pressure, 2.9 m",
+      "position": "Attachment hydraulic kit, stick lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "281-8236",
+      "name": "Hydraulic kit, stick lines, medium pressure, 2.5 m",
+      "position": "Attachment hydraulic kit, stick lines",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "582-7934",
+      "name": "Hydraulic kit, drain line, for mulchers, any boom and stick",
+      "position": "Attachment hydraulic kit, drain line",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 320E; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part.",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "449-7155",
+      "name": "Hydraulic kit, coupler, Cat Pin Grabber",
+      "position": "Attachment hydraulic kit, coupler",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320E prefixes NAZ, RAP, REE, TEX, TNJ, AWS, KLT, LAK, WBK, SXE",
+      "prefixes": [
+        "NAZ",
+        "RAP",
+        "REE",
+        "TEX",
+        "TNJ",
+        "AWS",
+        "KLT",
+        "LAK",
+        "WBK",
+        "SXE"
+      ],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part. Serial limits as printed: up to AWS00217, KLT00172, LAK00234, WBK03592, SXE01489",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "425-5667",
+      "name": "Hydraulic kit, coupler, center lock to Cat Pin Grabber conversion",
+      "position": "Attachment hydraulic kit, coupler",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320E prefixes NAZ, RAP, REE, TEX, TNJ, AWS, KLT, LAK, WBK, SXE",
+      "prefixes": [
+        "NAZ",
+        "RAP",
+        "REE",
+        "TEX",
+        "TNJ",
+        "AWS",
+        "KLT",
+        "LAK",
+        "WBK",
+        "SXE"
+      ],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part. Serial limits as printed: up to AWS00217, KLT00172, LAK00234, WBK03592, SXE01489",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "343-8342",
+      "name": "Hydraulic kit, coupler, partial CPG/CW, boom and stick lines",
+      "position": "Attachment hydraulic kit, coupler",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320E prefixes NAZ, RAP, REE, TEX, TNJ, AWS, KLT, LAK, WBK, SXE",
+      "prefixes": [
+        "NAZ",
+        "RAP",
+        "REE",
+        "TEX",
+        "TNJ",
+        "AWS",
+        "KLT",
+        "LAK",
+        "WBK",
+        "SXE"
+      ],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part. Serial limits as printed: up to AWS00217, KLT00172, LAK00234, WBK03592, SXE01489; from AWS00218, KLT00173, LAK00235, SXE01490, WBK03593",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-1731",
+      "name": "Hydraulic kit, coupler, Cat Pin Grabber",
+      "position": "Attachment hydraulic kit, coupler",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "320E prefixes AWS, KLT, LAK, SXE, WBK",
+      "prefixes": [
+        "AWS",
+        "KLT",
+        "LAK",
+        "SXE",
+        "WBK"
+      ],
+      "supersession": [],
+      "note": "Field-installed attachment hydraulic kit, not a service part. Serial limits as printed: from AWS00218, KLT00173, LAK00235, SXE01490, WBK03593",
+      "source": {
+        "title": "Cat Field-Installed Hydraulic Kits for Excavators, Technical Specifications (GEJQ9315-02, 2022)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20211026-ca6ef-a4e9c",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
-    "No Caterpillar Parts Reference Guide or dealer maintenance-parts list for the 320E was found, so this page lists no part numbers. Filters and wear parts must be confirmed by serial number.",
+    "Caterpillar's list of Parts Reference Guides had no guide for the 320E in November 2026, and the 2015 filter guide has no 320E heading. No filter, undercarriage or wear part numbers are documented here; confirm them by serial number.",
+    "The 15 part numbers on this page are retrofit kits for attachment hydraulics from Caterpillar's specification sheet GEJQ9315-02 (2022), not service parts. The sheet gives serial number prefixes for six kits; the other nine have no serial range. Prefixes TNJ, TEX, REE, RAP, NAZ and WBK come from this sheet only.",
     "Caterpillar's parts manual SEBP5668 lists prefixes SXE, KLT, LAK and AWS for the 320E and 320E L together; it does not say which prefix belongs to which arrangement.",
     "Specifications on this page come from the Americas 320E L and North American 320E LRR specalogs (Tier 4 Interim). European Stage IIIB and Australian versions may differ in detail.",
     "Caterpillar does not state when 320E production ended. The end year 2015 shown here is the launch year of the 320F, not a production record.",
     "The prefix FH8 is listed for a \"320E L OEM\" parts manual for Australia and New Zealand without explanation of that designation.",
-    "Only prefixes shown in Caterpillar's publication listings are given here; machines built for other markets may carry prefixes not listed on this page."
+    "Only prefixes shown in Caterpillar's publication listings and the kit sheet are given here; machines built for other markets may carry prefixes not listed on this page."
   ],
   "summary": "The Cat® 320E is the E Series generation of Caterpillar's 20-tonne hydraulic excavator, catalogued by Caterpillar from model year 2011. It is powered by the Cat C6.6 ACERT engine, rated 114 kW (153 hp) net and certified to U.S. EPA Tier 4 Interim or EU Stage IIIB depending on market. Arrangements include 320E, 320E L, 320E RR and 320E LRR. MEK Parts supplies genuine Cat parts for the 320E, quoted per serial number.",
   "intro": "The Cat® 320E followed the 320D in Caterpillar's 20-tonne excavator line. Caterpillar's publication catalogue files the North American Tier 4 Interim machine under 2011, and the European Stage IIIB versions of the 320E, 323E and reduced-radius 320E RR were reported in July 2012. The main change was the Cat C6.6 ACERT engine with the Cat Clean Emissions Module, whose filter regenerates without operator action. For Europe Caterpillar quoted fuel savings of up to 11% against comparable D Series models, helped by automatic idle shutdown and an engine speed reduction when the machine is unloaded. Hydraulically the 320E uses a back-to-back main control valve, an electric boom regeneration valve and a heavy lift mode at 38 000 kPa. Service changes include an electric fuel priming pump, a ground-level water separator with primary fuel filter and a cartridge-type engine oil filter. Caterpillar documented the 320E, 320E L, 320E RR and 320E LRR in separate parts manuals by serial number prefix. The 320F, introduced at the end of 2015, was compared by Caterpillar directly with the 320E.",
   "faqs": [
+    {
+      "q": "Which filters does a Cat 320E take?",
+      "a": "No filter numbers are documented for the 320E: Caterpillar's list of Parts Reference Guides had no guide for it in November 2026, and its 2015 filter guide has no 320E heading. The part numbers on this page are retrofit kits for attachment hydraulics, not service parts. Filters are confirmed by serial number on request."
+    },
     {
       "q": "What engine is in a Cat 320E?",
       "a": "The 320E uses the Cat C6.6 ACERT, a 6.6 litre engine with 105 mm bore and 127 mm stroke. The Americas 320E L specalog rates it at 114 kW (153 hp) net to SAE J1349 and 122 kW (164 hp) gross. It meets U.S. EPA Tier 4 Interim; European machines were reported with EU Stage IIIB certification. Caterpillar's parts manuals list the engine serial number prefix as C8N."

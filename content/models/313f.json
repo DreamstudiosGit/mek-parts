@@ -1,0 +1,453 @@
+{
+  "slug": "313f",
+  "family": "cat-313",
+  "machineType": "excavators",
+  "designation": "313F L GC",
+  "fullName": "Cat 313F L GC Hydraulic Excavator",
+  "generation": "F Series GC",
+  "order": 30,
+  "aliases": [
+    "313F GC",
+    "313F L",
+    "313FL GC",
+    "313F",
+    "CAT 313F",
+    "313 F L GC"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": 2015,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Start: Construction Equipment reported on 16 May 2015 that Caterpillar had introduced the 313F L GC. Specalog AEHQ7405-01 is dated February 2015 and replaces an earlier edition, so it does not fix the first edition. No source gives an end year.",
+    "sources": [
+      {
+        "title": "Caterpillar 313F L GC Excavator for Low-Machine-Utilization Users (16 May 2015)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/crawler-excavators/product/10750168/caterpillar-inc-caterpillar-313f-l-gc-excavator-for-low-machine-utilization-users",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7405-01 (02-2015)",
+        "publisher": "Caterpillar (hosted by Fairfax Hire)",
+        "url": "https://www.fairfaxhire.co.uk/wp-content/uploads/2024/11/CAT-313GC-SPEC-MANUAL-1.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "313F GC",
+      "text": "Brochure AEHJ0191 of August 2018 for Australia, New Zealand and Turkey names the machine 313F GC, with 52 kW net, a 13 200 kg operating weight and a 164 L hydraulic system.",
+      "region": "Australia, New Zealand, Turkey",
+      "source": {
+        "title": "Cat 313F GC Hydraulic Excavator brochure AEHJ0191 (08-2018), Aus-NZ, Turkey",
+        "publisher": "Caterpillar (hosted by Pon Cat)",
+        "url": "https://www.pon-cat.com/application/files/4715/3544/2107/CM20180826-49646-26062.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "313F L GC with blade",
+      "text": "The specalog lists operating weights of 14 000 to 14 600 kg for the blade configuration with a 0.53 m³ bucket.",
+      "region": "NACD, as printed on AEHQ7945",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C3.4B",
+      "engineSlug": null,
+      "power": "52 kW (70 hp) net, SAE J1349/ISO 9249; 55 kW (74 hp) gross, SAE J1995",
+      "displacement": "3.4 L (207 in³)",
+      "emissions": "U.S. EPA Tier 4 Final and EU Stage IIIB",
+      "appliesTo": "313F GC, brochure AEHJ0191",
+      "source": {
+        "title": "Cat 313F GC Hydraulic Excavator brochure AEHJ0191 (08-2018), Aus-NZ, Turkey",
+        "publisher": "Caterpillar (hosted by Pon Cat)",
+        "url": "https://www.pon-cat.com/application/files/4715/3544/2107/CM20180826-49646-26062.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C3.4B",
+      "engineSlug": null,
+      "power": "52 kW (70 hp) net, SAE J1349; 55 kW (74 hp) ISO 14396",
+      "displacement": "3.4 L (207 in³)",
+      "emissions": "U.S. EPA Tier 4 Final",
+      "appliesTo": "313F L GC, specalog AEHQ7945",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "13 200 kg (29,100 lb)",
+      "si": 13200,
+      "appliesTo": "313F L GC, long undercarriage, reach boom, R2.5 stick, 500 mm shoes, GD 0.53 m³ bucket",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "14 600 kg (32,200 lb)",
+      "si": 14600,
+      "appliesTo": "313F L GC with blade, reach boom, R3.0 stick, 700 mm shoes, GD 0.53 m³ bucket",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "52 kW (70 hp)",
+      "si": 52,
+      "appliesTo": "313F L GC with Cat C3.4B, SAE J1349",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "55 kW (74 hp)",
+      "si": 55,
+      "appliesTo": "313F L GC with Cat C3.4B, ISO 14396",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "3.4 L (207 in³)",
+      "si": 3.4,
+      "appliesTo": "313F L GC with Cat C3.4B",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "0.53 m³ (0.69 yd³)",
+      "si": 0.53,
+      "appliesTo": "313F L GC, General Duty bucket",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "6040 mm (19'9\")",
+      "si": 6040,
+      "appliesTo": "313F L GC, reach boom 4.65 m, R3.0 stick",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "8620 mm (28'3\")",
+      "si": 8620,
+      "appliesTo": "313F L GC, reach boom 4.65 m, R3.0 stick, at ground line",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "86 kN (19,300 lbf)",
+      "si": 86,
+      "appliesTo": "313F L GC, bucket digging force SAE, R3.0 stick",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5.3 km/h (3.3 mph)",
+      "si": 5.3,
+      "appliesTo": "313F L GC, specalog AEHQ7945",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "240 L/min (63.4 gal/min)",
+      "si": 240,
+      "appliesTo": "313F L GC, main system maximum flow (total)",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "30 500 kPa (4,424 psi)",
+      "si": 30500,
+      "appliesTo": "313F L GC, equipment",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "250 L (66.0 gal)",
+      "si": 250,
+      "appliesTo": "313F L GC",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "162 L (42.8 gal)",
+      "si": 162,
+      "appliesTo": "313F L GC, including tank, specalog AEHQ7945",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore and stroke",
+      "value": "99 mm x 110 mm (3.90 in x 4.33 in)",
+      "appliesTo": "313F L GC with Cat C3.4B",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine speed",
+      "value": "1,700 rpm in operation, 1,800 rpm in travel",
+      "appliesTo": "313F L GC",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed",
+      "value": "11.7 rpm",
+      "appliesTo": "313F L GC",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing torque",
+      "value": "30.9 kN·m (22,791 lbf-ft)",
+      "appliesTo": "313F L GC",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum drawbar pull",
+      "value": "109.9 kN (24,706 lbf)",
+      "appliesTo": "313F L GC",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum travel speed",
+      "value": "5.5 km/h (3.4 mph)",
+      "appliesTo": "313F L GC, specalog AEHQ7405-01 (02-2015)",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7405-01 (02-2015)",
+        "publisher": "Caterpillar (hosted by Fairfax Hire)",
+        "url": "https://www.fairfaxhire.co.uk/wp-content/uploads/2024/11/CAT-313GC-SPEC-MANUAL-1.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing radius",
+      "value": "2180 mm (7'1\")",
+      "appliesTo": "313F L GC",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "1990 mm (6'6\")",
+      "appliesTo": "313F L GC, long undercarriage",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track rollers and carrier rollers per side",
+      "value": "7 and 1",
+      "appliesTo": "313F L GC, long undercarriage",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil",
+      "value": "8 L (2.1 gal)",
+      "appliesTo": "313F L GC",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "90.6 L (23.9 gal)",
+      "appliesTo": "313F L GC",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7945 (2017)",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://www.petersoncat.com/sites/cat/files/products/documents/1476730918.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic system including tank",
+      "value": "164 L (43.3 gal)",
+      "appliesTo": "313F L GC, specalog AEHQ7405-01 (02-2015)",
+      "source": {
+        "title": "Specalog for 313F L GC Hydraulic Excavator AEHQ7405-01 (02-2015)",
+        "publisher": "Caterpillar (hosted by Fairfax Hire)",
+        "url": "https://www.fairfaxhire.co.uk/wp-content/uploads/2024/11/CAT-313GC-SPEC-MANUAL-1.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [],
+  "dataGaps": [
+    "No Caterpillar document cited here ties a serial number prefix to the 313F L GC or 313F GC, so none is listed.",
+    "No Caterpillar Parts Reference Guide for the 313F L GC is cited here, so this page lists no part numbers.",
+    "The two specalogs differ in some figures: AEHQ7405-01 of February 2015 gives a travel speed of 5.5 km/h and a hydraulic system of 164 L, while AEHQ7945 gives 5.3 km/h and 162 L.",
+    "Caterpillar's later brochure calls the machine 313F GC, while the specalogs call it 313F L GC. No cited source shows a separate 313F L without the GC.",
+    "The current Caterpillar status of the 313F L GC and the change-over to the unlettered 313 are not stated by any cited source.",
+    "No source names the machine that the 313F L GC followed or the one that followed it."
+  ],
+  "summary": "The Cat® 313F L GC is a 13-tonne class hydraulic excavator with the Cat C3.4B engine rated 52 kW net, 13 200 to 14 600 kg operating weight and no need for diesel exhaust fluid. Trade press reported it in May 2015 and a Caterpillar specalog dates from February 2015. Later brochures call it the 313F GC. MEK Parts supplies genuine Cat parts for it, matched by serial number prefix.",
+  "intro": "The Cat® 313F L GC is the F Series machine in the 313 line. Specalog AEHQ7405-01 is dated February 2015, and Construction Equipment reported on 16 May 2015 that Caterpillar had introduced the 313F L GC with a Cat C3.4B Tier 4 Final engine described as a 70-horsepower engine, as a companion to the higher-specification 312E L. Caterpillar's 2017 specalog AEHQ7945 states that the engine needs no diesel exhaust fluid and lists operating weights of 13 200 to 14 600 kg. A brochure of August 2018 for Australia, New Zealand and Turkey names the machine 313F GC. No cited Caterpillar document ties a serial number prefix to it, and no source names what came before or after, so the serial plate should be checked when ordering parts.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 313F L GC?",
+      "a": "The specalogs name the Cat C3.4B with 3.4 L displacement and 52 kW net power. The 2018 brochure for the 313F GC gives 55 kW gross power and states that it meets U.S. EPA Tier 4 Final and EU Stage IIIB; the specalog AEHQ7945 states that no diesel exhaust fluid is needed."
+    },
+    {
+      "q": "Is the Cat 313F GC the same as the 313F L GC?",
+      "a": "Caterpillar's 2018 brochure for Australia, New Zealand and Turkey calls it 313F GC, with the same engine and 52 kW net power. The specalogs call it 313F L GC. No source shows a separate machine."
+    },
+    {
+      "q": "How heavy is a Cat 313F L GC?",
+      "a": "Specalog AEHQ7945 gives 13 200 kg with the R2.5 stick and 500 mm shoes, 13 300 kg with the R3.0 stick and 500 mm shoes, and up to 14 600 kg with blade, R3.0 stick and 700 mm shoes."
+    },
+    {
+      "q": "Which serial number prefix does the Cat 313F L GC have?",
+      "a": "No cited Caterpillar document lists a serial number prefix for the 313F L GC. Check the serial plate on the machine before ordering."
+    }
+  ],
+  "seo": {
+    "title": "Cat 313F L GC Excavator: Specs, Engine, Prefixes",
+    "description": "Cat 313F L GC excavator with the C3.4B engine: 52 kW net, weights and dimensions from Caterpillar specalogs. Request genuine Cat parts by serial prefix."
+  },
+  "lastReviewed": "2026-12"
+}

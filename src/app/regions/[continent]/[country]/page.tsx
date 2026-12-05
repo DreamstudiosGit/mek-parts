@@ -7,6 +7,7 @@ import { Block, DetailBody, Lead, LinkGrid } from '@/components/detail'
 import { EquipmentGrid } from '@/components/equipment-grid'
 import { ArrowRight } from '@/components/icons'
 import { JsonLd } from '@/components/json-ld'
+import { absoluteUrl } from '@/config/site'
 import { SmartLink } from '@/components/smart-link'
 import { Container, PageHeader, Section } from '@/components/ui'
 import { InteractiveMap } from '@/components/interactive-map'
@@ -19,9 +20,14 @@ import {
   href,
   industryMeta,
 } from '@/lib/content/load'
-import { graph, pageMetadata, serviceLd } from '@/lib/seo'
+import { datasetLd, graph, pageMetadata, serviceLd, webPageLd } from '@/lib/seo'
 import { FleetTable } from '@/components/verified-blocks'
 import { fleetsFor } from '@/lib/verified'
+import { ActivitySection, indicatorSources } from '@/components/market/activity-section'
+import { Demand, Deployments, Findings, Gaps, ImportRules, marketSources, Projects } from '@/components/market/analysis-sections'
+import { MachineReference, MarketOverview, OnThisPage } from '@/components/market/overview'
+import { TradeSection, tradeCsvPath, tradeSource } from '@/components/market/trade-section'
+import { getIndicators, getMarketCountry, getMarketSources, getTrade, lastYear } from '@/lib/market/load'
 
 export const dynamicParams = false
 export const generateStaticParams = () =>
@@ -42,12 +48,44 @@ export default async function CountryPage({ params }: Props) {
   if (!c || !meta || meta.continent !== continent) notFound()
   const cont = continentMeta(continent)!
   const path = href.country(c.slug)
-  const cite = citations([...c.facts.map((f) => f.source), ...c.logistics.sources])
+  // Market analysis: shown only when imported trade data and a reviewed editorial file both exist.
+  const market = getMarketCountry(c.slug)
+  const trade = getTrade(c.slug)
+  const indicators = market ? getIndicators(c.slug) : null
+  const tradeSrc = trade ? tradeSource(trade) : null
+  const indicatorSrc = indicators ? indicatorSources(indicators) : []
+  // registered in the order the sections render, so the numbers rise down the page
+  const cite = citations([
+    ...(tradeSrc ? [tradeSrc] : []),
+    ...(market ? marketSources(market, 'findings') : []),
+    ...indicatorSrc,
+    ...(market ? [...marketSources(market, 'series'), ...marketSources(market, 'projects'), ...marketSources(market, 'deployments'), ...marketSources(market, 'demand')] : []),
+    ...c.facts.map((f) => f.source),
+    ...c.logistics.sources,
+    ...(market ? marketSources(market, 'rules') : []),
+  ])
+  const dataCite = { trade: tradeSrc ? cite.n(tradeSrc) : 0, indicators: [...new Set(indicatorSrc.slice(0, 1).map((x) => cite.n(x)))] }
   const ctx = { topic: 'genuine Cat parts', country: meta.iso2, countryName: c.name }
   const combos = combosForCountry(c.slug)
   const neighbours = c.neighbors.map((n) => countryMeta(n)).filter(Boolean)
 
   const fleets = fleetsFor(c.slug)
+  const full = Boolean(market && trade)
+  const toc = full
+    ? [
+        { id: 'market', label: 'Market overview' },
+        { id: 'trade', label: 'Imports and exports' },
+        { id: 'activity', label: 'Construction and mining activity' },
+        ...(market!.projects.length ? [{ id: 'projects', label: 'Large projects' }] : []),
+        { id: 'industries', label: 'Industries' },
+        ...(market!.deployments.length ? [{ id: 'cat-equipment', label: 'Cat equipment on record' }] : []),
+        ...(market!.demand.length ? [{ id: 'parts-demand', label: 'Parts demand' }] : []),
+        { id: 'facts', label: `${c.name} in figures` },
+        { id: 'logistics', label: 'Logistics and import rules' },
+        ...(market!.gaps.length ? [{ id: 'gaps', label: 'What is not documented' }] : []),
+      ]
+    : []
+  const csvPath = trade && getMarketSources()[trade.source]?.redistributable && market ? tradeCsvPath(c.slug) : undefined
 
   return (
     <>
@@ -76,7 +114,39 @@ export default async function CountryPage({ params }: Props) {
       <DetailBody cta={ctx} ctaHeading={`Cat parts for ${c.name}`}>
         <Block id="overview" eyebrow="Overview" title={`MEK Parts in ${c.name}`}>
           <Lead>{c.intro}</Lead>
+          {toc.length > 0 && (
+            <div className="mt-8">
+              <OnThisPage items={toc} />
+            </div>
+          )}
         </Block>
+
+        {market && trade && (
+          <Block id="market" eyebrow="Market analysis" title={`The construction equipment market of ${c.name} in figures`}>
+            <MarketOverview t={trade} m={market} cite={cite} />
+            <div className="mt-8">
+              <Findings m={market} cite={cite} dataCite={dataCite} />
+            </div>
+          </Block>
+        )}
+
+        {market && trade && (
+          <Block id="trade" eyebrow="Trade data" title={`Imports and exports of construction machinery and parts, ${trade.years[0]}–${lastYear(trade)}`}>
+            <TradeSection t={trade} cite={cite} />
+          </Block>
+        )}
+
+        {market && (indicators || market.charts.length > 0) && (
+          <Block id="activity" eyebrow="Activity" title={`Construction and mining activity in ${c.name}`}>
+            <ActivitySection name={c.name} ind={indicators} market={market} cite={cite} />
+          </Block>
+        )}
+
+        {market && market.projects.length > 0 && (
+          <Block id="projects" eyebrow="Projects" title={`Large construction and mining projects in ${c.name}`}>
+            <Projects m={market} cite={cite} />
+          </Block>
+        )}
 
         <Block id="industries" eyebrow="Industries" title={`Industries driving demand in ${c.name}`}>
           <div className="space-y-4">
@@ -119,6 +189,26 @@ export default async function CountryPage({ params }: Props) {
           </div>
         </Block>
 
+        {market && market.deployments.length > 0 && (
+          <Block id="cat-equipment" eyebrow="Equipment on record" title={`Caterpillar equipment named in publications for ${c.name}`}>
+            <Deployments m={market} cite={cite} />
+          </Block>
+        )}
+
+        {market && market.demand.length > 0 && (
+          <Block id="parts-demand" eyebrow="Parts demand" title={`Where demand for Cat parts in ${c.name} comes from`}>
+            <Demand m={market} cite={cite} dataCite={dataCite.trade} />
+            {trade && (
+              <div className="mt-10">
+                <h3 className="font-display text-2xl leading-tight font-bold text-ink">Reference pages for the machine types imported most</h3>
+                <div className="mt-5">
+                  <MachineReference t={trade} cite={cite} />
+                </div>
+              </div>
+            )}
+          </Block>
+        )}
+
         <Block id="facts" eyebrow="Facts" title={`${c.name} in figures`}>
           <FactList facts={c.facts} cite={cite} />
         </Block>
@@ -145,7 +235,31 @@ export default async function CountryPage({ params }: Props) {
           <p className="mt-3 text-sm text-muted">
             Shipping mode (air, sea or road), Incoterm and lead time are confirmed in each MEK Parts quote.
           </p>
+          {market && market.importRules.length > 0 && (
+            <div className="mt-10">
+              <h3 id="import-rules" className="scroll-mt-28 font-display text-2xl leading-tight font-bold text-ink">
+                Duties, VAT and product rules for parts entering {c.name}
+              </h3>
+              <div className="mt-5">
+                <ImportRules m={market} cite={cite} />
+              </div>
+              <p className="mt-3 text-sm text-muted">
+                A summary of published rules for orientation, not customs or tax advice. The rate and procedure that apply to a shipment are
+                set by the customs declaration.
+              </p>
+            </div>
+          )}
         </Block>
+
+        {market && market.gaps.length > 0 && (
+          <Block id="gaps" eyebrow="Limits" title={`What is not publicly documented for ${c.name}`}>
+            <p className="mb-5 max-w-3xl leading-relaxed text-ink-2">
+              These points were looked for and not found in a source that can be cited. They are listed instead of being filled with
+              estimates.
+            </p>
+            <Gaps m={market} />
+          </Block>
+        )}
 
         {fleets.length > 0 && (
           <Block id="fleets" eyebrow="Projects" title={`Equipment named for projects in ${c.name}`}>
@@ -169,7 +283,7 @@ export default async function CountryPage({ params }: Props) {
           <FaqList faqs={c.faqs} title={`Cat parts in ${c.name} — FAQ`} />
         </Container>
       </Section>
-      <SourceList cite={cite} lastReviewed={c.lastReviewed} />
+      <SourceList cite={cite} lastReviewed={market && market.lastReviewed > c.lastReviewed ? market.lastReviewed : c.lastReviewed} />
       <CtaBand ctx={ctx} title={`Genuine Cat parts for ${c.name}. Send the part numbers.`} />
       <JsonLd
         data={graph(
@@ -180,6 +294,32 @@ export default async function CountryPage({ params }: Props) {
             serviceType: 'Supply of genuine Caterpillar parts, engines and components',
             areaServed: { type: 'Country', name: c.name },
           }),
+          market && trade
+            ? webPageLd({
+                path,
+                title: c.seo.title,
+                description: c.seo.description,
+                dateModified: market.lastReviewed > c.lastReviewed ? market.lastReviewed : c.lastReviewed,
+                about: { type: 'Country', name: c.name },
+                mainEntityId: `${absoluteUrl(path)}#dataset`,
+              })
+            : null,
+          market && trade
+            ? datasetLd({
+                path,
+                name: `${c.name}: imports and exports of construction machinery and parts, ${trade.years[0]}–${lastYear(trade)}`,
+                description: `Annual import and export values of ${c.name} for self-propelled earthmoving machinery (HS 8429), off-highway dumpers (HS 8704.10), other earthmoving, boring and mining machinery (HS 8430) and parts (HS 8431.41, 8431.42 and 8431.49), with partner countries, net mass and number of items, extracted from Eurostat's Comext database. Values are trade flows, not market size, unit sales or fleet figures.`,
+                country: c.name,
+                from: trade.years[0],
+                to: lastYear(trade),
+                dateModified: trade.dataset.updated.slice(0, 10),
+                variables: ['Import value (EUR)', 'Export value (EUR)', 'Intra-EU and extra-EU value (EUR)', 'Net mass (tonnes)', 'Number of items', 'Partner country'],
+                keywords: ['construction machinery trade', 'excavator imports', 'HS 8429', 'HS 8430', 'HS 8431', 'machinery parts imports', c.name],
+                source: { name: `${trade.dataset.label} (${trade.dataset.id})`, publisher: 'Eurostat', url: tradeSrc!.url },
+                licenseUrl: getMarketSources()[trade.source]?.licenceUrl,
+                csvPath,
+              })
+            : null,
         )}
       />
     </>

@@ -1,0 +1,3380 @@
+{
+  "slug": "d6n",
+  "family": "cat-d6n",
+  "machineType": "dozers",
+  "lastReviewed": "2026-12",
+  "serialPrefixes": [
+    {
+      "prefix": "CBJ",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "CBJ 1-UP; manual SEBU7416",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7416, cover: D6N prefixes CBJ, ALH, CBF, ALR, CCG (August 2018 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7416.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ALH",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "ALH 1-UP; SEBU7416. Parts Manual SEBP3246 cover: D6N XL, FTC, LGP; engine prefix BMA1100-Up",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7416, cover: D6N prefixes CBJ, ALH, CBF, ALR, CCG (August 2018 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7416.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "CBF",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "CBF 1-UP; manual SEBU7416",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7416, cover: D6N prefixes CBJ, ALH, CBF, ALR, CCG (August 2018 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7416.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ALR",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "ALR 1-UP; SEBU7416. Parts Manual SEBP3246 cover: D6N XL, FTC, LGP; engine prefix BMA1100-Up",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7416, cover: D6N prefixes CBJ, ALH, CBF, ALR, CCG (August 2018 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7416.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "CCG",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "CCG 1-UP; manual SEBU7416",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7416, cover: D6N prefixes CBJ, ALH, CBF, ALR, CCG (August 2018 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7416.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "CCK",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "CCK 1-UP; manual SEBU7417",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7417, cover: D6N prefixes CCK, AKM, CBL, ALY, CCS (October 2025 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7417.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AKM",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "AKM 1-UP; manual SEBU7417",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7417, cover: D6N prefixes CCK, AKM, CBL, ALY, CCS (October 2025 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7417.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "CBL",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "CBL 1-UP; manual SEBU7417",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7417, cover: D6N prefixes CCK, AKM, CBL, ALY, CCS (October 2025 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7417.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ALY",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "ALY 1-UP; manual SEBU7417",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7417, cover: D6N prefixes CCK, AKM, CBL, ALY, CCS (October 2025 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7417.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "CCS",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "CCS 1-UP; manual SEBU7417",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7417, cover: D6N prefixes CCK, AKM, CBL, ALY, CCS (October 2025 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7417.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JAH",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "JAH 1-UP; manual SEBU8124",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8124, cover: D6N, D6N III and D6N LGP prefixes JAH, DJA, JAL, DJY (March 2019 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8124.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "DJA",
+      "appliesTo": "D6N III",
+      "engine": null,
+      "note": "DJA 1-UP; manual SEBU8124",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8124, cover: D6N, D6N III and D6N LGP prefixes JAH, DJA, JAL, DJY (March 2019 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8124.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JAL",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "JAL 1-UP; manual SEBU8124",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8124, cover: D6N, D6N III and D6N LGP prefixes JAH, DJA, JAL, DJY (March 2019 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8124.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "DJY",
+      "appliesTo": "D6N LGP",
+      "engine": null,
+      "note": "DJY 1-UP; manual SEBU8124",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8124, cover: D6N, D6N III and D6N LGP prefixes JAH, DJA, JAL, DJY (March 2019 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8124.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LJR",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "LJR 1-UP; manual SEBU8408",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8408, cover: D6N prefixes LJR, MLW, GHS (March 2019 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8408.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MLW",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "MLW 1-UP; SEBU8408. Parts Manual SEBP5016 cover: Powered By C6.6 Engine; engine prefix C6E9640-Up",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8408, cover: D6N prefixes LJR, MLW, GHS (March 2019 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8408.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GHS",
+      "appliesTo": "D6N",
+      "engine": null,
+      "note": "GHS 1-UP; SEBU8408. Parts Manual SEBP5016 cover: Powered By C6.6 Engine; engine prefix C6E9640-Up",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8408, cover: D6N prefixes LJR, MLW, GHS (March 2019 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8408.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PER",
+      "appliesTo": "Machine",
+      "engine": null,
+      "note": "PER 1-UP; SEBU8594. Parts Manual SEBP5812 cover: D6N XL, LGP, Powered By C6.6 Engine; engine prefix C8N1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8594, cover: D6N prefixes PER, PBA, printed as Machine (March 2019 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8594.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PBA",
+      "appliesTo": "Machine",
+      "engine": null,
+      "note": "PBA 1-UP; SEBU8594. Parts Manual SEBP5812 cover: D6N XL, LGP, Powered By C6.6 Engine; engine prefix C8N1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8594, cover: D6N prefixes PER, PBA, printed as Machine (March 2019 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8594.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "7G-8116",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 10 service hours or daily",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "The guide prints this number twice: as recirculation filter in its 10-hour row (clean, inspect, replace) and as fresh air filter under Cabin Air, as required.",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "151-0914",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 10 service hours or daily",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "The guide prints this number twice: as recirculation filter in its 10-hour row (clean, inspect, replace) and as fresh air filter under Cabin Air, as required.",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "329-3243",
+      "name": "Cab recirculation filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 50 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes DJA, DJY, GHS, JAH, LJR, MLW, PBA, PER",
+      "prefixes": [
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed as clean/inspect/replace",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-1171",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 250 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes DJA, DJY, GHS, JAH, LJR, MLW, PBA, PER; initial change",
+      "prefixes": [
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Engine oil quantity 4.2 gal (16 L)",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-1171",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes DJA, DJY, GHS, JAH, LJR, MLW, PBA, PER",
+      "prefixes": [
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Oil quantity 4.2 gal (16 L) for JAH to GHS, 4.5 gal (17 L) for PBA, PER",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "525-6205",
+      "name": "Fuel in-line filter",
+      "position": "Fuel filter (in-line)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 250 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER; initial change",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "525-6205",
+      "name": "Fuel in-line filter",
+      "position": "Fuel filter (in-line)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-4531",
+      "name": "Engine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 250 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Printed as inspect/replace",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "317-3064",
+      "name": "Engine valve lash / gasket",
+      "position": "Engine valve lash / gasket",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 500 service hours, then every 1000 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Printed under Engine Valve Lash / Gasket",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "252-5001",
+      "name": "Air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Also printed every 2 years and when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "539-6920",
+      "name": "Air filter, primary element, square housing",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "For use with square shaped air cleaner housing; also every 2 years and when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "528-7222",
+      "name": "Air filter, primary element, circular housing",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "For use with circular shaped air cleaner housing; also every 2 years and when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel filter, primary",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Also printed when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "479-4131",
+      "name": "Fuel filter, primary",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed with 460-0310 (Retrofit Kit)",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "460-0310",
+      "name": "Fuel filter retrofit kit, primary",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed as Retrofit Kit under the primary filter, with 479-4131",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "308-1502",
+      "name": "Fuel filter, secondary",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY"
+      ],
+      "supersession": [],
+      "note": "Also printed when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "319-0844",
+      "name": "Fuel filter, secondary",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes LJR, MLW, GHS",
+      "prefixes": [
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Also printed when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8930",
+      "name": "Fuel filter, secondary",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Also printed when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0751",
+      "name": "Fuel filter, third",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY"
+      ],
+      "supersession": [],
+      "note": "Printed as third filter; also when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "306-9199",
+      "name": "Fuel filter, third",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes LJR, MLW, GHS",
+      "prefixes": [
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Printed as third filter; also when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-7735",
+      "name": "Fuel cap filter",
+      "position": "Fuel cap filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Also printed when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "349-7059",
+      "name": "Fuel cap filter",
+      "position": "Fuel cap filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed in the Fuel Cap Filter column; page 10 prints it as Fuel Cap for all eight prefixes",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0777",
+      "name": "Hydraulic filter, for Advanced Efficiency hydraulic fluid",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes DJA, DJY, GHS, JAH, LJR, MLW, PBA, PER",
+      "prefixes": [
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed under Hydraulic, filter column, for Advanced Efficiency hydraulic fluid",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "139-1537",
+      "name": "Hydraulic filter, for Ultra High Efficiency hydraulic fluid",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes DJA, DJY, GHS, JAH, LJR, MLW, PBA, PER",
+      "prefixes": [
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed under Hydraulic, filter column, for Ultra High Efficiency hydraulic fluid",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "104-6931",
+      "name": "Hydraulic filter, for Fire Resistant hydraulic fluid",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes DJA, DJY, GHS, JAH, LJR, MLW, PBA, PER",
+      "prefixes": [
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed under Hydraulic, filter column, for Fire Resistant hydraulic fluid",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6V-9633",
+      "name": "Hydraulic filter gasket",
+      "position": "Hydraulic oil filter",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes DJA, DJY, GHS, JAH, LJR, MLW, PBA, PER",
+      "prefixes": [
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed as Filter Gasket in the hydraulic group",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Steering charge filter",
+      "position": "Steering charge filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "348-1862",
+      "name": "Steering charge filter",
+      "position": "Steering charge filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "348-7886",
+      "name": "Engine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Also printed as serpentine belt, every 3,000 hours or 2 years",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "328-3655",
+      "name": "Transmission filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours or 6 months",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Printed under Power Train",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "337-5270",
+      "name": "Transmission filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours or 6 months",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed under Power Train",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-6694",
+      "name": "Air filter, secondary element, square housing",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "For use with square shaped air cleaner housing; also when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "529-0132",
+      "name": "Air filter, secondary element, circular housing",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "For use with circular shaped air cleaner housing; also when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "339-1048",
+      "name": "Engine crankcase breather filter",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "257-3226",
+      "name": "Refrigerant dryer",
+      "position": "AC receiver dryer",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every year",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed as replace",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "252-5002",
+      "name": "Air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2 years",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Also printed when required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "417-7782",
+      "name": "Thermostat",
+      "position": "Thermostat",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours or 2 years",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Printed with 281-8744 gasket and 123-2899 bolt (quantity 2)",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "281-8744",
+      "name": "Thermostat gasket",
+      "position": "Thermostat",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours or 2 years",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Printed with thermostat 417-7782",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "123-2899",
+      "name": "Thermostat bolt",
+      "position": "Thermostat",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours or 2 years",
+      "quantity": "2",
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": "Printed as bolt, quantity 2, with thermostat 417-7782",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "497-3989",
+      "name": "Thermostat",
+      "position": "Thermostat",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours or 2 years",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed with 6I-0254 bolt (quantity 3)",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-0254",
+      "name": "Thermostat bolt",
+      "position": "Thermostat",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours or 2 years",
+      "quantity": "3",
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "Printed as bolt, quantity 3, with thermostat 497-3989",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "222-0345",
+      "name": "Seat belt",
+      "position": "Seat belt",
+      "category": "cab-and-operator-station",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3 years",
+      "quantity": null,
+      "scope": "D6N prefixes DJA, DJY, GHS, JAH, LJR, MLW, PBA, PER",
+      "prefixes": [
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7N-0296",
+      "name": "Ether cylinder",
+      "position": "Ether cylinder",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7N-0297",
+      "name": "Ether cylinder",
+      "position": "Ether cylinder",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "287-5256",
+      "name": "Radiator cap",
+      "position": "Radiator cap",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "D6N prefixes JAH, DJA, DJY, LJR, MLW, GHS",
+      "prefixes": [
+        "JAH",
+        "DJA",
+        "DJY",
+        "LJR",
+        "MLW",
+        "GHS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "345-1237",
+      "name": "Radiator cap",
+      "position": "Radiator cap",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "D6N prefixes PBA, PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-9379",
+      "name": "End bit, level cut 19 in (482 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 8E-9378 as the Right/Left pair; 4 bolts each",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-9378",
+      "name": "End bit, level cut 19 in (482 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 8E-9379 as the Right/Left pair; 4 bolts each",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "323-4279",
+      "name": "End bit, level cut 25 in (635 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 323-4280 as the Right/Left pair",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "323-4280",
+      "name": "End bit, level cut 25 in (635 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 323-4279 as the Right/Left pair",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3G-4285",
+      "name": "End bit, level cut reversible 19 in (482 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as 2 required",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "140-6787",
+      "name": "End bit, GP (HC) 22 in (559 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 140-6788 as the Right/Left pair",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "140-6788",
+      "name": "End bit, GP (HC) 22 in (559 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 140-6787 as the Right/Left pair",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-4828",
+      "name": "End bit, performance 24 in (609 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 462-4829 as the Right/Left pair",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-4829",
+      "name": "End bit, performance 24 in (609 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 462-4828 as the Right/Left pair",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "473-9970",
+      "name": "End bit, A.R.M. 19 in (482 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 473-9971 as the Right/Left pair",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "473-9971",
+      "name": "End bit, A.R.M. 19 in (482 mm)",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed with 473-9970 as the Right/Left pair",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3G-4282",
+      "name": "Cutting edge, 19 in (482 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for D6N XL VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2; 7 bolts each",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9U-8057",
+      "name": "Cutting edge, 19 in (482 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for D6N XL SU blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2; 4 bolts each",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-6659",
+      "name": "Cutting edge, 19 in (482 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N XL SU blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 1; 7 bolts",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-2315",
+      "name": "Cutting edge, 19 in (482 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for D6N LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2; 10 bolts each",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "327-7911",
+      "name": "Cutting edge, 25 in (635 mm)",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for D6N LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2; 10 bolts each; listed against 25 in end bits",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5J-4773",
+      "name": "Bolt, 3/4-10 x 2-1/2",
+      "position": "Blade bolt",
+      "category": "seals-gaskets-and-hardware",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 22 (XL VPAT), 23 (XL SU), 28 (LGP VPAT)",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "2J-3506",
+      "name": "Nut, 3/4-10",
+      "position": "Blade nut",
+      "category": "seals-gaskets-and-hardware",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 22 (XL VPAT), 23 (XL SU), 28 (LGP VPAT)",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-8248",
+      "name": "Washer, 3/4 in",
+      "position": "Blade washer",
+      "category": "seals-gaskets-and-hardware",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N XL VPAT, XL SU and LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 22 (XL VPAT), 23 (XL SU), 28 (LGP VPAT)",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-9502",
+      "name": "Edge support, blade repair",
+      "position": "Blade edge support",
+      "category": "ground-engaging-tools",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N XL VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 1",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9U-8440",
+      "name": "Edge support, blade repair",
+      "position": "Blade edge support",
+      "category": "ground-engaging-tools",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for D6N XL SU blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 2",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9U-8439",
+      "name": "Edge support, blade repair",
+      "position": "Blade edge support",
+      "category": "ground-engaging-tools",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N XL SU blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 1",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "112-7615",
+      "name": "Edge support, blade repair",
+      "position": "Blade edge support",
+      "category": "ground-engaging-tools",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N LGP VPAT blades; table names blade serial numbers, no machine prefix",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Quantity 1",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6Y-0352",
+      "name": "Ripper tip, R350 pin-on, centerline",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as intermediate tip for tip size R350/CR350",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "159-0355",
+      "name": "Ripper tip, R350 pin-on, A.R.M.",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as intermediate tip for tip size R350/CR350",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6Y-0359",
+      "name": "Ripper tip, R350 pin-on, penetration",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as intermediate tip for tip size R350/CR350",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "159-0356",
+      "name": "Ripper tip, R350 pin-on, A.R.M.",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as intermediate tip for tip size R350/CR350",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "114-0358",
+      "name": "Ripper tip pin retainer",
+      "position": "Ripper tip pin retainer",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as pin retainer, quantity 1, with 114-0359",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "114-0359",
+      "name": "Ripper tip pin retainer",
+      "position": "Ripper tip pin retainer",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for D6N (ripper tips table names D6N among D5R, D5R2, D6G, D6M, D6N, D6R, D6R2, D6T); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed as pin retainer, quantity 1, with 114-0358",
+      "source": {
+        "title": "D6N Dozer Parts Reference Guide (PEBJ0173-01, 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230309-f3ddc-64c2a",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1807",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N section, engine prefix BMA",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-1171",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N section, engine prefixes C6E, C8N and G9G",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "384-8512",
+      "name": "Fuel filter",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes PBA and PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "319-0844",
+      "name": "Fuel filter (Ultra High Efficiency)",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N section, engine prefixes C6E and G9G",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "146-6695",
+      "name": "Fuel filter, primary",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes ALH, ALR and CBJ; also serial ranges AKM1-1821, ALY1-2102 and CCK1-708",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0762",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N section, engine prefix BMA",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "306-9199",
+      "name": "Fuel filter, secondary (Ultra High Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N section, engine prefixes C6E and G9G",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8960",
+      "name": "Fuel filter, secondary (Ultra High Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N section, engine prefix C8N",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-9570",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes AKM, ALH, ALR, ALY, DJA, DJY, GHS, JAH, LJR and MLW; also serial ranges CBJ505-UP and CCK692-UP",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK",
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes AKM, ALH, ALR, ALY, DJA, DJY, GHS, JAH, LJR and MLW; also serial ranges CBJ505-UP and CCK692-UP",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK",
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "360-8959",
+      "name": "Fuel/water separator element (Ultra High Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N section, engine prefix C8N",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2501",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes AKM, ALH, ALR, ALY, CBJ and CCK",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK"
+      ],
+      "supersession": [],
+      "note": "The guide lists 128-2686 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-6693",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes PBA and PER",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2502",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes AKM, ALH, ALR, ALY, CBJ and CCK",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0777",
+      "name": "Hydraulic oil filter cartridge (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes AKM, ALH, ALR, ALY, CBJ, CCK, DJA, DJY, GHS, JAH, LJR, MLW, PBA and PER",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK",
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "The guide lists 139-1537 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "104-6931",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes AKM, ALH, ALR, ALY, CBJ, CCK, DJA, DJY, GHS, JAH, LJR, MLW, PBA and PER",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK",
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "The guide marks this row 'Hydraulic - FR' without explaining the abbreviation.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9T-8578",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes AKM, ALY, CCK, DJA, DJY, GHS, JAH, LJR, MLW, PBA and PER",
+      "prefixes": [
+        "AKM",
+        "ALY",
+        "CCK",
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "The guide lists 144-0832 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "144-0832",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes AKM, ALY, CCK, DJA, DJY, GHS, JAH, LJR, MLW, PBA and PER",
+      "prefixes": [
+        "AKM",
+        "ALY",
+        "CCK",
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "139-1537",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes DJA, DJY, PBA and PER; also serial ranges AKM1235-UP, ALH735-UP, ALR635-UP, ALY1335-UP, GHS983-UP, LJR444-UP and MLW530-UP",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "DJA",
+        "DJY",
+        "GHS",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes AKM, ALY, CCK, DJA, DJY, GHS, JAH, LJR and MLW",
+      "prefixes": [
+        "AKM",
+        "ALY",
+        "CCK",
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW"
+      ],
+      "supersession": [],
+      "note": "The guide lists 465-6502 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-3132",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes AKM, ALH, ALR, ALY, CBJ and CCK",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-8876",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes AKM, ALH, ALR, ALY, CBJ and CCK",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "156-0214",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes CCK, DJA, DJY and JAH; also serial ranges AKM1794-UP and ALY2066-UP",
+      "prefixes": [
+        "AKM",
+        "ALY",
+        "CCK",
+        "DJA",
+        "DJY",
+        "JAH"
+      ],
+      "supersession": [],
+      "note": "The guide marks this row 'Hydraulic - FR' without explaining the abbreviation.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6502",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes CCK, DJA, DJY and JAH; also serial ranges AKM1794-UP and ALY2066-UP",
+      "prefixes": [
+        "AKM",
+        "ALY",
+        "CCK",
+        "DJA",
+        "DJY",
+        "JAH"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "225-4118",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes ALH and ALR; also serial ranges AKM676-1793, ALY706-2065, CBJ260-UP and CCK367-701",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "212-9363",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N serial ranges AKM1794-UP, ALY2066-UP and CCK702-UP",
+      "prefixes": [
+        "AKM",
+        "ALY",
+        "CCK"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "144-6691",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefix CBJ; also serial ranges ALH1-253 and ALR1-251",
+      "prefixes": [
+        "ALH",
+        "ALR",
+        "CBJ"
+      ],
+      "supersession": [],
+      "note": "The guide lists 126-1815 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "126-1815",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefix CBJ; also serial ranges ALH1-253 and ALR1-251",
+      "prefixes": [
+        "ALH",
+        "ALR",
+        "CBJ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "328-3655",
+      "name": "Transmission oil filter (Advanced Efficiency)",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N prefixes DJA, DJY, GHS, LJR and MLW; also serial range JAH288-UP",
+      "prefixes": [
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "348-1862",
+      "name": "Oil filter element assembly",
+      "position": "Oil filter (system not named)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N serial ranges PBA1-1007 and PER1-454",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "The guide describes this part as 'Filter Element As-Oil'; it does not name the system.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-1076",
+      "name": "Oil filter element assembly",
+      "position": "Oil filter (system not named)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D6N serial ranges PBA1008-UP and PER445-UP",
+      "prefixes": [
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": "The guide describes this part as 'Filter Element As-Oil'; it does not name the system.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "329-3243",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "D6N prefixes AKM, ALH, ALR, ALY, CBJ, CCK, DJA, DJY, GHS, JAH, LJR, MLW, PBA and PER",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK",
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW",
+        "PBA",
+        "PER"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7G-8116",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "D6N prefixes AKM, ALH, ALR, ALY, CBJ, CCK, DJA, DJY, GHS, JAH, LJR and MLW",
+      "prefixes": [
+        "AKM",
+        "ALH",
+        "ALR",
+        "ALY",
+        "CBJ",
+        "CCK",
+        "DJA",
+        "DJY",
+        "GHS",
+        "JAH",
+        "LJR",
+        "MLW"
+      ],
+      "supersession": [],
+      "note": "The guide lists 141-7903 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D6N, pp. 789–793",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "designation": "D6N",
+  "fullName": "Cat D6N Track-Type Tractor",
+  "generation": "D6N before the Tier 4 Final model",
+  "order": 20,
+  "aliases": [
+    "D6N",
+    "CAT D6N",
+    "Cat D6N XL",
+    "Cat D6N LGP",
+    "D6N XL",
+    "D6N LGP",
+    "D6N III",
+    "D6N C6.6",
+    "D6N 3126B"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "The prefixes on this page span machines from at least a Cat 3126B version to the C6.6 ACERT versions, and no dated source covers the earliest. A trade report of April 2007 dates the C6.6 ACERT update only.",
+    "sources": []
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "D6N XL",
+      "text": "Extra-long undercarriage with 610 mm shoes, 40 shoes per side and 7 track rollers per side.",
+      "region": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6N LGP",
+      "text": "Low ground pressure undercarriage with 840 mm shoes, 46 shoes per side and 8 track rollers per side.",
+      "region": null,
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D6N III",
+      "text": "Sales model printed on the cover of manual SEBU8124 for prefix DJA; the cover gives no further description.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8124, cover: D6N, D6N III and D6N LGP prefixes JAH, DJA, JAL, DJY (March 2019 revision)",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8124.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C6.6 ACERT",
+      "engineSlug": null,
+      "power": "111.8 kW (150 hp) net at 2,200 rpm, ISO 9249",
+      "displacement": "6.6 L (402.75 in³)",
+      "emissions": "U.S. EPA Tier 3 / EU Stage IIIA / Japan MOC Step 3",
+      "appliesTo": "Tier 3 specalog AEHQ6026-02 (05-2009)",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6026-02 (05-2009), engine pp. 2-3",
+        "publisher": "Caterpillar specalog, hosted by For Construction Pros",
+        "url": "https://img.forconstructionpros.com/files/base/acbm/fcp/document/2012/04/caterpillard6ntracktypetractor_10703009.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C6.6 ACERT",
+      "engineSlug": null,
+      "power": "112 kW (150 hp) net, ISO 9249",
+      "displacement": "6.6 L (402.75 in³)",
+      "emissions": "U.S. Tier 4 Interim / EU Stage IIIB / Japan MLIT Step 4",
+      "appliesTo": "Tier 4 Interim specalog AEHQ6684-01 (05-2013)",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat 3126B",
+      "engineSlug": null,
+      "power": "145 hp net",
+      "displacement": null,
+      "emissions": "Tier 2 and Stage II",
+      "appliesTo": "Early D6N as described in a Construction Equipment article (no launch date given)",
+      "source": {
+        "title": "Cat's tractor design favors finish grading",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/cats-tractor-design-favors-finish-grading",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "16 507 kg (36,392 lb)",
+      "si": 16507,
+      "appliesTo": "Tier 4 Interim specalog AEHQ6684-01 (05-2013); XL undercarriage; EROPS, A/C, VPAT dozer, full fuel and operator",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "112 kW (150 hp) at 2,200 rpm, ISO 9249",
+      "si": 112,
+      "appliesTo": "Tier 4 Interim specalog AEHQ6684-01 (05-2013)",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "132 kW (177 hp), SAE J1995",
+      "si": 132,
+      "appliesTo": "Tier 4 Interim specalog AEHQ6684-01 (05-2013)",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "6.6 L (402.75 in³)",
+      "si": 6.6,
+      "appliesTo": "C6.6 ACERT, both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-capacity",
+      "value": "3.18 m³ (4.16 yd³)",
+      "si": 3.18,
+      "appliesTo": "Tier 4 Interim specalog AEHQ6684-01 (05-2013); XL VPAT blade",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "blade-width",
+      "value": "3272 mm (10 ft 9 in)",
+      "si": 3272,
+      "appliesTo": "Tier 4 Interim specalog AEHQ6684-01 (05-2013); XL VPAT blade",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "299 L (79 gal)",
+      "si": 299,
+      "appliesTo": "Both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "weights",
+      "label": "Operating weight",
+      "value": "18 096 kg (39,895 lb)",
+      "appliesTo": "Tier 4 Interim specalog AEHQ6684-01 (05-2013); LGP undercarriage",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight",
+      "value": "16 668 kg (36,670 lb)",
+      "appliesTo": "Tier 3 specalog AEHQ6026-02 (05-2009); XL undercarriage",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6026-02 (05-2009), specifications pp. 11-12",
+        "publisher": "Caterpillar specalog, hosted by For Construction Pros",
+        "url": "https://img.forconstructionpros.com/files/base/acbm/fcp/document/2012/04/caterpillard6ntracktypetractor_10703009.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight",
+      "value": "17 997 kg (39,593 lb)",
+      "appliesTo": "Tier 3 specalog AEHQ6026-02 (05-2009); LGP undercarriage",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6026-02 (05-2009), specifications pp. 11-12",
+        "publisher": "Caterpillar specalog, hosted by For Construction Pros",
+        "url": "https://img.forconstructionpros.com/files/base/acbm/fcp/document/2012/04/caterpillard6ntracktypetractor_10703009.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight",
+      "value": "16 149 kg (35,602 lb)",
+      "appliesTo": "Tier 4 Interim specalog AEHQ6684-01 (05-2013); XL undercarriage",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight",
+      "value": "17 594 kg (38,788 lb)",
+      "appliesTo": "Tier 4 Interim specalog AEHQ6684-01 (05-2013); LGP undercarriage",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight",
+      "value": "16 363 kg (35,999 lb)",
+      "appliesTo": "Tier 3 specalog AEHQ6026-02 (05-2009); XL undercarriage",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6026-02 (05-2009), specifications pp. 11-12",
+        "publisher": "Caterpillar specalog, hosted by For Construction Pros",
+        "url": "https://img.forconstructionpros.com/files/base/acbm/fcp/document/2012/04/caterpillard6ntracktypetractor_10703009.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Shipping weight",
+      "value": "17 692 kg (38,922 lb)",
+      "appliesTo": "Tier 3 specalog AEHQ6026-02 (05-2009); LGP undercarriage",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6026-02 (05-2009), specifications pp. 11-12",
+        "publisher": "Caterpillar specalog, hosted by For Construction Pros",
+        "url": "https://img.forconstructionpros.com/files/base/acbm/fcp/document/2012/04/caterpillard6ntracktypetractor_10703009.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, ISO 9249",
+      "value": "111.8 kW (150 hp) at 2,200 rpm",
+      "appliesTo": "Tier 3 specalog AEHQ6026-02 (05-2009)",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6026-02 (05-2009), specifications pp. 11-12",
+        "publisher": "Caterpillar specalog, hosted by For Construction Pros",
+        "url": "https://img.forconstructionpros.com/files/base/acbm/fcp/document/2012/04/caterpillard6ntracktypetractor_10703009.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "105 mm × 127 mm",
+      "appliesTo": "Both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, SAE J1349",
+      "value": "110.4 kW (148 hp)",
+      "appliesTo": "Both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine power, ISO 14396",
+      "value": "129 kW (173 hp)",
+      "appliesTo": "Tier 4 Interim specalog AEHQ6684-01 (05-2013)",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Maximum drawbar pull",
+      "value": "320 kN (71,939 lb) in gear 1.5 forward",
+      "appliesTo": "Both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Maximum travel speed",
+      "value": "11.6 km/h (7.21 mph)",
+      "appliesTo": "Tier 3 specalog AEHQ6026-02 (05-2009); gear 3.5 reverse, forward 10 km/h",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6026-02 (05-2009), specifications pp. 11-12",
+        "publisher": "Caterpillar specalog, hosted by For Construction Pros",
+        "url": "https://img.forconstructionpros.com/files/base/acbm/fcp/document/2012/04/caterpillard6ntracktypetractor_10703009.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track on ground",
+      "value": "2611 mm (102.8 in)",
+      "appliesTo": "XL; both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track on ground",
+      "value": "3113 mm (122.56 in)",
+      "appliesTo": "LGP; both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "1890 mm (74.4 in)",
+      "appliesTo": "XL; both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "2160 mm (85.03 in)",
+      "appliesTo": "LGP; both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground contact area",
+      "value": "3.18 m² (4,929 in²)",
+      "appliesTo": "XL; both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground contact area",
+      "value": "5.23 m² (8,107 in²)",
+      "appliesTo": "LGP; both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "40 L (10.56 gal)",
+      "appliesTo": "Tier 4 Interim specalog AEHQ6684-01 (05-2013)",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "48 L (12.68 gal)",
+      "appliesTo": "Tier 3 specalog AEHQ6026-02 (05-2009)",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6026-02 (05-2009), specifications pp. 11-12",
+        "publisher": "Caterpillar specalog, hosted by For Construction Pros",
+        "url": "https://img.forconstructionpros.com/files/base/acbm/fcp/document/2012/04/caterpillard6ntracktypetractor_10703009.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "29.5 L (7.79 gal)",
+      "appliesTo": "Both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drives",
+      "value": "8.5 L (2.25 gal) each",
+      "appliesTo": "Both specalog editions",
+      "source": {
+        "title": "D6N Track-Type Tractor specalog AEHQ6684-01 (05-2013), specifications pp. 15-16",
+        "publisher": "Caterpillar specalog, hosted by B&T Plant Hire",
+        "url": "https://bandtplanthire.co.uk/wp-content/uploads/2023/07/Caterpillar-D6N.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "C6.6 ACERT engine and SystemOne undercarriage",
+      "text": "The April 2007 trade report describes the D6N updated with a C6.6 ACERT engine of 150 hp at the flywheel, common rail fuel injection and a SystemOne undercarriage as standard.",
+      "source": {
+        "title": "Cat Updates D6N Track-Type Tractor With ACERT Engine (2 April 2007)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-updates-d6n-track-type-tractor-with-acert-engine/8560",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "No Caterpillar document available states which emission stage or which specalog edition belongs to which prefix group, so the figures on this page are tied to specalog editions, not to prefixes.",
+    "No production years are given: the prefixes cover machines from a Cat 3126B version to C6.6 ACERT versions, and no dated source covers the earliest. No Caterpillar specification sheet for the 3126B version is available; its engine entry rests on a Construction Equipment article without a launch date.",
+    "The 2007 trade report gives an XL operating weight of 16 555 kg and specalog AEHQ6026-02 gives 16 668 kg. Both are listed with their editions.",
+    "SC6 (cover of SEBU9218, November 2013: \"SC6 1-Up (TT750)\"; also listed under D6N in the 2015 filter guide) and P5T, P5S and P5W (cover of SEBU9338: D6N) are not placed. The cover of Parts Manual M0080346 prints \"Powered By C7.1 Engine\" and \"D6N XL\" for P5S. No part numbers are listed for these prefixes.",
+    "Caterpillar's Parts Reference Guide PEBJ0173-01 names the prefixes JAH, DJA, DJY, LJR, MLW, GHS, PBA and PER. The 2015 filter guide adds AKM, ALH, ALR, ALY, CBJ and CCK. For CBF, CCG, CBL, CCS and JAL no part number is listed.",
+    "Filter numbers from the 2015 Filter and Fluid Application Guide show what was current in 2015 and give no service intervals. It lists engine filters by engine serial number prefix (BMA, C6E, C8N, G9G). Its machine prefixes stand under the heading D6N without the arrangement being named.",
+    "Cutting edges, end bits and edge supports are listed by blade type (XL VPAT, XL SU, LGP VPAT) and blade serial number, not by machine prefix. Ripper tips carry no prefix. The fit has to be checked against the blade on the machine.",
+    "No undercarriage, hydraulic, fuel system, drivetrain or electrical components are listed. The numbers cover filters, belts, thermostats, ground engaging tools, seals and hardware, and one cab part."
+  ],
+  "summary": "The Cat D6N is Caterpillar's medium track-type tractor, built with differential steering in XL and LGP undercarriages. This page covers the D6N before the Tier 4 Final model: the Cat 3126B version and the C6.6 ACERT versions, with specifications from the Tier 3 and Tier 4 Interim specalogs and nineteen serial number prefixes from Caterpillar's manuals. MEK Parts supplies genuine Cat parts for it, quoted by prefix. The part numbers on this page come from Caterpillar's D6N Dozer Parts Reference Guide and its 2015 Filter and Fluid Application Guide.",
+  "intro": "Construction Equipment reported the D6N as replacing the D6M, with a Cat 3126B engine rated 145 net hp and differential steering. A trade report of 2 April 2007 describes the update to the Cat C6.6 ACERT at 150 hp. Caterpillar's specalogs list that engine for EPA Tier 3 in May 2009 and for Tier 4 Interim in 2012 and 2013, with operating weights of 16 668 and 16 507 kg for the XL. Caterpillar publishes five Operation and Maintenance Manuals for these machines, each with its own prefix list, and Parts Manual covers print \"Powered By C6.6 Engine\" for GHS, MLW, PER and PBA. No document available ties a prefix group to an emission stage, so the serial number prefix is the key to the right part. The D6N with the C7.1 engine has its own page.",
+  "faqs": [
+    {
+      "q": "Which serial number prefixes does the Cat D6N have?",
+      "a": "Caterpillar's manual covers list CBJ, ALH, CBF, ALR, CCG, CCK, AKM, CBL, ALY, CCS, JAH, DJA, JAL, DJY, LJR, MLW, GHS, PER and PBA for these D6N machines. The cover of manual SEBU8124 prints DJA as D6N III and DJY as D6N LGP."
+    },
+    {
+      "q": "What engine is in the Cat D6N?",
+      "a": "Specalogs list the 6.6 L Cat C6.6 ACERT, rated about 112 kW (150 hp) net, for Tier 3 in 2009 and Tier 4 Interim in 2012 and 2013. A Construction Equipment article describes the earliest D6N with a Cat 3126B at 145 net hp."
+    },
+    {
+      "q": "Which emission stage does my D6N prefix belong to?",
+      "a": "No Caterpillar document available states it for these prefixes. Parts Manual covers print Powered By C6.6 Engine for GHS, MLW, PER and PBA. Confirm the machine by its full serial number before ordering."
+    },
+    {
+      "q": "What replaced the Cat D6N?",
+      "a": "No source names the machine that followed these D6N versions. Caterpillar's specalog of July 2015 describes a D6N with a C7.1 engine, and the D5 was reported as the D6N's replacement in the US in 2019."
+    },
+    {
+      "q": "Which filters does the Cat D6N take?",
+      "a": "Caterpillar's D6N Parts Reference Guide lists the engine oil filter 462-1171 for DJA, DJY, GHS, JAH, LJR, MLW, PBA and PER. The primary fuel filter is 326-1644 for JAH, DJA, DJY, LJR, MLW and GHS and 479-4131 for PBA and PER. The primary air filter is 252-5001 for the first six and 539-6920 for PBA and PER. The page lists these by prefix, with service intervals. Confirm the prefix on the machine plate first."
+    }
+  ],
+  "seo": {
+    "title": "Cat D6N Dozer: Specs, Engines, Serial Prefixes",
+    "description": "Cat D6N track-type tractor before Tier 4 Final: C6.6 ACERT specs, XL and LGP weights and 19 serial number prefixes. Genuine Cat parts via MEK Parts."
+  }
+}

@@ -1,0 +1,1202 @@
+{
+  "slug": "259b3",
+  "family": "cat-259",
+  "machineType": "compact-loaders",
+  "designation": "259B3",
+  "fullName": "Cat 259B Series 3 Compact Track Loader",
+  "generation": "B Series 3",
+  "order": 10,
+  "aliases": [
+    "259B Series 3",
+    "259B 3",
+    "CAT 259B3",
+    "259B3 CTL",
+    "Caterpillar 259B3",
+    "259B"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": 2010,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "The start year is the date of spec sheet AEHQ6125 (June 2010), which carries no revision suffix. No source gives an end year or names a successor.",
+    "sources": [
+      {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "400 mm tracks",
+      "text": "Caterpillar lists operating weight, ground contact area and ground pressure for 320 mm and 400 mm tracks; the 400 mm tracks give 4185 kg and 34.4 kPa.",
+      "region": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C3.4 DIT",
+      "engineSlug": null,
+      "power": "53 kW (71 hp) net, SAE J1349/ISO 9249; 56 kW (75 hp) gross",
+      "displacement": "3.3 L (201 in³)",
+      "emissions": "Tier 4 Interim/Stage IIIA compliant",
+      "appliesTo": "Spec sheet AEHQ6125",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "YYZ",
+      "appliesTo": "259B3",
+      "engine": null,
+      "note": "Two rows in the guide's maintenance kit table: YYZ 1-404 and YYZ 405-Up",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide, PEBJ0158-01 (June 2021), model and prefix table",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "4052 kg (8,934 lb)",
+      "si": 4052,
+      "appliesTo": "320 mm tracks; 320 mm tracks, 1676 mm dirt bucket, OROPS, two speed, standard flow",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "4185 kg (9,227 lb)",
+      "si": 4185,
+      "appliesTo": "400 mm tracks",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "53 kW (71 hp), SAE J1349/ISO 9249",
+      "si": 53,
+      "appliesTo": "Cat C3.4 DIT",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "56 kW (75 hp), SAE J1995",
+      "si": 56,
+      "appliesTo": "Cat C3.4 DIT",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "3.3 L (201 in³)",
+      "si": 3.3,
+      "appliesTo": "As printed for the Cat C3.4 DIT",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "937 kg (2,065 lb)",
+      "si": 0.937,
+      "appliesTo": "Rated operating capacity at 35% tipping load",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "1338 kg (2,950 lb)",
+      "si": 1.338,
+      "appliesTo": "Rated operating capacity at 50% tipping load",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "2676 kg (5,900 lb)",
+      "si": 2676,
+      "appliesTo": "320 mm tracks",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "13.6 km/h (8.5 mph)",
+      "si": 13.6,
+      "appliesTo": "Two speed, forward or reverse",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "83 L/min (22 gal/min)",
+      "si": 83,
+      "appliesTo": "Standard loader hydraulics",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "23 000 kPa (3,335 psi)",
+      "si": 23000,
+      "appliesTo": "Loader hydraulic pressure",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "84 L (22.2 gal)",
+      "si": 84,
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "55 L (14.5 gal)",
+      "si": 55,
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "94 mm (3.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "120 mm (4.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Rated operating capacity with optional counterweight",
+      "value": "1360 kg (3,000 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force, tilt cylinder",
+      "value": "2045 kg (4,508 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Lift linkage",
+      "value": "Vertical lift",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Travel speed, one speed",
+      "value": "9.5 km/h (5.9 mph)",
+      "appliesTo": "Forward or reverse",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure",
+      "value": "41.2 kPa (6.0 psi)",
+      "appliesTo": "320 mm (12.6 in) tracks",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground pressure",
+      "value": "34.4 kPa (5.0 psi)",
+      "appliesTo": "400 mm (15.7 in) tracks",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground contact area",
+      "value": "0.96 m² (1,495 in²)",
+      "appliesTo": "320 mm (12.6 in) tracks",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Ground contact area",
+      "value": "1.19 m² (1,848 in²)",
+      "appliesTo": "400 mm (15.7 in) tracks",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Length of track on ground",
+      "value": "1495 mm (59 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Height to top of cab",
+      "value": "1986 mm (78 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Maximum overall height",
+      "value": "3872 mm (152 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Bucket pin height at maximum lift",
+      "value": "3046 mm (120 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Vehicle width",
+      "value": "1676 mm (66 in)",
+      "appliesTo": "320 mm (12.6 in) tracks",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Vehicle width",
+      "value": "1755 mm (69 in)",
+      "appliesTo": "400 mm (15.7 in) tracks",
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Ground clearance",
+      "value": "222 mm (9 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "10 L (2.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "9 L (2.4 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "35 L (9.2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "259B Series 3 Compact Track Loader, specifications AEHQ6125 (06-10)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/Portals/0/259B3%20CTL.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "267-2528",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ (YYZ 1-404 and YYZ 405-Up)",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6326",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ (YYZ 1-404 and YYZ 405-Up)",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6331",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ (YYZ 1-404 and YYZ 405-Up)",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "233-9856",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ, serial YYZ 1-404",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": "In-line fuel element is N/A for this model in the guide",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "361-9555",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ, serial YYZ 405-Up",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": "In-line fuel element is N/A for this model in the guide",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Grease, Cat Prime Application Grease cartridge (lubricate machine)",
+      "position": "Grease (lubricate machine)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ (YYZ 1-404 and YYZ 405-Up)",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": "Grease column of the planned maintenance table; the guide's grease page lists 452-6006 as the 390 g cartridge of Cat Advanced 3 Moly / Cat Prime Application Grease",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "207-9729",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ (YYZ 1-404 and YYZ 405-Up)",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "231-8132",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ (YYZ 1-404 and YYZ 405-Up)",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, as footnoted in the guide",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "303-6658",
+      "name": "Cab air filter, recirculation element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ (YYZ 1-404 and YYZ 405-Up)",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, as footnoted in the guide",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-3539",
+      "name": "A/C compressor belt",
+      "position": "A/C compressor belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ (YYZ 1-404 and YYZ 405-Up)",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, as footnoted in the guide",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "529-7680",
+      "name": "Engine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ (YYZ 1-404 and YYZ 405-Up)",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ (YYZ 1-404 and YYZ 405-Up)",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": "Hydraulic oil/filter change column; seal (housing) and seal (plug) are N/A in the guide",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "350-9510",
+      "name": "Final drive oil, Syn GO (1 L)",
+      "position": "Final drive oil",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 250 service hours and every 500 service hours",
+      "quantity": null,
+      "scope": "259B3 prefix YYZ (YYZ 1-404 and YYZ 405-Up)",
+      "prefixes": [
+        "YYZ"
+      ],
+      "supersession": [],
+      "note": "Guide prints (x2) in both final drive oil columns; 1 L container",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "592-5445",
+      "name": "Rubber track, 12.6 in Heavy Duty Block",
+      "position": "Rubber track",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259 B3 (rubber track offerings table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Size (width x pitch x lugs) 320x86x53 mm",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "592-5827",
+      "name": "Rubber track, 15.7 in Heavy Duty Block",
+      "position": "Rubber track",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259 B3 (rubber track offerings table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Size (width x pitch x lugs) 400x86x53 mm",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "561-5498",
+      "name": "Rubber track, 15.7 in Heavy Duty Bar",
+      "position": "Rubber track",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259 B3 (rubber track offerings table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Size (width x pitch x lugs) 400x86x53 mm",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "584-7121",
+      "name": "Rubber track, 12.6 in General Duty",
+      "position": "Rubber track",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259 B3 (rubber track offerings table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Size (width x pitch x lugs) 320x86x53 mm",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "593-2029",
+      "name": "Rubber track, 15.7 in General Duty",
+      "position": "Rubber track",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259 B3 (rubber track offerings table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Size (width x pitch x lugs) 400x86x53 mm",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3551",
+      "name": "Double flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259 B3 (undercarriage parts table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3550",
+      "name": "Single flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259 B3 (undercarriage parts table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3549",
+      "name": "Triple flange roller",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259 B3 (undercarriage parts table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3552",
+      "name": "Triple flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259 B3 (undercarriage parts table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "304-1870",
+      "name": "Sprocket",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259 B3 (undercarriage parts table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Table row for 259 B3 and row for 259/279/289/299 B3, C, C2 (sprocket (259))",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "230-6368",
+      "name": "Battery, 850 CCA",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259 (all models) (batteries table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Standard (850 CCA) battery column of the batteries table",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-0539",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259B3 (engine components table, Tier 3); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, Tier 3 row 236B3, 242B3, 252B3, 257B3, 259B3",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-4316",
+      "name": "Starting motor, Cat Reman",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259B3 (engine components table, Tier 3); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, Tier 3 row 236B3, 242B3, 252B3, 257B3, 259B3",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "569-3863",
+      "name": "Starting motor, general duty",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259B3 (engine components table, Tier 3); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, Tier 3 row 236B3, 242B3, 252B3, 257B3, 259B3",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "105-2814",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259B3 (engine components table, Tier 3); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, Tier 3 row 236B3, 242B3, 252B3, 257B3, 259B3",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-4328",
+      "name": "Alternator, Cat Reman",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259B3 (engine components table, Tier 3); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, Tier 3 row 236B3, 242B3, 252B3, 257B3, 259B3",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "587-4391",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259B3 (engine components table, Tier 3); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, Tier 3 row 236B3, 242B3, 252B3, 257B3, 259B3",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "336-9190",
+      "name": "Fuel pump",
+      "position": "Fuel pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259B3 (engine components table, Tier 3); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, Tier 3 row 236B3, 242B3, 252B3, 257B3, 259B3",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "314-9972",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259B3 (engine components table, Tier 3); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, Tier 3 row 236B3, 242B3, 252B3, 257B3, 259B3",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "315-4672",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259B3 (engine components table, Tier 3); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, Tier 3 row 236B3, 242B3, 252B3, 257B3, 259B3",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "The spec sheet names the engine Cat C3.4 DIT but prints a displacement of 3.3 L (201 in³); the sheet does not explain the difference.",
+    "No source states whether Caterpillar still offers the 259B3, which model replaced it, or when production ended. A trade report of 2013 says the D Series models replace the B3, C and C2 Series without naming pairs.",
+    "The spec sheet AEHQ6125 is documented here only by a Holt Cat copy; no Caterpillar-hosted copy or later revision is cited.",
+    "The Parts Reference Guide shows prefix YYZ in two ranges (1-404 and 405-Up) without saying what separates them.",
+    "No Operation and Maintenance Manual cover documents the 259B3 prefix YYZ.",
+    "Caterpillar does not publish production years; the start year is the date of the spec sheet.",
+    "The part numbers come from Parts Reference Guide PEBJ0158-01 and are tied to prefix YYZ only where the guide names it. Rubber tracks, undercarriage parts, the battery and most engine parts are listed for the 259B3 or the whole 259 without a serial range; check the fit against the machine.",
+    "The guide lists no ground engaging tools, hydraulic components or drivetrain parts for the 259B3, so the page shows none."
+  ],
+  "summary": "The Cat® 259B Series 3 (259B3) is a vertical lift compact track loader documented by a Caterpillar spec sheet of June 2010. It has a Cat C3.4 DIT turbo diesel engine rated 53 kW net and weighs 4052 kg with 320 mm tracks. MEK Parts supplies genuine Cat parts for the 259B3, identified by serial number prefix YYZ. The page lists maintenance, wear and repair part numbers from Caterpillar's Parts Reference Guide PEBJ0158-01.",
+  "intro": "The Cat® 259B Series 3 is the oldest generation of the 259 compact track loader covered here. Caterpillar's spec sheet AEHQ6125 of June 2010 lists a Cat C3.4 DIT engine rated 56 kW (75 hp) gross and 53 kW (71 hp) net, with Tier 4 Interim and Stage IIIA compliance. Operating weight is 4052 kg with 320 mm tracks and 4185 kg with 400 mm tracks. Rated operating capacity is 937 kg at 35 percent and 1338 kg at 50 percent of tipping load, standard loader flow is 83 L/min at 23 000 kPa, and the fuel tank holds 84 L. The Parts Reference Guide PEBJ0158-01 lists serial number prefix YYZ for the 259B3, in the ranges 1-404 and 405-Up. A trade report of 2013 says the new D Series models replace the B3, C and C2 Series; the 259D followed.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 259B3?",
+      "a": "Caterpillar's spec sheet lists a Cat C3.4 DIT turbo diesel rated 56 kW (75 hp) gross and 53 kW (71 hp) net, described as Tier 4 Interim and Stage IIIA compliant. The sheet prints a displacement of 3.3 L."
+    },
+    {
+      "q": "Which serial number prefix does the Cat 259B3 have?",
+      "a": "Caterpillar's Parts Reference Guide PEBJ0158-01 lists prefix YYZ for the 259B3, as YYZ 1-404 and YYZ 405-Up. The guide does not say what changed at 405."
+    },
+    {
+      "q": "How much does a Cat 259B3 weigh?",
+      "a": "Caterpillar's spec sheet gives an operating weight of 4052 kg (8,934 lb) with 320 mm tracks and 4185 kg (9,227 lb) with 400 mm tracks. Rated operating capacity at 50 percent of tipping load is 1338 kg."
+    },
+    {
+      "q": "Which filters does the Cat 259B3 take?",
+      "a": "Parts Reference Guide PEBJ0158-01 lists engine oil filter 267-2528, primary air filter 110-6326 and secondary air filter 110-6331 for prefix YYZ, each every 500 service hours. The primary fuel filter is 233-9856 for YYZ 1-404 and 361-9555 for YYZ 405-Up."
+    }
+  ],
+  "seo": {
+    "title": "Cat 259B3 Compact Track Loader: Specs and Prefix",
+    "description": "Cat 259B Series 3 compact track loader: Cat C3.4 DIT engine, 4052 kg, hydraulics and serial number prefix YYZ. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

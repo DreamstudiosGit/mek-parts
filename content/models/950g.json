@@ -143,6 +143,90 @@
         "url": "https://catpublications.com/previews/XEBP7534.pdf",
         "accessed": "2026-12"
       }
+    },
+    {
+      "prefix": "2JS",
+      "appliesTo": "950G",
+      "engine": null,
+      "note": "Listed under the 950G heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "3JW",
+      "appliesTo": "950G",
+      "engine": null,
+      "note": "Listed under the 950G heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, p. 897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "8JW",
+      "appliesTo": "950G",
+      "engine": null,
+      "note": "Listed under the 950G heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, p. 897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AXX",
+      "appliesTo": "950G II",
+      "engine": null,
+      "note": "Listed under the 950G II heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, p. 898",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AYB",
+      "appliesTo": "950G II",
+      "engine": null,
+      "note": "Listed under the 950G II heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, p. 898",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "AYL",
+      "appliesTo": "950G II",
+      "engine": null,
+      "note": "Listed under the 950G II heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, p. 898",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "BAA",
+      "appliesTo": "950G II",
+      "engine": null,
+      "note": "Listed under the 950G II heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, p. 898",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
     }
   ],
   "keyFigures": [
@@ -221,7 +305,7 @@
     {
       "key": "max-travel-speed",
       "value": "37.0 km/h",
-      "si": 37.0,
+      "si": 37,
       "appliesTo": "950G Series II brochure HEHL2724 (EU), forward 4, 23.5-R25 L-3 tires",
       "source": {
         "title": "950G Series II Wheel Loader brochure HEHL2724 (07/2003), specifications pp. 20-24",
@@ -493,13 +577,747 @@
       }
     }
   ],
-  "parts": [],
+  "parts": [
+    {
+      "number": "1R-1807",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G section, engine prefixes 55K and 6JK",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1807",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II section, engine prefixes 5GG and BMA; also engine serial range TX61-UP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0753",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G section, engine prefix 6JK; also engine serial ranges 55K1-757, 55K2081-3412 and 55K5146-UP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0751",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G section, engine prefix 6JK; also engine serial range 55K758-UP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists 364-5287 as the Ultra High Efficiency option. Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0762",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II section, engine prefixes 5GG and BMA; also engine serial range TX61-UP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "151-2409",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G prefixes 2JS, 3JW, 4BS, 5FW and 8JW",
+      "prefixes": [
+        "2JS",
+        "3JW",
+        "4BS",
+        "5FW",
+        "8JW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "117-4089",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G prefix 4BS",
+      "prefixes": [
+        "4BS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-9570",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II section, engine prefixes 5GG and BMA; also engine serial range TX61-UP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II section, engine prefixes 5GG and BMA; also engine serial range TX61-UP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "128-2686",
+      "name": "Engine air filter, primary element (Ultra High Efficiency)",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G prefixes 2JS, 3JW, 4BS, 5FW and 8JW",
+      "prefixes": [
+        "2JS",
+        "3JW",
+        "4BS",
+        "5FW",
+        "8JW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-7165",
+      "name": "Engine air filter, primary element (Ultra High Efficiency)",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II prefixes AXR, AXX, AYB, AYL and BAA",
+      "prefixes": [
+        "AXR",
+        "AXX",
+        "AYB",
+        "AYL",
+        "BAA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "156-9328",
+      "name": "Engine air filter, primary element (Ultra High Efficiency)",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G prefixes 2JS, 3JW, 4BS and 5FW",
+      "prefixes": [
+        "2JS",
+        "3JW",
+        "4BS",
+        "5FW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "156-9328",
+      "name": "Engine air filter, primary element (Ultra High Efficiency)",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II prefixes AYB and AYL",
+      "prefixes": [
+        "AYB",
+        "AYL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2502",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G prefixes 2JS, 3JW, 4BS, 5FW and 8JW",
+      "prefixes": [
+        "2JS",
+        "3JW",
+        "4BS",
+        "5FW",
+        "8JW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2504",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II prefixes AXR, AXX, AYB, AYL and BAA",
+      "prefixes": [
+        "AXR",
+        "AXX",
+        "AYB",
+        "AYL",
+        "BAA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "134-3016",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G prefixes 2JS, 3JW, 4BS, 5FW and 8JW",
+      "prefixes": [
+        "2JS",
+        "3JW",
+        "4BS",
+        "5FW",
+        "8JW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G prefixes 2JS, 3JW, 4BS, 5FW and 8JW",
+      "prefixes": [
+        "2JS",
+        "3JW",
+        "4BS",
+        "5FW",
+        "8JW"
+      ],
+      "supersession": [],
+      "note": "The guide lists 465-6502 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "197-1993",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II serial ranges AXR1-289, AXX1-761, AYB1-792, AYL1-482 and BAA1-749",
+      "prefixes": [
+        "AXR",
+        "AXX",
+        "AYB",
+        "AYL",
+        "BAA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "134-3016",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II prefixes AXR, AXX, AYB, AYL and BAA",
+      "prefixes": [
+        "AXR",
+        "AXX",
+        "AYB",
+        "AYL",
+        "BAA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II prefixes AXR, AXX, AYB, AYL and BAA",
+      "prefixes": [
+        "AXR",
+        "AXX",
+        "AYB",
+        "AYL",
+        "BAA"
+      ],
+      "supersession": [],
+      "note": "The guide lists 465-6502 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "157-3862",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G prefixes 2JS and 5FW",
+      "prefixes": [
+        "2JS",
+        "5FW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "201-0217",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II prefixes AYB and AYL",
+      "prefixes": [
+        "AYB",
+        "AYL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "200-2672",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II prefixes AYB and AYL",
+      "prefixes": [
+        "AYB",
+        "AYL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-3741",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G prefix 2JS",
+      "prefixes": [
+        "2JS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-3948",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G serial range 2JS941-UP",
+      "prefixes": [
+        "2JS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 184-3931 as the Advanced Efficiency option and 126-1813 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-3948",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II prefix AYB",
+      "prefixes": [
+        "AYB"
+      ],
+      "supersession": [],
+      "note": "The guide lists 184-3931 as the Advanced Efficiency option and 126-1813 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-3741",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G II prefix AYB",
+      "prefixes": [
+        "AYB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "112-7448",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G prefixes 2JS, 3JW, 4BS, 5FW and 8JW",
+      "prefixes": [
+        "2JS",
+        "3JW",
+        "4BS",
+        "5FW",
+        "8JW"
+      ],
+      "supersession": [],
+      "note": "The guide lists 175-2838 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "107-0266",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950G prefixes 2JS, 3JW, 4BS, 5FW and 8JW",
+      "prefixes": [
+        "2JS",
+        "3JW",
+        "4BS",
+        "5FW",
+        "8JW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G, pp. 896–897",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "175-2834",
+      "name": "Cab air filter (Ultra High Efficiency)",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "950G II prefixes AXR, AXX, AYB, AYL and BAA",
+      "prefixes": [
+        "AXR",
+        "AXX",
+        "AYB",
+        "AYL",
+        "BAA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7X-6041",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "950G II prefixes AXR, AXX, AYB, AYL and BAA",
+      "prefixes": [
+        "AXR",
+        "AXX",
+        "AYB",
+        "AYL",
+        "BAA"
+      ],
+      "supersession": [],
+      "note": "The guide lists 175-2834 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950G II, pp. 898–899",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
-    "This reference has no Parts Reference Guide for the 950G or 950G Series II, so no part numbers are listed here.",
+    "Caterpillar's list of Parts Reference Guides had no guide for the 950G or 950G Series II in November 2026. Only filters are listed here, none for prefixes 5MW and AYS, and no undercarriage, ground engaging tools, hydraulic or engine parts.",
+    "The filter numbers come from Caterpillar's 2015 Filter and Fluid Application Guide. They show what was current in 2015, give no service intervals, and later replacements are not in them.",
     "All performance figures come from the EU brochure of the 950G Series II; no specification sheet of the original 950G is used here.",
     "Production years are not given: there is no Caterpillar statement, dated launch report or first-edition document for the 950G.",
     "No source used here names a predecessor of the 950G, so none is given.",
-    "Prefixes come from parts manual covers; other 950G prefixes may exist. A Caterpillar publication listing (SEBC1370) also names AXS, AXX and AXY together with AXR without assigning them to a model, so they are not listed here."
+    "Prefixes come from parts manual covers and the 2015 filter guide; other 950G prefixes may exist. A Caterpillar publication listing (SEBC1370) names AXS and AXY together with AXR without assigning them to a model, so they are not listed here. AXX is listed only because the 2015 filter guide places it under the 950G II heading.",
+    "Several engine filter rows stand under an engine serial number prefix (55K, 6JK, 5GG, BMA) instead of a machine prefix. The prefixes 2JS, 3JW, 8JW, AXX, AYB, AYL and BAA come only from that guide, under the 950G or 950G II heading, without the arrangement."
   ],
   "summary": "The Cat® 950G is the G Series medium wheel loader, later updated as the 950G Series II. The 950G uses a Cat 3126 engine; the Series II has the 3126B ATAAC rated 137 kW (183 hp) net. Production years are not documented here. MEK Parts supplies genuine Cat parts for the 950G and 950G Series II, quoted against the serial number.",
   "intro": "The Cat® 950G is the G Series medium wheel loader that came before the 950H; none of the sources used here gives its dates. Caterpillar's parts manuals name the Cat 3126 engine for 950G prefixes 4BS, 5FW and 5MW and the 3126B for the Series II prefixes AXR and AYS. The EU brochure HEHL2724 of the Series II describes a six-cylinder 3126B ATAAC with HEUI injection and ADEM III control, rated 137 kW (183 hp) net at 2,200 rpm with 147 kW (197 hp) maximum at 1,800 rpm and meeting EU Stage II. With a 3.1 m³ universal bucket it lists 17 975 kg operating weight, 10 641 kg static tipping load at 40° articulation and 154.6 kN breakout force. The Series II also brought a new cab and a standard on-demand fan. The electronic planetary powershift transmission has four speeds in each direction. The 950H with the C7 ACERT engine followed.",
@@ -510,7 +1328,11 @@
     },
     {
       "q": "Which serial number prefixes does the 950G have?",
-      "a": "Parts manual covers list 4BS, 5FW and 5MW for the 950G, and AXR and AYS for the 950G Series II. Other prefixes may exist but are not confirmed."
+      "a": "Parts manual covers list 4BS, 5FW and 5MW for the 950G, and AXR and AYS for the 950G Series II. Caterpillar's 2015 filter guide adds 2JS, 3JW and 8JW under the 950G heading and AXX, AYB, AYL and BAA under the 950G II heading. Other prefixes may exist but are not confirmed."
+    },
+    {
+      "q": "Which filters does the Cat 950G take?",
+      "a": "Caterpillar's 2015 filter guide lists hydraulic oil filter 134-3016 for 950G prefixes 2JS, 3JW, 4BS, 5FW and 8JW and for the Series II prefixes AXR, AXX, AYB, AYL and BAA. The primary air filter differs: 128-2686 on the 950G, 132-7165 on the Series II. This page lists every number by serial number prefix. The guide gives no service intervals."
     },
     {
       "q": "What is the difference between the 950G and the 950G Series II?",

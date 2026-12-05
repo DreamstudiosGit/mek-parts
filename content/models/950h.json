@@ -1285,15 +1285,256 @@
         "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230221-1770e-af1c0",
         "accessed": "2026-12"
       }
+    },
+    {
+      "number": "1R-1807",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950H prefix JAD; also serial range K5K1-1; also engine prefixes C7C and KHX",
+      "prefixes": [
+        "JAD",
+        "K5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950H, pp. 899–900",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0762",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950H prefix JAD; also serial range K5K1-1; also engine prefixes C7C and KHX",
+      "prefixes": [
+        "JAD",
+        "K5K"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950H, pp. 899–900",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0749",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950H section, engine prefix KHX",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists 416-1225 as the Ultra High Efficiency option. Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950H, pp. 899–900",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950H prefixes JAD and MXL; also engine prefixes C7C and KHX",
+      "prefixes": [
+        "JAD",
+        "MXL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950H, pp. 899–900",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-9570",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950H prefix JAD; also engine prefixes C7C and KHX",
+      "prefixes": [
+        "JAD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950H, pp. 899–900",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9T-8578",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950H prefixes K5K and N1A; also serial ranges JAD1-187 and M1G1-1909",
+      "prefixes": [
+        "JAD",
+        "K5K",
+        "M1G",
+        "N1A"
+      ],
+      "supersession": [],
+      "note": "The guide lists 144-0832 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950H, pp. 899–900",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "144-0832",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950H prefixes K5K, M1G and N1A; also serial range JAD1-187",
+      "prefixes": [
+        "JAD",
+        "K5K",
+        "M1G",
+        "N1A"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950H, pp. 899–900",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950H serial ranges JAD1-187, K5K1-2901, M1G1-1948 and N1A1-4011",
+      "prefixes": [
+        "JAD",
+        "K5K",
+        "M1G",
+        "N1A"
+      ],
+      "supersession": [],
+      "note": "The guide lists 465-6502 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950H, pp. 899–900",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "341-6643",
+      "name": "Transmission oil filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "950H prefix JLX; also serial ranges K5K2902-UP, M1G1949-UP and N1A4012-UP",
+      "prefixes": [
+        "JLX",
+        "K5K",
+        "M1G",
+        "N1A"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950H, pp. 899–900",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "175-2834",
+      "name": "Cab air filter (Ultra High Efficiency)",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "950H prefixes JAD, JLX, K5K, M1G, MXL and N1A",
+      "prefixes": [
+        "JAD",
+        "JLX",
+        "K5K",
+        "M1G",
+        "MXL",
+        "N1A"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 950H, pp. 899–900",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
     }
   ],
   "dataGaps": [
     "Caterpillar does not publish production years for the 950H; none are given here.",
     "Hydraulic filter, alternator, implement pump and steering pump differ between prefixes K5K, N1A, J5J, M1G and JAD on one side and JLX and MXL on the other. Confirm the prefix before ordering.",
     "The Parts Reference Guide's additional-note row repeats 465-6506 under the hydraulic filter column without naming a prefix; only the prefix-specific assignments are used here.",
-    "The guide names no engine prefix for any 950H machine prefix."
+    "The Parts Reference Guide names no engine prefix for any 950H machine prefix.",
+    "Filter numbers from Caterpillar's 2015 Filter and Fluid Application Guide show what was current in 2015 and give no service intervals. They cover JAD, JLX, K5K, M1G, MXL and N1A; the guide has no filter entry for J5J.",
+    "In the 2015 filter guide some filters stand under the engine serial number prefixes C7C and KHX, and some rows split a prefix by serial range, for example JAD1-187 and K5K1-2901.",
+    "The cutting edge and end bit numbers come from the guide's common ground engaging tools table, which names no prefix and lists them for 2886 mm buckets only. The bucket tip entry names no bucket."
   ],
-  "summary": "The Cat® 950H is the H Series medium wheel loader that came between the 950G and the 950K; its specalog was revised in 2007. It is powered by a 7.2 L Cat C7 ACERT engine rated 147 kW (197 hp) net for EPA Tier III / EU Stage III. MEK Parts supplies genuine Cat parts for the 950H, including the filters and engine parts listed here by serial prefix.",
+  "summary": "The Cat® 950H is the H Series medium wheel loader that came between the 950G and the 950K; its specalog was revised in 2007. It is powered by a 7.2 L Cat C7 ACERT engine rated 147 kW (197 hp) net for EPA Tier III / EU Stage III. MEK Parts supplies genuine Cat parts for the 950H, including the filters and engine parts listed here by serial number prefix.",
   "intro": "The Cat® 950H followed the 950G Series II and moved the 950 to the Cat C7 engine with ACERT Technology: 7.2 L, six cylinders, HEUI unit injection, a wastegate turbocharger with air-to-air aftercooling and an ADEM A4 controller, stated as EPA Tier III and EU Stage III compliant. Caterpillar's specalog AEHQ5675-01 of May 2007 lists 147 kW (197 hp) net, 18 338 kg operating weight and 10 915 kg static tipping load at full turn with a 3.1 m³ general purpose bucket, 165 kN breakout force and a 314 L fuel tank. It keeps a planetary powershift transmission with electronic clutch pressure control and adds the Integrated Braking System. Caterpillar's 950H/962H Parts Reference Guide lists seven 950H prefixes in two groups: K5K, N1A, J5J, M1G and JAD, and JLX and MXL, which differ in hydraulic filter, alternator and pumps. The 950K with the C7.1 ACERT engine followed in 2011.",
   "faqs": [
     {
@@ -1302,7 +1543,7 @@
     },
     {
       "q": "Which serial number prefixes does the 950H have?",
-      "a": "Caterpillar's 950H/962H Parts Reference Guide lists K5K, N1A, J5J, M1G and JAD in one group and JLX and MXL in a second group. Several parts differ between the groups."
+      "a": "Caterpillar's 950H/962H Parts Reference Guide lists K5K, N1A, J5J, M1G and JAD in one group and JLX and MXL in a second group. Several parts differ between the groups. The 2015 filter guide names the same prefixes except J5J."
     },
     {
       "q": "Which engine oil and fuel filters fit a Cat 950H?",
@@ -1310,7 +1551,7 @@
     },
     {
       "q": "Which hydraulic filter does a 950H need?",
-      "a": "The guide lists 225-4118 for prefixes K5K, N1A, J5J, M1G and JAD and 465-6506 for JLX and MXL, both every 500 hours. Check the prefix on the serial plate before ordering."
+      "a": "The guide lists 225-4118 for prefixes K5K, N1A, J5J, M1G and JAD and 465-6506 for JLX and MXL, both every 500 hours. The 2015 filter guide also prints 144-0832 (Ultra High Efficiency) for K5K, M1G and N1A, without an interval. Check the prefix on the serial plate before ordering."
     },
     {
       "q": "What replaced the Cat 950H?",

@@ -1,0 +1,918 @@
+{
+  "slug": "262b",
+  "family": "cat-262",
+  "machineType": "compact-loaders",
+  "designation": "262B",
+  "fullName": "Cat 262B Skid Steer Loader",
+  "generation": "B Series",
+  "order": 10,
+  "aliases": [
+    "262B",
+    "262 B",
+    "CAT 262B",
+    "Cat 262B skid steer",
+    "262B SSL"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": 2003,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar publishes no production years. The start year is the date printed on brochure HEHL3007 (12/2003; copyright line 2004), the earliest dated 262B document listed here; it is a document date, not a launch date. Sheet AEHQ5566-01 (October 2005) replaces an earlier AEHQ5566. No end date is known.",
+    "sources": [
+      {
+        "title": "262B, 268B Skid Steer Loaders, brochure HEHL3007 (12/2003)",
+        "publisher": "Caterpillar brochure, hosted by munkagepmonitor.hu",
+        "url": "http://www.munkagepmonitor.hu/pdf/090834-cm1ej.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "262B with 268B sister model",
+      "text": "The 262B shares its brochure and spec sheet with the 268B, which has High Flow XPS hydraulics as standard.",
+      "region": null,
+      "source": {
+        "title": "262B, 268B Skid Steer Loaders, brochure HEHL3007 (12/2003)",
+        "publisher": "Caterpillar brochure, hosted by munkagepmonitor.hu",
+        "url": "http://www.munkagepmonitor.hu/pdf/090834-cm1ej.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat 3044C DIT",
+      "engineSlug": null,
+      "power": "61 kW (82 hp) gross SAE J1995; 59 kW (78 hp) net ISO 9249",
+      "displacement": "3.3 L (201 in³)",
+      "emissions": "U.S. EPA Tier 2 compliant, as printed",
+      "appliesTo": "Spec sheet AEHQ5566-01",
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "PDT",
+      "appliesTo": "262B",
+      "engine": null,
+      "note": "Listed in the 262B row of the guide; the filter guide heading 262B shows PDT1-UP",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, June 2021), sales model 262B",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "3565 kg (7,861 lb)",
+      "si": 3565,
+      "appliesTo": "Spec sheet AEHQ5566-01",
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "59 kW (78 hp), ISO 9249",
+      "si": 59,
+      "appliesTo": "Cat 3044C DIT",
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "61 kW (82 hp), SAE J1995",
+      "si": 61,
+      "appliesTo": "Cat 3044C DIT",
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "3.3 L (201 in³)",
+      "si": 3.3,
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "rated-payload",
+      "value": "1225 kg (2,700 lb)",
+      "si": 1.225,
+      "appliesTo": "Rated operating capacity, no counterweight",
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "2546 kg (5,614 lb)",
+      "si": 2546,
+      "appliesTo": "Spec sheet AEHQ5566-01",
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "11.6 km/h (7.2 mph)",
+      "si": 11.6,
+      "appliesTo": "One speed",
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "17.8 km/h (11 mph)",
+      "si": 17.8,
+      "appliesTo": "2-speed option",
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "81 L/min (22 gal/min)",
+      "si": 81,
+      "appliesTo": "Standard flow, loader hydraulics",
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "23 000 kPa (3335 psi)",
+      "si": 23000,
+      "appliesTo": "Standard flow, loader hydraulics",
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "90 L (23.8 gal)",
+      "si": 90,
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "53 L (14 gal)",
+      "si": 53,
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore",
+      "value": "94 mm (3.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Stroke",
+      "value": "120 mm (4.7 in)",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Net power, SAE 1349",
+      "value": "58 kW (78 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Rated operating capacity with optional counterweight",
+      "value": "1247 kg (2,750 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force, lift cylinder",
+      "value": "2372 kg (5,230 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hydraulic power, standard flow",
+      "value": "31.9 kW (42.8 hp)",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "ROPS",
+      "value": "ISO 3471:1994",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Chain box, each side",
+      "value": "8 L (2.1 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "10 L (2.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "10 L (2.6 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "35 L (9.2 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force, tilt cylinder",
+      "value": "2498 kg (5,508 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "252B/262B/268B Skid Steer Loaders, specifications AEHQ5566-01 (10-05)",
+        "publisher": "Caterpillar spec sheet, hosted by Holt Cat",
+        "url": "https://www.holtcat.com/pdf/digit/252B,%20262B%20&%20268B%20Skid%20Steer%20Loader.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "267-2528",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262B prefix PDT",
+      "prefixes": [
+        "PDT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6326",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262B prefix PDT",
+      "prefixes": [
+        "PDT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6331",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262B prefix PDT",
+      "prefixes": [
+        "PDT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "233-9856",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262B prefix PDT",
+      "prefixes": [
+        "PDT"
+      ],
+      "supersession": [],
+      "note": "In-line fuel element is N/A for this model in the guide",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Grease, Cat Prime Application Grease cartridge (lubricate machine)",
+      "position": "Grease (lubricate machine)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262B prefix PDT",
+      "prefixes": [
+        "PDT"
+      ],
+      "supersession": [],
+      "note": "Grease column of the planned maintenance table; the guide's grease page lists 452-6006 as the 390 g cartridge of Cat Advanced 3 Moly / Cat Prime Application Grease",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "207-9729",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "262B prefix PDT",
+      "prefixes": [
+        "PDT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "231-8132",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262B prefix PDT",
+      "prefixes": [
+        "PDT"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, as footnoted in the guide",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "303-6658",
+      "name": "Cab air filter, recirculation element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262B prefix PDT",
+      "prefixes": [
+        "PDT"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, as footnoted in the guide",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-3539",
+      "name": "A/C compressor belt",
+      "position": "A/C compressor belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262B prefix PDT",
+      "prefixes": [
+        "PDT"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, as footnoted in the guide",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "529-7680",
+      "name": "Engine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262B prefix PDT",
+      "prefixes": [
+        "PDT"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "262B prefix PDT",
+      "prefixes": [
+        "PDT"
+      ],
+      "supersession": [],
+      "note": "Hydraulic oil/filter change column; seal (housing) and seal (plug) are N/A in the guide",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "230-6368",
+      "name": "Battery, 850 CCA",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 262 models B, B2, B3, C, C2 (batteries table); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Standard (850 CCA) battery column of the batteries table",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-0539",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 262B (engine components table, U.S. EPA Tier 2); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, U.S. EPA Tier 2 row 246B, 262B, 277B, 287B, 248B, 268B",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-4316",
+      "name": "Starting motor, Cat Reman",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 262B (engine components table, U.S. EPA Tier 2); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, U.S. EPA Tier 2 row 246B, 262B, 277B, 287B, 248B, 268B",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "569-3863",
+      "name": "Starting motor, general duty",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 262B (engine components table, U.S. EPA Tier 2); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, U.S. EPA Tier 2 row 246B, 262B, 277B, 287B, 248B, 268B",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "105-2814",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 262B (engine components table, U.S. EPA Tier 2); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, U.S. EPA Tier 2 row 246B, 262B, 277B, 287B, 248B, 268B",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-4328",
+      "name": "Alternator, Cat Reman",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 262B (engine components table, U.S. EPA Tier 2); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, U.S. EPA Tier 2 row 246B, 262B, 277B, 287B, 248B, 268B",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "587-4391",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 262B (engine components table, U.S. EPA Tier 2); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, U.S. EPA Tier 2 row 246B, 262B, 277B, 287B, 248B, 268B",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "246-8310",
+      "name": "Fuel pump",
+      "position": "Fuel pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 262B (engine components table, U.S. EPA Tier 2); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, U.S. EPA Tier 2 row 246B, 262B, 277B, 287B, 248B, 268B",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-7621",
+      "name": "Fuel pump, Cat Reman",
+      "position": "Fuel pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 262B (engine components table, U.S. EPA Tier 2); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, U.S. EPA Tier 2 row 246B, 262B, 277B, 287B, 248B, 268B",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "235-4964",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 262B (engine components table, U.S. EPA Tier 2); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, U.S. EPA Tier 2 row 246B, 262B, 277B, 287B, 248B, 268B",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "300-2952",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 262B (engine components table, U.S. EPA Tier 2); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Engine components table, U.S. EPA Tier 2 row 246B, 262B, 277B, 287B, 248B, 268B",
+      "source": {
+        "title": "B and C Series Skid Steer Loader, Compact Track Loader & Multi Terrain Loader Parts Reference Guide (PEBJ0158-01, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200221-c1406-de827",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0734",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "262B section, engine prefix CJS",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Skid Steer Loaders, 262B, p. 704",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "267-2528",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "262B section, engine serial range CJS37727-UP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Skid Steer Loaders, 262B, p. 704",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar's Parts Reference Guide lists prefix PDT for the 262B but gives no serial range or build years.",
+    "The 2003 brochure HEHL3007 and the 2005 sheet AEHQ5566-01 differ for the 262B: tipping load 2449 kg against 2546 kg, fuel tank 65 L against 90 L, standard flow 83 L/min against 81 L/min.",
+    "The cover of brochure HEHL3007 lists 3239 kg and 907 kg, while its specification page lists 3565 kg and 1224 kg for the 262B.",
+    "Caterpillar publishes no production years. No source states what preceded or followed the 262B.",
+    "No undercarriage, ground engaging tool, hydraulic pump or drivetrain part number is listed on this page.",
+    "Battery 230-6368 is listed for the 262 models B, B2, B3, C and C2 together, and the engine parts carry no serial range. The fit has to be checked against the machine.",
+    "The 2015 filter guide lists engine oil filters 1R-0734 and 267-2528 by engine serial number prefix CJS, not by machine prefix. It shows what was current in 2015 and gives no service intervals."
+  ],
+  "summary": "The Cat® 262B is the B Series vertical-lift skid steer loader, documented by a Caterpillar brochure of December 2003 and a spec sheet of October 2005. It has a Cat 3044C DIT diesel rated 59 kW net, a rated operating capacity of 1225 kg and an operating weight of 3565 kg. MEK Parts supplies genuine Cat parts for the 262B, identified by serial number prefix PDT. The page lists maintenance and engine part numbers from Caterpillar's Parts Reference Guide.",
+  "intro": "The Cat® 262B is the B Series 262 and shares its literature with the 268B. Caterpillar's brochure HEHL3007 of December 2003 lists a Cat 3044C DIT rated 59 kW net and 61 kW gross. The spec sheet AEHQ5566-01 of October 2005 calls the engine fully U.S. EPA Tier 2 compliant and lists an operating weight of 3565 kg, a rated operating capacity of 1225 kg, a tipping load of 2546 kg and standard loader flow of 81 L/min at 23,000 kPa. The fuel tank holds 90 L. The 2003 brochure and the 2005 sheet differ in some figures, including tipping load and fuel tank. Caterpillar's B and C Series Parts Reference Guide PEBJ0158-01 lists serial number prefix PDT for the 262B, and the 2015 filter guide shows PDT1-UP under its 262B heading. The part numbers on this page come from PEBJ0158-01, plus two engine oil filter entries from the 2015 filter guide.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 262B?",
+      "a": "Caterpillar's literature lists a Cat 3044C DIT of 3.3 L, rated 59 kW (78 hp) net and 61 kW (82 hp) gross. The 2005 sheet calls it fully U.S. EPA Tier 2 compliant."
+    },
+    {
+      "q": "Which serial number prefix does the Cat 262B have?",
+      "a": "Caterpillar's B and C Series Parts Reference Guide PEBJ0158-01 lists PDT for the 262B. The 2015 Filter and Fluid Application Guide shows PDT1-UP. Neither gives build years."
+    },
+    {
+      "q": "What is the difference between the 262B and the 268B?",
+      "a": "The 268B has High Flow XPS hydraulics, 125 L/min at 28,000 kPa, as standard and lists 57 kW net against 59 kW on the 262B. Both share a rated operating capacity of 1225 kg."
+    },
+    {
+      "q": "Which filters does the Cat 262B take?",
+      "a": "For serial number prefix PDT, Caterpillar's Parts Reference Guide PEBJ0158-01 lists engine oil filter 267-2528, primary air filter 110-6326 and primary fuel filter 233-9856, each every 500 service hours. Hydraulic oil filter 1G-8878 is listed every 1000 service hours. The page shows the other filters and the belts with their intervals."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for a 262B?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the 262B, quoted per request. Send the part number or the full serial number so the parts can be checked. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 262B Skid Steer Loader: Specs and Serial Prefix",
+    "description": "Cat 262B skid steer loader: Cat 3044C DIT engine, weights, hydraulics, capacities and serial number prefix PDT. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

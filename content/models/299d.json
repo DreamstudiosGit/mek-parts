@@ -1,0 +1,1303 @@
+{
+  "slug": "299d",
+  "family": "cat-299",
+  "machineType": "compact-loaders",
+  "designation": "299D",
+  "fullName": "Cat 299D Compact Track Loader",
+  "generation": "D Series",
+  "order": 20,
+  "aliases": [
+    "299D",
+    "299 D",
+    "CAT 299D",
+    "299D XHP",
+    "299 D XHP",
+    "299DXHP",
+    "Caterpillar 299D",
+    "299D CTL"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": 2012,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Caterpillar publishes no production years. The start year is the date of Construction Equipment Guide's launch report of the D series (6 February 2012); spec sheet AEHQ6564-01 is dated May 2012. No end date is documented.",
+    "sources": [
+      {
+        "title": "Cat Introduces New Skid-Steer, Compact Track Loaders (6 February 2012)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-introduces-new-skid-steer-compact-track-loaders/17601?markdown=1",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "299D XHP",
+      "text": "Higher-output version reported at 79 kW (106 hp) net with a 40 gpm high-flow hydraulic system and an operating weight of 5,283 kg (11,647 lb); the cover of SEBU9084 prints its prefix JST as '299D HXP'.",
+      "region": null,
+      "source": {
+        "title": "Cat Introduces New Skid-Steer, Compact Track Loaders (6 February 2012)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-introduces-new-skid-steer-compact-track-loaders/17601?markdown=1",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C3.8 (turbocharged)",
+      "engineSlug": null,
+      "power": "71 kW (95 hp) net, SAE J1349; 73 kW (98 hp) gross, SAE J1995",
+      "displacement": "3.8 L (232 in³)",
+      "emissions": "U.S. EPA Tier 4 Interim (EU Stage IIIB)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C3.8",
+      "engineSlug": null,
+      "power": "79 kW (106 hp) net",
+      "displacement": null,
+      "emissions": "EU Stage IIIB / U.S. Tier 4 Interim",
+      "appliesTo": "299D XHP",
+      "source": {
+        "title": "Cat Introduces New Skid-Steer, Compact Track Loaders (6 February 2012)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-introduces-new-skid-steer-compact-track-loaders/17601?markdown=1",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "GTC",
+      "appliesTo": "299D",
+      "engine": null,
+      "note": "GTC 1-UP on the manual cover; also listed in the Parts Reference Guide",
+      "source": {
+        "title": "Operation and Maintenance Manual D-Series, D2-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, SEBU9084-25 (May 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9084.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "HCL",
+      "appliesTo": "299D",
+      "engine": null,
+      "note": "HCL 1-UP on the manual cover; also listed in the Parts Reference Guide row for the 299D",
+      "source": {
+        "title": "Operation and Maintenance Manual 272D and 272D XHP Skid Steer Loaders and 299D and 299D XHP Compact Track Loaders, SEBU8691-13 (April 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8691.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JST",
+      "appliesTo": "299D XHP",
+      "engine": null,
+      "note": "JST 1-UP on the SEBU9084 cover, printed there as '299D HXP'; the Parts Reference Guide lists JST for the 299D XHP",
+      "source": {
+        "title": "Operation and Maintenance Manual D-Series, D2-Series Compact Track Loaders, Multi-Terrain Loaders and Skid Steer Loaders, SEBU9084-25 (May 2024), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9084.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "NLC",
+      "appliesTo": "299D XHP",
+      "engine": null,
+      "note": "NLC 1-UP on the SEBU8691 cover; the Parts Reference Guide prints NCL for the 299D XHP instead",
+      "source": {
+        "title": "Operation and Maintenance Manual 272D and 272D XHP Skid Steer Loaders and 299D and 299D XHP Compact Track Loaders, SEBU8691-13 (April 2019), cover preview",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8691.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "NCL",
+      "appliesTo": "299D XHP",
+      "engine": null,
+      "note": "Printed NCL in the guide row for the 299D XHP; the cover of SEBU8691 prints NLC; no serial range printed",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, October 2021), page 4",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "4943 kg (10,898 lb)",
+      "si": 4943,
+      "appliesTo": "299D; 75 kg operator, all fluids, two speed, counterweights, 1981 mm dirt bucket, 450 mm tracks, open ROPS",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "5283 kg (11,647 lb)",
+      "si": 5283,
+      "appliesTo": "299D XHP; figure from launch report",
+      "source": {
+        "title": "Cat Introduces New Skid-Steer, Compact Track Loaders (6 February 2012)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-introduces-new-skid-steer-compact-track-loaders/17601?markdown=1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "71 kW (95 hp) @ SAE J1349",
+      "si": 71,
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "79 kW (106 hp)",
+      "si": 79,
+      "appliesTo": "299D XHP; figure from launch report",
+      "source": {
+        "title": "Cat Introduces New Skid-Steer, Compact Track Loaders (6 February 2012)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-introduces-new-skid-steer-compact-track-loaders/17601?markdown=1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "73 kW (98 hp), SAE J1995",
+      "si": 73,
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "3.8 L (232 in³)",
+      "si": 3.8,
+      "appliesTo": null,
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "3855 kg (8,500 lb)",
+      "si": 3855,
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "13.6 km/h (8.5 mph)",
+      "si": 13.6,
+      "appliesTo": "Two speed, forward or reverse",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "86.4 L/min (23 gal/min)",
+      "si": 86.4,
+      "appliesTo": "Standard flow, 23 000 kPa",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "120 L/min (32 gal/min)",
+      "si": 120,
+      "appliesTo": "High Flow XPS, maximum",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "28 000 kPa (4,061 psi)",
+      "si": 28000,
+      "appliesTo": "Maximum loader hydraulic pressure, High Flow XPS",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "117 L (30.8 gal)",
+      "si": 117,
+      "appliesTo": null,
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "61 L (16.0 gal)",
+      "si": 61,
+      "appliesTo": null,
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "performance",
+      "label": "Rated operating capacity at 35% tipping load",
+      "value": "1350 kg (2,975 lb)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Rated operating capacity at 50% tipping load",
+      "value": "1928 kg (4,250 lb)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Rated operating capacity with optional counterweight",
+      "value": "2041 kg (4,500 lb)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force, tilt cylinder",
+      "value": "3348 kg (7,381 lb)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force, lift cylinder",
+      "value": "2767 kg (6,100 lb)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Ground pressure",
+      "value": "30.5 kPa (4.4 psi)",
+      "appliesTo": "299D, 450 mm tracks",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hydraulic power, standard flow (calculated)",
+      "value": "33 kW (44 hp)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hydraulic power, High Flow XPS (calculated)",
+      "value": "57 kW (76 hp)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Length with bucket on ground",
+      "value": "3850 mm (151.6 in)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Height to top of cab",
+      "value": "2104 mm (82.8 in)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Bucket pin height at maximum lift",
+      "value": "3217 mm (126.6 in)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Length of track on ground",
+      "value": "1767 mm (69.6 in)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Vehicle width",
+      "value": "1981 mm (78.0 in)",
+      "appliesTo": "450 mm tracks",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "14 L (3.7 gal)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "10 L (2.6 gal)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "39 L (10.3 gal)",
+      "appliesTo": "299D",
+      "source": {
+        "title": "299D Compact Track Loader, specifications AEHQ6564-01 (05-12)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10156486",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Net power up from the C series",
+      "text": "Construction Equipment Guide reports net power of 95 hp (71 kW) for the 299D, up from 90 hp, with peak torque 14 percent higher; the models use the Cat C3.8.",
+      "source": {
+        "title": "Cat Introduces New Skid-Steer, Compact Track Loaders (6 February 2012)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-introduces-new-skid-steer-compact-track-loaders/17601?markdown=1",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Tier 4 Interim engine",
+      "text": "The launch report states that the D series Cat C3.8 meets Stage IIIB and Tier 4 Interim emissions standards, with a common-rail fuel system and diesel particulate filter.",
+      "source": {
+        "title": "Cat Introduces New Skid-Steer, Compact Track Loaders (6 February 2012)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-introduces-new-skid-steer-compact-track-loaders/17601?markdown=1",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "350-9510",
+      "name": "Final drive oil, Syn GO (1 L)",
+      "position": "Final drive oil",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Initial 250 service hours, then every 500 service hours",
+      "quantity": "2",
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": "Listed in both the Initial 250 Hours and the 500 Hours final drive oil columns.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "377-6969",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": "The guide lists 14 L (3.7 gal) of DEO-ULS engine oil with the filter change.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6326",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6331",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "416-5884",
+      "name": "Fuel filter, in-line element",
+      "position": "Fuel filter (in-line)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "363-5819",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Prime application grease cartridge",
+      "position": "Application grease cartridge",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": "Listed in the guide under Lubricate Machine.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-2829",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "265-6619",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, per the guide.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "265-6618",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, per the guide.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "241-2894",
+      "name": "A/C compressor belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": "Closed cab machines only, per the guide.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "482-8388",
+      "name": "Engine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "348-1862",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "095-1671",
+      "name": "Hydraulic filter housing seal",
+      "position": "Hydraulic filter housing seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6V-5048",
+      "name": "Hydraulic filter plug seal",
+      "position": "Hydraulic filter plug seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "471-3172",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "299D prefixes GTC and HCL; 299D XHP prefixes NCL and JST",
+      "prefixes": [
+        "GTC",
+        "HCL",
+        "NCL",
+        "JST"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "377-6967",
+      "name": "Starter motor",
+      "position": "Starting motor",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 272D, 297D, 299D and their XHP versions; U.S. EPA Tier 4 Interim/EU Stage IIIB; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "377-6966",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 272D, 297D, 299D and their XHP versions; U.S. EPA Tier 4 Interim/EU Stage IIIB; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-5309",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 272D, 297D, 299D and their XHP versions; U.S. EPA Tier 4 Interim/EU Stage IIIB; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-5352",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 272D, 297D and 299D (not XHP); U.S. EPA Tier 4 Interim/EU Stage IIIB; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-9185",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 272D XHP, 297D XHP and 299D XHP; Tier 4 Interim/Stage IIIB; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "230-6368",
+      "name": "Battery, standard, 850 CCA",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the D/D2 Series loaders of the guide; table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Guide footnote: not compatible with XHP models.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "115-2422",
+      "name": "Battery, heavy duty, 1000 CCA",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for the D/D2 Series loaders of the guide; table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Guide footnote: comes standard in XHP models; not available for 226D, 239D, 232D or 249D.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "592-5830",
+      "name": "Rubber track, heavy duty block, 450 mm (17.7 in), 450x86x60",
+      "position": "Rubber track",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 299, series D, D XHP, D2 and D2 XHP",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "592-5829",
+      "name": "Rubber track, heavy duty block, 400 mm (15.7 in), 400x86x60",
+      "position": "Rubber track",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 299, series D, D XHP, D2 and D2 XHP",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "584-7124",
+      "name": "Rubber track, general duty, 450 mm (17.7 in), 450x86x60",
+      "position": "Rubber track",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 299, series D, D XHP, D2 and D2 XHP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed together with another number in one cell of the guide; the guide does not say which is the alternative. Shown with 608-7331.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "608-7331",
+      "name": "Rubber track, general duty, 450 mm (17.7 in), 450x86x60",
+      "position": "Rubber track",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 299, series D, D XHP, D2 and D2 XHP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Printed together with another number in one cell of the guide; the guide does not say which is the alternative. Shown with 584-7124.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "561-5500",
+      "name": "Rubber track, heavy duty bar, 450 mm (17.7 in), 450x86x60",
+      "position": "Rubber track",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for machine 299, series D, D XHP, D2 and D2 XHP",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3551",
+      "name": "Double flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259/279/289/299 series D, D2 and D2 XHP",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3550",
+      "name": "Single flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259/279/289/299 series D, D2 and D2 XHP",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3549",
+      "name": "Triple flange roller",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259/279/289/299 series D, D2 and D2 XHP",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "536-3552",
+      "name": "Triple flange idler",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259/279/289/299 series D, D2 and D2 XHP",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "304-1916",
+      "name": "Sprocket",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for 259/279/289/299 series D, D2 and D2 XHP",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Cell spans the single flange idler, triple flange roller and triple flange idler rows. The 304-1870 sprocket is marked 259D only and left out.",
+      "source": {
+        "title": "D/D2 Series Skid Steer Loader, Compact Track Loader and Multi Terrain Loader Parts Reference Guide (AEXQ1852-06, 2021)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20191211-54678-1cf7f",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar publishes no production years. The start year rests on a 2012 launch report; no end year is documented.",
+    "No source names the predecessor or the successor of the 299D. The 2012 launch report says only that the D series replaced the C series, and the 2015 D2 launch report does not name the 299D.",
+    "The 299D XHP has no spec sheet of its own in the sources; its figures come from the 2012 launch report.",
+    "The Parts Reference Guide prints NCL for the 299D XHP while the cover of manual SEBU8691 prints NLC. The documents do not say which is correct, so both are listed. The part numbers of the guide are tied to NCL as printed there; none is tied to NLC.",
+    "No serial ranges are printed for HCL, NCL or NLC, and the documents do not say what separates the prefixes of one model.",
+    "No Caterpillar document states whether the 299D is still offered, so its status is undocumented.",
+    "Rubber tracks, idlers, batteries and engine parts are listed for several models or a whole series, not by serial number prefix; check the fit against the machine. Turbocharger 389-5352 is listed for models other than XHP, 389-9185 for XHP only.",
+    "The guide lists no ground engaging tools, hydraulic components, fuel system components or drivetrain parts for the 299D, so the page shows none."
+  ],
+  "summary": "The Cat® 299D is a vertical-lift compact track loader launched in early 2012 with a Cat C3.8 turbo diesel rated 71 kW net; the launch report says the D series replaced the C Series. The 299D XHP is the high-output version at 79 kW net. Spec sheet AEHQ6564-01 gives 4,943 kg operating weight for the 299D. MEK Parts supplies genuine Cat parts for both, quoted by serial number prefix. The page lists maintenance, wear and repair part numbers from Parts Reference Guide AEXQ1852-06.",
+  "intro": "Construction Equipment Guide reported the D series on 6 February 2012 as replacing the C series predecessors. For the 299D it gives net power of 95 hp (71 kW), up from 90 hp, and a Cat C3.8 meeting Tier 4 Interim and Stage IIIB. The 299D XHP was introduced alongside it at 106 hp (79 kW) net with a 40 gpm high-flow system. Caterpillar's spec sheet AEHQ6564-01 of May 2012 lists the 299D with 4,943 kg operating weight, 1,350 kg rated operating capacity at 35 percent tipping load and a 117 L fuel tank. Operation and Maintenance Manual SEBU9084-25 lists prefix GTC for the 299D and JST for the 299D XHP, SEBU8691-13 lists HCL for the 299D and NLC for the 299D XHP, and the Parts Reference Guide prints NCL for the XHP. No source names the model that followed.",
+  "faqs": [
+    {
+      "q": "What engine does the Cat 299D have?",
+      "a": "A Cat C3.8 turbocharged diesel of 3.8 L, rated 73 kW gross and 71 kW net (SAE J1349) in spec sheet AEHQ6564-01, meeting U.S. EPA Tier 4 Interim (EU Stage IIIB). The launch report gives 79 kW net for the 299D XHP."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 299D use?",
+      "a": "Manual SEBU9084-25 lists GTC for the 299D and JST for the 299D XHP; manual SEBU8691-13 lists HCL for the 299D and NLC for the 299D XHP. Parts Reference Guide AEXQ1852-06 lists GTC and HCL for the 299D and NCL and JST for the 299D XHP. None of them says what separates the prefixes of one model."
+    },
+    {
+      "q": "What did the Cat 299D replace?",
+      "a": "No source names the 299C as its predecessor. Construction Equipment Guide reported on 6 February 2012 that the new 272D and 299D replaced their C Series predecessors; the report does not name the 299C."
+    },
+    {
+      "q": "What is the difference between the 299D and the 299D XHP?",
+      "a": "The launch report gives 106 hp (79 kW) net for the XHP against 95 hp (71 kW) for the 299D, and a 40 gpm high-flow hydraulic system. It states 5,283 kg operating weight for the XHP; spec sheet AEHQ6564-01 states 4,943 kg for the 299D."
+    },
+    {
+      "q": "Which filters does the Cat 299D take?",
+      "a": "Parts Reference Guide AEXQ1852-06 lists engine oil filter 377-6969, primary air filter 110-6326 and secondary air filter 110-6331 for the 299D (GTC, HCL) and the 299D XHP (NCL as printed, JST), each every 500 service hours. Fuel filters are in-line 416-5884 and primary 363-5819; the hydraulic oil filter is 348-1862, every 1000 service hours."
+    }
+  ],
+  "seo": {
+    "title": "Cat 299D and 299D XHP: Specs, Serial Prefixes, Parts",
+    "description": "Cat 299D and 299D XHP compact track loaders: Cat C3.8 engine, key figures and serial number prefixes by model. Genuine Cat parts quoted by MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

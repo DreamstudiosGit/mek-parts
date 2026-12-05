@@ -1,0 +1,433 @@
+{
+  "slug": "930-next-gen",
+  "family": "cat-930",
+  "machineType": "wheel-loaders",
+  "designation": "930",
+  "fullName": "Cat 930 Wheel Loader",
+  "generation": "Current unlettered 930",
+  "order": 50,
+  "aliases": [
+    "CAT 930",
+    "Cat 930 small wheel loader",
+    "Cat 930 wheel loader",
+    "930 wheel loader"
+  ],
+  "status": "current",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": true,
+    "certainty": "unknown",
+    "basis": "No production start is documented. A trade report of 13 March 2023 gives only a target production date of the fourth quarter of 2023, and Caterpillar's specalog AEHQ8452-01 is dated April 2026 (a revision, not a first edition). The specalog is a current Caterpillar document, so the model is listed as ongoing.",
+    "sources": [
+      {
+        "title": "Cat 926, 930, 938 wheel loaders feature advanced technologies to simplify operation, improve safety, boost profitability (13 March 2023)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-926-930-938-wheel-loaders-feature-advanced-technologies-to-simplify-operation-improve-safety-boost-profitability/60320",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "Standard and high lift",
+      "text": "Specalog AEHQ8452-01 lists operating weights of 14 117 kg for standard lift and 14 349 kg for high lift.",
+      "region": "N Am, EU, ANZP, Chile, Turkey (as printed on the specalog)",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Handler arrangements",
+      "text": "The specalog lists Waste Handler, Aggregate Handler and Ag Handler, the last for North America only.",
+      "region": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C7.1",
+      "engineSlug": "c7-1",
+      "power": "123 kW (165 hp) net, SAE J1349 and ISO 9249 at minimum fan speed",
+      "displacement": "7.01 L (427 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage V off-highway / Japan 2014",
+      "appliesTo": "Specalog AEHQ8452-01 (04-2026)",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "14 117 kg (31,124 lb)",
+      "si": 14117,
+      "appliesTo": "Standard lift, 2.1 m³ general purpose Fusion bucket, heavy counterweights, additional guarding, 20.5 R25 (L-3) tires",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "123 kW (165 hp), ISO 9249",
+      "si": 123,
+      "appliesTo": "At minimum fan speed, rated engine speed 1,800 rpm",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "127 kW (170 hp), SAE J1995",
+      "si": 127,
+      "appliesTo": "Rated gross power at 1,800 rpm",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.01 L (427 in³)",
+      "si": 7.01,
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "1.9-5.0 m³ (2.5-6.5 yd³)",
+      "si": 2.1,
+      "appliesTo": "Range printed; 2.1 m³ bucket used for the published weight",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "8907 kg (19,637 lb)",
+      "si": 8907,
+      "appliesTo": "Full turn, ISO 14397-1, standard lift",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "40 km/h (25 mph)",
+      "si": 40,
+      "appliesTo": "Forward and reverse, Range 4",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "190 L/min (50 gal/min)",
+      "si": 190,
+      "appliesTo": "Implement pump",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "26 000 kPa (3,771 psi)",
+      "si": 26000,
+      "appliesTo": "Implement pump, maximum working pressure",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "195 L (51.5 gal)",
+      "si": 195,
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "165 L (43.6 gal)",
+      "si": 165,
+      "appliesTo": "Including tank",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Maximum net torque",
+      "value": "804 N·m (593 lbf-ft), SAE J1349",
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, high lift",
+      "value": "14 349 kg (31,633 lb)",
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Static tipping load, straight",
+      "value": "10 391 kg (22,909 lb)",
+      "appliesTo": "Standard lift",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Breakout force",
+      "value": "12 884 kg (28,405 lb), as printed in kg",
+      "appliesTo": "Standard lift",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Overall length",
+      "value": "7530 mm standard lift; 8324 mm high lift",
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Wheel base",
+      "value": "3000 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Total hydraulic cycle time",
+      "value": "9.3 s",
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Hydrostatic with electronic control; operator modes TC, Hystat, Single Pedal and Ice",
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard tires",
+      "value": "20.5 R25 radial (L-3)",
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid tank",
+      "value": "19 L (5 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "20 L (5.3 gal)",
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Service intervals",
+      "value": "1000 hours after the initial 500 hours",
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Operator sound pressure level",
+      "value": "68 dB(A), ISO 6396:2008",
+      "appliesTo": null,
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Longer service intervals",
+      "text": "The specalog states that extended service intervals of 1000 hours reduce fluid and filter use by up to 45 percent compared with previous M Series models.",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Stage V emissions",
+      "text": "The specalog states that the C7.1 meets U.S. EPA Tier 4 Final, EU Stage V off-highway and Japan 2014 emission standards.",
+      "source": {
+        "title": "930 Wheel Loader specalog AEHQ8452-01 (04-2026), pp. 1-8",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20231031-b2303-b7466",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Joystick steering option",
+      "text": "A trade report of 13 March 2023 says the loaders offer a new force feedback joystick steer control and a low-effort steering wheel as steering options, and that joystick steering allows travel at speeds reaching 25 mph.",
+      "source": {
+        "title": "Cat 926, 930, 938 wheel loaders feature advanced technologies to simplify operation, improve safety, boost profitability (13 March 2023)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-926-930-938-wheel-loaders-feature-advanced-technologies-to-simplify-operation-improve-safety-boost-profitability/60320",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "No serial number prefix is documented for the current 930, so none is listed here.",
+    "Caterpillar does not state when production of the current 930 began. A trade report of 13 March 2023 gives only a target production date of the fourth quarter of 2023, so no start year is given.",
+    "The specalog compares the 930 with previous M Series models in general. No document names the 930M as its predecessor, so no link is set.",
+    "The specalog AEHQ8452-01 is limited to North America, Europe, Australia and New Zealand, Pacific, Chile and Turkey. Other regions may use different documents.",
+    "This page lists no part numbers: no Caterpillar Parts Reference Guide for the unlettered 930 is used here. The pages of the 930G, 930H, 930K and 930M list part numbers."
+  ],
+  "summary": "The current Cat® 930 is a small wheel loader of about 14 tonnes with the 7.01 L Cat C7.1 engine, rated 123 kW net, for U.S. EPA Tier 4 Final and EU Stage V. Caterpillar's specalog is dated April 2026, and a trade report of March 2023 describes a preview of the model. MEK Parts supplies genuine Cat parts for it, quoted per request.",
+  "intro": "The 930 sold without a letter suffix was previewed at CONEXPO-CON/AGG in March 2023; a trade report of 13 March 2023 gives a target production date of the fourth quarter of 2023. Caterpillar's specalog AEHQ8452-01 of April 2026 lists the 7.01 L C7.1 engine rated 123 kW net, a hydrostatic power train with four operator modes, and service intervals of 1000 hours after the initial 500 hours. It compares fluid and filter use with previous M Series models in general. Operating weight is 14 117 kg in standard lift. Waste Handler and Aggregate Handler arrangements are listed, and Ag Handler for North America only. Joystick steering is optional. No serial number prefix is documented here, so identify the machine by its full serial number when ordering parts.",
+  "faqs": [
+    {
+      "q": "What engine does the current Cat 930 have?",
+      "a": "The 7.01 L Cat C7.1, rated 123 kW (165 hp) net at 1,800 rpm, stated to meet U.S. EPA Tier 4 Final and EU Stage V off-highway standards, per specalog AEHQ8452-01 of April 2026."
+    },
+    {
+      "q": "How does the current Cat 930 differ from the Cat 930M?",
+      "a": "The specalog compares the 930 with previous M Series models and states 1000-hour service intervals and Stage V emissions. Rated net power is 123 kW against 115 kW (SAE J1349) for the 930M in standard mode, and operating weight 14 117 kg against 13 994 kg in standard lift."
+    },
+    {
+      "q": "Which serial number prefix does the current Cat 930 have?",
+      "a": "No prefix is documented for the current 930. Check the machine plate and quote the full serial number when ordering."
+    }
+  ],
+  "seo": {
+    "title": "Cat 930 Wheel Loader (Current): Specs, Engine",
+    "description": "Current Cat 930 small wheel loader with C7.1 engine, Tier 4 Final and Stage V: specifications, key figures and genuine Cat parts from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

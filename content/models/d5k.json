@@ -1,0 +1,2428 @@
+{
+  "slug": "d5k",
+  "family": "cat-d5k",
+  "machineType": "dozers",
+  "designation": "D5K",
+  "fullName": "Cat D5K Track-Type Tractor",
+  "generation": "K Series",
+  "order": 10,
+  "aliases": [
+    "D5K XL",
+    "D5K LGP",
+    "CAT D5K",
+    "CAT D5 K",
+    "D5 K",
+    "Cat D5K XL",
+    "Cat D5K LGP"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2007,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "The start year comes from Caterpillar S.A.R.L.'s general letter of 24 July 2007, which announces the D5K for the EUR region with first shipments planned for December. The letter is shown as a copy on the document mirror Yumpu. Brochure HEHT3780 is dated 03/2008. No source gives an end year.",
+    "sources": [
+      {
+        "title": "Announcing D3K, D4K, D5K Track Type Tractors, Caterpillar S.A.R.L. general letter (24 July 2007)",
+        "publisher": "Caterpillar general letter, hosted by Yumpu",
+        "url": "https://www.yumpu.com/en/document/view/36932734/announcing-d3k-d4k-d5k-track-type-tractors",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), last page",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "D5G",
+    "slug": null
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "D5K XL",
+      "text": "Standard track frame with 510 mm shoes and 1 600 mm track gauge; operating weight 9 408 kg.",
+      "region": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "D5K LGP",
+      "text": "Low ground pressure track frame with 660 mm shoes and 1 750 mm track gauge; operating weight 9 683 kg.",
+      "region": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C4.4 ACERT",
+      "engineSlug": "c4-4",
+      "power": "71.6 kW (97 hp) net at 1,900 rpm, ISO 9249 and EEC 80/1269",
+      "displacement": "4.4 L (4400 cm³)",
+      "emissions": null,
+      "appliesTo": "D5K, brochure HEHT3780 (03/2008)",
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "WWW",
+      "appliesTo": "D5K on the SEBU8213-06 cover",
+      "engine": null,
+      "note": "WWW 1-UP (D5K) on the manual cover; also in the D5 K/K2 row of PEBJ0137-02",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8213-06 (April 2019), cover: D3K, D4K, D5K",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8213.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "YYY",
+      "appliesTo": "D5K on the SEBU8213-06 cover",
+      "engine": null,
+      "note": "YYY 1-UP (D5K) on the manual cover; also in the D5 K/K2 row of PEBJ0137-02",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8213-06 (April 2019), cover: D3K, D4K, D5K",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8213.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JLF",
+      "appliesTo": "D5K on the SEBU8213-06 cover",
+      "engine": null,
+      "note": "JLF 1-UP (D5K) on the manual cover; also in the D5 K/K2 row of PEBJ0137-02",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8213-06 (April 2019), cover: D3K, D4K, D5K",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8213.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "JTD",
+      "appliesTo": "D5K on the SEBU8213-06 cover",
+      "engine": null,
+      "note": "PEBJ0137-02 pp. 4-5 list JTD in the D3/4 K/K2 undercarriage row, not in D5 K/K2; p. 3 groups it with WWW, YYY, JLF",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8213-06 (April 2019), cover: D3K, D4K, D5K",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU8213.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "9408 kg",
+      "si": 9408,
+      "appliesTo": "XL, dozer blade, canopy ROPS, full fuel tank",
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "9683 kg",
+      "si": 9683,
+      "appliesTo": "LGP, dozer blade, canopy ROPS, full fuel tank",
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "71.6 kW (97 hp) at 1,900 rpm, ISO 9249",
+      "si": 71.6,
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "74.5 kW (101 hp)",
+      "si": 74.5,
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "4400 cm³ (4.4 L)",
+      "si": 4.4,
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "9 km/h forward, 10 km/h reverse",
+      "si": 9,
+      "appliesTo": "Forward",
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "73.5 L/min at 2,150 rpm and 69 bar",
+      "si": 73.5,
+      "appliesTo": "Implement hydraulics",
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "206 bar relief valve setting",
+      "si": 20600,
+      "appliesTo": "Implement hydraulics",
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "195 L",
+      "si": 195,
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "undercarriage",
+      "label": "Rollers per side",
+      "value": "7",
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoes per side, SALT undercarriage",
+      "value": "40",
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoes per side, SystemOne undercarriage",
+      "value": "36",
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoe width",
+      "value": "510 mm",
+      "appliesTo": "XL",
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Shoe width",
+      "value": "660 mm",
+      "appliesTo": "LGP",
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "1 600 mm",
+      "appliesTo": "XL",
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "1 750 mm",
+      "appliesTo": "LGP",
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Length of track on ground",
+      "value": "2 310 mm",
+      "appliesTo": "XL and LGP",
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Drive",
+      "value": "Dual-path closed-loop hydrostatic; two drive pumps, two track motors",
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Drive relief valve setting",
+      "value": "476 bar",
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase and filter",
+      "value": "11 L",
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "22.4 L",
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission and hydraulic tank",
+      "value": "59.5 L",
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Final drive, each side",
+      "value": "10 L",
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Ripper",
+      "value": "Parallelogram, three shanks, 554 kg",
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Winch weight",
+      "value": "610 kg, hydrostatic drive",
+      "appliesTo": null,
+      "source": {
+        "title": "D3K/D4K/D5K Track-Type Tractors brochure HEHT3780 (03/2008), specifications pp. 10-12",
+        "publisher": "Caterpillar brochure, hosted by Machine.Market",
+        "url": "https://cdn.machine.market/specifications/caterpillar--cat--dozers-spec-2c5315.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Direct update of the D5G",
+      "text": "Caterpillar's general letter of July 2007 states that the D3K, D4K and D5K are direct updates to the D3G, D4G and D5G.",
+      "source": {
+        "title": "Announcing D3K, D4K, D5K Track Type Tractors, Caterpillar S.A.R.L. general letter (24 July 2007)",
+        "publisher": "Caterpillar general letter, hosted by Yumpu",
+        "url": "https://www.yumpu.com/en/document/view/36932734/announcing-d3k-d4k-d5k-track-type-tractors",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Net power raised 5 to 7 percent",
+      "text": "The same letter states that net horsepower on the K family models has been increased by 5 to 7 percent, with a Cat C4.4 ACERT meeting Tier 3.",
+      "source": {
+        "title": "Announcing D3K, D4K, D5K Track Type Tractors, Caterpillar S.A.R.L. general letter (24 July 2007)",
+        "publisher": "Caterpillar general letter, hosted by Yumpu",
+        "url": "https://www.yumpu.com/en/document/view/36932734/announcing-d3k-d4k-d5k-track-type-tractors",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Larger cab and seat-mounted controls",
+      "text": "A trade report of September 2010 describes the K Series with a larger, quieter cab and seat-mounted electro-hydraulic controls.",
+      "source": {
+        "title": "Caterpillar K Series Crawler Dozers (28 September 2010)",
+        "publisher": "Construction Equipment",
+        "url": "https://www.constructionequipment.com/earthmoving/product/10714106/caterpillar-k-series-crawler-dozers",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "209-8217",
+      "name": "Cabin fresh air filter element (A/C)",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "266-7765",
+      "name": "Cabin recirculating filter element (with A/C)",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "121-2761",
+      "name": "Cabin recirculating filter element (no A/C)",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7W-2326",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-4053",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "227-7449",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "308-7298",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "299-8229",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": "2",
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "144-6691",
+      "name": "Winch hydraulic filter element",
+      "position": "Winch hydraulic filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "298-5880",
+      "name": "Drive belt, D4 and D5, with A/C",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "316-0446",
+      "name": "Drive belt, D4 and D5, without A/C",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1500 service hours",
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9R-9925",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 3000 service hours",
+      "quantity": "2",
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "383-2557",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "300-4415",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "485-4895",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "316-0468",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "324-0532",
+      "name": "High pressure fuel pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "320-0677",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table headed D3/4/5 K, eight prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "115-2422",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table headed D3/4/5 K/K2, all K and K2 prefixes listed; names no single model. JLF, YYY, WWW also stand in the D5 K/K2 undercarriage row",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-8807",
+      "name": "Roller, single flange (SALT)",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "4 per side",
+      "scope": "Row D5 K/K2, SALT undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "347-0406",
+      "name": "Roller, double flange (SALT)",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "3 per side",
+      "scope": "Row D5 K/K2, SALT undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6K-9880",
+      "name": "Carrier roller (SALT)",
+      "position": "Carrier roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D5 K/K2, SALT undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "278-2358",
+      "name": "Segment (SALT)",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "3 per side",
+      "scope": "Row D5 K/K2, SALT undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "278-2359",
+      "name": "Segment (SALT)",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "3 per side",
+      "scope": "Row D5 K/K2, SALT undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "419-5476",
+      "name": "Idler group (SALT)",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D5 K/K2, SALT undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "399-0736",
+      "name": "Idler assembly (SALT)",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D5 K/K2, SALT undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "289-0270",
+      "name": "Link assembly (SALT)",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D5 K/K2, SALT undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9G-3110",
+      "name": "Track bolt (SALT)",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "156 per side",
+      "scope": "Row D5 K/K2, SALT track, columns D5 XL and D5 LGP and D5 30\" LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1M-1408",
+      "name": "Track nut (SALT)",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "156 per side",
+      "scope": "Row D5 K/K2, SALT track, columns D5 XL and D5 LGP and D5 30\" LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3T-8601",
+      "name": "Master track shoe (SALT)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 per side",
+      "scope": "Row D5 K/K2, SALT track, columns D5 XL and D5 LGP and D5 30\" LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9G-8592",
+      "name": "Master track bolt (SALT)",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 per side",
+      "scope": "Row D5 K/K2, SALT track, columns D5 XL and D5 30\" LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": "D5 LGP column left out: the D3/4 K/K2 rows print 3T-8601 there, the D5 K/K2 row prints 9G-8592.",
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-9812",
+      "name": "Track shoe (SALT)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "40 per side",
+      "scope": "Row D5 K/K2, SALT track, column D5 XL; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-9573",
+      "name": "Track shoe (SALT)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "40 per side",
+      "scope": "Row D5 K/K2, SALT track, column D5 LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "216-6286",
+      "name": "Track shoe (SALT)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "40 per side",
+      "scope": "Row D5 K/K2, SALT track, column D5 30\" LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "357-5368",
+      "name": "Roller, single flange (SystemOne)",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "5 per side",
+      "scope": "Row D5 K/K2, SystemOne undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "362-0515",
+      "name": "Carrier roller (SystemOne)",
+      "position": "Carrier roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D5 K/K2, SystemOne undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-9788",
+      "name": "Sprocket rings (SystemOne)",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D5 K/K2, SystemOne undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "422-2588",
+      "name": "Idler (SystemOne)",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D5 K/K2, SystemOne undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "422-2587",
+      "name": "Idler assembly (SystemOne)",
+      "position": "Idler",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D5 K/K2, SystemOne undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "235-2535",
+      "name": "Link assembly (SystemOne)",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Row D5 K/K2, SystemOne undercarriage; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "238-0472",
+      "name": "Track bolt (SystemOne)",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "140 per side",
+      "scope": "Row D5 K/K2, SystemOne track, columns D5 XL and D5 LGP and D5 30\" LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "254-0227",
+      "name": "Master track bolt (SystemOne)",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "4 per side",
+      "scope": "Row D5 K/K2, SystemOne track, columns D5 XL and D5 LGP and D5 30\" LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "238-0473",
+      "name": "Track nut (SystemOne)",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "140 per side",
+      "scope": "Row D5 K/K2, SystemOne track, columns D5 XL and D5 LGP and D5 30\" LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "235-2554",
+      "name": "Track shoe (SystemOne)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "36 per side",
+      "scope": "Row D5 K/K2, SystemOne track, column D5 XL; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "235-2555",
+      "name": "Track shoe (SystemOne)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "35 per side",
+      "scope": "Row D5 K/K2, SystemOne track, column D5 LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "235-2534",
+      "name": "Track shoe (SystemOne)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "35 per side",
+      "scope": "Row D5 K/K2, SystemOne track, column D5 30\" LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "260-6762",
+      "name": "Master track shoe (SystemOne)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 per side",
+      "scope": "Row D5 K/K2, SystemOne track, column D5 LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "255-4182",
+      "name": "Master track shoe (SystemOne)",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1 per side",
+      "scope": "Row D5 K/K2, SystemOne track, column D5 30\" LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "318-2486",
+      "name": "Master track link (SystemOne)",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 per side",
+      "scope": "Row D5 K/K2, SystemOne track, columns D5 XL and D5 LGP and D5 30\" LGP; JLF, YYY, WWW also under D3/4/5 K",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5J-4771",
+      "name": "Plow bolt",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "20",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), columns D5 XL and D5XL Forestry; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "2J-3506",
+      "name": "Nut, full",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "20",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), columns D5 XL and D5XL Forestry; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-8248",
+      "name": "Washer, hard",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "20",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), columns D5 XL and D5XL Forestry; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-7079",
+      "name": "End bit, RH",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), columns D5 XL and D5XL Forestry; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-7078",
+      "name": "End bit, LH",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), columns D5 XL and D5XL Forestry; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "331-0162",
+      "name": "Cutting edge",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), columns D5 XL and D5XL Forestry; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3F-5108",
+      "name": "Plow bolt",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "22",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), column D5 LGP; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4K-0367",
+      "name": "Nut, full",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "22",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), column D5 LGP; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-8247",
+      "name": "Washer, hard",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "22",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), column D5 LGP; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-8032",
+      "name": "End bit, RH",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), column D5 LGP; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-8033",
+      "name": "End bit, LH",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), column D5 LGP; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-8034",
+      "name": "Cutting edge",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), column D5 LGP; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-4119",
+      "name": "Cutting edge, extended wear life",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), column D5 LGP; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-4112",
+      "name": "End bit, RH, extended wear life",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), column D5 LGP; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-4113",
+      "name": "End bit, LH, extended wear life",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), column D5 LGP; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-1257",
+      "name": "Ripper shank",
+      "position": "Ripper shank",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), Ripper tooth group, column 'All'; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3B-4630",
+      "name": "Ripper cotter",
+      "position": "Ripper tip retention",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), Ripper tooth group, column 'All'; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3G-6049",
+      "name": "Ripper pin",
+      "position": "Ripper tip retention",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), Ripper tooth group, column 'All'; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9J-4259",
+      "name": "Ripper tip, penetration",
+      "position": "Ripper tip",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), Ripper tooth group, column 'All'; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-4763",
+      "name": "Ripper pin",
+      "position": "Ripper tip retention",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), Ripper tooth group, column 'All'; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "149-5733",
+      "name": "Ripper retainer assembly",
+      "position": "Ripper tip retention",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Ground engaging tools table headed D3/4/5 K/K2 (all K and K2 prefixes listed), Ripper tooth group, column 'All'; JLF, YYY, WWW among them",
+      "prefixes": [
+        "JLF",
+        "YYY",
+        "WWW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "K/K2 Small Dozer Parts Reference Guide (PEBJ0137-02, 2018)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180205-36236-23825",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7W-2326",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D5K prefixes JLF, WWW and YYY; also engine prefix C4E",
+      "prefixes": [
+        "JLF",
+        "WWW",
+        "YYY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D5K, p. 774",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "299-8229",
+      "name": "Fuel filter (Ultra High Efficiency)",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D5K prefixes JLF, WWW and YYY; also engine prefix C4E",
+      "prefixes": [
+        "JLF",
+        "WWW",
+        "YYY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D5K, p. 774",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "308-7298",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D5K prefixes JLF, WWW and YYY; also engine prefix C4E",
+      "prefixes": [
+        "JLF",
+        "WWW",
+        "YYY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D5K, p. 774",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "271-5076",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D5K section, engine prefix C4E",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D5K, p. 774",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "268-6705",
+      "name": "Air filter element",
+      "position": "Air filter (type not named)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D5K prefixes JLF, WWW and YYY",
+      "prefixes": [
+        "JLF",
+        "WWW",
+        "YYY"
+      ],
+      "supersession": [],
+      "note": "The guide describes this element only as 'Air'.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D5K, p. 774",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "307-4442",
+      "name": "Air filter element",
+      "position": "Air filter (type not named)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D5K prefixes JLF, WWW and YYY",
+      "prefixes": [
+        "JLF",
+        "WWW",
+        "YYY"
+      ],
+      "supersession": [],
+      "note": "The guide describes this element only as 'Air'.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D5K, p. 774",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "212-9363",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D5K prefixes JLF, WWW and YYY",
+      "prefixes": [
+        "JLF",
+        "WWW",
+        "YYY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D5K, p. 774",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-8179",
+      "name": "Air conditioning air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D5K prefixes JLF, WWW and YYY",
+      "prefixes": [
+        "JLF",
+        "WWW",
+        "YYY"
+      ],
+      "supersession": [],
+      "note": "The guide describes this row as 'Air - A/C'.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D5K, p. 774",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "318-7190",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "D5K prefixes JLF, WWW and YYY",
+      "prefixes": [
+        "JLF",
+        "WWW",
+        "YYY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Track-Type Tractors, D5K, p. 774",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "No source names the D5K2 as the replacement of the D5K, so no successor is set; the D5K2 has its own page.",
+    "No end year of production is documented.",
+    "Prefix JTD is printed as D5K on the cover of manual SEBU8213. Caterpillar's K/K2 Parts Reference Guide lists JTD in its D3/4 K/K2 undercarriage row and not in its D5 K/K2 row. Caterpillar's documents give no further explanation.",
+    "Caterpillar's manual cover does not say which D5K prefix belongs to the XL or the LGP arrangement.",
+    "The part numbers cover the prefixes JLF, YYY and WWW. Neither guide has an entry for JTD.",
+    "20 of the 71 entries from the K/K2 guide come from tables headed for several models, for example D3/4/5 K, which name no single model. Check the fit against the machine.",
+    "The 2015 Filter and Fluid Application Guide shows what was current in 2015 and gives no service intervals. It lists engine filters by engine serial number prefix (C4E); fuel/water separator 271-5076 has no D5K prefix.",
+    "The page lists no parts from the hydraulics or drivetrain groups."
+  ],
+  "summary": "The Cat® D5K is a small track-type tractor with a hydrostatic drive, announced by Caterpillar in July 2007 as a direct update of the D5G. It has a 4.4 L Cat C4.4 ACERT engine rated 71.6 kW net and weighs 9 408 kg as an XL and 9 683 kg as an LGP. Its part numbers come from Caterpillar's K/K2 Parts Reference Guide and its 2015 Filter and Fluid Application Guide. MEK Parts supplies genuine Cat parts for it, quoted per serial number prefix.",
+  "intro": "A Caterpillar general letter of 24 July 2007 announces the D5K together with the D3K and D4K, assembled in Japan, and calls them direct updates of the D3G, D4G and D5G. The D5K carries a turbocharged Cat C4.4 ACERT engine that the letter states meets Tier 3, and Caterpillar says net power on the K family rose by 5 to 7 percent. The brochure HEHT3780 of March 2008 prints 71.6 kW net, a dual-path hydrostatic drive with a top speed of 9 km/h, seat-mounted controls and a choice of SALT or SystemOne undercarriage in XL and LGP widths. Caterpillar's manual for the D3K, D4K and D5K prints the D5K prefixes WWW, YYY, JTD and JLF. The D5K2 followed later with its own manuals, but no Caterpillar document names it as the direct successor.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat D5K?",
+      "a": "A Cat C4.4 ACERT with 4.4 L displacement. Brochure HEHT3780 prints 71.6 kW (97 hp) net at 1,900 rpm and 74.5 kW gross. Caterpillar's 2007 letter states it meets Tier 3."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat D5K have?",
+      "a": "Caterpillar's Operation and Maintenance Manual SEBU8213 for the D3K, D4K and D5K prints WWW, YYY, JTD and JLF, each from 1-UP, as D5K. Caterpillar's K/K2 Parts Reference Guide lists JTD in a D3/4 row, not in its D5 row."
+    },
+    {
+      "q": "Which filters does the Cat D5K take?",
+      "a": "Caterpillar's K/K2 Parts Reference Guide PEBJ0137-02 lists engine oil filter 7W-2326, primary air filter 293-4053 and primary fuel filter 308-7298 for prefixes JLF, YYY and WWW, each every 500 service hours. The guide's table is headed D3/4/5 K, so check the fit against the machine."
+    },
+    {
+      "q": "How heavy is a Cat D5K?",
+      "a": "Brochure HEHT3780 prints 9 408 kg for the XL and 9 683 kg for the LGP, with dozer blade, canopy ROPS, operator and a full fuel tank."
+    },
+    {
+      "q": "What is the difference between the D5K and the D5K2?",
+      "a": "The D5K2 has its own manuals and specalogs, and its specalogs print net power from 71.6 to 79.0 kW. No Caterpillar document states a direct replacement. Check the prefix on the machine plate to find the page."
+    }
+  ],
+  "seo": {
+    "title": "Cat D5K Track-Type Tractor: Specs, Serial Prefixes",
+    "description": "Cat D5K small dozer: C4.4 ACERT engine, 71.6 kW, XL and LGP weights and serial number prefixes WWW, YYY, JTD, JLF. Request genuine Cat parts from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

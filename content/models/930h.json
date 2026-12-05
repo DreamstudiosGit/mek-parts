@@ -1,0 +1,2334 @@
+{
+  "slug": "930h",
+  "family": "cat-930",
+  "machineType": "wheel-loaders",
+  "designation": "930H",
+  "fullName": "Cat 930H Wheel Loader",
+  "generation": "H Series",
+  "order": 20,
+  "aliases": [
+    "930 H",
+    "CAT 930H",
+    "CAT 930 H",
+    "930H wheel loader"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": 2007,
+    "to": null,
+    "ongoing": false,
+    "certainty": "conflicting",
+    "basis": "The earliest 930H document opened is brochure HEHQ3666 of December 2007. Trade reports of December 2008 and January 2009 present the H Series as new, so the start year is uncertain. No end year is documented.",
+    "sources": [
+      {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "H-Series small wheel loaders (22 December 2008)",
+        "publisher": "Heavy Equipment Guide",
+        "url": "https://www.heavyequipmentguide.ca/article/12253/h-series-small-wheel-loaders",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Cat H-Series small wheel loaders deliver versatility, power (20 January 2009)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-h-series-small-wheel-loaders-deliver-versatility-power/12142",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": {
+    "designation": "930G",
+    "slug": "930g"
+  },
+  "successor": null,
+  "variants": [
+    {
+      "name": "Standard and high lift VersaLink",
+      "text": "The brochure lists a standard VersaLink linkage and a High Lift VersaLink option with greater reach and lift height.",
+      "region": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C6.6 ACERT",
+      "engineSlug": null,
+      "power": "112 kW (152 hp) net at 2,300 rpm, ISO 9249",
+      "displacement": "6.6 L",
+      "emissions": "EU Stage III off-highway",
+      "appliesTo": "Brochure HEHQ3666 (12-2007)",
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "DHC",
+      "appliesTo": "930H",
+      "engine": null,
+      "note": "DHC1-UP (930H) on the cover of manual SEBU8354-09; also in Parts Reference Guide AEXQ2105-02; 2015 filter guide splits DHC into serial ranges",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8354-09 (December 2020), cover: 924H, 924HZ, 928HZ, 930H Wheel Loaders",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8354.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FTD",
+      "appliesTo": "930H",
+      "engine": null,
+      "note": "FTD1-UP (930H) on the cover of manual SEBU8354-09; 2015 filter guide lists FTD under the heading 930H",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU8354-09 (December 2020), cover: 924H, 924HZ, 928HZ, 930H Wheel Loaders",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU8354.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "13 170 kg",
+      "si": 13170,
+      "appliesTo": "Optional counterweight, deluxe cab, limited slip rear axle, 2.3 m³ bucket with quick coupler, 20.5 R25 (L-3) tires",
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "112 kW (152 hp) at 2,300 rpm, ISO 9249",
+      "si": 112,
+      "appliesTo": "Rated net power",
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "113 kW (154 hp) at 2,300 rpm, ISO 14396",
+      "si": 113,
+      "appliesTo": "Rated gross power",
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "6.6 L",
+      "si": 6.6,
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "2.1-5.0 m³",
+      "si": 2.1,
+      "appliesTo": "Range printed in the brochure",
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "8310 kg",
+      "si": 8310,
+      "appliesTo": "Full turn",
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "38 km/h",
+      "si": 38,
+      "appliesTo": "Forward, fourth gear",
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "220 L/min",
+      "si": 220,
+      "appliesTo": "Implement pump, at 2,300 engine rpm and 69 bar",
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "259 bar (25 900 kPa)",
+      "si": 25900,
+      "appliesTo": "Relief pressure, implement pump",
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "225 L",
+      "si": 225,
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "148 L",
+      "si": 148,
+      "appliesTo": "Including tank",
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Maximum net power",
+      "value": "120 kW (163 hp), ISO 9249",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Peak net torque",
+      "value": "738 N·m, ISO 9249",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore and stroke",
+      "value": "105 mm x 127 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Overall length",
+      "value": "7601 mm standard VersaLink; 8080 mm high lift",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Wheel base",
+      "value": "2900 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Dump clearance at full lift, 45° dump",
+      "value": "2833 mm standard; 3333 mm high lift",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Standard tires",
+      "value": "20.5 R25 (L-3) XHA",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Steering angle",
+      "value": "40° each direction",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "other",
+      "label": "Operator sound level",
+      "value": "74 dB(A), ISO 6394:1992, cab with doors and windows closed",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "40 L",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "15 L",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "34.5 L",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "70 L",
+      "appliesTo": null,
+      "source": {
+        "title": "930H Wheel Loader brochure HEHQ3666 (12-2007), specifications pp. 9-11",
+        "publisher": "Caterpillar brochure, hosted by HelloPro",
+        "url": "https://hellopro.fr//documentation/pdf_prod/1/4/5/2195498_ef7a7631f4c29def4a86baaa7de83d13_6046541.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "Cat C6.6 with ACERT technology",
+      "text": "A trade report of January 2009 states that the 930H uses the Cat C6.6 engine with ACERT technology, rated 149 hp (111 kW) net, and meets U.S. EPA Tier III.",
+      "source": {
+        "title": "Cat H-Series small wheel loaders deliver versatility, power (20 January 2009)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/cat-h-series-small-wheel-loaders-deliver-versatility-power/12142",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "number": "462-1171",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "273-5711",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-0960",
+      "name": "Grease cartridge, Adv 3 Moly",
+      "position": "Machine grease cartridge",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": "Listed under Lubricate Machine",
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "299-8229",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "341-6643",
+      "name": "Transmission oil filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "126-1818",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": "The same number is listed for the 3,000-hour hydraulic oil and filter change",
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "222-9020",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "222-9021",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "111-8738",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "180-7487",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "258-2829",
+      "name": "Hydraulic tank breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "257-3226",
+      "name": "Refrigerant dryer accumulator",
+      "position": "AC receiver dryer",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "299-5499",
+      "name": "Axle oil cooler screen",
+      "position": "Axle oil cooler screen",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "115-2422",
+      "name": "Battery",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed in the 924H, 928H, 930H column; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "288-4641",
+      "name": "Engine belt",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the 924H, 928H, 930H column; footnote: 924H, 928H, 930H models with A/C",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "197-8820",
+      "name": "Alternator assembly, 95 A",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the 924H, 928H, 930H column; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "249-0313",
+      "name": "Alternator assembly, 150 A",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the 924H, 928H, 930H column; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "321-3600",
+      "name": "Fuel injector assembly",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "Listed in the 924H, 928H, 930H column; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "317-8021",
+      "name": "Fuel injection pump assembly",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the 924H, 928H, 930H column; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "485-4895",
+      "name": "Water pump assembly with gasket",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Cell spans the 924H, 928H, 930H and 938H columns; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "One number spans both columns of the table",
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "300-6868",
+      "name": "Starter motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the 924H, 928H, 930H column; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "315-9810",
+      "name": "Turbocharger group",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the 924H, 928H, 930H column; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "367-1817",
+      "name": "Engine coolant thermostat",
+      "position": "Engine coolant thermostat",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the 924H, 928H, 930H column; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "281-8744",
+      "name": "Thermostat gasket",
+      "position": "Engine coolant thermostat gasket",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the 924H, 928H, 930H column; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "367-8509",
+      "name": "Thermostat seal",
+      "position": "Engine coolant thermostat seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the 924H, 928H, 930H column; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "367-8512",
+      "name": "Thermostat plug",
+      "position": "Engine coolant thermostat plug",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed in the 924H, 928H, 930H column; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-3252",
+      "name": "Bucket tip, general duty (long), J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: General Duty (Long)",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9J-4259",
+      "name": "Bucket tip, penetration, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Penetration",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9N-4253",
+      "name": "Bucket tip, heavy abrasion, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Heavy Abrasion",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9N-4252",
+      "name": "Bucket tip, heavy duty, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Heavy Duty",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "208-5254",
+      "name": "Bucket tip, wide, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Wide",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8258",
+      "name": "Bucket tip, sharp corner, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Sharp Corner",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8259",
+      "name": "Bucket tip, sharp center, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Sharp Center",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "135-8258",
+      "name": "Bucket tip, twin sharp, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Twin Sharp",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-3251",
+      "name": "Bucket tip, short, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Short",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-4763",
+      "name": "Tip pin, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Pin",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "149-5733",
+      "name": "Tip retainer, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Retainer",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-0257",
+      "name": "Adapter, center, J250",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "Table names only the H Series, no model; printed under J250: Adapter CTR",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-9250",
+      "name": "Adapter, left, J250",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Adapter LH",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-9251",
+      "name": "Adapter, right, J250",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Adapter (RH)",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "116-9713",
+      "name": "Bolt-on adapters, set of 8, with hardware, J250",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Set of 8 Bolt-On Adapters (includes hardware)",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8142",
+      "name": "Long tips, set of 8, without hardware, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Set of 8 Long Tips (no hardware)",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-8143",
+      "name": "Short tips, set of 8, without hardware, J250",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Set of 8 Short Tips (no hardware)",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-0060",
+      "name": "Corner guard, right",
+      "position": "Corner guard",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Corner Guard (RH), footnote: not for light material buckets",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Not for light material buckets",
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-0061",
+      "name": "Corner guard, left",
+      "position": "Corner guard",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under J250: Corner Guard (LH), footnote: not for light material buckets",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Not for light material buckets",
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-4567",
+      "name": "Cutting edge, 4-piece, standard section",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table names only the H Series, no model; printed under bucket width 2550 mm: Cutting edge, 4-piece, standard section",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-8091",
+      "name": "End bit, 4-piece edge",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table names only the H Series, no model; printed under bucket width 2550 mm: End bit, 4-piece edge",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-4566",
+      "name": "Cutting edge, 4-piece bolt-on, with standard and end sections",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2550 mm: Cutting edge, 4-piece bolt-on, with standard and end sections",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1465",
+      "name": "Cutting edge, 3-piece, standard",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2550 mm: Cutting edge, 3-piece, standard",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "8E-4569",
+      "name": "Cutting edge, segmented",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "7",
+      "scope": "Table names only the H Series, no model; printed under bucket width 2550 mm: Cutting edge, segmented",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "135-6728",
+      "name": "Abrasion resistant cutting edge, right",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2550 mm: Abrasion resistant cutting edge, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "135-6729",
+      "name": "Abrasion resistant cutting edge, left",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2550 mm: Abrasion resistant cutting edge, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3481",
+      "name": "Abrasion resistant end bit, right",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2550 mm: Abrasion resistant end bit, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3482",
+      "name": "Abrasion resistant end bit, left",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2550 mm: Abrasion resistant end bit, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "251-5418",
+      "name": "Rubber cutting edge, 2-piece bolt-on",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2550 mm: Rubber cutting edge, 2-piece bolt-on",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-4711",
+      "name": "Cutting edge, 4-piece, standard section",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table names only the H Series, no model; printed under bucket width 2750 mm: Cutting edge, 4-piece, standard section",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-8092",
+      "name": "End bit, 4-piece edge",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table names only the H Series, no model; printed under bucket width 2750 mm: End bit, 4-piece edge",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "345-2758",
+      "name": "Cutting edge, 4-piece bolt-on, with standard and end sections",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2750 mm: Cutting edge, 4-piece bolt-on, with standard and end sections",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1468",
+      "name": "Cutting edge, 3-piece, standard",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2750 mm: Cutting edge, 3-piece, standard",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4T-6695",
+      "name": "Cutting edge, segmented",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "7",
+      "scope": "Table names only the H Series, no model; printed under bucket width 2750 mm: Cutting edge, segmented",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "123-9195",
+      "name": "Abrasion resistant cutting edge, right",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2750 mm: Abrasion resistant cutting edge, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "123-9196",
+      "name": "Abrasion resistant cutting edge, left",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2750 mm: Abrasion resistant cutting edge, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3481",
+      "name": "Abrasion resistant end bit, right",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2750 mm: Abrasion resistant end bit, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3482",
+      "name": "Abrasion resistant end bit, left",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2750 mm: Abrasion resistant end bit, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "444-1522",
+      "name": "Rubber cutting edge, 2-piece bolt-on",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 2750 mm: Rubber cutting edge, 2-piece bolt-on",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1U-0593",
+      "name": "Cutting edge, 4-piece, standard section",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table names only the H Series, no model; printed under bucket width 3060 mm: Cutting edge, 4-piece, standard section",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3G-6395",
+      "name": "End bit, 4-piece edge",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Table names only the H Series, no model; printed under bucket width 3060 mm: End bit, 4-piece edge",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "371-2342",
+      "name": "Cutting edge, 4-piece bolt-on, with standard and end sections",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 3060 mm: Cutting edge, 4-piece bolt-on, with standard and end sections",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-1471",
+      "name": "Cutting edge, 3-piece, standard",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 3060 mm: Cutting edge, 3-piece, standard",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "123-0336",
+      "name": "Abrasion resistant cutting edge, right",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 3060 mm: Abrasion resistant cutting edge, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "123-0337",
+      "name": "Abrasion resistant cutting edge, left",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 3060 mm: Abrasion resistant cutting edge, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3477",
+      "name": "Abrasion resistant end bit, right",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 3060 mm: Abrasion resistant end bit, right",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9W-3478",
+      "name": "Abrasion resistant end bit, left",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 3060 mm: Abrasion resistant end bit, left",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "398-6760",
+      "name": "Rubber cutting edge, 2-piece bolt-on",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Table names only the H Series, no model; printed under bucket width 3060 mm: Rubber cutting edge, 2-piece bolt-on",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "H Series Small Wheel Loader Parts Reference Guide (AEXQ2105-02, November 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20160901-31793-05830",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-1171",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefix DHC; also engine prefix C6E",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "299-8229",
+      "name": "Fuel filter (Ultra High Efficiency)",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefix DHC; also engine prefix C6E",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "346-0523",
+      "name": "Fuel filter",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H serial range DHC2695-UP",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-9570",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefix FTD; also serial range DHC1-2235",
+      "prefixes": [
+        "DHC",
+        "FTD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefixes DHC and FTD",
+      "prefixes": [
+        "DHC",
+        "FTD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "308-7298",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H serial range DHC1-559",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1643",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H serial range DHC2236-UP",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "222-9020",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefix FTD; also serial range DHC1-599",
+      "prefixes": [
+        "DHC",
+        "FTD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "256-7902",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefix DHC; also serial range FTD828-UP",
+      "prefixes": [
+        "DHC",
+        "FTD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "222-9021",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefix FTD; also serial range DHC1-599",
+      "prefixes": [
+        "DHC",
+        "FTD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "256-7903",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefix DHC; also serial range FTD828-UP",
+      "prefixes": [
+        "DHC",
+        "FTD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6506",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefixes DHC and FTD",
+      "prefixes": [
+        "DHC",
+        "FTD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefixes DHC and FTD",
+      "prefixes": [
+        "DHC",
+        "FTD"
+      ],
+      "supersession": [],
+      "note": "The guide lists 465-6502 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "180-7487",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefixes DHC and FTD",
+      "prefixes": [
+        "DHC",
+        "FTD"
+      ],
+      "supersession": [],
+      "note": "The guide lists 282-5340 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "111-8738",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefixes DHC and FTD",
+      "prefixes": [
+        "DHC",
+        "FTD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "282-5340",
+      "name": "Cab air filter (Ultra High Efficiency)",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930H prefix DHC",
+      "prefixes": [
+        "DHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930H, pp. 886–887",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "The start year is uncertain: the brochure HEHQ3666 is dated December 2007, while trade reports of 22 December 2008 and 20 January 2009 describe the H Series as new.",
+    "No end year is documented. A report of February 2012 says the K Series follows the H Series but that the H Series stays available in markets with less strict emission rules.",
+    "No source names the 930K as one-to-one successor of the 930H, so no successor is linked.",
+    "The brochure prints net power as 112 kW (ISO 9249) and the trade report prints 111 kW (149 hp); the two ratings use different test standards. The brochure value is used here.",
+    "DHC and FTD share one manual cover (SEBU8354) and both are marked 930H; no Caterpillar document states what separates them.",
+    "The H Series Parts Reference Guide prints only DHC for the 930H. FTD has part numbers only from the 2015 filter guide, which shows what was current in 2015 and gives no service intervals.",
+    "The guide's cutting edges, end bits, teeth and adapters name only the H Series and the tip system, not the 930H. Check the fit against the bucket on the machine.",
+    "No part numbers for undercarriage, hydraulic components or drivetrain are listed."
+  ],
+  "summary": "The Cat® 930H is a small wheel loader of about 13 tonnes with the Cat C6.6 engine with ACERT technology, rated 112 kW net. Caterpillar's brochure dates from December 2007, and a 2009 trade report says it replaced the 930G. Manual SEBU8354 lists serial number prefixes DHC and FTD for it. The page lists part numbers from Caterpillar's H Series Parts Reference Guide and its 2015 filter guide. MEK Parts supplies genuine Cat parts for the 930H, quoted per request.",
+  "intro": "The 930H followed the 930G; a trade report of 20 January 2009 states that the 924H, 928Hz and 930H replace the 924G, 928Gz and 930G. Caterpillar's brochure HEHQ3666 of December 2007 lists the Cat C6.6 engine with ACERT technology, rated 112 kW net at 2,300 rpm for EU Stage III off-highway regulations, in a machine of 13 170 kg operating weight. The 930H uses VersaLink loader linkage, with a High Lift option, and a 6.6 L engine against 6 L in the 930G. Caterpillar's Parts Reference Guide AEXQ2105-02 lists the 930H under serial number prefix DHC, and the 2015 filter guide lists DHC and FTD. The part numbers on this page come from these two documents. A report of February 2012 names the H Series among the models that the K Series follows.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 930H?",
+      "a": "The Cat C6.6 with ACERT technology, a 6.6 L six-cylinder engine rated 112 kW (152 hp) net at 2,300 rpm per the 2007 brochure, which states that it meets EU Stage III off-highway regulations."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 930H have?",
+      "a": "The cover of Operation and Maintenance Manual SEBU8354 lists DHC and FTD for the 930H. The 2015 filter guide lists the same two, and splits DHC into serial ranges, so use the full serial number."
+    },
+    {
+      "q": "What replaced the Cat 930H?",
+      "a": "A report of February 2012 names the H Series, including the 930H, among the models that the K Series follows. No source names the 930K as its one-to-one successor, and H Series machines stayed available in some markets."
+    },
+    {
+      "q": "Which filters does the Cat 930H take?",
+      "a": "For prefix DHC the H Series Parts Reference Guide lists engine oil filter 462-1171, primary fuel filter 326-1644 and secondary fuel filter 299-8229, each every 500 service hours, and transmission filter 341-6643 every 1000 hours. The 2015 filter guide adds numbers for DHC and FTD, some by serial range, such as fuel/water separator 308-7298 for DHC1-559 and 326-1643 for DHC2236-UP. Use the full serial number."
+    }
+  ],
+  "seo": {
+    "title": "Cat 930H Wheel Loader: Specs, Serial Prefixes, Parts",
+    "description": "Cat 930H wheel loader with C6.6 ACERT engine: specifications, serial number prefixes DHC and FTD and genuine Cat parts. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

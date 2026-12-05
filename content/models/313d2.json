@@ -1,0 +1,3850 @@
+{
+  "slug": "313d2",
+  "family": "cat-313",
+  "machineType": "excavators",
+  "designation": "313D2",
+  "fullName": "Cat 313D2 Hydraulic Excavator",
+  "generation": "D Series 2",
+  "order": 20,
+  "aliases": [
+    "313D2 L",
+    "313D2L",
+    "313D2 GC",
+    "313D Series 2",
+    "313D 2",
+    "CAT 313 D2",
+    "313D2 LGP"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": 2013,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Start: the oldest dated Caterpillar document for the 313D Series 2 is brochure AEHQ6821 of August 2013, which shows no earlier edition. No source gives an end year; Caterpillar's manual SEBU9268-21 of January 2024 still covers the 313D2.",
+    "sources": [
+      {
+        "title": "313D Series 2 Hydraulic Excavator brochure AEHQ6821 (08-2013), Mainland China & Taiwan",
+        "publisher": "Caterpillar (hosted by Cat Machine India)",
+        "url": "https://catmachine.co.in/assets/pdf/313D2-Product-Brochure.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Operation and Maintenance Manual SEBU9268-21 (January 2024), cover: 312D2, 312D2L, 312D2 GC, 313D2, 313D2L, 313D2 GC",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9268.pdf",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "Operation and Maintenance Manual SEBU9309-04 (April 2017), cover: 313D2 Excavator",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9309.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "313D2 L",
+      "text": "Long undercarriage version with reach boom 4.65 m, specalog AEHQ7894-01, printed for Africa, Middle East and CIS.",
+      "region": "Africa, Middle East and CIS; printed codes AME, CIS and LACD (AEHQ7894-01)",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "313D2 GC",
+      "text": "Listed on the cover of manual SEBU9268-21 with prefixes FEB and GAP and on the cover of M0108734-04 with prefixes SYG and MTM.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual M0108734-04 (December 2023), cover: 313D2 L, 313D2 GC Excavator",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/M0108734EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "313D2 LGP",
+      "text": "Low ground pressure version; manual SEBU9309-04 lists it with prefixes GAJ and MES, and specalog AEHQ8044 describes a low ground pressure 313D Series 2 for agricultural and forestry work.",
+      "region": "Asia (AEHQ8044)",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9309-04 (April 2017), cover: 313D2 Excavator",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9309.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "313D Series 2 with 3054C",
+      "text": "Brochure AEHQ6821 of August 2013 names the 3054C engine meeting China Tier 2 and a standard undercarriage.",
+      "region": "Mainland China and Taiwan",
+      "source": {
+        "title": "313D Series 2 Hydraulic Excavator brochure AEHQ6821 (08-2013), Mainland China & Taiwan",
+        "publisher": "Caterpillar (hosted by Cat Machine India)",
+        "url": "https://catmachine.co.in/assets/pdf/313D2-Product-Brochure.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "power": "68 kW (91 hp) net, SAE J1349/ISO 9249",
+      "displacement": "4.4 L (268.5 in³)",
+      "emissions": "Tier 3, Stage IIIA, Japan 2006 (Tier 3) equivalent, China Nonroad Stage III",
+      "appliesTo": "313D2 L, specalog AEHQ7894-01",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "Cat C4.4",
+      "engineSlug": "c4-4",
+      "power": "70.6 kW (94.7 hp) net, SAE J1349/ISO 9249",
+      "displacement": "4.4 L (269 in³)",
+      "emissions": "Emits equivalent to U.S. EPA Tier 3 and EU Stage IIIA",
+      "appliesTo": "313D Series 2 low ground pressure, specalog AEHQ8044",
+      "source": {
+        "title": "Large Specalog for 313D Series 2 Hydraulic Excavator, AEHQ8044 (07-2017)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170728-50309-00257",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "3054C",
+      "engineSlug": null,
+      "power": "67 kW (90 hp) net, SAE J1349/ISO 9249",
+      "displacement": "4.4 L",
+      "emissions": "China Tier 2",
+      "appliesTo": "313D Series 2, Mainland China and Taiwan, brochure AEHQ6821",
+      "source": {
+        "title": "313D Series 2 Hydraulic Excavator brochure AEHQ6821 (08-2013), Mainland China & Taiwan",
+        "publisher": "Caterpillar (hosted by Cat Machine India)",
+        "url": "https://catmachine.co.in/assets/pdf/313D2-Product-Brochure.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "FAP",
+      "appliesTo": "313D2",
+      "engine": null,
+      "note": "FAP 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9268-21 (January 2024), cover: 312D2, 312D2L, 312D2 GC, 313D2, 313D2L, 313D2 GC",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9268.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "ZAA",
+      "appliesTo": "313D2",
+      "engine": null,
+      "note": "ZAA 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9268-21 (January 2024), cover: 312D2, 312D2L, 312D2 GC, 313D2, 313D2L, 313D2 GC",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9268.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PLD",
+      "appliesTo": "313D2",
+      "engine": null,
+      "note": "PLD 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9012-09 (January 2018), cover: 312D2, 313D2 Excavators",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9012.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RKN",
+      "appliesTo": "313D2",
+      "engine": null,
+      "note": "RKN 1-UP; the cover prints (313D2)",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9139-07 (April 2018), cover: 313D2 Excavator",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9139.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MDW",
+      "appliesTo": "313D2 L",
+      "engine": null,
+      "note": "MDW 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9268-21 (January 2024), cover: 312D2, 312D2L, 312D2 GC, 313D2, 313D2L, 313D2 GC",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9268.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RDE",
+      "appliesTo": "313D2 L",
+      "engine": null,
+      "note": "RDE 10001-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9268-21 (January 2024), cover: 312D2, 312D2L, 312D2 GC, 313D2, 313D2L, 313D2 GC",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9268.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LCY",
+      "appliesTo": "313D2 L",
+      "engine": null,
+      "note": "LCY 10001-UP; the cover prints (313D2L). The Parts Reference Guide AEHJ0209 prints it under 313D2 and as 313D2 L on its undercarriage page",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9268-21 (January 2024), cover: 312D2, 312D2L, 312D2 GC, 313D2, 313D2L, 313D2 GC",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9268.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RNL",
+      "appliesTo": "313D2 L",
+      "engine": null,
+      "note": "RNL 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual M0108734-04 (December 2023), cover: 313D2 L, 313D2 GC Excavator",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/M0108734EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "FEB",
+      "appliesTo": "313D2 GC",
+      "engine": null,
+      "note": "FEB 10001-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9268-21 (January 2024), cover: 312D2, 312D2L, 312D2 GC, 313D2, 313D2L, 313D2 GC",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9268.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GAP",
+      "appliesTo": "313D2 GC",
+      "engine": null,
+      "note": "GAP 1-UP; the cover prints (313D2 GC). The Parts Reference Guide AEHJ0209 prints GAP as 313D in most tables and as 313D GC on its undercarriage page",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9268-21 (January 2024), cover: 312D2, 312D2L, 312D2 GC, 313D2, 313D2L, 313D2 GC",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9268.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "SYG",
+      "appliesTo": "313D2 GC",
+      "engine": null,
+      "note": "SYG 1-UP; the Parts Reference Guide AEHJ0209 prints it under 313D2 and as 313D2-GC on its undercarriage page",
+      "source": {
+        "title": "Operation and Maintenance Manual M0108734-04 (December 2023), cover: 313D2 L, 313D2 GC Excavator",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/M0108734EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MTM",
+      "appliesTo": "313D2 GC",
+      "engine": null,
+      "note": "MTM 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual M0108734-04 (December 2023), cover: 313D2 L, 313D2 GC Excavator",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/M0108734EN-US.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GAJ",
+      "appliesTo": "313D2 LGP",
+      "engine": null,
+      "note": "GAJ 1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9309-04 (April 2017), cover: 313D2 Excavator",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9309.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "MES",
+      "appliesTo": "313D2 LGP",
+      "engine": null,
+      "note": "MES 10001-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9309-04 (April 2017), cover: 313D2 Excavator",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU9309.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "13 400 kg (29,550 lb)",
+      "si": 13400,
+      "appliesTo": "313D2 L, reach boom, R2.5 stick, 500 mm triple grouser shoes, GD 0.53 m³ bucket",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "14 100 kg (31,090 lb)",
+      "si": 14100,
+      "appliesTo": "313D2 L, reach boom, R3.0 stick, 770 mm triple grouser shoes, GD 0.53 m³ bucket",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "13 400 kg",
+      "si": 13400,
+      "appliesTo": "313D Series 2 with 3054C, standard undercarriage, HD boom, HD 2.5 m stick, 500 mm shoes",
+      "source": {
+        "title": "313D Series 2 Hydraulic Excavator brochure AEHQ6821 (08-2013), Mainland China & Taiwan",
+        "publisher": "Caterpillar (hosted by Cat Machine India)",
+        "url": "https://catmachine.co.in/assets/pdf/313D2-Product-Brochure.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "16 300 kg (35,935 lb)",
+      "si": 16300,
+      "appliesTo": "313D Series 2 low ground pressure, HD boom 4.65 m, 960 mm single grouser shoes, GD 0.65 m³ bucket",
+      "source": {
+        "title": "Large Specalog for 313D Series 2 Hydraulic Excavator, AEHQ8044 (07-2017)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170728-50309-00257",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "68 kW (91 hp)",
+      "si": 68,
+      "appliesTo": "313D2 L with Cat C4.4, SAE J1349/ISO 9249",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "67 kW (90 hp)",
+      "si": 67,
+      "appliesTo": "313D Series 2 with 3054C, SAE J1349/ISO 9249",
+      "source": {
+        "title": "313D Series 2 Hydraulic Excavator brochure AEHQ6821 (08-2013), Mainland China & Taiwan",
+        "publisher": "Caterpillar (hosted by Cat Machine India)",
+        "url": "https://catmachine.co.in/assets/pdf/313D2-Product-Brochure.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "70.6 kW (94.7 hp)",
+      "si": 70.6,
+      "appliesTo": "313D Series 2 low ground pressure with Cat C4.4, SAE J1349/ISO 9249",
+      "source": {
+        "title": "Large Specalog for 313D Series 2 Hydraulic Excavator, AEHQ8044 (07-2017)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170728-50309-00257",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "4.4 L (268.5 in³)",
+      "si": 4.4,
+      "appliesTo": "313D2 L with Cat C4.4",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "0.53 m³ (0.69 yd³)",
+      "si": 0.53,
+      "appliesTo": "313D2 L, General Duty bucket",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-dig-depth",
+      "value": "6040 mm (19'10\")",
+      "si": 6040,
+      "appliesTo": "313D2 L, reach boom 4.65 m, R3.0 stick",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-reach",
+      "value": "8630 mm (28'4\")",
+      "si": 8630,
+      "appliesTo": "313D2 L, reach boom 4.65 m, R3.0 stick",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "5.6 km/h (3.5 mph)",
+      "si": 5.6,
+      "appliesTo": "313D2 L",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "254 L/min (67 gal/min)",
+      "si": 254,
+      "appliesTo": "313D2 L, main system maximum flow (total)",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "30 500 kPa (4,424 psi)",
+      "si": 30500,
+      "appliesTo": "313D2 L, equipment circuit",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "250 L (66.05 gal)",
+      "si": 250,
+      "appliesTo": "313D2 L",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "96 L (25.4 gal)",
+      "si": 96,
+      "appliesTo": "313D2 L, including tank",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore and stroke",
+      "value": "105 mm x 127 mm (4.13 in x 5 in)",
+      "appliesTo": "313D2 L with Cat C4.4",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Engine power, ISO 14396",
+      "value": "75 kW (100 hp)",
+      "appliesTo": "313D2 L with Cat C4.4",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing speed",
+      "value": "12.2 rpm",
+      "appliesTo": "313D2 L",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Swing torque",
+      "value": "30.9 kN·m (22,825 lbf-ft)",
+      "appliesTo": "313D2 L",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum drawbar pull",
+      "value": "114 kN (25,628 lbf)",
+      "appliesTo": "313D2 L",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Maximum travel speed",
+      "value": "4.6 km/h (2.9 mph)",
+      "appliesTo": "313D Series 2 low ground pressure",
+      "source": {
+        "title": "Large Specalog for 313D Series 2 Hydraulic Excavator, AEHQ8044 (07-2017)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20170728-50309-00257",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, travel",
+      "value": "35 000 kPa (5,076 psi)",
+      "appliesTo": "313D2 L",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Maximum pressure, swing",
+      "value": "23 000 kPa (3,336 psi)",
+      "appliesTo": "313D2 L",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "dimensions",
+      "label": "Tail swing radius",
+      "value": "2140 mm (7'0\")",
+      "appliesTo": "313D2 L",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track gauge",
+      "value": "1990 mm (6'6\")",
+      "appliesTo": "313D2 L, long undercarriage",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Track length",
+      "value": "3750 mm (12'4\")",
+      "appliesTo": "313D2 L, long undercarriage",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine oil with filter",
+      "value": "16 L (4.23 gal)",
+      "appliesTo": "313D2 L",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "17.88 L (4.73 gal)",
+      "appliesTo": "313D2 L",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "72.6 L (19.2 gal)",
+      "appliesTo": "313D2 L",
+      "source": {
+        "title": "Specalog for 313D2 L Hydraulic Excavator AEHQ7894-01 (2017)",
+        "publisher": "Caterpillar (hosted by Finning)",
+        "url": "https://www.finning.com/content/dam/finning/es/Documents/PDF/fichas-tectinas/313D2L.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "322-3155",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit A (engine oil and filter change)",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1804",
+      "name": "Fuel filter primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit A (fuel filter change)",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "438-5386",
+      "name": "Water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit A",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Grease, Advanced 3 Moly",
+      "position": "Grease",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit A (lubricate machine)",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5I-8670",
+      "name": "Hydraulic pilot oil filter",
+      "position": "Hydraulic pilot filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit B; printed as \"Filter AS\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "093-7521",
+      "name": "Case drain oil filter element",
+      "position": "Hydraulic case drain filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit B",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "176-1902",
+      "name": "AC receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit B; printed as \"Accumulator Group\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "398-7171",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit C (hydraulic oil and filter change)",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "131-8902",
+      "name": "Engine air filter primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6331",
+      "name": "Engine air filter secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-1184",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-7823",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3T-5760",
+      "name": "Battery, maintenance free",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "263-9574",
+      "name": "Battery, cold weather",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "357-5205",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "424-6821",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "560-6109",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix SYG",
+      "prefixes": [
+        "SYG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "355-2252",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "485-4894",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix SYG",
+      "prefixes": [
+        "SYG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6106",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "375-2647",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix SYG",
+      "prefixes": [
+        "SYG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-4562",
+      "name": "Fuel injection pump, Cat Reman",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix SYG",
+      "prefixes": [
+        "SYG"
+      ],
+      "supersession": [],
+      "note": "Printed with an asterisk, marked \"Reman Parts\" in the guide",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-6840",
+      "name": "Fuel priming pump",
+      "position": "Fuel priming pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix SYG",
+      "prefixes": [
+        "SYG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "484-9402",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "482-0233",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix SYG",
+      "prefixes": [
+        "SYG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "315-3381",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "449-3315",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix SYG",
+      "prefixes": [
+        "SYG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-2238",
+      "name": "Glow plug",
+      "position": "Glow plug",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-2235",
+      "name": "Glow plug",
+      "position": "Glow plug",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix SYG",
+      "prefixes": [
+        "SYG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "396-3754",
+      "name": "Track roller, carriage",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG, LCY; undercarriage rows printed 313D2-GC, 313D2 L",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Printed as \"(Carriage)\" in the Rollers column",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "459-5714",
+      "name": "Track roller, single flange",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG, LCY; undercarriage rows printed 313D2-GC, 313D2 L",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Printed as \"(Single Flange)\" in the Rollers column",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-7472",
+      "name": "Sprocket",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; undercarriage rows printed 313D2-GC, 313D2 L",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "446-5068",
+      "name": "Track group, 500 mm triple grouser shoe, grease lubricated track",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix SYG; undercarriage row printed 313D2-GC",
+      "prefixes": [
+        "SYG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "446-5069",
+      "name": "Track group, 500 mm triple grouser shoe",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix LCY; undercarriage row printed 313D2 L",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "137-6114",
+      "name": "Track shoe",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; undercarriage rows printed 313D2-GC, 313D2 L",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-7538",
+      "name": "Track shoe bolt",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; undercarriage rows printed 313D2-GC, 313D2 L",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5I-6125",
+      "name": "Track shoe nut",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; undercarriage rows printed 313D2-GC, 313D2 L",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "445-0555",
+      "name": "Track link assembly",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG, LCY; undercarriage rows printed 313D2-GC, 313D2 L",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "391-9444",
+      "name": "Hydraulic head pump",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Head Pump\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "422-9182",
+      "name": "Swing motor",
+      "position": "Swing motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-8804",
+      "name": "Swing motor, Cat Reman",
+      "position": "Swing motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Printed with an asterisk, marked \"Reman Part\" in the guide",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "509-5929",
+      "name": "Travel motor",
+      "position": "Travel motor / final drive",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix SYG",
+      "prefixes": [
+        "SYG"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "509-5929",
+      "name": "Travel motor",
+      "position": "Travel motor / final drive",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix LCY; S/N 10392-Up",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-4382",
+      "name": "Travel motor",
+      "position": "Travel motor / final drive",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefix LCY; S/N 1-10391",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "385-2827",
+      "name": "Boom cylinder lines group, LH",
+      "position": "Boom cylinder lines group",
+      "category": "hoses-and-couplings",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Left-hand lines group",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "385-2835",
+      "name": "Boom cylinder lines group, RH",
+      "position": "Boom cylinder lines group",
+      "category": "hoses-and-couplings",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Right-hand lines group",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "385-2830",
+      "name": "Stick cylinder lines group",
+      "position": "Stick cylinder lines group",
+      "category": "hoses-and-couplings",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "385-2833",
+      "name": "Bucket cylinder lines group",
+      "position": "Bucket cylinder lines group",
+      "category": "hoses-and-couplings",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4188",
+      "name": "Boom cylinder tube",
+      "position": "Boom cylinder tube",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; table prints 313D beside these prefixes",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4189",
+      "name": "Boom cylinder rod",
+      "position": "Boom cylinder rod",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; table prints 313D beside these prefixes",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "393-7887",
+      "name": "Boom cylinder seal kit",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; table prints 313D beside these prefixes",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4202",
+      "name": "Stick cylinder tube",
+      "position": "Stick cylinder tube",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; table prints 313D beside these prefixes",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-1093",
+      "name": "Stick cylinder rod",
+      "position": "Stick cylinder rod",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; table prints 313D beside these prefixes",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "393-7949",
+      "name": "Stick cylinder seal kit",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; table prints 313D beside these prefixes",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4219",
+      "name": "Bucket cylinder tube",
+      "position": "Bucket cylinder tube",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; table prints 313D beside these prefixes",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4220",
+      "name": "Bucket cylinder rod",
+      "position": "Bucket cylinder rod",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; table prints 313D beside these prefixes",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4227",
+      "name": "Bucket cylinder seal kit",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY; table prints 313D beside these prefixes",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "348-0629",
+      "name": "Linkage pin, boom foot",
+      "position": "Linkage pin PT1 boom foot",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin Assembly\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "172-3080",
+      "name": "Linkage pin, boom cylinder rod end",
+      "position": "Linkage pin PT2 boom cylinder rod end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-6225",
+      "name": "Linkage pin, stick cylinder head end and stick cylinder rod end",
+      "position": "Linkage pin PT3 and PT5",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Listed at 2 linkage positions. Printed as \"Pin Assembly\".",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-6226",
+      "name": "Linkage pin, boom nose or stick pivot",
+      "position": "Linkage pin PT4 boom nose or stick pivot",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin Assembly\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "127-3913",
+      "name": "Linkage pin, bucket cylinder head end",
+      "position": "Linkage pin PT6 bucket cylinder head end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin Assembly\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7I-6843",
+      "name": "Linkage pin, idler link stick end",
+      "position": "Linkage pin PT7 idler link stick end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "086-0523",
+      "name": "Linkage pin, stick nose and power link bucket end",
+      "position": "Linkage pin PT8 and PT10",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Listed at 2 linkage positions. Printed as \"Pin\".",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "248-7820",
+      "name": "Linkage pin, bucket cylinder rod end",
+      "position": "Linkage pin PT9 bucket cylinder rod end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-6229",
+      "name": "Linkage pin, boom cylinder head end",
+      "position": "Linkage pin PT12 boom cylinder head end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin Assembly\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "273-6814",
+      "name": "Linkage bushing, boom foot",
+      "position": "Linkage bushing PT1 boom foot",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "290-9178",
+      "name": "Linkage bushing, boom cylinder rod end",
+      "position": "Linkage bushing PT2 boom cylinder rod end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "229-1093",
+      "name": "Linkage bushing, stick cylinder head end and stick cylinder rod end",
+      "position": "Linkage bushing PT3 and PT5",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Listed at 2 linkage positions.",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "357-5710",
+      "name": "Linkage bushing, boom nose or stick pivot",
+      "position": "Linkage bushing PT4 boom nose or stick pivot",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "SYG cell prints 357-5710 twice",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "273-6814",
+      "name": "Linkage bushing, boom nose or stick pivot",
+      "position": "Linkage bushing PT4 boom nose or stick pivot",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "313D2 prefix LCY",
+      "prefixes": [
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "229-1095",
+      "name": "Linkage bushing, bucket cylinder head end and idler link stick end",
+      "position": "Linkage bushing PT6 and PT7",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": "Listed at 2 linkage positions. Quantity 2 at PT7.",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "229-1091",
+      "name": "Linkage bushing, stick nose",
+      "position": "Linkage bushing PT8 stick nose",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "248-7857",
+      "name": "Linkage bushing, bucket cylinder rod end",
+      "position": "Linkage bushing PT9 bucket cylinder rod end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "248-7835",
+      "name": "Linkage bushing, bucket cylinder rod end",
+      "position": "Linkage bushing PT9 bucket cylinder rod end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "229-1092",
+      "name": "Linkage bushing, power link bucket end",
+      "position": "Linkage bushing PT10 power link bucket end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "273-6945",
+      "name": "Linkage bushing, boom cylinder head end",
+      "position": "Linkage bushing PT12 boom cylinder head end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "313D2 prefixes SYG and LCY",
+      "prefixes": [
+        "SYG",
+        "LCY"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "322-3155",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit A (engine oil and filter change)",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1804",
+      "name": "Fuel filter primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit A (fuel filter change)",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "438-5386",
+      "name": "Water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit A",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-0960",
+      "name": "Grease, Advanced 3 Moly",
+      "position": "Grease",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 500 service hours",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit A (lubricate machine)",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5I-8670",
+      "name": "Hydraulic pilot oil filter",
+      "position": "Hydraulic pilot filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit B; printed as \"Filter AS\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "093-7521",
+      "name": "Case drain oil filter element",
+      "position": "Hydraulic case drain filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit B",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "176-1902",
+      "name": "AC receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 1000 service hours",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit B; printed as \"Accumulator Group\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "398-7171",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "Every 2000 service hours",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Planned maintenance kit C (hydraulic oil and filter change)",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "131-8902",
+      "name": "Engine air filter primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "110-6331",
+      "name": "Engine air filter secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-1184",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "245-7823",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "As required",
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3T-5760",
+      "name": "Battery, maintenance free",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "357-5205",
+      "name": "Starting motor",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "424-6821",
+      "name": "Alternator",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "355-2252",
+      "name": "Water pump",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6106",
+      "name": "Fuel injection pump",
+      "position": "Fuel injection pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "484-9402",
+      "name": "Turbocharger",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "315-3381",
+      "name": "Fuel injector",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "462-2238",
+      "name": "Glow plug",
+      "position": "Glow plug",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "396-3754",
+      "name": "Track roller, carriage",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide; undercarriage row printed 313D GC",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Printed as \"(Carriage)\" in the Rollers column",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "459-5714",
+      "name": "Track roller, single flange",
+      "position": "Track roller",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide; undercarriage row printed 313D GC",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Printed as \"(Single Flange)\" in the Rollers column",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-7472",
+      "name": "Sprocket",
+      "position": "Sprocket / segment",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide; undercarriage row printed 313D GC",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "446-5068",
+      "name": "Track group, 500 mm triple grouser shoe, grease lubricated track",
+      "position": "Track group (assembled with shoes)",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide; undercarriage row printed 313D GC",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "137-6114",
+      "name": "Track shoe",
+      "position": "Track shoe",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide; undercarriage row printed 313D GC",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4I-7538",
+      "name": "Track shoe bolt",
+      "position": "Track shoe bolt",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide; undercarriage row printed 313D GC",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5I-6125",
+      "name": "Track shoe nut",
+      "position": "Track shoe nut",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide; undercarriage row printed 313D GC",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "445-0555",
+      "name": "Track link assembly",
+      "position": "Track link assembly",
+      "category": "undercarriage",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide; undercarriage row printed 313D GC",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "391-9444",
+      "name": "Hydraulic head pump",
+      "position": "Hydraulic main pump",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Head Pump\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "422-9182",
+      "name": "Swing motor",
+      "position": "Swing motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-8804",
+      "name": "Swing motor, Cat Reman",
+      "position": "Swing motor",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Printed with an asterisk, marked \"Reman Part\" in the guide",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "421-4382",
+      "name": "Travel motor",
+      "position": "Travel motor / final drive",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide; S/N 1-12277",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "385-2827",
+      "name": "Boom cylinder lines group, LH",
+      "position": "Boom cylinder lines group",
+      "category": "hoses-and-couplings",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Left-hand lines group",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "385-2835",
+      "name": "Boom cylinder lines group, RH",
+      "position": "Boom cylinder lines group",
+      "category": "hoses-and-couplings",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Right-hand lines group",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "385-2830",
+      "name": "Stick cylinder lines group",
+      "position": "Stick cylinder lines group",
+      "category": "hoses-and-couplings",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "385-2833",
+      "name": "Bucket cylinder lines group",
+      "position": "Bucket cylinder lines group",
+      "category": "hoses-and-couplings",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4188",
+      "name": "Boom cylinder tube",
+      "position": "Boom cylinder tube",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4189",
+      "name": "Boom cylinder rod",
+      "position": "Boom cylinder rod",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "393-7887",
+      "name": "Boom cylinder seal kit",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4202",
+      "name": "Stick cylinder tube",
+      "position": "Stick cylinder tube",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-1093",
+      "name": "Stick cylinder rod",
+      "position": "Stick cylinder rod",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "393-7949",
+      "name": "Stick cylinder seal kit",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4219",
+      "name": "Bucket cylinder tube",
+      "position": "Bucket cylinder tube",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4220",
+      "name": "Bucket cylinder rod",
+      "position": "Bucket cylinder rod",
+      "category": "hydraulics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "390-4227",
+      "name": "Bucket cylinder seal kit",
+      "position": "Hydraulic cylinder seal kit",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "348-0629",
+      "name": "Linkage pin, boom foot",
+      "position": "Linkage pin PT1 boom foot",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin Assembly\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "172-3080",
+      "name": "Linkage pin, boom cylinder rod end",
+      "position": "Linkage pin PT2 boom cylinder rod end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-6225",
+      "name": "Linkage pin, stick cylinder head end and stick cylinder rod end",
+      "position": "Linkage pin PT3 and PT5",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Listed at 2 linkage positions. Printed as \"Pin Assembly\".",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "086-0523",
+      "name": "Linkage pin, boom nose or stick pivot, stick nose and power link bucket end",
+      "position": "Linkage pin PT4, PT8 and PT10",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Listed at 3 linkage positions. Printed as \"Pin\".",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "127-3913",
+      "name": "Linkage pin, bucket cylinder head end",
+      "position": "Linkage pin PT6 bucket cylinder head end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin Assembly\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7I-6843",
+      "name": "Linkage pin, idler link stick end",
+      "position": "Linkage pin PT7 idler link stick end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "248-7820",
+      "name": "Linkage pin, bucket cylinder rod end",
+      "position": "Linkage pin PT9 bucket cylinder rod end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-6229",
+      "name": "Linkage pin, boom cylinder head end",
+      "position": "Linkage pin PT12 boom cylinder head end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Printed as \"Pin Assembly\"",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "273-6814",
+      "name": "Linkage bushing, boom foot and boom nose or stick pivot",
+      "position": "Linkage bushing PT1 and PT4",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2 per position",
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Listed at 2 linkage positions.",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "290-9178",
+      "name": "Linkage bushing, boom cylinder rod end",
+      "position": "Linkage bushing PT2 boom cylinder rod end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "229-1093",
+      "name": "Linkage bushing, stick cylinder head end and stick cylinder rod end",
+      "position": "Linkage bushing PT3 and PT5",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Listed at 2 linkage positions.",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "357-5710",
+      "name": "Linkage bushing, boom nose or stick pivot",
+      "position": "Linkage bushing PT4 boom nose or stick pivot",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "229-1095",
+      "name": "Linkage bushing, bucket cylinder head end and idler link stick end",
+      "position": "Linkage bushing PT6 and PT7",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": "Listed at 2 linkage positions. Quantity 2 at PT7.",
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "229-1091",
+      "name": "Linkage bushing, stick nose",
+      "position": "Linkage bushing PT8 stick nose",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "248-7857",
+      "name": "Linkage bushing, bucket cylinder rod end",
+      "position": "Linkage bushing PT9 bucket cylinder rod end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "248-7835",
+      "name": "Linkage bushing, bucket cylinder rod end",
+      "position": "Linkage bushing PT9 bucket cylinder rod end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "229-1092",
+      "name": "Linkage bushing, power link bucket end",
+      "position": "Linkage bushing PT10 power link bucket end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "273-6945",
+      "name": "Linkage bushing, boom cylinder head end",
+      "position": "Linkage bushing PT12 boom cylinder head end",
+      "category": "structures-and-components",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Prefix GAP, labelled 313D in the guide",
+      "prefixes": [
+        "GAP"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "313D, 313D2 & 315D Hydraulic Excavators Parts Reference Guide (AEHJ0209, 2020)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20201215-bf3f4-8a7e0",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "No source names the machine that the 313D2 followed or the machine that followed it, so predecessor and successor are empty. Caterpillar does not state an end of production for the 313D2.",
+    "Prefix GAP: the cover of manual SEBU9268-21 prints it as 313D2 GC, while Parts Reference Guide AEHJ0209 prints it as 313D in most tables and as 313D GC on its undercarriage page. It is listed here as printed on the cover. Its part numbers carry the scope \"Prefix GAP, labelled 313D in the guide\".",
+    "Prefix RXZ is not listed on any generation page, so no part numbers are given for it. The cover of manual SEBU9012-09 prints it as 312D2 GC, while the guide prints it under 313D2 in most tables and as 312D2-GC on its undercarriage page.",
+    "Manual covers give no engine per serial number prefix, so the engine for each prefix depends on the market documents above.",
+    "The cover of manual SEBU9139-07 prints prefix RKN as 313D2; it names no version such as L or LGP.",
+    "The guide prints parts for only three of the fourteen prefixes on this page: SYG, LCY and GAP. For FAP, ZAA, PLD, RKN, MDW, RDE, RNL, FEB, MTM, GAJ and MES no part number is tied to the prefix, so the fit must be checked against the machine.",
+    "The guide lists no ground engaging tools and no drivetrain parts.",
+    "Linkage pins and bushings are listed by linkage position, the PT numbers of the guide's linkage drawing. One part number can serve several positions."
+  ],
+  "summary": "The Cat® 313D2, written 313D Series 2 in some Caterpillar documents, is a 13-tonne class hydraulic excavator. Caterpillar documents it from August 2013 with a 3054C engine for China and, in 2017 specalogs, with the Cat C4.4 rated 68 kW net in the 313D2 L. Versions include the 313D2 L, 313D2 GC and a low ground pressure machine. MEK Parts supplies genuine Cat parts for the 313D2, matched by serial number prefix.",
+  "intro": "The Cat® 313D2 is documented in several market-specific forms. Brochure AEHQ6821 of August 2013, printed for Mainland China and Taiwan, calls it the 313D Series 2 and names a 3054C engine meeting China Tier 2. In 2017 Caterpillar issued a specalog for the 313D2 L with the Cat C4.4 meeting Tier 3 and Stage IIIA equivalent, and a separate specalog for a low ground pressure 313D Series 2 with 960 mm shoes and a 16 300 kg operating weight. Trade press reported the 313D2 L launch in India in September 2019. Caterpillar's manual covers list the 313D2, 313D2 L, 313D2 GC and 313D2 LGP under separate serial number prefixes; SEBU9268-21 of January 2024 covers the first three, and M0108734-04 of December 2023 lists RNL, SYG and MTM. The page lists part numbers from Caterpillar's Parts Reference Guide AEHJ0209 of 2020, which prints parts for the prefixes SYG, LCY and GAP only. No source states which machine came before or after the 313D2, so the serial number prefix is the reliable way to identify the version.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 313D2?",
+      "a": "The 313D2 L specalog AEHQ7894-01 names the Cat C4.4 with 68 kW net power. The 313D Series 2 brochure for Mainland China and Taiwan names a 3054C engine with 67 kW net. The engine therefore depends on market and serial number prefix."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 313D2 have?",
+      "a": "Manual covers list FAP, ZAA, PLD and RKN for the 313D2; MDW, RDE, LCY and RNL for the 313D2 L; FEB, GAP, SYG and MTM for the 313D2 GC; and GAJ and MES for the 313D2 LGP. The Parts Reference Guide prints GAP as 313D. Prefix RXZ is a 312D2 GC prefix on the cover of SEBU9012-09 and is not listed here."
+    },
+    {
+      "q": "Which filters does the Cat 313D2 take?",
+      "a": "Parts Reference Guide AEHJ0209 lists engine oil filter element 322-3155 every 500 service hours, and hydraulic pilot filter 5I-8670 and case drain filter 093-7521 every 1000 service hours, for prefixes SYG and LCY. Prefix GAP has the same three numbers. The cover of manual SEBU9268 prints GAP as 313D2 GC, but the guide labels it 313D, and the GAP numbers on this page carry that label."
+    },
+    {
+      "q": "How heavy is a Cat 313D2 L?",
+      "a": "Specalog AEHQ7894-01 gives operating weights from 13 400 kg with 500 mm shoes and the R2.5 stick to 14 100 kg with 770 mm shoes and the R3.0 stick."
+    },
+    {
+      "q": "What is the Cat 313D Series 2 low ground pressure version?",
+      "a": "Specalog AEHQ8044 of July 2017, printed for Asia, describes it as a low ground pressure machine for agricultural and forestry applications. It lists the Cat C4.4 with 70.6 kW net, 960 mm single grouser shoes and a 16 300 kg operating weight."
+    },
+    {
+      "q": "What replaced the Cat 313D2?",
+      "a": "No Caterpillar or trade source states a direct successor. Caterpillar published specifications for the 313 without a letter, with the Cat C3.6 engine, but none of the sources names it as the replacement of the 313D2."
+    }
+  ],
+  "seo": {
+    "title": "Cat 313D2 Excavator: Specs, Serial Prefixes, Parts",
+    "description": "Cat 313D2 and 313D2 L excavator: Cat C4.4 and 3054C engines, weights and serial number prefixes from Caterpillar manuals. Request genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

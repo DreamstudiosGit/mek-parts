@@ -1,0 +1,648 @@
+{
+  "slug": "930g",
+  "family": "cat-930",
+  "machineType": "wheel-loaders",
+  "designation": "930G",
+  "fullName": "Cat 930G Wheel Loader",
+  "generation": "G Series",
+  "order": 10,
+  "aliases": [
+    "930 G",
+    "CAT 930G",
+    "CAT 930 G",
+    "930G wheel loader"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "No production years are documented. The brochure HEHL3225 exists in editions of December 2004 and April 2005, and a trade report of January 2009 says the 930H replaces the 930G.",
+    "sources": []
+  },
+  "predecessor": null,
+  "successor": {
+    "designation": "930H",
+    "slug": "930h"
+  },
+  "variants": [
+    {
+      "name": "Standard and high lift",
+      "text": "The brochure cover names standard and high lift arrangements of the 930G.",
+      "region": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat 3056E DIT ATAAC",
+      "engineSlug": null,
+      "power": "112 kW (150 hp) net at 2,300 rpm, ISO 9249",
+      "displacement": "6 L",
+      "emissions": "EU Stage II off-highway",
+      "appliesTo": "Brochure HEHL3225 (12/2004)",
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "TFW",
+      "appliesTo": "Heading 930G in filter guide; cover of SEBU7645-07 prints 928H",
+      "engine": null,
+      "note": "Filter guide: TFW1-153, TFW1-UP, TFW154-UP under 930G. Cover SEBU7645-07 prints TFW1-Up (928H). The two documents differ.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "TWR",
+      "appliesTo": "930G",
+      "engine": null,
+      "note": "TWR1-Up (930G) on the cover of SEBU7645-07; filter guide heading 930G lists TWR1-786, TWR1-UP, TWR787-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7645-07 (September 2012), cover: IT28G, 924G, 924GZ, 928G, 930G Wheel Loaders",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7645.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "13 027 kg",
+      "si": 13027,
+      "appliesTo": "With optional counterweight, cab with A/C, ride control, 2.1 m³ bucket with bolt-on cutting edge, 600/65 R25 tires",
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "112 kW (150 hp) at 2,300 rpm, ISO 9249",
+      "si": 112,
+      "appliesTo": "Rated net power",
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "6 L",
+      "si": 6,
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "2.1-5.0 m³",
+      "si": 2.1,
+      "appliesTo": "Range on the cover; 2.1 m³ bucket used for the published weight",
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "38 km/h",
+      "si": 38,
+      "appliesTo": "Forward, fourth gear, 600/65 R25 tires",
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "220 L/min",
+      "si": 220,
+      "appliesTo": "Implement system, at 2,300 engine rpm and 69 bar",
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "system-pressure",
+      "value": "259 bar (25 900 kPa)",
+      "si": 25900,
+      "appliesTo": "Maximum working pressure, loader hydraulic system",
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "225 L",
+      "si": 225,
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "125 L",
+      "si": 125,
+      "appliesTo": "Including tank",
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Maximum net power",
+      "value": "120 kW (161 hp) at 1,900 rpm, ISO 9249",
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Bore and stroke",
+      "value": "100 mm x 127 mm",
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, cover figure",
+      "value": "13 030 kg; maximum weight 13 170 kg",
+      "appliesTo": "Cover of edition 12/2004",
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Operating weight, later edition",
+      "value": "12 680 kg; maximum weight 13 200 kg",
+      "appliesTo": "Cover of edition 04/2005",
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (04/2005), cover",
+        "publisher": "Caterpillar brochure, hosted by Auctions International",
+        "url": "https://www.auctionsinternational.com/itemdetail/getdocument/auctionid/26461/itemid/162381/id/2562",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Electronically controlled countershaft transmission, four forward and three reverse speeds",
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Hydraulic cycle time",
+      "value": "9.5 s total (raise 5 s, dump 1.7 s, lower 2.8 s)",
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Steering angle",
+      "value": "40° each direction",
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Tire choices",
+      "value": "20.5-25 12PR (L-2, L-3), 20.5 R25 radial, 600/65 R25 GP-3D",
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "40 L",
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "16 L",
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "34.5 L",
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "70 L",
+      "appliesTo": null,
+      "source": {
+        "title": "930G Wheel Loader brochure HEHL3225 (12/2004), cover and specifications pp. 15-17",
+        "publisher": "Caterpillar brochure, hosted by Equippo",
+        "url": "https://images03.equippo.com/pdf_documents/1043/caterpillar_930G_2003-2007_original.pdf?1615474894",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "1R-0739",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G prefix TFW; also engine prefix CPT",
+      "prefixes": [
+        "TFW"
+      ],
+      "supersession": [],
+      "note": "The guide lists 1R-1807 as the Advanced Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "145-4501",
+      "name": "Fuel filter, secondary",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G prefix TFW; also engine prefix CPT",
+      "prefixes": [
+        "TFW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "131-1812",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G prefixes TFW and TWR",
+      "prefixes": [
+        "TFW",
+        "TWR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "152-7217",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G serial ranges TFW1-153 and TWR1-786",
+      "prefixes": [
+        "TFW",
+        "TWR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "222-9020",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G serial ranges TFW154-UP and TWR787-UP",
+      "prefixes": [
+        "TFW",
+        "TWR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "152-7219",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G serial ranges TFW1-153 and TWR1-786",
+      "prefixes": [
+        "TFW",
+        "TWR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "222-9021",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G serial ranges TFW154-UP and TWR787-UP",
+      "prefixes": [
+        "TFW",
+        "TWR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6506",
+      "name": "Hydraulic oil filter (Ultra High Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G prefixes TFW and TWR",
+      "prefixes": [
+        "TFW",
+        "TWR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G prefix TFW",
+      "prefixes": [
+        "TFW"
+      ],
+      "supersession": [],
+      "note": "The guide lists 465-6502 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "341-6643",
+      "name": "Transmission oil filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G prefix TWR",
+      "prefixes": [
+        "TWR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "180-7487",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G prefixes TFW and TWR",
+      "prefixes": [
+        "TFW",
+        "TWR"
+      ],
+      "supersession": [],
+      "note": "The guide lists 282-5340 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "111-8738",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "930G prefixes TFW and TWR",
+      "prefixes": [
+        "TFW",
+        "TWR"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 930G, p. 886",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "No production years are documented for the 930G. The brochure exists in two editions, December 2004 and April 2005, which print different cover figures: 150 hp and 13 030 kg against 152 hp and 12 680 kg.",
+    "A trade report of January 2009 states that the 930H replaces the 930G. No source says which machines preceded the 930G, so no predecessor is named.",
+    "Serial number prefix TFW is contradictory: Caterpillar's 2015 filter guide lists TFW under the heading 930G, while the cover of manual SEBU7645-07 prints TFW1-Up for the 928H. No document resolves this, so check the machine plate.",
+    "TWR is printed for the 930G on the cover of SEBU7645-07 and in the filter guide. The guide splits both prefixes into serial ranges (TFW1-153, TFW154-UP, TWR1-786, TWR787-UP); no Caterpillar document states what changed at those serial numbers.",
+    "The part numbers are filters only, from Caterpillar's 2015 Filter and Fluid Application Guide. They show what was current in 2015 and give no service intervals. No ground engaging tool, undercarriage, hydraulic or engine part numbers are listed, and no Caterpillar Parts Reference Guide for the 930G is used.",
+    "The filter guide ties engine oil filter 1R-0739 and secondary fuel filter 145-4501 to engine prefix CPT as well as to TFW. Check the engine serial number prefix as well as the machine prefix."
+  ],
+  "summary": "The Cat® 930G is a small wheel loader of about 13 tonnes with the Cat 3056E DIT ATAAC engine rated 112 kW net. Caterpillar's brochure of December 2004 documents it, and a trade report of 2009 says the 930H replaced it. Serial number prefix TWR is printed for it on a manual cover; TFW is disputed between two Caterpillar documents. The page lists filter part numbers from Caterpillar's 2015 filter guide. MEK Parts supplies genuine Cat parts for the 930G, quoted per request.",
+  "intro": "The 930G is the oldest 930 generation documented on this site. Caterpillar's brochure HEHL3225 lists a six-cylinder Cat 3056E DIT ATAAC engine of 6 L, rated 112 kW net at 2,300 rpm and stated to meet EU Stage II off-highway regulations. The loader uses VersaLink linkage, an electronically controlled countershaft transmission with four forward speeds and load-sensing hydraulics, and the brochure covers standard and high lift arrangements. Operating weight is printed as 13 027 kg for a fully equipped machine on the specification page. The cover of manual SEBU7645 prints TWR1-Up (930G). Caterpillar's 2015 filter guide lists TFW and TWR under the heading 930G, but the same manual cover prints TFW1-Up for the 928H, so TFW is not certain. The part numbers on this page are filters from the same guide (PEWJ0074-05). A trade report of January 2009 states that the H Series, including the 930H, replaced the G Series.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 930G?",
+      "a": "The brochure HEHL3225 lists the Cat 3056E DIT ATAAC, a six-cylinder engine of 6 L rated 112 kW (150 hp) net at 2,300 rpm, and states that it meets EU Stage II off-highway regulations."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 930G have?",
+      "a": "The cover of manual SEBU7645-07 prints TWR1-Up (930G), and Caterpillar's 2015 filter guide lists TWR under the heading 930G. The filter guide also lists TFW under 930G, but the manual cover prints TFW1-Up for the 928H. Check the machine plate."
+    },
+    {
+      "q": "What replaced the Cat 930G?",
+      "a": "A trade report of 20 January 2009 states that the 930H replaces the 930G. See the 930H page for its engine and serial number prefixes."
+    },
+    {
+      "q": "Which filters does the Cat 930G take?",
+      "a": "Caterpillar's 2015 filter guide lists engine oil filter 1R-0739 for prefix TFW, fuel/water separator 131-1812 for TFW and TWR, and transmission filter 341-6643 for TWR. The primary air filter depends on the serial number: 152-7217 for TFW1-153 and TWR1-786, 222-9020 for TFW154-UP and TWR787-UP. The TFW numbers follow the guide's heading 930G, which the manual cover contradicts."
+    }
+  ],
+  "seo": {
+    "title": "Cat 930G Wheel Loader: Specs, Serial Prefixes, Parts",
+    "description": "Cat 930G wheel loader with 3056E engine: specifications, serial number prefixes TFW and TWR and genuine Cat parts. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

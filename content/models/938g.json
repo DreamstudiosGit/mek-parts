@@ -1,0 +1,1078 @@
+{
+  "slug": "938g",
+  "family": "cat-938",
+  "machineType": "wheel-loaders",
+  "designation": "938G",
+  "fullName": "Cat 938G Wheel Loader",
+  "generation": "G Series",
+  "order": 20,
+  "aliases": [
+    "938 G",
+    "CAT 938G",
+    "CAT 938 G",
+    "938G II",
+    "938G Series II",
+    "938G Series 2",
+    "938G2",
+    "938 G II",
+    "IT38G"
+  ],
+  "status": "legacy",
+  "production": {
+    "from": null,
+    "to": null,
+    "ongoing": false,
+    "certainty": "unknown",
+    "basis": "Caterpillar publishes no production years for the 938G or the 938G Series II. Brochure HEHL2874 is dated February 2003 but is not shown to be the first edition of the Series II.",
+    "sources": []
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [
+    {
+      "name": "938G Series II",
+      "text": "Version with its own brochure HEHL2874 (February 2003) and the Cat 3126B ATAAC engine. Operation and Maintenance Manual SEBU7581 is titled 938G II and prints CRD, RTB, PHN and B9Y on its cover; the 2015 filter guide lists CRD, PHN and RTB under 938G II.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7581, cover: 938G II Wheel Loader and IT38G II Integrated Toolcarrier",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7581.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "name": "IT38G Integrated Toolcarrier",
+      "text": "Toolcarrier version covered by the same Operation and Maintenance Manual SEBU7037 with its own prefixes 7BS and 1CW; not described further here.",
+      "region": null,
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7037, cover: 938G Wheel Loader and IT38G Integrated Toolcarrier",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7037.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "name": "Cat 3126B ATAAC",
+      "engineSlug": null,
+      "power": "119 kW (160 hp) net, ISO 9249, at 2,200 rpm; 134 kW (180 hp) maximum at 1,800 rpm",
+      "displacement": "7.2 L",
+      "emissions": "EU directive 97/68/EC Stage II",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "4YS",
+      "appliesTo": "938G",
+      "engine": null,
+      "note": "4YS 1-UP on the manual cover",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7037, cover: 938G Wheel Loader and IT38G Integrated Toolcarrier",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7037.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "6WS",
+      "appliesTo": "938G",
+      "engine": null,
+      "note": "6WS 1-UP on the manual cover",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7037, cover: 938G Wheel Loader and IT38G Integrated Toolcarrier",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7037.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "9HS",
+      "appliesTo": "938G",
+      "engine": null,
+      "note": "9HS 1-UP on the manual cover",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7037, cover: 938G Wheel Loader and IT38G Integrated Toolcarrier",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7037.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "8RS",
+      "appliesTo": "938G",
+      "engine": null,
+      "note": "8RS 1-UP on the manual cover; not printed in the 2015 filter guide",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7037, cover: 938G Wheel Loader and IT38G Integrated Toolcarrier",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7037.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "CRD",
+      "appliesTo": "938G (cover of the 938G II manual)",
+      "engine": null,
+      "note": "CRD 1-UP printed as 938G on the cover of the manual titled 938G II; the 2015 filter guide prints CRD1-UP under the heading 938G II",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7581, cover: 938G II Wheel Loader and IT38G II Integrated Toolcarrier",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7581.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PHN",
+      "appliesTo": "938G (cover of the 938G II manual)",
+      "engine": null,
+      "note": "PHN 1-UP printed as 938G on the cover of the manual titled 938G II; the 2015 filter guide prints PHN1-UP under the heading 938G II",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7581, cover: 938G II Wheel Loader and IT38G II Integrated Toolcarrier",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7581.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "RTB",
+      "appliesTo": "938G (cover of the 938G II manual)",
+      "engine": null,
+      "note": "RTB 1-UP printed as 938G on the cover of the manual titled 938G II; the 2015 filter guide prints RTB1-UP under the heading 938G II",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7581, cover: 938G II Wheel Loader and IT38G II Integrated Toolcarrier",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7581.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "B9Y",
+      "appliesTo": "938G (cover of the 938G II manual)",
+      "engine": null,
+      "note": "B9Y 1-UP printed as 938G on the cover of the manual titled 938G II; not printed in the 2015 filter guide",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU7581, cover: 938G II Wheel Loader and IT38G II Integrated Toolcarrier",
+        "publisher": "Caterpillar",
+        "url": "https://catpublications.com/previews/SEBU7581.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "operating-weight",
+      "value": "13 979 kg",
+      "si": 13979,
+      "appliesTo": "938G Series II, 2.3 m³ bucket with bolt-on cutting edge; the front page gives 14 000 to 14 700 kg",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "119 kW (160 hp), ISO 9249",
+      "si": 119,
+      "appliesTo": "938G Series II, rated at 2,200 rpm",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "7.2 L",
+      "si": 7.2,
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "bucket-capacity",
+      "value": "2.3 m³",
+      "si": 2.3,
+      "appliesTo": "938G Series II, rated capacity; range 2.3 to 3.0 m³",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "static-tipping-load",
+      "value": "9939 kg",
+      "si": 9939,
+      "appliesTo": "938G Series II, at 37° articulation, 2.3 m³ bucket with bolt-on cutting edge",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "breakout-force",
+      "value": "126 kN",
+      "si": 126,
+      "appliesTo": "938G Series II, 2.3 m³ bucket with bolt-on cutting edge",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "38.8 km/h",
+      "si": 38.8,
+      "appliesTo": "938G Series II, forward 4, standard 20.5-R25 tires",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "main-pump-flow",
+      "value": "163 L/min",
+      "si": 163,
+      "appliesTo": "938G Series II, implement system vane pump at 2596 rpm and 7000 kPa",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "254 L",
+      "si": 254,
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "engine",
+      "label": "Bore × stroke",
+      "value": "110 mm × 127 mm",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Maximum flywheel torque",
+      "value": "839 N·m at 1,400 rpm",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "engine",
+      "label": "Fuel system",
+      "value": "HEUI unit injection with ADEM III controller",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Electronic countershaft power shift, four speeds forward and three reverse",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Axles",
+      "value": "Front fixed, rear oscillating ±12°",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Relief valve setting, implement system",
+      "value": "24 800 kPa",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "hydraulics",
+      "label": "Total hydraulic cycle time",
+      "value": "10.2 seconds",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "undercarriage",
+      "label": "Tire sizes",
+      "value": "20.5-R25 (XTLA L2, XHA L3, GP2B, GP4B and others); 650/65-R25 XLD",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Cooling system",
+      "value": "48 L",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Crankcase",
+      "value": "31 L",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Transmission",
+      "value": "30 L",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Hydraulic tank",
+      "value": "76 L",
+      "appliesTo": "938G Series II",
+      "source": {
+        "title": "938G Series II Wheel Loader brochure HEHL2874 (02/2003), specifications pp. 16-20",
+        "publisher": "Caterpillar brochure, hosted by Mascus",
+        "url": "https://st.mascus.com/images/atts/09ad93_938g-ii-en-cf8.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [],
+  "parts": [
+    {
+      "number": "1R-1807",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G section, engine prefixes 55K and 6JK",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-1807",
+      "name": "Engine oil filter (Advanced Efficiency)",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II section, engine prefixes 5GG and BMA",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0751",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G section, engine prefixes 55K and 6JK",
+      "prefixes": [],
+      "supersession": [],
+      "note": "The guide lists 364-5287 as the Ultra High Efficiency option. Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0753",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G section, engine prefixes 55K and 6JK",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0762",
+      "name": "Fuel filter, secondary (Advanced Efficiency)",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II section, engine prefixes 5GG and BMA",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "117-4089",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G serial ranges 4YS1-511, 6WS1-682 and 9HS1-280",
+      "prefixes": [
+        "4YS",
+        "6WS",
+        "9HS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "151-2409",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G prefix 6WS; also serial ranges 4YS512-UP and 9HS281-UP; also engine prefixes 55K and 6JK",
+      "prefixes": [
+        "4YS",
+        "6WS",
+        "9HS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-9570",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II section, engine prefixes 5GG and BMA",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-1644",
+      "name": "Fuel/water separator element (Advanced Efficiency)",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II section, engine prefixes 5GG and BMA",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Listed by engine serial number prefix, not by machine prefix.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "132-7165",
+      "name": "Engine air filter, primary element (Ultra High Efficiency)",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II prefixes CRD, PHN and RTB",
+      "prefixes": [
+        "CRD",
+        "PHN",
+        "RTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "128-2686",
+      "name": "Engine air filter, primary element (Ultra High Efficiency)",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G prefixes 6WS and 9HS",
+      "prefixes": [
+        "6WS",
+        "9HS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2501",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G prefix 4YS",
+      "prefixes": [
+        "4YS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 128-2686 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2502",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G prefixes 4YS, 6WS and 9HS",
+      "prefixes": [
+        "4YS",
+        "6WS",
+        "9HS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6I-2504",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II prefixes CRD, PHN and RTB",
+      "prefixes": [
+        "CRD",
+        "PHN",
+        "RTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0722",
+      "name": "Hydraulic oil filter cartridge",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G prefixes 4YS, 6WS and 9HS",
+      "prefixes": [
+        "4YS",
+        "6WS",
+        "9HS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 1R-0774 as the Advanced Efficiency option and 139-1536 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G prefixes 4YS, 6WS and 9HS",
+      "prefixes": [
+        "4YS",
+        "6WS",
+        "9HS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 465-6502 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "197-1993",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II serial ranges CRD1-946, PHN1-995 and RTB1-840",
+      "prefixes": [
+        "CRD",
+        "PHN",
+        "RTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1R-0722",
+      "name": "Hydraulic oil filter cartridge",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II prefixes CRD, PHN and RTB",
+      "prefixes": [
+        "CRD",
+        "PHN",
+        "RTB"
+      ],
+      "supersession": [],
+      "note": "The guide lists 1R-0774 as the Advanced Efficiency option and 139-1536 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "1G-8878",
+      "name": "Hydraulic oil filter (Advanced Efficiency)",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II prefixes CRD, PHN and RTB",
+      "prefixes": [
+        "CRD",
+        "PHN",
+        "RTB"
+      ],
+      "supersession": [],
+      "note": "The guide lists 465-6502 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "157-3862",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G prefix 6WS",
+      "prefixes": [
+        "6WS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "157-3862",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II prefix PHN",
+      "prefixes": [
+        "PHN"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "341-6643",
+      "name": "Transmission oil filter",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II serial range CRD947-UP",
+      "prefixes": [
+        "CRD"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "113-0305",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "2",
+      "scope": "938G prefixes 4YS and 6WS; also serial range 9HS1-743",
+      "prefixes": [
+        "4YS",
+        "6WS",
+        "9HS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 196-3161 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "180-7487",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G prefixes 4YS and 6WS; also serial range 9HS744-UP",
+      "prefixes": [
+        "4YS",
+        "6WS",
+        "9HS"
+      ],
+      "supersession": [],
+      "note": "The guide lists 282-5340 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "111-8738",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G prefixes 4YS, 6WS and 9HS",
+      "prefixes": [
+        "4YS",
+        "6WS",
+        "9HS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G, pp. 890–891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "180-7487",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II prefixes CRD, PHN and RTB",
+      "prefixes": [
+        "CRD",
+        "PHN",
+        "RTB"
+      ],
+      "supersession": [],
+      "note": "The guide lists 282-5340 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "111-8738",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "938G II prefixes CRD, PHN and RTB",
+      "prefixes": [
+        "CRD",
+        "PHN",
+        "RTB"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Wheel Loaders, 938G II, p. 891",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "dataGaps": [
+    "Caterpillar publishes no production years for the 938G or the 938G Series II. The only dated document with figures is the February 2003 brochure for the Series II.",
+    "The figures and the engine come from the brochure for the 938G Series II. No Caterpillar specification sheet for the original 938G is documented here, so its engine and figures are not given.",
+    "The brochure prints static tipping load at 37° articulation, not at full turn, and breakout force depends on the bucket; 126 kN applies to the 2.3 m³ bucket with bolt-on cutting edge.",
+    "The prefixes 4YS, 6WS, 9HS and 8RS are on the cover of the 938G manual SEBU7037. CRD, RTB, PHN and B9Y are on the cover of the manual titled 938G II. The toolcarrier prefixes 7BS, 1CW, CSX and JAN are not listed.",
+    "No source states the change-over from the 938G to the 938H, so no successor is linked.",
+    "The part numbers show what Caterpillar's 2015 Filter and Fluid Application Guide listed in 2015. The guide gives no service intervals and lists engine filters by engine serial number prefix. No Caterpillar Parts Reference Guide for the 938G is used.",
+    "The 2015 guide names no part for 8RS and B9Y. Each entry's scope starts with the guide heading it comes from, 938G or 938G II, and some entries carry no machine prefix at all.",
+    "No undercarriage, ground engaging tool, hydraulic, engine, fuel system, drivetrain or electrical parts are listed, only filters."
+  ],
+  "summary": "The Cat® 938G is the G Series small wheel loader of about 14 tonnes, with a Series II version. Caterpillar's February 2003 brochure for the 938G Series II lists a 7.2 L Cat 3126B ATAAC engine rated 119 kW (160 hp) net. Eight serial number prefixes are documented. The part numbers are filters from Caterpillar's 2015 Filter and Fluid Application Guide. MEK Parts supplies genuine Cat parts for the 938G, quoted per request.",
+  "intro": "The Cat® 938G is the G Series small wheel loader that precedes the H Series in this reference. Brochure HEHL2874 of February 2003 describes the 938G Series II with the Cat 3126B ATAAC, a six-cylinder 7.2 L engine with HEUI unit injection and ADEM III, rated 119 kW (160 hp) net at 2,200 rpm and meeting EU Stage II. The Series II has an electronic countershaft power shift transmission with four forward speeds and an operating weight between 14 000 and 14 700 kg depending on bucket and options. Operation and Maintenance Manual SEBU7037 lists the 938G prefixes 4YS, 6WS, 9HS and 8RS. The manual titled 938G II, SEBU7581, lists CRD, RTB, PHN and B9Y. The IT38G Integrated Toolcarrier has its own prefixes in both manuals.",
+  "faqs": [
+    {
+      "q": "What engine is in a Cat 938G Series II?",
+      "a": "Caterpillar's February 2003 brochure lists the Cat 3126B ATAAC, 7.2 L, rated 119 kW (160 hp) net at 2,200 rpm and 134 kW (180 hp) maximum flywheel power, meeting EU directive 97/68/EC Stage II."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 938G have?",
+      "a": "Operation and Maintenance Manual SEBU7037 lists 4YS, 6WS, 9HS and 8RS for the 938G. The manual titled 938G II, SEBU7581, lists CRD, RTB, PHN and B9Y. Check the machine plate before ordering."
+    },
+    {
+      "q": "Which filters does the Cat 938G take?",
+      "a": "The page lists filters from Caterpillar's 2015 Filter and Fluid Application Guide, by serial number prefix where the guide gives one. The hydraulic oil filter 1R-0722 is listed for 4YS, 6WS and 9HS under the heading 938G, and for CRD, PHN and RTB under 938G II. The fuel/water separator 117-4089 is listed for 4YS1-511, 6WS1-682 and 9HS1-280. The engine oil filter 1R-1807 is listed by engine serial number prefix only."
+    },
+    {
+      "q": "How heavy is a Cat 938G Series II?",
+      "a": "The brochure gives 13 979 kg with a 2.3 m³ bucket and bolt-on cutting edge and 14 000 to 14 700 kg on its front page, depending on configuration. Static tipping load at 37° articulation is 9939 kg for the 2.3 m³ bucket."
+    },
+    {
+      "q": "What came after the Cat 938G?",
+      "a": "The 938H is the next lettered 938 in this reference, but no document states the change-over, so the pages are not linked as predecessor and successor."
+    }
+  ],
+  "seo": {
+    "title": "Cat 938G Wheel Loader: Specs, Serial Prefixes, Parts",
+    "description": "Cat 938G wheel loader and 938G Series II: 3126B ATAAC engine in the Series II, specifications and serial number prefixes. Request a quote from MEK Parts."
+  },
+  "lastReviewed": "2026-12"
+}

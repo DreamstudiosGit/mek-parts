@@ -1,0 +1,336 @@
+{
+  "slug": "740c-ej",
+  "family": "cat-740",
+  "machineType": "articulated-trucks",
+  "designation": "740C EJ",
+  "fullName": "Cat 740C EJ Articulated Truck",
+  "generation": "C Series",
+  "order": 30,
+  "aliases": [
+    "740C",
+    "740CEJ",
+    "740C EJ",
+    "CAT 740C EJ",
+    "CAT 740C",
+    "740C EJECTOR",
+    "740C Ejector",
+    "740C ADT"
+  ],
+  "status": "undocumented",
+  "production": {
+    "from": 2015,
+    "to": null,
+    "ongoing": false,
+    "certainty": "third-party",
+    "basis": "Start year from Construction Equipment Guide’s report of 13 April 2015 on the new C Series trucks; Caterpillar’s specalog AEHQ7411 is dated 02-2015. No end year is documented.",
+    "sources": [
+      {
+        "title": "New C Series articulated trucks increase profit potential (13 April 2015)",
+        "publisher": "Construction Equipment Guide",
+        "url": "https://www.constructionequipmentguide.com/new-c-series-articulated-trucks-increase-profit-potential/24992",
+        "accessed": "2026-12"
+      },
+      {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), cover p. 1 and last page",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    ]
+  },
+  "predecessor": null,
+  "successor": null,
+  "variants": [],
+  "engines": [
+    {
+      "name": "Cat C18 ACERT",
+      "engineSlug": "c18",
+      "power": "370 kW (496 hp) net, SAE J1349; 381 kW (511 hp) gross, SAE J1995",
+      "displacement": "18.1 L (1,106 in³)",
+      "emissions": "U.S. EPA Tier 4 Final / EU Stage IV",
+      "appliesTo": "As printed in specalog AEHQ7411 (02-2015)",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "serialPrefixes": [
+    {
+      "prefix": "TFN",
+      "appliesTo": "740C (cover line); manual title 740C EJECTOR",
+      "engine": null,
+      "note": "TFN1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9061-8 (March 2020), cover: 740C EJECTOR Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9061.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "LFN",
+      "appliesTo": "740C (cover line); manual title 740C EJECTOR",
+      "engine": null,
+      "note": "LFN1-UP",
+      "source": {
+        "title": "Operation and Maintenance Manual SEBU9061-8 (March 2020), cover: 740C EJECTOR Articulated Truck",
+        "publisher": "Caterpillar (catpublications.com)",
+        "url": "https://catpublications.com/previews/SEBU9061.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "keyFigures": [
+    {
+      "key": "rated-payload",
+      "value": "38 tonnes (42 tons)",
+      "si": 38,
+      "appliesTo": "Specalog AEHQ7411 (02-2015)",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "operating-weight",
+      "value": "74 070 kg (163,296 lb)",
+      "si": 74070,
+      "appliesTo": "Total weight loaded (empty 36 070 kg)",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 20",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "net-power",
+      "value": "370 kW (496 hp), SAE J1349",
+      "si": 370,
+      "appliesTo": "Rated speed 1,700 rpm; ISO 14396 net 376 kW (504 hp)",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "gross-power",
+      "value": "381 kW (511 hp), SAE J1995",
+      "si": 381,
+      "appliesTo": "Rated speed 1,700 rpm",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "engine-displacement",
+      "value": "18.1 L (1,106 in³)",
+      "si": 18.1,
+      "appliesTo": "Cat C18 ACERT",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "max-travel-speed",
+      "value": "54.8 km/h (34 mph)",
+      "si": 54.8,
+      "appliesTo": "Forward 9",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "fuel-tank",
+      "value": "550 L (145.3 gal)",
+      "si": 550,
+      "appliesTo": "Service refill capacity",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 20",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "key": "hydraulic-system",
+      "value": "140 L (36.9 gal)",
+      "si": 140,
+      "appliesTo": "Steering/hoist hydraulic system",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 20",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": "weights",
+      "label": "Empty weight",
+      "value": "36 070 kg (79,521 lb)",
+      "appliesTo": "Total weight empty",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 20",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "weights",
+      "label": "Rated load",
+      "value": "38 000 kg (83,776 lb)",
+      "appliesTo": "Total weight at rated load",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 20",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, heaped SAE 2:1",
+      "value": "23 m³ (30.1 yd³)",
+      "appliesTo": "Specalog AEHQ7411",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Body capacity, struck",
+      "value": "18 m³ (23.5 yd³)",
+      "appliesTo": "Specalog AEHQ7411",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 19",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "performance",
+      "label": "Blade eject time",
+      "value": "17 s",
+      "appliesTo": "Body hoist table, specalog AEHQ7411",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 20",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "drivetrain",
+      "label": "Transmission",
+      "value": "Cat HDPS, nine forward and two reverse speeds",
+      "appliesTo": "Specalog AEHQ7411",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), pp. 3 and 19",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Engine crankcase",
+      "value": "52 L (13.7 gal)",
+      "appliesTo": "Service refill capacity",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 20",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "group": "capacities",
+      "label": "Diesel exhaust fluid tank",
+      "value": "25 L (6.6 gal)",
+      "appliesTo": "Service refill capacity",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), specifications p. 20",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "title": "New power train and Automatic Retarder Control",
+      "text": "Specalog AEHQ7411 describes the 740C EJ as having an all-new power train and new ease-of-operation features including Automatic Retarder Control.",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), p. 3",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "title": "Dump body with increased capacity",
+      "text": "The specalog lists a new design dump body with increased capacity among the key features; it does not give the earlier capacity.",
+      "source": {
+        "title": "740C EJ Articulated Truck specalog AEHQ7411 (02-2015), key features p. 2",
+        "publisher": "Caterpillar (hosted by Peterson Cat)",
+        "url": "https://c-6511-20170705-www-petersoncat-com.i.icims.com/sites/default/files/products/documents/18459748-30636.pdf",
+        "accessed": "2026-12"
+      }
+    }
+  ],
+  "parts": [],
+  "dataGaps": [
+    "Construction Equipment Guide reported that the 735C, 740C EJ and 745C replace their B Series predecessors but names only the 740B in a payload comparison, so no replacement pair is stated for the 740C EJ.",
+    "No end year is documented, and no source says whether the 740 EJ followed the 740C EJ.",
+    "The manual cover prints the sales model for prefixes TFN and LFN as 740C and the title as 740C EJECTOR; the documents do not state what separates TFN from LFN.",
+    "None of the three Caterpillar Parts Reference Guides used for the other 740 pages (PEDJ1290, PEDJ1291, AEXQ3497) covers the 740C EJ, so this page lists no part numbers."
+  ],
+  "summary": "The Cat® 740C EJ is the C Series ejector articulated truck reported in April 2015, with a Cat C18 ACERT rated 370 kW (496 hp) net for Tier 4 Final and Stage IV and a 38-tonne rated payload. Caterpillar’s manual lists prefixes TFN and LFN. MEK Parts supplies genuine Cat parts for the 740C EJ; the serial number prefix decides the part.",
+  "intro": "The Cat® 740C EJ is the ejector truck of the C Series. Construction Equipment Guide reported on 13 April 2015 that the 735C, 740C EJ and 745C replace their B Series predecessors and described the 740C EJ as the 745C tractor with a horizontal-discharge body. Caterpillar’s specalog AEHQ7411 of February 2015 prints a Cat C18 ACERT at 370 kW net, a 38-tonne rated payload, a 23 m³ heaped body and 74 070 kg loaded weight, with an all-new power train. The Operation and Maintenance Manual SEBU9061 covers prefixes TFN and LFN. No source used here states which model the 740C EJ replaced or followed.",
+  "faqs": [
+    {
+      "q": "What engine is in the Cat 740C EJ?",
+      "a": "Caterpillar’s specalog AEHQ7411 names the Cat C18 ACERT, 18.1 L, rated 370 kW (496 hp) net and 381 kW (511 hp) gross, meeting Tier 4 Final and Stage IV."
+    },
+    {
+      "q": "Which serial number prefixes does the Cat 740C EJ have?",
+      "a": "Caterpillar’s Operation and Maintenance Manual SEBU9061 lists TFN and LFN. The cover prints the sales model as 740C and the title as 740C EJECTOR."
+    },
+    {
+      "q": "What is the payload of the Cat 740C EJ?",
+      "a": "The specalog gives a rated payload of 38 tonnes (42 tons), a heaped body capacity of 23 m³ (30.1 yd³), 36 070 kg empty weight and 74 070 kg loaded weight."
+    },
+    {
+      "q": "Can MEK Parts supply genuine Cat parts for the Cat 740C EJ?",
+      "a": "Yes. MEK Parts supplies genuine Cat parts for the Cat 740C EJ, quoted per request. Send the part number, or the machine serial number with its prefix. Price, availability, lead time and delivery terms are confirmed in the quote."
+    }
+  ],
+  "seo": {
+    "title": "Cat 740C EJ Articulated Truck: Specs, Serial Prefixes",
+    "description": "Cat 740C EJ ejector articulated truck: C18 ACERT, 38-tonne payload, serial number prefixes TFN and LFN and key specs. Request a quote for genuine Cat parts."
+  },
+  "lastReviewed": "2026-12"
+}

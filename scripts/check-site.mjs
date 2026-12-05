@@ -35,6 +35,9 @@ const pages = walk(APP)
 
 const routes = new Set(pages.map((p) => p.route))
 const extra = new Set(['/llms.txt', '/llms-full.txt', '/sitemap.xml', '/robots.txt', '/search-index.json', '/api/rfq/', '/world-map.svg'])
+// prerendered downloads of the market data (route handlers write a .body file per CSV)
+const MARKET = join(APP, 'market-data')
+if (existsSync(MARKET)) for (const f of readdirSync(MARKET)) if (f.endsWith('.csv.body')) extra.add(`/market-data/${f.slice(0, -'.body'.length)}`)
 const problems = []
 const warn = (route, msg) => problems.push(`${route}: ${msg}`)
 

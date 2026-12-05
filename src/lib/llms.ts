@@ -16,6 +16,23 @@ import {
 } from './content/load'
 import { getFamilies, getModels, getParts, getPrefixes, kbHref, kbStats, modelsOfFamily, productionLabel } from './content/kb'
 import type { Fact, Source } from './content/schema'
+import {
+  eurMillion,
+  euRanking,
+  getIndicators,
+  getMarketCountry,
+  getProductGroups,
+  getTrade,
+  groupValues,
+  lastYear,
+  longDate,
+  marketCountries,
+  ordinal,
+  pctChange,
+  signedPercent,
+  topPartners,
+  type GroupId,
+} from './market/load'
 
 const INDEPENDENCE =
   'MEK Parts is an independent supplier and is not affiliated with, authorized or endorsed by Caterpillar Inc. CAT® and CATERPILLAR® are trademarks of Caterpillar Inc., used here for identification only. MEK Parts is based in Madeira, Portugal (EU), and complies with EU sanctions and export-control law; it does not supply countries or end users subject to EU export bans such as Russia and Belarus.'
@@ -67,9 +84,84 @@ export function llmsTxt() {
   for (const c of getCountries()) L.push(`- [${c.name}](${absoluteUrl(href.country(c.slug))}): ${c.industries.map((i) => industryMeta(i.industry)?.name).join(', ')}`)
   for (const c of getLiveCombos())
     if (countryMeta(c.country)) L.push(`- [${c.h1}](${absoluteUrl(href.combo(c.country, c.industry))})`)
+  if (marketCountries().length) {
+    L.push('', '## Market data: construction equipment trade by country', '')
+    L.push(
+      `Import and export values of construction machinery and parts by country from official trade statistics, with construction and mining indicators, project registers and import rules. Trade values are not market size, unit sales or fleet figures, and no brand share is derived from them. Method and licences: ${absoluteUrl('/market-data/')}`,
+      '',
+    )
+    for (const slug of marketCountries()) {
+      const t = getTrade(slug)!
+      const y = lastYear(t)
+      const i = t.years.length - 1
+      L.push(
+        `- [${countryMeta(slug)?.name}: construction equipment trade ${t.years[0]}–${y}](${absoluteUrl(href.country(slug))}#trade): machinery imports ${eurMillion(groupValues(t, 'machines', 'import')[i])}, parts imports ${eurMillion(groupValues(t, 'parts', 'import')[i])} in ${y} (Eurostat Comext)`,
+      )
+    }
+  }
   L.push('', '## Guides', '')
   for (const g of getGuides()) L.push(`- [${g.title}](${absoluteUrl(href.guide(g.slug))}): ${g.description}`)
   return L.join('\n') + '\n'
+}
+
+/** Market analysis of one country as plain text: every figure with its year, unit and source. */
+function marketText(slug: string): string[] {
+  const t = getTrade(slug)
+  const m = getMarketCountry(slug)
+  if (!t || !m) return []
+  const name = countryMeta(slug)?.name ?? slug
+  const y = lastYear(t)
+  const y0 = t.years[0]
+  const i = t.years.length - 1
+  const tradeSrc = `Eurostat, Comext dataset ${t.dataset.id}, as published on ${longDate(t.dataset.updated)}`
+  const L: string[] = [`### ${name}: construction equipment market data`, '', m.summary, '']
+  L.push(`Trade in construction machinery and parts (statistical value in euro; import and export values, not market size, unit sales or fleet) [Source: ${tradeSrc}]:`)
+  for (const g of getProductGroups().groups) {
+    const imp = groupValues(t, g.id as GroupId, 'import')
+    const exp = groupValues(t, g.id as GroupId, 'export')
+    L.push(
+      `- ${g.label} (${g.heading ? `HS ${g.heading}` : `HS ${g.sumOf.join(' + ')}`}): imports ${eurMillion(imp[i])} in ${y} (${eurMillion(imp[0])} in ${y0}, ${signedPercent(pctChange(imp[0], imp[i]), 0)}); exports ${eurMillion(exp[i])} in ${y}`,
+    )
+  }
+  for (const [id, flow, label] of [['machines', 'import', 'Machinery imports'], ['parts', 'import', 'Parts imports'], ['parts', 'export', 'Parts exports']] as const) {
+    const p = topPartners(t, id, flow, y, 5)
+    L.push(`- ${label} ${y} by partner country: ${p.top.map((r) => `${r.name} ${eurMillion(r.value)} (${Math.round(r.share)}%)`).join(', ')}`)
+  }
+  const rank = euRanking('machines', 'import', y)
+  const pos = rank.find((r) => r.slug === slug)
+  if (pos) L.push(`- Rank among the ${rank.length} EU Member States by machinery imports in ${y}: ${ordinal(pos.rank)}`)
+  L.push('')
+  const ind = getIndicators(slug)
+  if (ind) {
+    const k = ind.years.length - 1
+    L.push(`Construction and mining indicators, ${ind.years[k]} [Source: Eurostat]:`)
+    for (const s of Object.values(ind.series))
+      if (s.values[k] !== null) L.push(`- ${s.label}: ${s.values[k]} ${s.unit}${s.flags[k] === 'p' ? ' (provisional)' : s.flags[k] === 'e' ? ' (estimated)' : ''} [dataset ${s.dataset.id}]`)
+    L.push('')
+  }
+  L.push('Findings:', ...m.findings.map((f) => `- ${f.title}. ${f.text}${f.sources.length ? ` [Source: ${f.sources.map(src).join('; ')}]` : f.basis === 'trade-data' ? ` [Source: ${tradeSrc}]` : ' [Source: Eurostat]'}`), '')
+  for (const s of m.series)
+    L.push(
+      `Time series: ${s.title} (${s.unit}; ${s.geo}): ${s.points.filter((p) => p.value !== null).map((p) => `${p.period}: ${p.value}${p.kind === 'final' ? '' : ` (${p.kind})`}`).join(', ')}.${s.limits ? ` ${s.limits}` : ''} [Source: ${src(s.source)}]`,
+    )
+  if (m.series.length) L.push('')
+  if (m.projects.length)
+    L.push(
+      'Large projects (public information; no statement about machines or suppliers on a site):',
+      ...m.projects.map((p) => `- ${p.name} (${p.owner}): ${p.scope}${p.value ? ` Value: ${p.value}.` : ''} Status: ${p.status}${p.kind === 'final' ? '' : ` (${p.kind})`} [Source: ${src(p.source)}]`),
+      '',
+    )
+  if (m.deployments.length)
+    L.push(
+      'Caterpillar equipment named in publications (as of the publication year; fleets change):',
+      ...m.deployments.map((d) => `- ${d.operator}, ${d.site} (${d.year}): ${d.equipment} [Source: ${src(d.source)}]`),
+      '',
+    )
+  if (m.demand.length)
+    L.push('Parts demand:', ...m.demand.map((d) => `- ${d.basis === 'documented' ? 'Documented' : 'Plausible, not documented'}: ${d.title}. ${d.text}${d.sources.length ? ` [Source: ${d.sources.map(src).join('; ')}]` : ''}`), '')
+  if (m.importRules.length) L.push('Import rules:', ...m.importRules.map((r) => `- ${r.topic} (as of ${r.asOf}): ${r.text} [Source: ${src(r.source)}]`), '')
+  if (m.gaps.length) L.push('Not publicly documented:', ...m.gaps.map((g) => `- ${g}`), '')
+  return L
 }
 
 const src = (s: Source) => `${s.title} — ${s.publisher} (${s.url})`
@@ -134,6 +226,7 @@ export function llmsFullTxt() {
     L.push(`## ${c.name} — ${absoluteUrl(href.country(c.slug))}`, '', c.summary, '')
     for (const i of c.industries) L.push(`- ${industryMeta(i.industry)?.name}: ${i.headline}. ${i.text}`)
     L.push('', ...facts(c.facts), `- Logistics: ${c.logistics.note}`, '')
+    L.push(...marketText(c.slug))
   }
   for (const c of getLiveCombos()) {
     if (!countryMeta(c.country)) continue

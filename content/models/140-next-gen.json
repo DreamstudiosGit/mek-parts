@@ -671,12 +671,464 @@
       }
     }
   ],
-  "parts": [],
+  "parts": [
+    {
+      "number": "500-0483",
+      "name": "Engine oil filter element",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "386-2099",
+      "name": "Primary air filter element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "331-8108",
+      "name": "Secondary air filter element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "436-7077",
+      "name": "Primary fuel filter",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "500-0480",
+      "name": "Secondary fuel filter",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": "Listed for both the secondary and the tertiary fuel filter position.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "4H-6112",
+      "name": "Transmission tandem breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": "2",
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9G-5127",
+      "name": "Transmission filler tube breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "337-5270",
+      "name": "Transmission / lower power train filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "389-1076",
+      "name": "Hydraulic pilot filter element",
+      "position": "Hydraulic pilot filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": "Also listed, 2 per change, as the all-wheel-drive filter element.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "149-1912",
+      "name": "Cab fresh air filter element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "211-2660",
+      "name": "Cab recirculation filter element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "338-3540",
+      "name": "Hydraulic oil filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9R-9925",
+      "name": "Hydraulic tank breather element",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "326-4689",
+      "name": "Engine crankcase breather element",
+      "position": "Engine crankcase breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "378-3187",
+      "name": "DEF filter element",
+      "position": "DEF filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "506-5818",
+      "name": "DEF in-tank filter",
+      "position": "DEF filter (in tank)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "528-0549",
+      "name": "DEF manifold assembly",
+      "position": "DEF manifold assembly",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "535-7853",
+      "name": "DPF group",
+      "position": "DPF group",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": null,
+      "quantity": null,
+      "scope": "140 prefixes ENF, EB2, ENH and EB3; row shared with 150 and 160",
+      "prefixes": [
+        "ENF",
+        "EB2",
+        "ENH",
+        "EB3"
+      ],
+      "supersession": [],
+      "note": "Printed under the heading 'DPF Group' in the catalogue.",
+      "source": {
+        "title": "Motor Grader Rig Out Catalog, PEBJ0139-05 (January 2023), pp. 30-31 (planned maintenance intervals)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200402-264c9-4d6a4",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
     "Caterpillar has sold two different machines as the unlettered 140: Build 15B with a C9.3 engine and the next-generation Build 16A with a C7.1. Check the build and engine before ordering parts.",
     "Operation and Maintenance Manual SEBU9017-21 lists prefixes ENF, EB2, ENH and EB3 for the 140 without naming the build, so they are not tied to an engine here.",
     "No launch date from Caterpillar is confirmed, so production years are left open. Build 15B shares engine family, fuel tank and gear speeds with the 140M3, but no source calls it the successor.",
-    "No Caterpillar Parts Reference Guide for the 140 is available, so no part numbers are listed yet.",
+    "Caterpillar's list of Parts Reference Guides had no guide for the current 140 in November 2026. The 18 part numbers here, all filters, come from the Motor Grader Rig Out Catalog.",
+    "The catalogue lists these filters for ENF, EB2, ENH and EB3 in rows shared with the 150 and 160, without hour intervals. It does not say which machine build a filter belongs to.",
     "The dealer names extended service intervals for Build 16A but gives no hour figures."
   ],
   "summary": "The Cat® 140 is the unlettered motor grader that Caterpillar lists in the same manual as the 140M3. Caterpillar documents two builds: Build 15B with a 9.3 L Cat C9.3 rated 133 kW (179 hp) net base power, and the next-generation Build 16A with a 7.01 L Cat C7.1 on a platform shared with the 150 and 160. Lever, joystick and AWD versions exist. MEK Parts supplies genuine Cat parts for the 140, quoted per request.",
@@ -693,6 +1145,10 @@
     {
       "q": "Is the Cat 140 available with joystick controls?",
       "a": "Yes. The Build 16A spec sheet covers lever (LVR) and joystick (JS) configurations, each as tandem or AWD. A Cat dealer listed a \"140 (JOY)\" on platform 16A for mid-2026."
+    },
+    {
+      "q": "Which filters does the current Cat 140 take?",
+      "a": "The Rig Out Catalog lists engine oil filter 500-0483, primary air filter 386-2099, secondary air filter 331-8108, primary fuel filter 436-7077 and secondary fuel filter 500-0480 for ENF, EB2, ENH and EB3. It gives no hour intervals and does not say whether a filter belongs to Build 15B or Build 16A, so confirm the build first."
     },
     {
       "q": "Can MEK Parts supply genuine Cat parts for a Cat 140?",

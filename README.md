@@ -93,6 +93,9 @@ docs/research-brief.md   Regeln für Recherche und Texte (Quellenpflicht, Rechtl
 3. `content/countries/<slug>.json` nach dem Schema `CountrySchema` anlegen – Regeln in `docs/research-brief.md`.
 4. `npm run validate:content` → Build → fertig. Seite, Sitemap, Suche, llms.txt, Karte und Verlinkung entstehen automatisch.
 
+### Marktdaten auf Länderseiten (Pilot: Portugal)
+Außenhandel (Eurostat Comext), Bau- und Bergbauindikatoren, Projektregister, Einfuhrregeln und belegte Cat-Nachweise je Land. Die Statistiken liegen versioniert unter `content/market/` und werden nur per Skript importiert (`npm run market:trade -- <land>`, `npm run market:indicators -- <land>`); die Seiten rufen keine fremde API auf. Die redaktionelle Analyse steht in `content/market/countries/<land>.json` und entsteht in drei Schritten: Recherche, unabhängige Prüfung jeder Quelle, Sprachdurchgang. Ablauf, Prüfungen, Lizenzen und das Anlegen weiterer Länder: `docs/market-data.md`; Briefings für Recherche und Prüfung: `docs/market-research-brief.md`. Methodik-Seite der Website: `/market-data/`.
+
 ### Neue Land-×-Branche-Seite
 In `COMBOS` (taxonomy.ts) eintragen und `content/combos/<land>--<branche>.json` anlegen.
 
@@ -114,7 +117,8 @@ Die Referenz („Model histories“, Teilenummern-Register, Seriennummern-Präfi
 - Recherche-Regeln: `docs/kb-research-brief.md`. Kurz: keine Zahl, kein Präfix und keine Teilenummer ohne geöffnete Quelle; fehlt ein Beleg, bleibt das Feld leer und der Punkt kommt in `dataGaps` (wird auf der Seite als „What could not be verified“ gezeigt).
 - `demand` trennt belegte Nachfrage von Erfahrungswissen: `scheduled` (Wartungsplan/PM-Kit), `documented` (Quelle belegt die Nachfrage), `typical` (typisches Verschleiß- oder Reparaturteil – Nummer belegt, Häufigkeit angenommen).
 - Prüfen: `npm run validate:content` (Schema plus Querprüfungen: Familie vorhanden, Vorgänger/Nachfolger auflösbar, Präfixe der Teile auf der Modellseite belegt).
-- Stand Dezember 2026: zehn Modellfamilien (320, 336, 305 CR, 950, 966, D6, D8, 420, 777, 140). Jede wurde nach der Recherche von einem zweiten Prüfer gegen die geöffneten Quellen kontrolliert; die dabei verschärften Regeln stehen in Abschnitt 7 des Recherche-Briefings (Baujahre nur mit Beleg, Vorgänger/Nachfolger nur, wenn eine Quelle das Paar nennt, verschobene Tabellenzeilen werden weggelassen).
+- Stand Dezember 2026: zwanzig Modellfamilien (320, 336, 305 CR, 313, 950, 966, 930, 938, D6, D6N, D8, D5K, 420, 777, 730, 740, 140, 259, 262, 299). Welche Caterpillar-Unterlage die Teilenummern welcher Generation trägt, steht in `docs/kb-parts-sources.md`. Jede wurde nach der Recherche von einem zweiten Prüfer gegen die geöffneten Quellen kontrolliert; die dabei verschärften Regeln stehen in Abschnitt 7 des Recherche-Briefings (Baujahre nur mit Beleg, Vorgänger/Nachfolger nur, wenn eine Quelle das Paar nennt, verschobene Tabellenzeilen werden weggelassen).
+- Quellen für Teilenummern: `docs/kb-parts-sources.md` (Caterpillars vollständige Liste der Parts Reference Guides mit PDF-Adressen, Generationen ohne Guide, weitere Caterpillar-Dokumente). Das Filterhandbuch von 2015 wird per Skript gelesen (`scripts/filter-guide-parse.py`, `scripts/filter-guide-stage.py`); die Entwürfe werden vor dem Einspielen Seite für Seite gegen das PDF geprüft.
 - PDF-Tabellen lesen: `python -I scripts/pdfpage.py info|text|png …` (braucht `pypdfium2`). Tabellen mit Teilenummern immer als Bild rendern und ansehen, nicht nur den extrahierten Text verwenden.
 - `KB_SKIP_INVALID=1 npm run build` überspringt ungültige Referenz-Dateien für eine Vorschau. Für die Veröffentlichung immer ohne diese Variable bauen.
 

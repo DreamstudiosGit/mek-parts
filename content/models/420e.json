@@ -117,6 +117,78 @@
         "url": "https://catpublications.com/previews/SEBU7687.pdf",
         "accessed": "2026-12"
       }
+    },
+    {
+      "prefix": "PHC",
+      "appliesTo": "420E",
+      "engine": null,
+      "note": "Listed for the 420E in the service tables; no serial range given",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "PRA",
+      "appliesTo": "420E",
+      "engine": null,
+      "note": "Listed for the 420E in the service tables; no serial range given",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "DAN",
+      "appliesTo": "420E",
+      "engine": null,
+      "note": "Listed for the 420E in the service tables; no serial range given",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "DJL",
+      "appliesTo": "420E",
+      "engine": null,
+      "note": "Listed for the 420E in the service tables; no serial range given",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GAN",
+      "appliesTo": "420E",
+      "engine": null,
+      "note": "Listed under the 420E heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, p. 245",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "prefix": "GEK",
+      "appliesTo": "420E",
+      "engine": null,
+      "note": "Listed under the 420E heading of Caterpillar's 2015 filter guide; arrangement not stated",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, p. 245",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
     }
   ],
   "keyFigures": [
@@ -535,9 +607,1311 @@
       }
     }
   ],
-  "parts": [],
+  "parts": [
+    {
+      "number": "7W-2326",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": "Also in the 1,000 and 2,000 hour kits.",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-4053",
+      "name": "Air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "227-7449",
+      "name": "Air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 1,000 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "361-9554",
+      "name": "Fuel filter, primary element",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "131-1812",
+      "name": "Fuel filter, secondary element",
+      "position": "Fuel filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "471-7003",
+      "name": "Transmission filter element",
+      "position": "Transmission filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "5P-6718",
+      "name": "Transmission filter seal",
+      "position": "Transmission filter seal",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "465-6505",
+      "name": "Hydraulic filter element",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "211-2660",
+      "name": "Cab air filter, recirculating element",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 1,000 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "211-2661",
+      "name": "Cab air filter, fresh air element",
+      "position": "Cab air filter (fresh air)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 1,000 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "283-4236",
+      "name": "AC receiver dryer",
+      "position": "AC receiver dryer",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 2,000 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "9R-9925",
+      "name": "Hydraulic tank breather",
+      "position": "Hydraulic tank breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 2,000 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7T-3251",
+      "name": "Transmission breather",
+      "position": "Transmission breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 2,000 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-5024",
+      "name": "Front axle breather",
+      "position": "Front axle breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 2,000 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "197-9155",
+      "name": "Rear axle breather",
+      "position": "Rear axle breather",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 2,000 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "452-6006",
+      "name": "Prime Application Grease",
+      "position": "Lubricate machine (grease)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 500 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "197-0017",
+      "name": "Rear differential additive",
+      "position": "Rear differential additive",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 1,000 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "6V-6228",
+      "name": "O-ring, differential and final drive",
+      "position": "Differential / final drive O-ring",
+      "category": "seals-gaskets-and-hardware",
+      "role": "maintenance",
+      "demand": "scheduled",
+      "interval": "every 1,000 service hours",
+      "quantity": null,
+      "scope": "420E prefixes KMW, HLS, PHC, PRA, DAN and DJL",
+      "prefixes": [
+        "KMW",
+        "HLS",
+        "PHC",
+        "PRA",
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-0539",
+      "name": "Starting motor, new",
+      "position": "Starting motor",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": "Starter cell spans the 420E rows of the engine table.",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "0R-4316",
+      "name": "Starting motor, remanufactured",
+      "position": "Starting motor (reman)",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "383-2557",
+      "name": "Alternator, new",
+      "position": "Alternator",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "225-8016",
+      "name": "Water pump, new",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": "The HLS/KWM rows show 225-8016 and, in the combined SHA/HLS/KWM rows, 354-1672; the guide does not say which engine arrangement takes which.",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "354-1672",
+      "name": "Water pump, new",
+      "position": "Water pump",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": "See 225-8016: the guide lists both for HLS/KWM.",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "247-0144",
+      "name": "Water pump gasket set",
+      "position": "Water pump gasket set",
+      "category": "seals-gaskets-and-hardware",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "274-4962",
+      "name": "Fuel pump, new",
+      "position": "Fuel pump",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-9707",
+      "name": "Fuel pump, remanufactured",
+      "position": "Fuel pump (reman)",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "237-3786",
+      "name": "Turbocharger, new",
+      "position": "Turbocharger",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "10R-9577",
+      "name": "Turbocharger, remanufactured",
+      "position": "Turbocharger (reman)",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "236-1674",
+      "name": "Fuel injector, new",
+      "position": "Fuel injector",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "20R-0471",
+      "name": "Fuel injector, remanufactured",
+      "position": "Fuel injector (reman)",
+      "category": "fuel-system",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "320-8414",
+      "name": "Engine arrangement",
+      "position": "Engine arrangement",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": "Printed in the Engine Arrangement Number column; the guide gives several numbers for HLS/KWM without saying how they differ.",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "325-5121",
+      "name": "Engine arrangement",
+      "position": "Engine arrangement",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": "See 320-8414.",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "323-5725",
+      "name": "Engine arrangement",
+      "position": "Engine arrangement",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": "Shared row for SHA, HLS and KWM (416E and 420E).",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "354-7397",
+      "name": "Engine arrangement",
+      "position": "Engine arrangement",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "420E prefix HLS; engine table prints \"HLS, KWM\", service tables print KMW",
+      "prefixes": [
+        "HLS"
+      ],
+      "supersession": [],
+      "note": "Shared row for SHA, HLS and KWM (416E and 420E).",
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "230-6368",
+      "name": "Battery, 12 V, 880 CCA",
+      "position": "Battery",
+      "category": "electrical-and-electronics",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for E Series backhoe loaders; the table names no single model",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "254-2267",
+      "name": "Thermostat",
+      "position": "Thermostat",
+      "category": "engine-parts",
+      "role": "repair",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all models of the E Series guide",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "212-9353",
+      "name": "Auxiliary drive belt, with AC",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all models of the E Series guide",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "377-9087",
+      "name": "Drive belt tensioner, with AC",
+      "position": "Drive belt tensioner",
+      "category": "engine-parts",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all models of the E Series guide",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "324-3408",
+      "name": "Auxiliary drive belt, without AC",
+      "position": "Fan / accessory belt",
+      "category": "engine-parts",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all models of the E Series guide",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "377-9082",
+      "name": "Drive belt tensioner, without AC",
+      "position": "Drive belt tensioner",
+      "category": "engine-parts",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Listed for all models of the E Series guide",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "E Series Backhoe Loader Parts Reference Guide (AEXQ1873-00, February 2016)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20161207-41335-41364",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "7W-2326",
+      "name": "Engine oil filter",
+      "position": "Engine oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefixes DAN, DJL, GAN, GEK, HLS, KMW, PHC and PRA",
+      "prefixes": [
+        "DAN",
+        "DJL",
+        "GAN",
+        "GEK",
+        "HLS",
+        "KMW",
+        "PHC",
+        "PRA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "299-8229",
+      "name": "Fuel filter (Ultra High Efficiency)",
+      "position": "Fuel filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefix PHC; also engine prefixes C4E and G9F",
+      "prefixes": [
+        "PHC"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "156-1200",
+      "name": "Fuel filter, primary",
+      "position": "Fuel filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefixes GAN, HLS and KMW",
+      "prefixes": [
+        "GAN",
+        "HLS",
+        "KMW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "308-7298",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefixes DAN, DJL, GEK, PHC and PRA",
+      "prefixes": [
+        "DAN",
+        "DJL",
+        "GEK",
+        "PHC",
+        "PRA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "361-9554",
+      "name": "Water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefix GAN; also serial ranges HLS7843-UP and KMW3124-UP",
+      "prefixes": [
+        "GAN",
+        "HLS",
+        "KMW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "228-9130",
+      "name": "Fuel/water separator element",
+      "position": "Fuel/water separator",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefixes GAN, HLS and KMW",
+      "prefixes": [
+        "GAN",
+        "HLS",
+        "KMW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "293-4053",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefixes DAN, DJL, GAN, GEK, HLS, KMW, PHC and PRA",
+      "prefixes": [
+        "DAN",
+        "DJL",
+        "GAN",
+        "GEK",
+        "HLS",
+        "KMW",
+        "PHC",
+        "PRA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "227-7448",
+      "name": "Engine air filter, primary element",
+      "position": "Air filter (primary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefixes HLS and KMW",
+      "prefixes": [
+        "HLS",
+        "KMW"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "227-7449",
+      "name": "Engine air filter, secondary element",
+      "position": "Air filter (secondary)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefixes DAN, DJL, GAN, GEK, HLS, KMW, PHC and PRA",
+      "prefixes": [
+        "DAN",
+        "DJL",
+        "GAN",
+        "GEK",
+        "HLS",
+        "KMW",
+        "PHC",
+        "PRA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "119-4740",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefixes DAN, DJL, GAN, GEK, HLS, KMW, PHC and PRA",
+      "prefixes": [
+        "DAN",
+        "DJL",
+        "GAN",
+        "GEK",
+        "HLS",
+        "KMW",
+        "PHC",
+        "PRA"
+      ],
+      "supersession": [],
+      "note": "The guide lists 221-1026 as the Ultra High Efficiency option.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "134-3014",
+      "name": "Hydraulic oil filter",
+      "position": "Hydraulic oil filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefixes DAN and DJL",
+      "prefixes": [
+        "DAN",
+        "DJL"
+      ],
+      "supersession": [],
+      "note": "The guide marks this row 'Hydraulic - FR' without explaining the abbreviation.",
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "211-2661",
+      "name": "Cab air filter",
+      "position": "Cab air filter",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefixes DAN, DJL, GAN, GEK, HLS, KMW, PHC and PRA",
+      "prefixes": [
+        "DAN",
+        "DJL",
+        "GAN",
+        "GEK",
+        "HLS",
+        "KMW",
+        "PHC",
+        "PRA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "211-2660",
+      "name": "Cab recirculation air filter",
+      "position": "Cab air filter (recirculation)",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "documented",
+      "interval": null,
+      "quantity": "1",
+      "scope": "420E prefixes DAN, DJL, GAN, GEK, HLS, KMW, PHC and PRA",
+      "prefixes": [
+        "DAN",
+        "DJL",
+        "GAN",
+        "GEK",
+        "HLS",
+        "KMW",
+        "PHC",
+        "PRA"
+      ],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "2015 Filter and Fluid Application Guide, 5th Edition (PEWJ0074-05), Backhoe Loaders, 420E, pp. 245–246",
+        "publisher": "Caterpillar",
+        "url": "http://caterpillar.scene7.com/is/content/Caterpillar/C10659468",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
-    "No Parts Reference Guide with 420E part numbers is available. The 2015 F Series guide has battery and GET tables headed \"E and F Series\", but they name no model or prefix, so their numbers are not listed for the 420E.",
+    "The E Series Parts Reference Guide covers KMW, HLS, PHC, PRA, DAN and DJL. Starter, alternator, water pump, fuel and turbocharger parts are listed for HLS only; the other five prefixes have service parts only.",
+    "No ground engaging tool, hydraulic pump or drivetrain part numbers are listed for the 420E. The 2015 F Series guide has battery and GET tables headed \"E and F Series\", but they name no model or prefix.",
+    "GAN and GEK come only from the 2015 filter guide, which names no arrangement for them, shows what was current in 2015 and gives no service intervals. Some engine filters stand there under engine prefixes such as C4E and G9F.",
+    "The E Series guide prints the prefix as KWM in its engine table and as KMW in its service tables. The manual cover gives KMW. This page does not decide which is meant.",
     "Two specalogs exist: AEHQ5685-02 (2007) with the Tier 2 Cat 3054C DIT and AEHQ6011 (2008) with the Tier 3 Cat C4.4 ACERT DIT. Which prefix has which engine is documented only for HLS (3054C).",
     "Specalog AEHQ5685-02 gives a 144 L fuel tank and AEHQ6011 gives 170 L; the sources do not explain the difference.",
     "Caterpillar does not publish production years for the 420E."
@@ -551,11 +1925,15 @@
     },
     {
       "q": "Which serial number prefixes does the Cat 420E have?",
-      "a": "Operation and Maintenance Manual SEBU7687-10 lists HLS 1-Up and KMW 1-Up for the 420E. The 420E IT is not listed with a separate prefix on that cover."
+      "a": "Operation and Maintenance Manual SEBU7687-10 lists HLS 1-Up and KMW 1-Up for the 420E. The 420E IT is not listed with a separate prefix on that cover. Caterpillar's E Series Parts Reference Guide also lists PHC, PRA, DAN and DJL for the 420E, and the 2015 filter guide GAN and GEK, all without a serial range."
     },
     {
       "q": "What replaced the Cat 420E?",
       "a": "The F Series 420F, with the Cat C4.4 ACERT engine and a diesel particulate filter for Tier 4 Interim. Construction Equipment described the 416F, 420F and 430F as new in October 2012."
+    },
+    {
+      "q": "Which filters does the Cat 420E take?",
+      "a": "For KMW, HLS, PHC, PRA, DAN and DJL, Caterpillar's E Series guide lists engine oil filter 7W-2326 and primary air filter 293-4053 every 500 service hours, and secondary air filter 227-7449 every 1,000 hours. Transmission filter 471-7003 and hydraulic filter 465-6505 are on this page too. Check the prefix first."
     },
     {
       "q": "Can MEK Parts supply genuine Cat parts for a 420E?",

@@ -621,10 +621,552 @@
       }
     }
   ],
-  "parts": [],
+  "parts": [
+    {
+      "number": "593-1532",
+      "name": "Cab air filter, MERV 16 (optional precleaner kit)",
+      "position": "Cab air filter, precleaner kit option",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "966, 966 XE, 972 and 972 XE with optional advanced cabin precleaner kit 509-8401, build 14A; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Optional filter for the advanced cabin precleaner kit 509-8401 (optional ACF filters table, p. 11); MERV 16 / F9. Not the standard cab filter.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "593-1534",
+      "name": "Cab air filter, HEPA H13 (optional precleaner kit)",
+      "position": "Cab air filter, precleaner kit option",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "966, 966 XE, 972 and 972 XE with optional advanced cabin precleaner kit 509-8401, build 14A; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Optional filter for the advanced cabin precleaner kit 509-8401 (optional ACF filters table, p. 11); HEPA, H13 rating. Not the standard cab filter.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "472-7939",
+      "name": "Cab air filter, activated carbon and HEPA (optional precleaner kit)",
+      "position": "Cab air filter, precleaner kit option",
+      "category": "filters-and-fluids",
+      "role": "maintenance",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "966, 966 XE, 972 and 972 XE with optional advanced cabin precleaner kit 509-8401, build 14A; no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Optional filter for the advanced cabin precleaner kit 509-8401 (optional ACF filters table, p. 11); activated carbon plus HEPA. Not the standard cab filter.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "100-6669",
+      "name": "Bolt-on cutting edge assembly, 30 mm standard",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Assembly of the two cutting edges, two end bits and hardware listed below.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "100-6668",
+      "name": "Cutting edge, standard",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "3G-6395",
+      "name": "End bit, standard",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "140-6824",
+      "name": "Bolt-on cutting edge assembly, heavy duty, 35 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Assembly of the two cutting edges, two end bits and hardware listed below.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "140-6823",
+      "name": "Cutting edge, heavy duty",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "167-7430",
+      "name": "End bit, heavy duty",
+      "position": "End bit",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "174-7949",
+      "name": "Corner protector assembly",
+      "position": "Corner protector",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Assembly with the corner guards and hardware listed below.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-0064",
+      "name": "Corner guard",
+      "position": "Corner protector",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "253-0065",
+      "name": "Corner guard",
+      "position": "Corner protector",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "539-5795",
+      "name": "Bolt-on adapter assembly, 2-strap (A090)",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Assembly with the adapters and hardware listed below.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-4045",
+      "name": "Bolt-on adapter, right",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-4046",
+      "name": "Bolt-on adapter, left",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-4044",
+      "name": "Bolt-on adapter, centre",
+      "position": "Bucket adapter",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "6",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "100-6667",
+      "name": "Bolt-on segment assembly, standard, 30 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Assembly of the segments and hardware listed below.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "100-6666",
+      "name": "Edge segment, standard",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "5",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "308-4322",
+      "name": "Edge segment, standard",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Second segment number in the same standard assembly.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "143-3062",
+      "name": "Bolt-on segment assembly, heavy duty, 35 mm",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "1",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Assembly of the segments and hardware listed below.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "140-6870",
+      "name": "Edge segment, heavy duty",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "5",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": null,
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "310-4067",
+      "name": "Edge segment, heavy duty",
+      "position": "Cutting edge",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": "2",
+      "scope": "Listed for 966/972 buckets (general purpose, flat floor, multi-purpose; builds 14A and 01B); no serial range given",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Second segment number in the same heavy duty assembly.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3991",
+      "name": "Advansys tip, heavy abrasion",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Advansys A090 size; A090 adapters are listed for 966/972, the tip table names only the size class",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Tips table (p. 31 of the catalogue) lists size class A090 only, not the model; the 966/972 adapter assembly is labelled A090 on pp. 20, 22 and 29.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3990",
+      "name": "Advansys tip, heavy penetration",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Advansys A090 size; A090 adapters are listed for 966/972, the tip table names only the size class",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Tips table (p. 31 of the catalogue) lists size class A090 only, not the model; the 966/972 adapter assembly is labelled A090 on pp. 20, 22 and 29.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3996",
+      "name": "Advansys tip, heavy duty",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Advansys A090 size; A090 adapters are listed for 966/972, the tip table names only the size class",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Tips table (p. 31 of the catalogue) lists size class A090 only, not the model; the 966/972 adapter assembly is labelled A090 on pp. 20, 22 and 29.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-3994",
+      "name": "Advansys tip, general purpose",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Advansys A090 size; A090 adapters are listed for 966/972, the tip table names only the size class",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Tips table (p. 31 of the catalogue) lists size class A090 only, not the model; the 966/972 adapter assembly is labelled A090 on pp. 20, 22 and 29.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    },
+    {
+      "number": "505-4091",
+      "name": "Advansys tip, penetration",
+      "position": "Bucket tooth",
+      "category": "ground-engaging-tools",
+      "role": "wear",
+      "demand": "typical",
+      "interval": null,
+      "quantity": null,
+      "scope": "Advansys A090 size; A090 adapters are listed for 966/972, the tip table names only the size class",
+      "prefixes": [],
+      "supersession": [],
+      "note": "Tips table (p. 31 of the catalogue) lists size class A090 only, not the model; the 966/972 adapter assembly is labelled A090 on pp. 20, 22 and 29.",
+      "source": {
+        "title": "Medium Wheel Loader Rig Out Catalog: aftermarket kits and worktools (PEBJ0223-01, June 2023)",
+        "publisher": "Caterpillar",
+        "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240102-14b83-8dea2",
+        "accessed": "2026-12"
+      }
+    }
+  ],
   "dataGaps": [
-    "This reference has no Caterpillar Parts Reference Guide for the Next Gen 966, so no part numbers are listed on this page.",
-    "Serial prefixes are confirmed only for the 966 XE (OMM M0099989-08). Prefixes for the powershift 966 are not documented in the sources used here.",
+    "Caterpillar's list of Parts Reference Guides had no guide for the Next Gen 966 in November 2026. The listed part numbers come from the Rig Out Catalog of June 2023, which names machine builds (14A, 01B) but no serial number prefixes.",
+    "The three cab air filters belong to an optional cab precleaner kit and are not the machine's standard service filters. No engine, fuel, hydraulic or transmission filters are documented.",
+    "Serial number prefixes are confirmed only for the 966 XE (OMM M0099989-08), so the prefixes on this page are those of the 966 XE. Prefixes for the powershift 966 are not documented in the sources used here.",
     "Net power differs by document: 226 kW in the 2021 brochure and the Tier 3 spec sheet, 222 kW in the Tier 4 Final / Stage V spec sheet of November 2026.",
     "Breakout force is printed as 174 kN in the 2021 brochure and the Tier 3 sheet and as 173 kN in the 2026 Tier 4 Final sheet.",
     "Construction Equipment quoted 321 hp for the 966; that matches the ISO 14396 engine power, not the net power.",
@@ -639,7 +1181,7 @@
     },
     {
       "q": "Which serial number prefixes does the Cat 966 XE have?",
-      "a": "Operation and Maintenance Manual M0099989-08 lists EL8, HNP, MZN and XSM for the 966 XE. Prefixes for the powershift 966 are not documented in the sources used here, so read the machine plate."
+      "a": "Operation and Maintenance Manual M0099989-08 lists EL8, HNP, MZN and XSM for the 966 XE. Prefixes for the powershift 966 are not documented in the sources used here, so read the machine plate. The Rig Out Catalog names builds, not prefixes."
     },
     {
       "q": "What are the service intervals on the Next Gen 966?",
@@ -648,6 +1190,10 @@
     {
       "q": "What came before the Next Gen 966?",
       "a": "The 2021 launch reports compare the new loaders with \"previous models\" in productivity, maintenance cost and, for the XE, fuel efficiency, but do not name them. The 966M was the last lettered 966 documented here."
+    },
+    {
+      "q": "Which part numbers are listed for the Next Gen 966?",
+      "a": "Caterpillar's Rig Out Catalog of June 2023 lists cutting edges, segments, end bits, corner guards, bucket adapters and Advansys tips for 966 and 972 buckets. It also lists three cab air filters, 593-1532, 593-1534 and 472-7939, for the optional cab precleaner kit 509-8401 (build 14A). No service filters are documented."
     },
     {
       "q": "Can MEK Parts supply genuine Cat parts for a Next Gen 966?",
