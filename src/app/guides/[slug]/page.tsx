@@ -6,6 +6,7 @@ import { LinkGrid } from '@/components/detail'
 import { Check, External } from '@/components/icons'
 import { JsonLd } from '@/components/json-ld'
 import { Prose } from '@/components/prose'
+import { SourcesDisclosure } from '@/components/sources-disclosure'
 import { Container, Section } from '@/components/ui'
 import { categoryMeta, engineMeta, getGuide, getGuides, href, industryMeta, machineMeta } from '@/lib/content/load'
 import { articleLd, graph, pageMetadata } from '@/lib/seo'
@@ -113,24 +114,23 @@ export default async function GuidePage({ params }: Props) {
                 </section>
               ))}
 
-              <section aria-labelledby="guide-sources" className="border-t border-line pt-8">
-                <h2 id="guide-sources" className="eyebrow text-muted">
-                  Sources
-                </h2>
-                <ol className="mt-4 space-y-2 text-sm">
-                  {g.sources.map((s, i) => (
-                    <li key={s.url} className="grid grid-cols-[2rem_minmax(0,1fr)] gap-2">
-                      <span className="font-mono text-xs text-accent">[{i + 1}]</span>
-                      <span>
-                        <a href={s.url} target="_blank" rel="noopener noreferrer" className="link break-words">
-                          {s.title}
-                        </a>{' '}
-                        <span className="text-muted">— {s.publisher}</span>
-                        <External size={12} className="ml-1 inline-block text-muted" />
-                      </span>
-                    </li>
-                  ))}
-                </ol>
+              <section aria-labelledby="guide-sources" className="border-y border-line">
+                <SourcesDisclosure titleId="guide-sources" count={g.sources.length}>
+                  <ol className="space-y-2 pb-6 text-sm">
+                    {g.sources.map((s, i) => (
+                      <li key={s.url} className="grid grid-cols-[2rem_minmax(0,1fr)] gap-2">
+                        <span className="font-mono text-xs text-accent">[{i + 1}]</span>
+                        <span>
+                          <a href={s.url} target="_blank" rel="noopener noreferrer" className="link break-words">
+                            {s.title}
+                          </a>{' '}
+                          <span className="text-muted">— {s.publisher}</span>
+                          <External size={12} className="ml-1 inline-block text-muted" />
+                        </span>
+                      </li>
+                    ))}
+                  </ol>
+                </SourcesDisclosure>
               </section>
             </div>
 

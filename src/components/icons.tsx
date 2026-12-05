@@ -63,6 +63,11 @@ export const Plus = (p: P) => (
     <path d="M12 5v14M5 12h14" />
   </svg>
 )
+export const ChevronDown = (p: P) => (
+  <svg {...base(p)}>
+    <path d="m6 9 6 6 6-6" />
+  </svg>
+)
 export const Globe = (p: P) => (
   <svg {...base(p)}>
     <circle cx="12" cy="12" r="8.5" />

@@ -5,6 +5,7 @@ import { isLiveHref } from '@/lib/routes'
 import { breadcrumbLd, faqLd } from '@/lib/seo'
 import { JsonLd } from './json-ld'
 import { External, Plus } from './icons'
+import { SourcesDisclosure } from './sources-disclosure'
 import { Container, cx } from './ui'
 
 /* ------------------------------------------------------------- breadcrumbs */
@@ -86,40 +87,39 @@ export function FactList({ facts, cite, className }: { facts: Fact[]; cite: Cita
 export function SourceList({ cite, lastReviewed }: { cite: Citations; lastReviewed?: string }) {
   if (!cite.list.length) return null
   return (
-    <section aria-labelledby="sources-title" className="border-t border-line bg-paper-2 py-12">
+    <section aria-labelledby="sources-title" className="border-t border-line bg-paper-2">
       <Container>
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,0.35fr)_minmax(0,1fr)]">
-          <div>
-            <h2 id="sources-title" className="eyebrow text-muted">
-              Sources
-            </h2>
-            <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted">
-              Every figure on this page links to the publication it comes from.
-              {lastReviewed && (
-                <>
-                  {' '}
-                  Last reviewed: <time dateTime={lastReviewed}>{formatYearMonth(lastReviewed)}</time>.
-                </>
-              )}
-            </p>
-          </div>
-          <ol className="space-y-2.5 text-sm">
-            {cite.list.map((s, i) => (
-              <li key={s.url} id={`source-${i + 1}`} className="grid scroll-mt-28 grid-cols-[2.25rem_minmax(0,1fr)] gap-2">
-                <span className="font-mono text-xs text-accent-2">[{i + 1}]</span>
-                <span className="text-ink-2">
-                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="link break-words">
-                    {s.title}
-                  </a>{' '}
-                  <span className="text-muted">
-                    — {s.publisher}, accessed {formatYearMonth(s.accessed)}
+        <SourcesDisclosure
+          titleId="sources-title"
+          count={cite.list.length}
+          meta={
+            lastReviewed && (
+              <>
+                Last reviewed: <time dateTime={lastReviewed}>{formatYearMonth(lastReviewed)}</time>
+              </>
+            )
+          }
+        >
+          <div className="grid gap-8 border-t border-line pt-6 pb-10 lg:grid-cols-[minmax(0,0.35fr)_minmax(0,1fr)]">
+            <p className="max-w-xs text-sm leading-relaxed text-muted">Every figure on this page links to the publication it comes from.</p>
+            <ol className="space-y-2.5 text-sm">
+              {cite.list.map((s, i) => (
+                <li key={s.url} id={`source-${i + 1}`} className="grid scroll-mt-28 grid-cols-[2.25rem_minmax(0,1fr)] gap-2">
+                  <span className="font-mono text-xs text-accent-2">[{i + 1}]</span>
+                  <span className="text-ink-2">
+                    <a href={s.url} target="_blank" rel="noopener noreferrer" className="link break-words">
+                      {s.title}
+                    </a>{' '}
+                    <span className="text-muted">
+                      — {s.publisher}, accessed {formatYearMonth(s.accessed)}
+                    </span>
+                    <External size={12} className="ml-1 inline-block align-baseline text-muted" />
                   </span>
-                  <External size={12} className="ml-1 inline-block align-baseline text-muted" />
-                </span>
-              </li>
-            ))}
-          </ol>
-        </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </SourcesDisclosure>
       </Container>
     </section>
   )
