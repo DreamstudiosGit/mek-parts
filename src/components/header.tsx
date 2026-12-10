@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { site } from '@/config/site'
 import { getCategories, getContinents, getEngines, getGuides, getIndustries, getMachineTypes } from '@/lib/content/load'
 import { whatsappFor } from '@/lib/quote'
-import { ArrowUpRight, Mail, WhatsAppIcon } from './icons'
+import { Mail, WhatsAppIcon } from './icons'
 import { Logo } from './logo'
 import { MobileMenu } from './mobile-menu'
 import { NAV, type NavSection } from './nav-data'
@@ -32,15 +32,8 @@ export function Header() {
     <HeaderChrome
       topBar={
       <div className="topbar bg-night text-[0.78rem] text-fog">
-        <Container className="flex h-9 items-center justify-between gap-4">
-          <p className="truncate">
-            <span className="hidden sm:inline">Independent supplier of genuine Cat® parts · Madeira, Portugal · </span>
-            <a href={site.parent.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 hover:text-white max-md:h-9">
-              Part of {site.parent.name} since {site.parent.since}
-              <ArrowUpRight size={12} />
-            </a>
-          </p>
-          <div className="hidden items-center gap-5 md:flex">
+        <Container className="flex h-9 items-center">
+          <div className="flex w-full items-center justify-between gap-4 md:justify-end md:gap-5">
             <a href={`mailto:${site.contact.email}`} className="inline-flex items-center gap-1.5 hover:text-white">
               <Mail size={14} /> {site.contact.email}
             </a>
