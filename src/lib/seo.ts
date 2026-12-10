@@ -50,6 +50,8 @@ export const ORG_ID = `${site.url}/#organization`
 export const WEBSITE_ID = `${site.url}/#website`
 
 export function organizationLd() {
+  const person = site.contactPerson
+  const personProfiles = [person?.linkedin, person?.xing].filter((url): url is string => Boolean(url))
   const address = site.legal.countryCode
     ? {
         '@type': 'PostalAddress',
@@ -74,7 +76,14 @@ export function organizationLd() {
     telephone: site.contact.phone ?? undefined,
     address,
     parentOrganization: { '@type': 'Organization', name: site.parent.legalName, url: site.parent.url },
-    employee: site.contactPerson ? { '@type': 'Person', name: site.contactPerson.name, jobTitle: site.contactPerson.role } : undefined,
+    employee: person
+      ? {
+          '@type': 'Person',
+          name: person.name,
+          jobTitle: person.role,
+          sameAs: personProfiles.length ? personProfiles : undefined,
+        }
+      : undefined,
     sameAs: [site.social.linkedin].filter(Boolean),
     areaServed: { '@type': 'Place', name: 'Worldwide' },
     knowsAbout: [
@@ -90,8 +99,8 @@ export function organizationLd() {
       {
         '@type': 'ContactPoint',
         contactType: 'sales',
-        name: site.contactPerson?.name,
-        email: site.contactPerson?.email ?? site.contact.email,
+        name: person?.name,
+        email: person?.email ?? site.contact.email,
         telephone: site.contact.phone ?? `+${site.contact.whatsapp}`,
         availableLanguage: ['English'],
         areaServed: 'Worldwide',

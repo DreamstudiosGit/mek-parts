@@ -13,7 +13,7 @@ Website von **MEK Parts**: unabhängiger Lieferant von Original-Cat®-Ersatzteil
 
 ```bash
 npm install
-cp .env.example .env.local      # Werte eintragen (SMTP optional – ohne SMTP wird die Anfrage im Dev-Log ausgegeben)
+cp .env.example .env.local      # Öffentliche Website-Konfiguration eintragen
 npm run dev                     # http://localhost:3000
 ```
 
@@ -37,14 +37,16 @@ npm run check:site         # nach dem Build: H1, Title/Description, JSON-LD, Mar
 4. **Domain** eintragen, z. B. `https://mek-parts.com` (Coolify erzeugt das Let's-Encrypt-Zertifikat).
 5. **Environment Variables** aus `.env.example` anlegen:
    - `NEXT_PUBLIC_*` als **Build Variable** markieren (werden beim Build in die statischen Seiten geschrieben).
-   - `SMTP_*`, `RFQ_TO`, `RFQ_SEND_CONFIRMATION`, `INDEXNOW_KEY` sind Laufzeitvariablen.
+   - `INDEXNOW_KEY` ist eine Laufzeitvariable.
 6. **Health Check:** Pfad `/robots.txt` (ist zusätzlich im Dockerfile hinterlegt).
 7. Optional **Post-deployment command:** `node scripts/indexnow.mjs` – meldet alle URLs an IndexNow (Bing/ChatGPT-Suche, Copilot, Yandex).
 8. Deploy. Der Build bricht ab, wenn eine Inhaltsdatei ungültig ist – so geht nie fehlerhafter Inhalt live.
 
-**E-Mail-Versand:** Für das Anfrageformular wird ein SMTP-Konto benötigt (z. B. vom E-Mail-Anbieter der Domain). Für gute Zustellbarkeit SPF, DKIM und DMARC der Absenderdomain setzen. Ohne SMTP antwortet das Formular in Produktion mit einem Hinweis auf WhatsApp/E-Mail.
+**Angebotsanfragen:** Das Formular erstellt den E-Mail-Entwurf im Browser. Kunden senden ihn aus ihrem eigenen Mailkonto und fügen dort Dateien hinzu. `NEXT_PUBLIC_RFQ_EMAIL` ist die optionale Empfängeradresse für Angebote und verwendet standardmäßig die allgemeine Kontaktadresse. Beim Umstieg kann der bisherige Empfänger aus `RFQ_TO` dort als Build-Variable eingetragen werden. Die Spam- und Anhangsfilter liegen im empfangenden Postfach.
 
-**Analytics (optional):** Umami selbst auf Coolify installieren (One-Click-Service), dann `NEXT_PUBLIC_UMAMI_SRC` (z. B. `https://stats.mek-parts.com/script.js`) und `NEXT_PUBLIC_UMAMI_WEBSITE_ID` setzen. Umami arbeitet ohne Cookies; die Datenschutzerklärung ergänzt den Abschnitt automatisch. Erfasste Ereignisse: `cta_quote`, `whatsapp_click`, `rfq_submit` u. a.
+**IndexNow (optional):** Einen frischen Schlüssel mit `openssl rand -hex 16` erzeugen und als `INDEXNOW_KEY` setzen. Bei einer bestehenden Installation den alten Schlüssel beim Umstieg ersetzen.
+
+**Analytics (optional):** Eine unterstützte Umami-Version mit `data-before-send` selbst auf Coolify installieren, dann `NEXT_PUBLIC_UMAMI_SRC` (z. B. `https://stats.mek-parts.com/script.js`) und `NEXT_PUBLIC_UMAMI_WEBSITE_ID` setzen. Der Filter entfernt URL-Parameter aus Seitenaufrufen und Referrern und überspringt das Angebotsformular und die Danke-Seite.
 
 ---
 
@@ -57,7 +59,6 @@ content/                 Inhalte als JSON (eine Datei pro Seite)
 src/
   app/                   Seiten und Routen (App Router)
     regions/[continent]/[country]/[industry]   Kontinent → Land → Land × Branche
-    api/rfq/             Formular-Endpunkt (SMTP, Upload, Spam-Schutz, Rate-Limit)
     og/[...path]/        Social-Preview-Bilder je Seite (beim Build erzeugt)
     llms.txt, llms-full.txt, search-index.json, sitemap.ts, robots.ts
   components/            UI-Bausteine

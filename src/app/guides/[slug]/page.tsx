@@ -46,7 +46,7 @@ export default async function GuidePage({ params }: Props) {
       <Breadcrumbs items={[{ name: 'Guides', path: '/guides/' }, { name: g.title, path }]} />
       <article>
         <header className="bg-blueprint text-white">
-          <Container className="max-w-5xl py-14 sm:py-16">
+          <Container width="5xl" className="py-14 sm:py-16">
             <div className="stagger">
               <p className="eyebrow text-fog">
                 Guide · {g.readingMinutes} min read · Updated <time dateTime={g.dateModified}>{fmt(g.dateModified)}</time>
@@ -59,7 +59,7 @@ export default async function GuidePage({ params }: Props) {
         </header>
 
         <div className="bg-paper py-14 sm:py-16">
-          <Container className="grid max-w-6xl gap-12 lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-16">
+          <Container width="6xl" className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-16">
             <div className="min-w-0">
               <aside className="crop mb-12 border border-line bg-card p-6" aria-label="Key takeaways">
                 <p className="eyebrow text-accent">Key takeaways</p>
@@ -155,14 +155,14 @@ export default async function GuidePage({ params }: Props) {
 
       {related.length > 0 && (
         <Section tone="paper-2" className="border-t border-line">
-          <Container className="max-w-6xl">
+          <Container width="6xl">
             <h2 className="eyebrow mb-5 text-muted">Related pages</h2>
             <LinkGrid items={related} />
           </Container>
         </Section>
       )}
       <Section tone="paper" className="border-t border-line">
-        <Container className="max-w-4xl">
+        <Container>
           <FaqList faqs={g.faqs} />
         </Container>
       </Section>

@@ -42,13 +42,13 @@ export function llmsTxt() {
   L.push(`# ${site.name}`, '')
   L.push(`> ${site.description}`, '')
   L.push(
-    `MEK Parts supplies genuine Cat® (Caterpillar) parts, engines and components only, sourced through an international network at a discount to dealer list prices. It is part of ${site.parent.legalName} (${site.parent.url}). Quotes are requested via ${absoluteUrl('/request-a-quote/')}, WhatsApp (+${site.contact.whatsapp}) or e-mail (${site.contact.email}); price, availability, lead time, shipping mode and Incoterm are confirmed per quote.`,
+    `MEK Parts supplies genuine Cat® (Caterpillar) parts, engines and components only, sourced through an international network at a discount to dealer list prices. It is part of ${site.parent.legalName} (${site.parent.url}). Request quotes by e-mail (${site.contact.quoteEmail}). The quote form at ${absoluteUrl('/request-a-quote/')} prepares a draft. Price, availability, lead time, shipping mode and Incoterm are confirmed per quote.`,
     '',
     INDEPENDENCE,
     '',
   )
   L.push('## Key pages', '')
-  L.push(`- [Request a quote](${absoluteUrl('/request-a-quote/')}): RFQ form for part numbers, parts lists and machine details`)
+  L.push(`- [Request a quote](${absoluteUrl('/request-a-quote/')}): prepare an e-mail with part numbers and machine details, then attach parts lists in your mail app`)
   L.push(`- [About MEK Parts](${absoluteUrl('/about/')}): company, relation to MEK Global, principles`)
   L.push(`- [FAQ](${absoluteUrl('/faq/')}): genuine parts, independence, quotes, delivery`)
   L.push(`- [Full text for LLMs](${absoluteUrl('/llms-full.txt')}): all facts with sources in one file`, '')

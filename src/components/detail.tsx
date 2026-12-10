@@ -9,9 +9,9 @@ import { Container, cx } from './ui'
 /** Two-column body with sticky quote panel. */
 export function DetailBody({ children, cta, ctaHeading }: { children: ReactNode; cta: QuoteContext; ctaHeading: string }) {
   return (
-    <div className="bg-paper py-14 sm:py-16 lg:py-20">
+    <div className="bg-paper py-10 sm:py-14 lg:py-16">
       <Container className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-16">
-        <div className="min-w-0 space-y-16">{children}</div>
+        <div className="min-w-0 space-y-12 lg:space-y-14">{children}</div>
         <div className="lg:sticky lg:top-28 lg:self-start">
           <SideCta ctx={cta} heading={ctaHeading} />
         </div>

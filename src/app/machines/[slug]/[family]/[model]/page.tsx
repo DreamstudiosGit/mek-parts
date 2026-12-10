@@ -252,7 +252,7 @@ export default async function ModelPage({ params }: Props) {
       </DetailBody>
 
       <Section tone="paper-2" className="border-t border-line">
-        <Container className="max-w-4xl">
+        <Container>
           <FaqList faqs={m.faqs} title={`Cat ${m.designation} — FAQ`} />
         </Container>
       </Section>

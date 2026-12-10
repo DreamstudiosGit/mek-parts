@@ -54,8 +54,8 @@ export function Footer() {
 
   return (
     <footer className="bg-night text-fog">
-      <Container className="py-16">
-        <div className="grid gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,2fr)]">
+      <Container className="py-12 lg:py-16">
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,2fr)] lg:gap-12">
           <div>
             <Logo dark />
             <p className="mt-6 max-w-sm leading-relaxed">
@@ -73,36 +73,36 @@ export function Footer() {
               <span className="text-fog">since {site.parent.since}</span>
               <ArrowUpRight size={14} />
             </a>
-            <div className="mt-6 space-y-2 text-sm">
-              <a href={`mailto:${site.contact.email}`} className="flex items-center gap-2 hover:text-white">
+            <div className="mt-4 flex flex-col items-start text-sm md:mt-6 md:gap-2">
+              <a href={`mailto:${site.contact.email}`} className="tap flex items-center gap-2 hover:text-white">
                 <Mail size={16} /> {site.contact.email}
               </a>
               <a
                 href={whatsappFor()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-white"
+                className="tap flex items-center gap-2 hover:text-white"
                 data-umami-event="whatsapp_click"
               >
                 <WhatsAppIcon size={16} /> {site.contact.whatsappDisplay}
               </a>
             </div>
           </div>
-          <nav aria-label="Footer" className="grid grid-cols-2 gap-8 sm:grid-cols-3 xl:grid-cols-5">
+          <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 sm:gap-8 xl:grid-cols-5">
             {cols.map((c) => (
               <div key={c.title}>
                 <p className="eyebrow text-white">{c.title}</p>
-                <ul className="mt-4 space-y-2.5 text-sm">
+                <ul className="mt-2 text-sm md:mt-4 md:space-y-2.5">
                   {c.links.map((l) => (
                     <li key={l.href}>
-                      <Link href={l.href} className="hover:text-white">
+                      <Link href={l.href} className="tap-sm leading-snug hover:text-white">
                         {l.label}
                       </Link>
                     </li>
                   ))}
                   {c.all && (
                     <li>
-                      <Link href={c.all} className="font-semibold text-accent-bright hover:text-white">
+                      <Link href={c.all} className="tap-sm font-semibold text-accent-bright hover:text-white">
                         All {c.title.toLowerCase()} →
                       </Link>
                     </li>
@@ -112,45 +112,45 @@ export function Footer() {
             ))}
           </nav>
         </div>
-        <div className="mt-14 border-t border-white/10 pt-8">
+        <div className="mt-10 border-t border-white/10 pt-8 lg:mt-14">
           <TrademarkNotice dark className="max-w-4xl" />
           <div className="mt-6 flex flex-col gap-4 text-xs sm:flex-row sm:items-center sm:justify-between">
             <p>
               © {new Date().getFullYear()} {site.legal.companyName ?? site.name}. All rights reserved.
             </p>
-            <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            <ul className="flex flex-wrap gap-x-5 md:gap-y-2">
               <li>
-                <Link href="/legal/imprint/" className="hover:text-white">
+                <Link href="/legal/imprint/" className="tap-sm hover:text-white">
                   Imprint
                 </Link>
               </li>
               <li>
-                <Link href="/legal/privacy/" className="hover:text-white">
+                <Link href="/legal/privacy/" className="tap-sm hover:text-white">
                   Privacy policy
                 </Link>
               </li>
               <li>
-                <Link href="/legal/privacy/#cookies" className="hover:text-white">
+                <Link href="/legal/privacy/#cookies" className="tap-sm hover:text-white">
                   Cookies
                 </Link>
               </li>
               <li>
-                <Link href="/legal/terms/" className="hover:text-white">
+                <Link href="/legal/terms/" className="tap-sm hover:text-white">
                   Terms of use
                 </Link>
               </li>
               <li>
-                <Link href="/legal/trademarks/" className="hover:text-white">
+                <Link href="/legal/trademarks/" className="tap-sm hover:text-white">
                   Trademark notice
                 </Link>
               </li>
               <li>
-                <Link href="/legal/image-credits/" className="hover:text-white">
+                <Link href="/legal/image-credits/" className="tap-sm hover:text-white">
                   Image credits
                 </Link>
               </li>
               <li>
-                <a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                <a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener noreferrer" className="tap-sm hover:text-white">
                   Livro de Reclamações
                 </a>
               </li>

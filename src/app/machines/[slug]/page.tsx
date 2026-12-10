@@ -190,7 +190,7 @@ export default async function MachineTypePage({ params }: Props) {
       </DetailBody>
 
       <Section tone="paper-2" className="border-t border-line">
-        <Container className="max-w-4xl">
+        <Container>
           <FaqList faqs={m.faqs} title={`${m.name} parts — FAQ`} />
         </Container>
       </Section>

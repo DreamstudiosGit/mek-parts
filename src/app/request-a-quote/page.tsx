@@ -5,7 +5,6 @@ import { Container, Section } from '@/components/ui'
 import { site } from '@/config/site'
 import { CATEGORIES_LABELS, ENGINE_LABELS, INDUSTRY_LABELS, MACHINE_LABELS } from '@/lib/labels'
 import { countryOptions } from '@/lib/iso-countries'
-import { whatsappFor } from '@/lib/quote'
 import { pageMetadata } from '@/lib/seo'
 
 export const metadata = pageMetadata({
@@ -20,26 +19,24 @@ export default function RequestQuotePage() {
     <>
       <Breadcrumbs items={[{ name: 'Request a quote', path: '/request-a-quote/' }]} />
       <header className="bg-blueprint text-white">
-        <Container className="py-12 sm:py-14">
+        <Container className="py-10 sm:py-14">
           <div className="stagger max-w-3xl">
             <p className="eyebrow text-fog">
               <span className="text-accent-bright">RFQ</span> — Request for quotation
             </p>
             <h1 className="mt-4 text-display-lg leading-[0.98] font-bold">Request a quote for genuine Cat® parts.</h1>
-            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/80">
-              Four short steps. The quote states the genuine Cat part numbers, price per item, availability, lead time,
-              shipping mode and Incoterm — no obligation.
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg sm:leading-relaxed">
+              Four short steps to prepare your e-mail. Add any parts lists or photos in your mail app and send it from your company account.
             </p>
           </div>
         </Container>
       </header>
-      <Section tone="paper" className="py-12 sm:py-14 lg:py-16">
+      <Section tone="paper" space="compact">
         <Container>
           <RfqForm
             countries={countryOptions()}
             labels={{ engines: ENGINE_LABELS, machines: MACHINE_LABELS, categories: CATEGORIES_LABELS, industries: INDUSTRY_LABELS }}
-            whatsapp={whatsappFor()}
-            email={site.contact.email}
+            email={site.contact.quoteEmail}
           />
         </Container>
       </Section>

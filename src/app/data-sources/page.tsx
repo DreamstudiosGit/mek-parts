@@ -92,7 +92,7 @@ export default function DataSourcesPage() {
       />
 
       <div className="bg-paper py-14 sm:py-16 lg:py-20">
-        <Container className="max-w-4xl space-y-14">
+        <Container width="4xl" className="space-y-14">
           <Section id="scope" index={1} title="What the reference covers">
             <p>
               The reference documents Cat model generations: their production years, engines, specifications and serial number prefixes. It

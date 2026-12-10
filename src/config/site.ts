@@ -34,6 +34,7 @@ export const site = {
     whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || '971508507179',
     whatsappDisplay: process.env.NEXT_PUBLIC_WHATSAPP_DISPLAY || '+971 50 850 7179',
     email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'info@mek-parts.com',
+    quoteEmail: process.env.NEXT_PUBLIC_RFQ_EMAIL || process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'info@mek-parts.com',
     phone: null as string | null,
     phoneDisplay: null as string | null,
     /** Shown on /contact, e.g. 'Sun–Thu, 09:00–18:00 GST'. */
@@ -48,10 +49,20 @@ export const site = {
     name: 'Michael Warmers',
     role: 'International Sales Manager',
     photo: '/images/team/michael-warmers.webp?v=2',
+    linkedin: 'https://www.linkedin.com/in/michael-warmers-30836a40a/',
+    xing: 'https://www.xing.com/profile/Michael_Warmers020894',
     email: (process.env.NEXT_PUBLIC_CONTACT_PERSON_EMAIL || null) as string | null,
     /** International format without + or spaces, for wa.me links. */
     whatsapp: (process.env.NEXT_PUBLIC_CONTACT_PERSON_WHATSAPP || null) as string | null,
-  } as { name: string; role: string; photo: string; email: string | null; whatsapp: string | null } | null,
+  } as {
+    name: string
+    role: string
+    photo: string
+    linkedin: string | null
+    xing: string | null
+    email: string | null
+    whatsapp: string | null
+  } | null,
 
   /** Legal entity behind mek-parts.com — required for imprint and privacy policy. */
   legal: {

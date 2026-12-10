@@ -45,7 +45,7 @@ export default function SerialPrefixPage() {
       />
 
       <Section tone="paper" className="pt-10! sm:pt-14!" labelledBy="prefix-table-title">
-        <Container className="max-w-5xl">
+        <Container width="5xl">
           <PrefixLookup scopeId="prefix-table" known={known} total={entries.length} />
 
           <div className="mt-12">
@@ -72,7 +72,7 @@ export default function SerialPrefixPage() {
 
       {entries.length > 0 && (
         <Section tone="paper-2" className="border-t border-line" labelledBy="by-family-title">
-          <Container className="max-w-5xl">
+          <Container width="5xl">
             <SectionHeading id="by-family-title" eyebrow="By model family" title="Serial number prefixes by model family and generation" />
             <PrefixesByFamily entries={entries} />
           </Container>
@@ -80,7 +80,7 @@ export default function SerialPrefixPage() {
       )}
 
       <Section tone="paper" className="border-t border-line" labelledBy="reading-prefix-title">
-        <Container className="max-w-5xl">
+        <Container width="5xl">
           <SectionHeading id="reading-prefix-title" eyebrow="Reading the plate" title="Where the prefix comes from" />
           <ol className="divide-y divide-line border-y border-line">
             {[

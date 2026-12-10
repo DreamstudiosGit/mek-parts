@@ -11,7 +11,7 @@ import { graph, ORG_ID, pageMetadata } from '@/lib/seo'
 export const metadata = pageMetadata({
   title: 'Contact MEK Parts — Quote Form, WhatsApp, E-mail | MEK Parts',
   description:
-    'Contact MEK Parts for genuine Cat® parts: send your request via the quote form, WhatsApp or e-mail. Part numbers or a parts list allow the most precise quote.',
+    'Contact MEK Parts for genuine Cat® parts. Prepare a quote request with the form and send it by e-mail with part numbers or a parts list.',
   path: '/contact/',
 })
 
@@ -21,7 +21,7 @@ export default function ContactPage() {
     {
       icon: FileText,
       title: 'Quote form',
-      text: 'Best for part lists, files and complete machine details.',
+      text: 'Prepare an e-mail with part numbers and machine details. Attach files in your mail app.',
       action: (
         <Link href="/request-a-quote/" className="btn btn-primary w-full">
           Request a quote <ArrowRight size={18} />
@@ -31,7 +31,7 @@ export default function ContactPage() {
     {
       icon: WhatsAppIcon,
       title: 'WhatsApp',
-      text: `Quick questions, photos of part plates. ${site.contact.whatsappDisplay}`,
+      text: `General questions. ${site.contact.whatsappDisplay}`,
       action: (
         <a href={whatsappFor()} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp w-full" data-umami-event="whatsapp_click">
           <WhatsAppIcon size={18} /> Open WhatsApp
@@ -43,8 +43,8 @@ export default function ContactPage() {
       title: 'E-mail',
       text: 'Send part numbers and quantities, or attach your list.',
       action: (
-        <a href={`mailto:${site.contact.email}`} className="btn btn-ghost w-full">
-          {site.contact.email}
+        <a href={`mailto:${site.contact.quoteEmail}`} className="btn btn-ghost w-full">
+          {site.contact.quoteEmail}
         </a>
       ),
     },
@@ -99,7 +99,7 @@ export default function ContactPage() {
             {site.contact.phone && (
               <div>
                 <p className="eyebrow text-muted">Phone</p>
-                <a href={`tel:${site.contact.phone}`} className="mt-3 inline-flex items-center gap-2 text-ink-2 hover:text-accent">
+                <a href={`tel:${site.contact.phone}`} className="tap mt-3 inline-flex items-center gap-2 text-ink-2 hover:text-accent max-md:mt-1">
                   <Phone size={16} /> {site.contact.phoneDisplay ?? site.contact.phone}
                 </a>
               </div>
@@ -112,7 +112,7 @@ export default function ContactPage() {
             )}
             <div>
               <p className="eyebrow text-muted">Group</p>
-              <a href={site.parent.url} target="_blank" rel="noopener" className="mt-3 inline-flex items-center gap-1.5 text-ink-2 hover:text-accent">
+              <a href={site.parent.url} target="_blank" rel="noopener" className="tap mt-3 inline-flex items-center gap-1.5 text-ink-2 hover:text-accent max-md:mt-1">
                 Part of {site.parent.legalName} <ArrowUpRight size={14} />
               </a>
             </div>

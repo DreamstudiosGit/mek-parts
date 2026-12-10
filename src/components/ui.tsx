@@ -7,8 +7,21 @@ export function cx(...c: Array<string | false | null | undefined>) {
   return c.filter(Boolean).join(' ')
 }
 
-export function Container({ className, children }: { className?: string; children: ReactNode }) {
-  return <div className={cx('mx-auto w-full max-w-[1240px] px-4 sm:px-6 lg:px-8', className)}>{children}</div>
+const MEASURES = { '3xl': 'max-w-3xl', '4xl': 'max-w-4xl', '5xl': 'max-w-5xl', '6xl': 'max-w-6xl' }
+
+/**
+ * The one page grid: 1240 px, same gutters everywhere. `width` narrows the content to a reading measure but keeps
+ * it on the left grid line, so headings, text and tables of all sections start on the same edge.
+ * (A `max-w-*` class on the container itself has no effect: the 1240 px rule comes later in the stylesheet.)
+ */
+export function Container({ className, children, width }: { className?: string; children: ReactNode; width?: keyof typeof MEASURES }) {
+  const grid = 'mx-auto w-full max-w-[1240px] px-4 sm:px-6 lg:px-8'
+  if (!width) return <div className={cx(grid, className)}>{children}</div>
+  return (
+    <div className={grid}>
+      <div className={cx(MEASURES[width], className)}>{children}</div>
+    </div>
+  )
 }
 
 export function Section({
@@ -16,12 +29,15 @@ export function Section({
   className,
   children,
   tone = 'paper',
+  space = 'default',
   labelledBy,
 }: {
   id?: string
   className?: string
   children: ReactNode
   tone?: 'paper' | 'paper-2' | 'dark' | 'card'
+  /** Vertical rhythm. `compact` for utility sections, `flush-top` when the section continues the one above (same tone). */
+  space?: 'default' | 'compact' | 'flush-top'
   labelledBy?: string
 }) {
   const tones = {
@@ -30,8 +46,14 @@ export function Section({
     card: 'bg-card text-ink',
     dark: 'bg-blueprint text-white',
   }
+  // one rhythm for the whole site: 48 / 64 / 80 px, so a section and its heading fit a laptop screen
+  const spaces = {
+    default: 'py-12 sm:py-16 lg:py-20',
+    compact: 'py-10 sm:py-12 lg:py-14',
+    'flush-top': 'pb-12 sm:pb-16 lg:pb-20',
+  }
   return (
-    <section id={id} aria-labelledby={labelledBy} className={cx('py-16 sm:py-20 lg:py-24', tones[tone], className)}>
+    <section id={id} aria-labelledby={labelledBy} className={cx(spaces[space], tones[tone], className)}>
       {children}
     </section>
   )
@@ -68,13 +90,13 @@ export function SectionHeading({
   className?: string
 }) {
   return (
-    <div className={cx('reveal-group mb-10 flex flex-col gap-6 sm:mb-12 lg:flex-row lg:items-end lg:justify-between', className)}>
+    <div className={cx('reveal-group mb-8 flex flex-col gap-4 sm:mb-10 lg:flex-row lg:items-end lg:justify-between lg:gap-10', className)}>
       <div className="max-w-3xl">
         {eyebrow && <Eyebrow index={index} dark={dark} className="ri">{eyebrow}</Eyebrow>}
         <h2 id={id} style={{ ['--i' as string]: 1 }} className={cx('ri mt-4 text-display-md font-bold leading-[1.02]', dark ? 'text-white' : 'text-ink')}>
           {title}
         </h2>
-        {lead && <p style={{ ['--i' as string]: 2 }} className={cx('ri mt-4 max-w-2xl text-lg leading-relaxed', dark ? 'text-fog' : 'text-muted')}>{lead}</p>}
+        {lead && <p style={{ ['--i' as string]: 2 }} className={cx('ri mt-4 max-w-2xl text-base leading-relaxed sm:text-lg sm:leading-relaxed', dark ? 'text-fog' : 'text-muted')}>{lead}</p>}
       </div>
       {action && <div style={{ ['--i' as string]: 3 }} className="ri shrink-0">{action}</div>}
     </div>
@@ -86,7 +108,7 @@ export function TextLink({ href, children, className, dark }: { href: string; ch
     <Link
       href={href}
       className={cx(
-        'group inline-flex items-center gap-2 font-semibold',
+        'tap group inline-flex items-center gap-2 font-semibold',
         dark ? 'text-white hover:text-accent-bright' : 'text-ink hover:text-accent-2',
         className,
       )}
@@ -162,12 +184,12 @@ export function PageHeader({
   return (
     <header className="bg-blueprint relative isolate overflow-hidden text-white">
       <Spotlight />
-      <Container className="relative grid gap-10 py-14 sm:py-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.62fr)] lg:items-end lg:py-20">
+      <Container className="relative grid gap-8 py-10 sm:gap-10 sm:py-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.62fr)] lg:items-end lg:py-16">
         <div className="stagger">
           <p className="eyebrow text-fog">{eyebrow}</p>
-          <h1 className="mt-5 text-display-lg leading-[0.98] font-bold">{title}</h1>
-          {lead && <div className="mt-6 max-w-2xl text-lg leading-relaxed text-white/80">{lead}</div>}
-          {children && <div className="mt-8">{children}</div>}
+          <h1 className="mt-4 text-display-lg leading-[0.98] font-bold sm:mt-5">{title}</h1>
+          {lead && <div className="mt-5 max-w-2xl text-base leading-relaxed text-white/80 sm:mt-6 sm:text-lg sm:leading-relaxed">{lead}</div>}
+          {children && <div className="mt-6 sm:mt-8">{children}</div>}
         </div>
         {aside && <div className="animate-fade [animation-delay:0.3s]">{aside}</div>}
       </Container>

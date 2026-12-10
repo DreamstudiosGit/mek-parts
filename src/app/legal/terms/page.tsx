@@ -28,7 +28,7 @@ export default function TermsPage() {
 
       <h2>3. Quotes and orders</h2>
       <p>
-        Requests sent via this website, e-mail or WhatsApp are invitations to submit a quote. Quotes are free of charge and
+        Requests sent by e-mail are invitations to submit a quote. Quotes are free of charge and
         without obligation. A contract is concluded only when a quote is confirmed in writing, on the terms stated in that
         quote (including price, lead time, Incoterm and payment terms). All deliveries are subject to applicable export-control
         and sanctions regulations.

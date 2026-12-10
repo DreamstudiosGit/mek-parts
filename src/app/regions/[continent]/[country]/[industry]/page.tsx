@@ -128,7 +128,7 @@ export default async function ComboPage({ params }: Props) {
       </DetailBody>
 
       <Section tone="paper-2" className="border-t border-line">
-        <Container className="max-w-4xl">
+        <Container>
           <FaqList faqs={combo.faqs} />
         </Container>
       </Section>

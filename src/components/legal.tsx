@@ -8,7 +8,7 @@ export function LegalPage({ title, path, updated, children }: { title: string; p
     <>
       <Breadcrumbs items={[{ name: title, path }]} />
       <article className="bg-paper py-14 sm:py-16">
-        <Container className="max-w-3xl">
+        <Container width="3xl">
           <p className="eyebrow text-muted">Legal</p>
           <h1 className="mt-4 text-display-md leading-tight font-bold text-ink">{title}</h1>
           <p className="mt-3 text-sm text-muted">Last updated: {updated}</p>

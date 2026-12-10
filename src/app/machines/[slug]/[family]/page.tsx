@@ -227,7 +227,7 @@ export default async function FamilyPage({ params }: Props) {
       </div>
 
       <Section tone="paper-2" className="border-t border-line">
-        <Container className="max-w-4xl">
+        <Container>
           <FaqList faqs={f.faqs} title={`${f.name} — FAQ`} />
         </Container>
       </Section>

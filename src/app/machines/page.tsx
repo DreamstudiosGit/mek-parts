@@ -37,7 +37,7 @@ export default function MachinesHub() {
       </PageHeader>
       <Section tone="paper">
         <Container>
-          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <ul className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
             {types.map((m, i) => (
               <li key={m.slug} style={{ ['--i' as string]: i % 4 }} className="reveal">
                 <MediaCard

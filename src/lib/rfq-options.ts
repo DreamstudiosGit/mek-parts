@@ -17,17 +17,11 @@ export const URGENCY = [
 
 export const INCOTERMS = ['Not sure', 'EXW', 'FCA', 'CPT', 'CIP', 'DAP', 'DPU', 'DDP', 'FOB', 'CFR', 'CIF'] as const
 
-export const CONTACT_PREF = [
-  { value: 'email', label: 'E-mail' },
-  { value: 'whatsapp', label: 'WhatsApp' },
-  { value: 'phone', label: 'Phone' },
-] as const
-
-export const UPLOAD = {
-  maxFiles: 5,
-  maxFileBytes: 8 * 1024 * 1024,
-  maxTotalBytes: 15 * 1024 * 1024,
-  extensions: ['pdf', 'xlsx', 'xls', 'csv', 'txt', 'docx', 'jpg', 'jpeg', 'png', 'webp', 'heic'],
+export function quoteMailto(recipient: string, subject: string, body?: string) {
+  const headers = new URLSearchParams({ subject })
+  if (body) headers.set('body', body.replace(/\r\n?|\n/g, '\r\n'))
+  const address = encodeURIComponent(recipient).replace(/%40/g, '@')
+  return `mailto:${address}?${headers.toString().replace(/\+/g, '%20')}`
 }
 
 export const LIMITS = { parts: 6000, description: 3000, message: 3000 }

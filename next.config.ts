@@ -44,10 +44,17 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
   },
   async headers() {
-    return [{ source: '/:path*', headers: securityHeaders }]
+    return [
+      { source: '/:path*', headers: securityHeaders },
+      { source: '/request-a-quote/:path*', headers: [{ key: 'Referrer-Policy', value: 'no-referrer' }] },
+    ]
+  },
+  async rewrites() {
+    return [{ source: '/:key([a-zA-Z0-9-]{32,128})\\.txt', destination: '/indexnow-verify/:key.txt' }]
   },
   async redirects() {
     return [
+      { source: '/request-a-quote/thanks', destination: '/request-a-quote/', permanent: false },
       { source: '/contact-us', destination: '/contact/', permanent: true },
       { source: '/rfq', destination: '/request-a-quote/', permanent: true },
       { source: '/quote', destination: '/request-a-quote/', permanent: true },

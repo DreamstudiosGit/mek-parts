@@ -272,6 +272,20 @@
     border-color: #fff;
   }
 
+  /* touch targets: standalone text links keep their look but get a 44 px (dense lists: 40 px) hit area on
+     phones and small tablets. In @layer components, so a utility on the element can still override it. */
+  @media (max-width: 767px) {
+    .tap,
+    .tap-sm {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+    }
+    .tap-sm {
+      min-height: 2.5rem;
+    }
+  }
+
   .link {
     text-decoration: underline;
     text-decoration-thickness: 1px;

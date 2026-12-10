@@ -97,8 +97,8 @@ export default function PrivacyPage() {
           <li>
             Personal data is processed technically by <a href="#cloudflare">Cloudflare</a> and in{' '}
             <a href="#logs">server log files</a>
-            {analyticsEnabled && ', briefly for the website statistics'} and when you contact MEK Parts through the{' '}
-            <a href="#quote-form">quote form</a>, by <a href="#contact">e-mail, telephone or WhatsApp</a>.
+            {analyticsEnabled && ', briefly for the website statistics'} and when you contact MEK Parts by{' '}
+            <a href="#contact">e-mail, telephone or WhatsApp</a>. The <a href="#quote-form">quote form</a> prepares an e-mail in your browser.
           </li>
         </ul>
       ),
@@ -195,9 +195,10 @@ export default function PrivacyPage() {
         <>
           <p>
             This website is reached through the network of Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA.
-            Cloudflare protects the website against attacks and abuse and speeds up delivery by caching content. Your requests,
-            including data you send through the <a href="#quote-form">quote form</a>, pass through Cloudflare&apos;s servers,
-            where the encrypted connection from your browser ends, before they are forwarded to our server.
+            Cloudflare protects the website against attacks and abuse and speeds up delivery by caching content. Requests to
+            the website pass through Cloudflare&apos;s servers, where the encrypted connection from your browser ends, before
+            they are forwarded to our server. The details entered in the <a href="#quote-form">quote form</a> stay in your browser
+            until you transfer the draft to your e-mail app or webmail.
           </p>
           <p>
             In doing so Cloudflare processes in particular your IP address, technical information about your browser and device,
@@ -229,18 +230,15 @@ export default function PrivacyPage() {
           <h3>Data processed</h3>
           <ul>
             <li>
-              <strong>Required:</strong> your name, company, e-mail address, delivery country and what you need (part numbers, a
-              description, a machine or engine, or a file).
+              <strong>Required to prepare a draft:</strong> your name, company and delivery country.
             </li>
             <li>
-              <strong>Optional:</strong> phone or WhatsApp number (required if you choose phone or WhatsApp as the way to reach
-              you), delivery city, port or site, serial number, arrangement number, urgency, preferred Incoterm, a further
-              message and up to five files.
+              <strong>Optional:</strong> part numbers, description, machine or engine details, telephone number, delivery city,
+              urgency, preferred Incoterm and a further message. Add any attachments in your e-mail app.
             </li>
             <li>
-              <strong>Added automatically:</strong> a reference number, the page of this website from which you opened the form,
-              the pre-selection made by that page (for example an engine or part category) and the time taken to fill in the
-              form. The previous page is held only in the memory of the open browser tab and is sent only if you submit the form.
+              <strong>Prefilled where available:</strong> relevant parts or machine details from the page that opened the form.
+              Your e-mail app supplies the sender address when you send the message.
             </li>
           </ul>
           <p>
@@ -256,22 +254,19 @@ export default function PrivacyPage() {
               a company or organisation, Art. 6(1)(f) GDPR (legitimate interest in answering business enquiries and maintaining
               the business relationship).
             </li>
-            <li>Protecting the form against spam and abuse: Art. 6(1)(f) GDPR (legitimate interest in a secure, usable form).</li>
             <li>
               Meeting legal obligations, for example under tax, accounting, customs, export-control and sanctions law: Art.
               6(1)(c) GDPR.
             </li>
           </ul>
-          <h3>Transmission and spam protection</h3>
+          <h3>Sending your request</h3>
           <p>
-            Your submission is sent to MEK Parts by e-mail through an SMTP mail service; the website does not store it in a
-            database. An automatic confirmation with your reference number may be sent to the e-mail address you entered. To
-            limit abuse, the server counts requests per IP address (for IPv6, per network prefix) for about ten minutes in
-            volatile memory, without writing this to disk, and uses a hidden check field. No third-party CAPTCHA service is used.
+            The form prepares an e-mail draft locally in your browser. Open it in your e-mail app or copy it to your webmail.
+            You send the message and any attachments yourself. MEK Parts processes the message once it reaches our mailbox.
           </p>
           <p>
-            You are under no statutory or contractual obligation to provide your data. Without the required details, however, the
-            form cannot be sent and a quote cannot be prepared.
+            You are under no statutory or contractual obligation to provide your data. We need enough information about the
+            parts and their destination to prepare a quote.
           </p>
         </>
       ),
@@ -308,7 +303,7 @@ export default function PrivacyPage() {
             </p>
           )}
           <p>
-            Using WhatsApp is voluntary — you can always use the quote form or e-mail instead. Legal basis for MEK Parts&apos;
+            For general enquiries, you can contact MEK Parts by e-mail or WhatsApp. Legal basis for MEK Parts&apos;
             processing of your messages: Art. 6(1)(b) and (f) GDPR.
           </p>
         </>

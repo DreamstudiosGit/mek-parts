@@ -20,7 +20,7 @@ export const COMPANY_FAQS: Faq[] = [
   },
   {
     q: 'Where is MEK Parts based?',
-    a: 'MEK Parts is based in Madeira, Portugal, in the European Union, and is part of MEK Global LLC. Enquiries from all over the world are handled by quote form, WhatsApp or e-mail.',
+    a: 'MEK Parts is based in Madeira, Portugal, in the European Union, and is part of MEK Global LLC. Customers worldwide can request quotes by e-mail.',
   },
   {
     q: 'Which countries can MEK Parts deliver to?',

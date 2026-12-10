@@ -10,20 +10,20 @@ export function MachineStrip() {
   const types = getMachineTypes()
   if (types.length === 0) return null
   return (
-    <section className="border-b border-line bg-paper py-14" aria-labelledby="machine-strip-title">
+    <section className="border-b border-line bg-paper py-10 sm:py-12 lg:py-14" aria-labelledby="machine-strip-title">
       <Container>
-        <div className="reveal flex flex-wrap items-end justify-between gap-4">
+        <div className="reveal flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
           <div>
             <p className="eyebrow text-accent">Find your machine</p>
             <h2 id="machine-strip-title" className="mt-2 font-display text-2xl font-bold text-ink sm:text-3xl">
               Parts by Cat machine type
             </h2>
           </div>
-          <Link href="/machines/" className="nudge inline-flex items-center gap-2 text-sm font-semibold text-navy hover:underline">
+          <Link href="/machines/" className="tap nudge inline-flex items-center gap-2 text-sm font-semibold text-navy hover:underline">
             All {types.length} machine types <ArrowRight size={15} />
           </Link>
         </div>
-        <ul className="mt-8 -mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3 [scrollbar-width:thin] sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 lg:grid-cols-6">
+        <ul className="mt-5 -mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3 [scrollbar-width:thin] sm:mx-0 sm:mt-8 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 lg:grid-cols-6">
           {types.map((m, i) => {
             const img = imageFor('machines', m.slug)
             return (

@@ -6,6 +6,9 @@ import { cx } from './ui'
 /**
  * Photo card: image + short, punchy line. On hover/focus (pointer devices) a detail layer slides up with a
  * longer description and two actions. On touch devices the short line and the actions stay visible.
+ *
+ * The card adapts to its own width (container query, 13rem): in a two-column phone grid it is reduced to
+ * picture and title, so eight cards take two screens instead of eight.
  */
 export function MediaCard({
   href,
@@ -31,7 +34,7 @@ export function MediaCard({
   priority?: boolean
 }) {
   return (
-    <article className="brand-corner group relative flex h-full flex-col overflow-hidden border border-line bg-card transition-colors duration-300 hover:border-navy">
+    <article className="@container brand-corner group relative flex h-full flex-col overflow-hidden border border-line bg-card transition-colors duration-300 hover:border-navy">
       <span aria-hidden className="corner z-20" />
       <div className="relative aspect-[4/3] overflow-hidden bg-night">
         {image && (
@@ -46,22 +49,24 @@ export function MediaCard({
         )}
         <div aria-hidden className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-night/70 to-transparent" />
         {meta && (
-          <span className="absolute top-3 left-3 bg-night/80 px-2 py-1 font-mono text-[0.62rem] tracking-[0.14em] text-white uppercase backdrop-blur-sm">
+          <span className="absolute top-2 left-2 bg-night/80 px-1.5 py-1 font-mono text-[0.56rem] tracking-[0.1em] text-white uppercase backdrop-blur-sm @[13rem]:top-3 @[13rem]:left-3 @[13rem]:px-2 @[13rem]:text-[0.62rem] @[13rem]:tracking-[0.14em]">
             {meta}
           </span>
         )}
       </div>
-      <div className="flex flex-1 flex-col p-5">
-        <h3 className="font-display text-xl leading-tight font-bold text-ink">
+      <div className="flex flex-1 flex-col p-3.5 @[13rem]:p-5">
+        <h3 className="font-display text-[1.05rem] leading-tight font-bold text-ink @[13rem]:text-xl">
           {/* stretched link: the whole card opens the detail page */}
           <Link href={href} className="after:absolute after:inset-0 after:z-10 focus-visible:outline-none">
             {title}
           </Link>
         </h3>
-        <p className="mt-2 line-clamp-2 text-[0.95rem] leading-relaxed text-muted">{short}</p>
-        <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-navy [@media(hover:hover)]:hidden">
-          Details <ArrowRight size={15} />
-        </span>
+        <div className="hidden @[13rem]:block">
+          <p className="mt-2 line-clamp-2 text-[0.95rem] leading-relaxed text-muted">{short}</p>
+          <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-navy [@media(hover:hover)]:hidden">
+            Details <ArrowRight size={15} />
+          </span>
+        </div>
       </div>
 
       {/* detail layer (pointer devices) */}

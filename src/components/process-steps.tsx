@@ -6,7 +6,7 @@ export const STEPS = [
   {
     icon: FileText,
     title: 'Send your request',
-    text: 'Part numbers and quantities, a parts list, or the machine model with serial number prefix — via form, WhatsApp or e-mail. A photo of the part or its plate helps.',
+    text: 'Send part numbers and quantities or the machine model and serial number prefix by e-mail. Attach your parts list or a photo of the identification plate if available.',
     image: '/images/trust/photo-request.webp',
   },
   {

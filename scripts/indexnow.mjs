@@ -10,6 +10,10 @@ if (!key) {
   console.error('INDEXNOW_KEY is not set — skipping IndexNow submission.')
   process.exit(0)
 }
+if (!/^[a-zA-Z0-9-]{32,128}$/.test(key)) {
+  console.error('INDEXNOW_KEY must contain 32–128 letters, digits or hyphens.')
+  process.exit(1)
+}
 
 const res = await fetch(`${site}/sitemap.xml`)
 if (!res.ok) {
@@ -25,7 +29,7 @@ for (let i = 0; i < urls.length; i += 10000) {
   const r = await fetch('https://api.indexnow.org/indexnow', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
-    body: JSON.stringify({ host, key, keyLocation: `${site}/indexnow-key.txt`, urlList: batch }),
+    body: JSON.stringify({ host, key, keyLocation: `${site}/${key}.txt`, urlList: batch }),
   })
   console.log(`IndexNow: submitted ${batch.length} URLs → HTTP ${r.status}`)
 }

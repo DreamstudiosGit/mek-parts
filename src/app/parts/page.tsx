@@ -34,7 +34,7 @@ export default function PartsHub() {
       </PageHeader>
       <Section tone="paper">
         <Container>
-          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <ul className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
             {cats.map((c, i) => (
               <li key={c.slug} style={{ ['--i' as string]: i % 4 }} className="reveal">
                 <MediaCard
@@ -54,7 +54,7 @@ export default function PartsHub() {
         </Container>
       </Section>
       <Section tone="paper-2" className="border-t border-line">
-        <Container className="max-w-4xl">
+        <Container>
           <FaqList faqs={COMPANY_FAQS.slice(0, 4)} withSchema={false} />
         </Container>
       </Section>

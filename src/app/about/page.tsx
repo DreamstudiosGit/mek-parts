@@ -45,7 +45,7 @@ export default function AboutPage() {
       <Section tone="paper">
         <Container className="grid gap-12 lg:grid-cols-2 lg:gap-20">
           <div>
-            <SectionHeading index="01" eyebrow="Who MEK Parts is" title="One focus: genuine Caterpillar parts." className="mb-6 sm:mb-6" />
+            <SectionHeading index="01" eyebrow="Who MEK Parts is" title="One focus: genuine Caterpillar parts." className="mb-6! sm:mb-6!" />
             <div className="space-y-5 text-lg leading-relaxed text-ink-2">
               <p>
                 MEK Parts concentrates on one thing: sourcing genuine Cat parts, engines and components for fleets, workshops
@@ -99,7 +99,7 @@ export default function AboutPage() {
       </Section>
 
       <Section tone="paper-2" className="border-y border-line" id="why-mek-parts">
-        <Container className="max-w-5xl">
+        <Container width="5xl">
           <SectionHeading
             index="02"
             eyebrow="Why request from MEK Parts"
@@ -118,7 +118,7 @@ export default function AboutPage() {
       </Section>
 
       <Section tone="paper-2" className="border-t border-line">
-        <Container className="max-w-4xl">
+        <Container width="4xl">
           <SectionHeading index="04" eyebrow="Principles" title="What MEK Parts stands for." />
           <dl className="divide-y divide-line border-y border-line">
             {[

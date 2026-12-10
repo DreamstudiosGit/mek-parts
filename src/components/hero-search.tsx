@@ -38,7 +38,10 @@ export function HeroSearch() {
     >
       <label htmlFor="hero-q" className="eyebrow mb-3 flex items-center justify-between text-fog">
         <span>
-          <span className="text-accent-bright">Quote</span> — enter Cat part numbers, a model or an engine
+          <span className="text-accent-bright">Quote</span> —{' '}
+          {/* short wording on phones so the label stays on one line */}
+          <span className="sm:hidden">part number, model or engine</span>
+          <span className="hidden sm:inline">enter Cat part numbers, a model or an engine</span>
         </span>
         <span className="hidden font-mono text-[0.65rem] text-white/60 sm:inline" aria-hidden>
           e.g. 1R-0750 · 793F · C15

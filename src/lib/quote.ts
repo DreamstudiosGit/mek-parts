@@ -1,6 +1,6 @@
 import { whatsappHref } from '@/config/site'
 
-/** Context a page passes on to the quote form and the WhatsApp message. */
+/** Context for a quote draft or a general WhatsApp enquiry. */
 export type QuoteContext = {
   /** Human readable, e.g. "Cat C15 engine parts" */
   topic?: string
@@ -31,11 +31,9 @@ export function quoteHref(ctx: QuoteContext = {}) {
 
 export function whatsappMessage(ctx: QuoteContext = {}) {
   const parts: string[] = ['Hello MEK Parts,']
-  if (ctx.topic && ctx.countryName) parts.push(`I need ${ctx.topic} delivered to ${ctx.countryName}.`)
-  else if (ctx.topic) parts.push(`I need a quote for ${ctx.topic}.`)
-  else if (ctx.countryName) parts.push(`I need genuine Cat parts delivered to ${ctx.countryName}.`)
-  else parts.push('I need a quote for genuine Cat parts.')
-  parts.push('Part numbers / machine model / serial number:')
+  if (ctx.topic && ctx.countryName) parts.push(`I have a question about ${ctx.topic} for delivery to ${ctx.countryName}.`)
+  else if (ctx.topic) parts.push(`I have a question about ${ctx.topic}.`)
+  else parts.push('I have a question about genuine Cat parts.')
   return parts.join(' ')
 }
 

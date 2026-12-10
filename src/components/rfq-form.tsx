@@ -1,35 +1,24 @@
 'use client'
 
 import Link from 'next/link'
-import { useRouter } from 'next/navigation'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { site } from '@/config/site'
 import type { CountryOption } from '@/lib/iso-countries'
-import { previousPath } from '@/lib/nav-history'
 import { normalizePartNumbers } from '@/lib/search'
-import { CONTACT_PREF, INCOTERMS, LIMITS, parsePartLines, REQUEST_TYPES, UPLOAD, URGENCY } from '@/lib/rfq-options'
-import { ArrowRight, Check, FileText, Upload, WhatsAppIcon } from './icons'
+import { INCOTERMS, LIMITS, parsePartLines, quoteMailto, REQUEST_TYPES, URGENCY } from '@/lib/rfq-options'
+import { ArrowRight, Check } from './icons'
 import { cx } from './ui'
 
 type Labels = { engines: Record<string, string>; machines: Record<string, string>; categories: Record<string, string>; industries: Record<string, string> }
 
 const STEPS = ['Request', 'Machine', 'Delivery', 'Contact'] as const
 
-/** Milliseconds since a performance.now() mark (used only in event handlers). */
-const elapsedSince = (mark: number) => Math.round(performance.now() - mark)
-
-const URL_ERRORS: Record<string, string> = {
-  rate: 'Too many requests — please try again later or use WhatsApp.',
-  'too-fast': 'Please review your request and submit it again.',
-}
-
-export function RfqForm({ countries, labels, whatsapp, email }: { countries: CountryOption[]; labels: Labels; whatsapp: string; email: string }) {
+export function RfqForm({ countries, labels, email }: { countries: CountryOption[]; labels: Labels; email: string }) {
   const formRef = useRef<HTMLFormElement>(null)
-  const startRef = useRef(0)
-  const router = useRouter()
+  const draftRef = useRef<HTMLTextAreaElement>(null)
   const [step, setStep] = useState(0)
-  const [status, setStatus] = useState<'idle' | 'sending' | 'error'>('idle')
-  const [error, setError] = useState<string | null>(null)
+  const [showDraft, setShowDraft] = useState(false)
+  const [copyStatus, setCopyStatus] = useState('')
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({})
   const [focusName, setFocusName] = useState<string | null>(null)
 
@@ -47,58 +36,45 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
     incoterm: '',
     name: '',
     company: '',
-    email: '',
     phone: '',
-    preferredContact: 'email',
     message: '',
-    context: '',
-    page: '',
+    industry: '',
   })
-  const [files, setFiles] = useState<File[]>([])
-  const set = (k: keyof typeof v) => (e: { target: { value: string } }) => setV((s) => ({ ...s, [k]: e.target.value }))
+  const set = (key: keyof typeof v) => (event: { target: { value: string } }) => {
+    const { value } = event.target
+    setV((current) => ({ ...current, [key]: value }))
+    setShowDraft(false)
+    setCopyStatus('')
+  }
 
   // Prefill from the URL (set by CTAs across the site). Read once after hydration:
   // the page itself stays fully static, the URL is an external source for the form.
   useEffect(() => {
-    startRef.current = performance.now()
     const p = new URLSearchParams(window.location.search)
-    const ctx: string[] = []
-    let page = previousPath()
-    if (!page && document.referrer) {
-      try {
-        const u = new URL(document.referrer)
-        if (u.origin === window.location.origin) page = u.pathname
-      } catch {}
-    }
-    const next: Partial<typeof v> = { page }
+    const next: Partial<typeof v> = {}
     const parts = p.get('parts')
-    if (parts) next.parts = normalizePartNumbers(parts).split(/,\s*/).join('\n')
+    if (parts) next.parts = normalizePartNumbers(parts).split(/,\s*/).join('\n').slice(0, LIMITS.parts)
     const engine = p.get('engine')
     if (engine) {
-      next.engine = labels.engines[engine] ?? engine
-      ctx.push(`engine:${engine}`)
+      next.engine = (Object.hasOwn(labels.engines, engine) ? labels.engines[engine] : engine).slice(0, 60)
     }
     const machine = p.get('machine')
     const model = p.get('model')
-    if (machine) ctx.push(`machine:${machine}`)
-    if (model) next.machineModel = `Cat ${model}`
-    else if (machine && labels.machines[machine]) next.description = `Parts for Cat ${labels.machines[machine].toLowerCase()}`
+    if (model) next.machineModel = `Cat ${model}`.slice(0, 80)
+    else if (machine && Object.hasOwn(labels.machines, machine)) next.description = `Parts for Cat ${labels.machines[machine].toLowerCase()}`
     const category = p.get('category')
     if (category) {
-      ctx.push(`category:${category}`)
-      next.description = `${labels.categories[category] ?? category}: `
+      const label = Object.hasOwn(labels.categories, category) ? labels.categories[category] : category
+      next.description = `${label}: `.slice(0, LIMITS.description)
     }
-    const industry = p.get('industry')
-    if (industry) ctx.push(`industry:${industry}`)
     const country = p.get('country')
     if (country && countries.some((c) => c.code === country.toUpperCase())) next.country = country.toUpperCase()
+    const industry = p.get('industry')
+    if (industry && Object.hasOwn(labels.industries, industry)) next.industry = labels.industries[industry]
     const topic = p.get('topic')
     if (topic && !next.description && !parts) next.description = topic.slice(0, 300)
-    next.context = ctx.join(' ')
     // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time sync from window.location
     setV((s) => ({ ...s, ...next }))
-    const err = p.get('error')
-    if (err) setError(URL_ERRORS[err] ?? 'Your request could not be sent. Please check the form and try again.')
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
@@ -113,8 +89,29 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
   const lines = useMemo(() => parsePartLines(v.parts), [v.parts])
   const validLines = lines.filter((l) => l.partNumber)
   const countryLabel = countries.find((c) => c.code === v.country)?.name
-  const hasRequestContent = () =>
-    Boolean(v.parts.trim() || v.description.trim() || v.machineModel.trim() || v.engine.trim() || files.length)
+
+  const subject = 'Quote request for Cat parts'
+  const defaultMailLink = quoteMailto(email, subject)
+  const draft = [
+    ['Name', v.name],
+    ['Company', v.company],
+    ['Phone', v.phone],
+    ['Request type', REQUEST_TYPES.find((type) => type.value === v.requestType)?.label],
+    ['Part numbers and quantities', v.parts],
+    ['Description', v.description],
+    ['Industry', v.industry],
+    ['Machine model', v.machineModel],
+    ['Serial number or prefix', v.serial],
+    ['Engine', v.engine],
+    ['Arrangement number', v.arrangement],
+    ['Delivery country', countryLabel],
+    ['Delivery city, port or site', v.deliveryCity],
+    ['Urgency', URGENCY.find((urgency) => urgency.value === v.urgency)?.label],
+    ['Preferred Incoterm', v.incoterm],
+    ['Additional details', v.message],
+  ].flatMap(([label, value]) => value?.trim() ? [label + ': ' + value.trim()] : []).join('\n')
+  const mailLink = quoteMailto(email, subject, draft)
+  const fitsInMailLink = mailLink.length <= 1900
 
   function validateStep(i: number) {
     const fs = formRef.current?.querySelector<HTMLFieldSetElement>(`[data-step="${i}"]`)
@@ -128,21 +125,6 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
         return false
       }
     }
-    if (i === 0 && v.requestType === 'parts' && !hasRequestContent()) {
-      setFieldErrors({ parts: 'Add part numbers, a description or upload a parts list.' })
-      setFocusName('parts')
-      return false
-    }
-    if (i === 1 && !hasRequestContent()) {
-      setFieldErrors({ machineModel: 'Add a machine model or engine — or go back and add part numbers or a description.' })
-      setFocusName('machineModel')
-      return false
-    }
-    if (i === 3 && v.preferredContact !== 'email' && !v.phone.trim()) {
-      setFieldErrors({ phone: 'Please add a phone / WhatsApp number for this contact method.' })
-      setFocusName('phone')
-      return false
-    }
     setFieldErrors({})
     return true
   }
@@ -153,53 +135,29 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
     requestAnimationFrame(() => formRef.current?.querySelector<HTMLElement>(`[data-step="${to}"]`)?.focus())
   }
 
-  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault()
-    for (let i = 0; i < STEPS.length; i++) if (!validateStep(i)) return
-    setStatus('sending')
-    setError(null)
-    const fd = new FormData(e.currentTarget)
-    fd.delete('files')
-    for (const f of files) fd.append('files', f)
-    fd.set('elapsed', String(elapsedSince(startRef.current)))
-    try {
-      const res = await fetch('/api/rfq/', { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
-      const json = await res.json().catch(() => ({}))
-      if (res.ok && json.ok) {
-        router.push(`/request-a-quote/thanks/?ref=${encodeURIComponent(json.ref)}`)
-        return
-      }
-      setStatus('error')
-      setError(json.error ?? 'Something went wrong. Please try again.')
-      if (json.fieldErrors && Object.keys(json.fieldErrors).length) {
-        setFieldErrors(json.fieldErrors)
-        const first = Object.keys(json.fieldErrors)[0]
-        const el = formRef.current?.querySelector(`[name="${first}"]`)
-        const fs = el?.closest<HTMLFieldSetElement>('[data-step]')
-        if (fs) setStep(Number(fs.dataset.step))
-        setFocusName(first)
-      } else {
-        requestAnimationFrame(() => formRef.current?.querySelector<HTMLElement>('[role="alert"]')?.focus())
-      }
-    } catch {
-      setStatus('error')
-      setError('Network error. Please try again, or send the request via WhatsApp.')
-    }
-  }
-
-  function onFiles(list: FileList | null) {
-    if (!list) return
-    const incoming = Array.from(list)
-    const room = Math.max(0, UPLOAD.maxFiles - files.length)
-    const accepted = incoming.slice(0, room)
-    const bad = accepted.find((f) => !UPLOAD.extensions.includes(f.name.split('.').pop()?.toLowerCase() ?? '') || f.size > UPLOAD.maxFileBytes)
-    if (bad) {
-      setFieldErrors({ files: `${bad.name}: allowed are ${UPLOAD.extensions.join(', ')} up to 8 MB.` })
+  function onSubmit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+    if (step < STEPS.length - 1) {
+      go(step + 1)
       return
     }
-    const dropped = incoming.length - accepted.length
-    setFieldErrors((f) => ({ ...f, files: dropped ? `Max. ${UPLOAD.maxFiles} files — ${dropped} file(s) were not added.` : '' }))
-    setFiles([...files, ...accepted])
+    for (let index = 0; index < STEPS.length; index++) if (!validateStep(index)) return
+
+    setShowDraft(true)
+    setCopyStatus('')
+    if (fitsInMailLink) window.location.assign(mailLink)
+    else requestAnimationFrame(() => draftRef.current?.focus())
+  }
+
+  async function copyDraft() {
+    try {
+      await navigator.clipboard.writeText(draft)
+      setCopyStatus('Request copied.')
+    } catch {
+      draftRef.current?.focus()
+      draftRef.current?.select()
+      setCopyStatus('Copy the selected request to paste it into your e-mail.')
+    }
   }
 
   const invalid = (k: string) => (fieldErrors[k] ? { 'aria-invalid': true as const, 'aria-describedby': `err-${k}` } : {})
@@ -212,7 +170,7 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
 
   return (
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-14">
-      <form ref={formRef} action="/api/rfq/" method="post" encType="multipart/form-data" onSubmit={onSubmit} className="scroll-mt-32" aria-describedby="rfq-privacy">
+      <form ref={formRef} action={defaultMailLink} method="post" encType="text/plain" noValidate onSubmit={onSubmit} className="js-only scroll-mt-32" aria-describedby="rfq-privacy">
         {/* progress */}
         <ol className="js-only mb-8 grid grid-cols-4 gap-2" aria-label="Form progress">
           {STEPS.map((s, i) => (
@@ -232,21 +190,6 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
             </li>
           ))}
         </ol>
-
-        {error && (
-          <div role="alert" tabIndex={-1} className="mb-6 border border-[#b42318]/40 bg-[#fdecea] px-4 py-3 text-[#7a1a12] outline-none">
-            {error}
-          </div>
-        )}
-
-        {/* honeypot */}
-        <div aria-hidden className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
-          <label>
-            Website <input type="text" name="website" tabIndex={-1} autoComplete="off" />
-          </label>
-        </div>
-        <input type="hidden" name="context" value={v.context} />
-        <input type="hidden" name="page" value={v.page} />
 
         {/* ------------------------------------------------ step 1 */}
         <fieldset data-step="0" data-active={step === 0 || undefined} tabIndex={-1} className="rfq-step space-y-7 outline-none">
@@ -337,57 +280,7 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
             {err('description')}
           </div>
 
-          <div>
-            <span className="font-semibold text-ink" id="rfq-files-label">
-              Parts list or photos <span className="font-normal text-muted">(optional)</span>
-            </span>
-            <label
-              htmlFor="rfq-files"
-              className="mt-2 flex cursor-pointer flex-col items-center justify-center gap-2 border border-dashed border-[#857f73] bg-card px-4 py-6 text-center transition-colors hover:border-ink"
-              onDragOver={(e) => e.preventDefault()}
-              onDrop={(e) => {
-                e.preventDefault()
-                onFiles(e.dataTransfer.files)
-              }}
-            >
-              <Upload size={22} className="text-muted" />
-              <span className="text-sm text-ink-2">
-                <span className="font-semibold text-accent-2">Choose files</span> or drop them here
-              </span>
-              <span className="text-xs text-muted">Excel, CSV, PDF or photos · max. 5 files, 8 MB each</span>
-              <input
-                id="rfq-files"
-                type="file"
-                name="files"
-                multiple
-                accept={UPLOAD.extensions.map((e) => `.${e}`).join(',')}
-                onChange={(e) => {
-                  onFiles(e.target.files)
-                  e.currentTarget.value = ''
-                }}
-                aria-labelledby="rfq-files-label"
-                {...invalid('files')}
-                className="sr-only"
-              />
-            </label>
-            {files.length > 0 && (
-              <ul className="mt-3 space-y-1.5 text-sm">
-                {files.map((f, i) => (
-                  <li key={`${f.name}-${i}`} className="flex items-center justify-between gap-3 border border-line bg-card px-3 py-2">
-                    <span className="flex min-w-0 items-center gap-2">
-                      <FileText size={16} className="shrink-0 text-muted" />
-                      <span className="truncate">{f.name}</span>
-                      <span className="shrink-0 text-muted">{(f.size / 1024 / 1024).toFixed(1)} MB</span>
-                    </span>
-                    <button type="button" onClick={() => setFiles(files.filter((_, j) => j !== i))} className="text-muted hover:text-accent">
-                      Remove<span className="sr-only"> {f.name}</span>
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            )}
-            {err('files')}
-          </div>
+          <p className="text-sm text-muted">Add parts lists or photos in your e-mail app. You can leave the details above blank if your attachment contains them.</p>
         </fieldset>
 
         {/* ------------------------------------------------ step 2 */}
@@ -467,7 +360,7 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
 
         {/* ------------------------------------------------ step 4 */}
         <fieldset data-step="3" data-active={step === 3 || undefined} tabIndex={-1} className="rfq-step space-y-6 outline-none">
-          <legend className="font-display text-3xl font-bold text-ink">Where should the quote go?</legend>
+          <legend className="font-display text-3xl font-bold text-ink">Your contact details</legend>
           <div className="grid gap-5 sm:grid-cols-2">
             <Field id="rfq-name" label="Your name" required error={err('name')}>
               <input id="rfq-name" name="name" required minLength={2} maxLength={120} autoComplete="name" value={v.name} onChange={set('name')} className="field" {...invalid('name')} />
@@ -486,31 +379,10 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
                 {...invalid('company')}
               />
             </Field>
-            <Field id="rfq-email" label="E-mail" required error={err('email')}>
-              <input id="rfq-email" name="email" type="email" required autoComplete="email" value={v.email} onChange={set('email')} className="field" {...invalid('email')} />
-            </Field>
-            <Field id="rfq-phone" label="Phone / WhatsApp" hint="with country code" error={err('phone')}>
+            <Field id="rfq-phone" label="Phone" hint="optional, with country code" error={err('phone')}>
               <input id="rfq-phone" name="phone" type="tel" autoComplete="tel" value={v.phone} onChange={set('phone')} className="field" maxLength={40} {...invalid('phone')} />
             </Field>
-          </div>
-          <div>
-            <p className="font-semibold text-ink" id="pref-label">
-              Preferred contact
-            </p>
-            <div className="mt-2 flex flex-wrap gap-2" role="radiogroup" aria-labelledby="pref-label">
-              {CONTACT_PREF.map((c) => (
-                <label
-                  key={c.value}
-                  className={cx(
-                    'cursor-pointer border px-4 py-2.5 text-sm font-medium transition-colors',
-                    v.preferredContact === c.value ? 'border-ink bg-ink text-white' : 'border-line-2 bg-card text-ink-2 hover:border-ink',
-                  )}
-                >
-                  <input type="radio" name="preferredContact" value={c.value} checked={v.preferredContact === c.value} onChange={set('preferredContact')} className="sr-only" />
-                  {c.label}
-                </label>
-              ))}
-            </div>
+            <p className="self-end text-sm text-muted">Send from your company e-mail address so our team can reply to you.</p>
           </div>
           <Field id="rfq-msg" label="Anything else?" hint="optional" error={err('message')}>
             <textarea id="rfq-msg" name="message" rows={3} value={v.message} onChange={set('message')} className="field" maxLength={LIMITS.message} {...invalid('message')} />
@@ -536,30 +408,41 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
             )}
           </div>
           {step < STEPS.length - 1 ? (
-            <>
-              <button type="button" onClick={() => go(step + 1)} className="js-only btn btn-primary w-full sm:w-auto">
-                Continue: {STEPS[step + 1]} <ArrowRight size={18} />
-              </button>
-              <button type="submit" className="no-js-only btn btn-primary w-full sm:w-auto">
-                Send quote request <ArrowRight size={18} />
-              </button>
-            </>
+            <button type="button" onClick={() => go(step + 1)} className="btn btn-primary w-full sm:w-auto">
+              Continue: {STEPS[step + 1]} <ArrowRight size={18} />
+            </button>
           ) : (
-            <button type="submit" disabled={status === 'sending'} className="btn btn-primary w-full disabled:opacity-60 sm:w-auto" data-umami-event="rfq_submit">
-              {status === 'sending' ? 'Sending…' : 'Send quote request'} <ArrowRight size={18} />
+            <button type="submit" className="btn btn-primary w-full sm:w-auto">
+              {fitsInMailLink ? 'Open e-mail draft' : 'Prepare e-mail text'} <ArrowRight size={18} />
             </button>
           )}
         </div>
+
+        {showDraft && (
+          <section aria-labelledby="rfq-draft-label" className="mt-6 space-y-3 border border-line bg-card p-5">
+            <label id="rfq-draft-label" htmlFor="rfq-draft" className="block font-semibold text-ink">Your e-mail text</label>
+            <p className="text-sm text-muted">
+              {fitsInMailLink
+                ? 'Attach your files in the e-mail app and send the message. If the app does not open, copy the text into your webmail.'
+                : 'Copy the full request into your e-mail app or webmail. Then add your attachments and send it.'}
+            </p>
+            <textarea id="rfq-draft" ref={draftRef} readOnly rows={7} value={draft} className="field" />
+            <div className="flex flex-wrap gap-2">
+              <button type="button" onClick={copyDraft} className="btn btn-ghost">Copy request</button>
+              <a href={fitsInMailLink ? mailLink : defaultMailLink} className="btn btn-ghost">Open e-mail app</a>
+            </div>
+            <p role="status" className="text-sm text-muted">{copyStatus}</p>
+          </section>
+        )}
       </form>
 
       {/* summary */}
       <aside className="space-y-6 lg:sticky lg:top-28 lg:self-start" aria-label="Request summary">
-        <div className="crop border border-line bg-card p-6">
+        <div className="js-only crop border border-line bg-card p-6">
           <p className="eyebrow text-accent-2">Your request</p>
           <dl className="mt-4 space-y-3 text-sm">
             <Row k="Type" val={REQUEST_TYPES.find((t) => t.value === v.requestType)?.label} />
             <Row k="Part lines" val={validLines.length ? `${validLines.length} recognised` : undefined} />
-            <Row k="Files" val={files.length ? `${files.length} attached` : undefined} />
             <Row k="Machine" val={[v.machineModel, v.serial].filter(Boolean).join(' · ') || undefined} />
             <Row k="Engine" val={v.engine || undefined} />
             <Row k="Deliver to" val={countryLabel} />
@@ -567,22 +450,9 @@ export function RfqForm({ countries, labels, whatsapp, email }: { countries: Cou
           </dl>
         </div>
         <div className="border border-line bg-paper-2 p-6 text-sm leading-relaxed text-ink-2">
-          <p className="font-semibold text-ink">Prefer chat?</p>
-          <p className="mt-1">Send part numbers or a photo of the part plate on WhatsApp, or e-mail your list.</p>
-          <div className="mt-4 grid gap-2">
-            <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp" data-umami-event="whatsapp_click">
-              <WhatsAppIcon size={18} /> WhatsApp
-            </a>
-            <a href={`mailto:${email}`} className="btn btn-ghost">
-              {email}
-            </a>
-          </div>
-          <p className="mt-3 text-xs text-muted">
-            WhatsApp is a third-party service.{' '}
-            <Link href="/legal/privacy/#whatsapp" className="link text-ink" target="_blank">
-              How your data is handled
-            </Link>
-          </p>
+          <p className="font-semibold text-ink">Send by e-mail</p>
+          <p className="mt-1">Use your company account. Add parts lists and photos in your e-mail app.</p>
+          <a href={defaultMailLink} className="link mt-3 inline-block break-all text-ink">{email}</a>
         </div>
       </aside>
     </div>

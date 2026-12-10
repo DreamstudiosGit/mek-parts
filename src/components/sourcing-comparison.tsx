@@ -9,7 +9,7 @@ const ROWS: [string, string][] = [
   ['Choose from the items a shop lists', 'Individual research for the part you need, including hard-to-find and older parts'],
   ['Search only works with the right product name or number', 'Identification from the part number, the serial number prefix or a photo of the part'],
   ['Fixed list price per item', 'Genuine Cat parts quoted at a discount to dealer list prices'],
-  ['Checkout form and cart', 'Request by quote form, WhatsApp or e-mail — complete parts lists welcome'],
+  ['Checkout form and cart', 'Request a quote by e-mail. Complete parts lists welcome as attachments.'],
   ['Standard shipping options', 'Shipping mode, Incoterm and lead time agreed per quote, worldwide within EU export rules'],
 ]
 

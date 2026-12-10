@@ -365,7 +365,7 @@ export function InteractiveMap({
               onClick={() => pick(r.slug)}
               aria-pressed={region === r.slug}
               className={cx(
-                'inline-flex min-h-9 items-center gap-2 border px-3.5 text-sm font-semibold transition-colors duration-300',
+                'inline-flex min-h-11 items-center md:min-h-9 gap-2 border px-3.5 text-sm font-semibold transition-colors duration-300',
                 region === r.slug ? 'border-amber bg-amber text-night' : 'border-white/20 text-white/85 hover:border-white/60 hover:text-white',
               )}
             >
@@ -471,10 +471,10 @@ export function InteractiveMap({
         {/* zoom controls */}
         {data && (
           <div className="absolute right-3 bottom-3 z-10 flex flex-col border border-white/15 bg-night/80 backdrop-blur-sm">
-            <button type="button" onClick={() => zoom(0.62)} aria-label="Zoom in" className="h-9 w-9 text-lg leading-none text-white/85 transition-colors hover:bg-white/10 hover:text-white">
+            <button type="button" onClick={() => zoom(0.62)} aria-label="Zoom in" className="h-11 w-11 text-lg md:h-9 md:w-9 leading-none text-white/85 transition-colors hover:bg-white/10 hover:text-white">
               +
             </button>
-            <button type="button" onClick={() => zoom(1.6)} aria-label="Zoom out" className="h-9 w-9 border-t border-white/15 text-lg leading-none text-white/85 transition-colors hover:bg-white/10 hover:text-white">
+            <button type="button" onClick={() => zoom(1.6)} aria-label="Zoom out" className="h-11 w-11 border-t md:h-9 md:w-9 border-white/15 text-lg leading-none text-white/85 transition-colors hover:bg-white/10 hover:text-white">
               −
             </button>
           </div>

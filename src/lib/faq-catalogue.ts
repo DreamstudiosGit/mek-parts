@@ -32,7 +32,7 @@ export function faqCatalogue(): FaqGroup[] {
       items: [
         {
           q: 'Where can I buy genuine Caterpillar parts outside the dealer network?',
-          a: 'MEK Parts is an independent supplier of genuine Cat parts, engines and components and is not part of the Cat dealer network. It sources the parts through an international sourcing network and quotes them at a discount to dealer list prices. Requests are made via the quote form, WhatsApp or e-mail.',
+          a: 'MEK Parts is an independent supplier of genuine Cat parts, engines and components and is not part of the Cat dealer network. It sources the parts through an international sourcing network and quotes them at a discount to dealer list prices. Send your quote request by e-mail.',
           link: G.sourcing,
         },
         {
@@ -47,7 +47,7 @@ export function faqCatalogue(): FaqGroup[] {
         },
         {
           q: 'Can I send a photo of the defective part?',
-          a: 'Yes. Photos of the part, its label or the machine product identification plate can be uploaded in the quote form (JPG, PNG, WebP or HEIC) or sent by WhatsApp. A part number or serial number prefix still gives the most reliable identification.',
+          a: 'Yes. Attach photos of the part, its label or the machine identification plate to your e-mail. A part number or serial number prefix still gives the most reliable identification.',
         },
         {
           q: 'Where do I find the serial number of my Cat machine?',
@@ -133,7 +133,7 @@ export function faqCatalogue(): FaqGroup[] {
         },
         {
           q: 'Can several parts be requested together?',
-          a: 'Yes. Upload an Excel, CSV or PDF list in the quote form, paste the part numbers, or send the list by e-mail. Each line is quoted with its own price and availability.',
+          a: 'Yes. Attach an Excel, CSV or PDF list to your e-mail, or paste the part numbers into the message. Each line is quoted with its own price and availability.',
           link: G.quote,
         },
         {
@@ -143,7 +143,7 @@ export function faqCatalogue(): FaqGroup[] {
         },
         {
           q: 'Where can I get urgently needed Cat parts?',
-          a: 'Send the request with the urgency “Machine down” in the quote form or by WhatsApp. The quote then states availability, lead time and the fastest available shipping mode for the destination.',
+          a: 'Mark the request “Machine down” when preparing your e-mail. The quote then states availability, lead time and the fastest available shipping mode for the destination.',
           link: G.quote,
         },
         {
@@ -238,12 +238,13 @@ export function faqCatalogue(): FaqGroup[] {
         },
         {
           q: 'Can large parts lists be handled?',
-          a: 'Yes. Parts lists can be uploaded in the quote form (up to five files, for example Excel, CSV or PDF) or sent by e-mail, and each line is quoted individually.',
+          a: 'Yes. Attach the parts list to your e-mail, for example as Excel, CSV or PDF. Each line is quoted individually.',
           link: G.quote,
         },
         {
-          q: 'Can I request Caterpillar parts via WhatsApp?',
-          a: 'Yes. Send part numbers, photos of the part or of the identification plate, and the delivery country by WhatsApp. Requests are also possible via the quote form or e-mail.',
+          q: 'How do I send a quote request for Caterpillar parts?',
+          a: 'Send the request by e-mail from your company account. The quote form can prepare the draft. Include part numbers, photos if available and the delivery country.',
+          link: G.quote,
         },
         {
           q: 'How does individual parts research work?',

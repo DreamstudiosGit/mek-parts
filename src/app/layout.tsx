@@ -5,7 +5,6 @@ import { Footer } from '@/components/footer'
 import { Header } from '@/components/header'
 import { JsonLd } from '@/components/json-ld'
 import { Motion } from '@/components/motion'
-import { PathTracker } from '@/components/path-tracker'
 import { QuickActions } from '@/components/quick-actions'
 import { analytics, analyticsEnabled, site } from '@/config/site'
 import { graph, organizationLd, websiteLd } from '@/lib/seo'
@@ -51,6 +50,18 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        {analyticsEnabled && (
+          <script dangerouslySetInnerHTML={{ __html: `
+            window.mekAnalyticsBeforeSend = function (_type, payload) {
+              const strip = function (value) {
+                return typeof value === 'string' ? value.split(/[?#]/, 1)[0] : value
+              }
+              const url = strip(payload.url)
+              if (url && new URL(url, window.location.origin).pathname.startsWith('/request-a-quote')) return false
+              return { ...payload, url, referrer: strip(payload.referrer) }
+            }
+          ` }} />
+        )}
       </head>
       <body className="min-h-dvh pb-14 md:pb-0">
         <a
@@ -64,16 +75,15 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Footer />
         <QuickActions />
         <Motion />
-        <PathTracker />
         <JsonLd data={graph(organizationLd(), websiteLd())} />
         {analyticsEnabled && (
-          // data-exclude-search: quote references in ?ref= never reach the statistics
           <Script
             src={analytics.umamiSrc!}
             data-website-id={analytics.umamiWebsiteId!}
             data-exclude-search="true"
             data-exclude-hash="true"
             data-do-not-track="true"
+            data-before-send="mekAnalyticsBeforeSend"
             strategy="afterInteractive"
           />
         )}

@@ -255,10 +255,14 @@ export const countryName = (slug: string) => countryMeta(slug)?.name ?? slug
 export function tradeCsv(t: Trade): string {
   const cfg = getProductGroups()
   const src = getMarketSources()[t.source]
-  const esc = (s: string) => (/[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s)
+  const esc = (s: string) => {
+    const text = /^[\s\uFEFF]*[=+\-@\t\r\n]/u.test(s) ? `'${s}` : s
+    return /[",\r\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text
+  }
+  const commentValue = (s: string) => s.replace(/[",\r\n\t]/g, ' ')
   const head = [
-    `# ${t.reporter.label}: trade in construction machinery and parts, ${t.years[0]}-${lastYear(t)}`,
-    `# Source: ${src?.publisher ?? 'Eurostat'}, ${src?.title ?? 'Comext'}, dataset ${t.dataset.id} (${src?.url ?? 'https://ec.europa.eu/eurostat'}), as published on ${t.dataset.updated.slice(0, 10)}, retrieved ${t.retrieved}.`,
+    `# ${commentValue(t.reporter.label)}: trade in construction machinery and parts, ${t.years[0]}-${lastYear(t)}`,
+    `# Source: ${commentValue(src?.publisher ?? 'Eurostat')}; ${commentValue(src?.title ?? 'Comext')}; dataset ${commentValue(t.dataset.id)} (${commentValue(src?.url ?? 'https://ec.europa.eu/eurostat')}); as published on ${commentValue(t.dataset.updated.slice(0, 10))}; retrieved ${commentValue(t.retrieved)}.`,
     '# The values are unchanged from the source. MEK Parts selected the product codes and arranged the table; Eurostat is not responsible for this extract.',
     '# value_eur: statistical value in euro. tonnes: net mass. items: number of items (eight-digit CN lines only). Empty cell: no observation in the source.',
     '# level: hs6 = HS subheading, cn8 = EU Combined Nomenclature line (part of the hs6 above it, do not add both).',

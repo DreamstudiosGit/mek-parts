@@ -89,7 +89,7 @@ export default async function ContinentPage({ params }: Props) {
       </DetailBody>
 
       <Section tone="paper-2" className="border-t border-line">
-        <Container className="max-w-4xl">
+        <Container>
           <FaqList faqs={c.faqs} />
         </Container>
       </Section>

@@ -42,7 +42,7 @@ export function CtaBand({
 }) {
   return (
     <section className="bg-blueprint relative overflow-hidden text-white" aria-labelledby="cta-band-title">
-      <Container className="relative grid gap-10 py-16 sm:py-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] lg:items-center lg:gap-16">
+      <Container className="relative grid gap-10 py-12 sm:py-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] lg:items-center lg:gap-16 lg:py-20">
         <div className="reveal-group max-w-3xl">
           <p className="ri eyebrow text-fog">
             <span className="text-accent-bright">RFQ</span> — Request for quotation
@@ -50,9 +50,9 @@ export function CtaBand({
           <h2 id="cta-band-title" style={{ ['--i' as string]: 1 }} className="ri mt-4 text-display-md leading-[1.02] font-bold">
             {title}
           </h2>
-          <p style={{ ['--i' as string]: 2 }} className="ri mt-5 max-w-2xl text-lg leading-relaxed text-white/75">{lead}</p>
+          <p style={{ ['--i' as string]: 2 }} className="ri mt-4 max-w-2xl text-base leading-relaxed text-white/75 sm:mt-5 sm:text-lg sm:leading-relaxed">{lead}</p>
           {/* part-number quick request: a plain GET form, works without JavaScript */}
-          <form action="/request-a-quote/" method="get" style={{ ['--i' as string]: 3 }} className="ri mt-8 max-w-2xl">
+          <form action="/request-a-quote/" method="get" style={{ ['--i' as string]: 3 }} className="ri mt-7 max-w-2xl sm:mt-8">
             <label htmlFor="cta-parts" className="eyebrow mb-2 block text-fog">
               Cat part number(s)
             </label>
@@ -64,7 +64,7 @@ export function CtaBand({
                 autoComplete="off"
                 spellCheck={false}
                 placeholder="e.g. 1R-0750, 326-1644"
-                className="h-[3.4rem] min-w-0 flex-1 border border-white/25 bg-white/[0.06] px-4 font-mono text-lg tracking-wide text-white uppercase outline-none placeholder:font-sans placeholder:tracking-normal placeholder:text-white/55 placeholder:normal-case focus:border-accent-bright"
+                className="h-[3.4rem] min-w-0 shrink-0 border border-white/25 bg-white/[0.06] px-4 font-mono text-lg tracking-wide text-white uppercase outline-none placeholder:font-sans placeholder:tracking-normal placeholder:text-white/55 placeholder:normal-case focus:border-accent-bright sm:flex-1"
               />
               {ctx?.topic && <input type="hidden" name="topic" value={ctx.topic} />}
               {ctx?.country && <input type="hidden" name="country" value={ctx.country} />}
@@ -73,16 +73,16 @@ export function CtaBand({
               </button>
             </div>
           </form>
-          <div style={{ ['--i' as string]: 4 }} className="ri mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-fog">
-            <span>No part number?</span>
-            <Link href={quoteHref(ctx)} className="link font-semibold text-white">
-              Describe the part or upload a list
+          <div style={{ ['--i' as string]: 4 }} className="ri mt-3 flex flex-wrap items-center gap-x-5 text-sm text-fog md:mt-4 md:gap-y-2">
+            <span className="max-md:w-full max-md:pt-1">No part number?</span>
+            <Link href={quoteHref(ctx)} className="tap font-semibold text-white">
+              <span className="link">Describe the part or e-mail a parts list</span>
             </Link>
-            <a href={whatsappFor(ctx)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-semibold text-white hover:underline" data-umami-event="whatsapp_click">
+            <a href={whatsappFor(ctx)} target="_blank" rel="noopener noreferrer" className="tap inline-flex items-center gap-1.5 font-semibold text-white hover:underline" data-umami-event="whatsapp_click">
               <WhatsAppIcon size={16} className="text-whatsapp" /> WhatsApp
             </a>
           </div>
-          <div style={{ ['--i' as string]: 5 }} className="ri mt-9 border-t border-white/15 pt-7">
+          <div style={{ ['--i' as string]: 5 }} className="ri mt-7 border-t border-white/15 pt-6 sm:mt-9 sm:pt-7">
             <ContactPerson dark size="lg" links ctx={ctx} />
           </div>
         </div>
@@ -114,7 +114,7 @@ export function SideCta({ ctx, heading }: { ctx?: QuoteContext; heading: string 
           <span className="text-accent">—</span> Priced below OEM list price
         </li>
         <li className="flex gap-2">
-          <span className="text-accent">—</span> Lead time and Incoterm stated in the quote
+          <span className="text-accent">—</span> Lead time and Incoterm in the quote
         </li>
       </ul>
       <QuoteButtons ctx={ctx} className="mt-6 [&>*]:w-full" />

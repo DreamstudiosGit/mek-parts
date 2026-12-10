@@ -33,7 +33,7 @@ export default function IndustriesHub() {
       </PageHeader>
       <Section tone="paper">
         <Container>
-          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
             {industries.map((ind, i) => {
               const countries = countriesForIndustry(ind.slug)
               return (

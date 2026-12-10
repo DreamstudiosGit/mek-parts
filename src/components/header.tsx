@@ -35,7 +35,7 @@ export function Header() {
         <Container className="flex h-9 items-center justify-between gap-4">
           <p className="truncate">
             <span className="hidden sm:inline">Independent supplier of genuine Cat® parts · Madeira, Portugal · </span>
-            <a href={site.parent.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 hover:text-white">
+            <a href={site.parent.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 hover:text-white max-md:h-9">
               Part of {site.parent.name} since {site.parent.since}
               <ArrowUpRight size={12} />
             </a>

@@ -127,7 +127,7 @@ export default async function IndustryPage({ params }: Props) {
       </DetailBody>
 
       <Section tone="paper-2" className="border-t border-line">
-        <Container className="max-w-4xl">
+        <Container>
           <FaqList faqs={ind.faqs} title={`${ind.name} — FAQ`} />
         </Container>
       </Section>

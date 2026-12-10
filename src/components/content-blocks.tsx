@@ -24,7 +24,8 @@ export function Breadcrumbs({ items }: { items: { name: string; path: string }[]
                   {it.name}
                 </span>
               ) : isLiveHref(it.path) ? (
-                <Link href={it.path} className="hover:text-accent-2">
+                // -my-3 py-3: the link fills the height of the bar, so it is easy to hit without making the bar taller
+                <Link href={it.path} className="-my-3 py-3 hover:text-accent-2">
                   {it.name}
                 </Link>
               ) : (
@@ -132,24 +133,40 @@ export function formatYearMonth(ym: string) {
 
 /* -------------------------------------------------------------------- FAQ */
 
-export function FaqList({ faqs, title = 'Frequently asked questions', withSchema = true }: { faqs: Faq[]; title?: string; withSchema?: boolean }) {
+/**
+ * Questions and answers. From `lg` the heading sits in its own column on the site grid and the list takes the
+ * reading-width column beside it; below that everything stacks (heading, questions, then `aside`).
+ */
+export function FaqList({
+  faqs,
+  title = 'Frequently asked questions',
+  withSchema = true,
+  aside,
+}: {
+  faqs: Faq[]
+  title?: string
+  withSchema?: boolean
+  /** e.g. a link to the full FAQ: below the heading on wide screens, below the list on phones */
+  aside?: ReactNode
+}) {
   const id = `faq-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`
   return (
-    <div>
-      <h2 className="reveal text-display-md leading-tight font-bold" id={id}>
+    <div className="grid gap-y-6 lg:grid-cols-[minmax(0,0.42fr)_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:gap-x-16">
+      <h2 className="reveal text-display-md leading-[1.05] font-bold" id={id}>
         {title}
       </h2>
-      <div className="reveal mt-8 divide-y divide-line border-y border-line">
+      <div className="reveal divide-y divide-line border-y border-line lg:row-span-2">
         {faqs.map((f, i) => (
           <details key={i} className="smooth group py-1" name="faq">
-            <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-4 text-left text-lg font-semibold text-ink hover:text-accent">
+            <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-4 text-left text-[1.0625rem] leading-snug font-semibold text-ink hover:text-accent sm:text-lg sm:leading-snug">
               <span>{f.q}</span>
-              <Plus size={20} className="mt-1 shrink-0 text-muted transition-transform duration-300 group-open:rotate-45" />
+              <Plus size={20} className="mt-0.5 shrink-0 text-muted transition-transform duration-300 group-open:rotate-45" />
             </summary>
             <p className="max-w-3xl pb-5 leading-relaxed text-ink-2">{f.a}</p>
           </details>
         ))}
       </div>
+      {aside && <div className="reveal lg:self-start">{aside}</div>}
       {withSchema && <JsonLd data={{ '@context': 'https://schema.org', ...faqLd(faqs) }} />}
     </div>
   )

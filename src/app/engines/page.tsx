@@ -84,7 +84,7 @@ export default function EnginesHub() {
       })}
 
       <Section tone="paper">
-        <Container className="max-w-4xl">
+        <Container>
           <FaqList
             faqs={[
               {
