@@ -50,25 +50,12 @@ export function ContactPerson({
       </span>
       <div className="min-w-0">
         <p className={cx('eyebrow text-[0.62rem]', dark ? 'text-fog' : 'text-muted')}>Your contact</p>
-        <p className={cx('font-display leading-tight font-bold', size === 'lg' ? 'text-xl' : 'text-lg', dark ? 'text-white' : 'text-ink')}>{p.name}</p>
-        <p className={cx('text-sm', dark ? 'text-fog' : 'text-muted')}>{p.role}</p>
-        {links && (
-          <p className={cx('flex flex-wrap gap-x-5 text-sm md:mt-2 md:gap-y-1', dark ? 'text-white/85' : 'text-ink-2')}>
-            <a href={`mailto:${email}`} className="tap inline-flex items-center gap-1.5 underline-offset-4 hover:underline">
-              <Mail size={15} /> {email}
-            </a>
-            <span className="inline-flex gap-1">
-              <a
-                href={p.whatsapp ? `https://wa.me/${p.whatsapp}` : whatsappFor(ctx)}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Chat on WhatsApp (opens in a new tab)"
-                className={iconLinkClass}
-                data-umami-event="whatsapp_click"
-              >
-                <WhatsAppIcon size={22} className="text-whatsapp" />
-                <span aria-hidden="true" className={tooltipClass}>WhatsApp</span>
-              </a>
+        <p className="flex flex-wrap items-center gap-x-2">
+          <span className={cx('font-display leading-tight font-bold', size === 'lg' ? 'text-xl' : 'text-lg', dark ? 'text-white' : 'text-ink')}>
+            {p.name}
+          </span>
+          {links && profiles.length > 0 && (
+            <span className="inline-flex shrink-0">
               {profiles.map(({ platform, href, image, width, height }) => (
                 <a
                   key={platform}
@@ -83,6 +70,25 @@ export function ContactPerson({
                 </a>
               ))}
             </span>
+          )}
+        </p>
+        <p className={cx('text-sm', dark ? 'text-fog' : 'text-muted')}>{p.role}</p>
+        {links && (
+          <p className={cx('flex flex-wrap gap-x-5 text-sm md:mt-2 md:gap-y-1', dark ? 'text-white/85' : 'text-ink-2')}>
+            <a href={`mailto:${email}`} className="tap inline-flex items-center gap-1.5 underline-offset-4 hover:underline">
+              <Mail size={15} /> {email}
+            </a>
+            <a
+              href={p.whatsapp ? `https://wa.me/${p.whatsapp}` : whatsappFor(ctx)}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Chat on WhatsApp (opens in a new tab)"
+              className={iconLinkClass}
+              data-umami-event="whatsapp_click"
+            >
+              <WhatsAppIcon size={22} className="text-whatsapp" />
+              <span aria-hidden="true" className={tooltipClass}>WhatsApp</span>
+            </a>
           </p>
         )}
       </div>

@@ -1,8 +1,6 @@
 import Link from 'next/link'
-import { site } from '@/config/site'
 import { getCategories, getContinents, getEngines, getGuides, getIndustries, getMachineTypes } from '@/lib/content/load'
 import { whatsappFor } from '@/lib/quote'
-import { Mail, WhatsAppIcon } from './icons'
 import { Logo } from './logo'
 import { MobileMenu } from './mobile-menu'
 import { NAV, type NavSection } from './nav-data'
@@ -29,28 +27,7 @@ export function buildNav(): NavSection[] {
 export function Header() {
   const nav = buildNav()
   return (
-    <HeaderChrome
-      topBar={
-      <div className="topbar bg-night text-[0.78rem] text-fog">
-        <Container className="flex h-9 items-center">
-          <div className="flex w-full items-center justify-between gap-4 md:justify-end md:gap-5">
-            <a href={`mailto:${site.contact.email}`} className="inline-flex items-center gap-1.5 hover:text-white">
-              <Mail size={14} /> {site.contact.email}
-            </a>
-            <a
-              href={whatsappFor()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 hover:text-white"
-              data-umami-event="whatsapp_click"
-            >
-              <WhatsAppIcon size={14} className="text-whatsapp" /> {site.contact.whatsappDisplay}
-            </a>
-          </div>
-        </Container>
-      </div>
-      }
-    >
+    <HeaderChrome>
       <header className="header-bar border-b border-line bg-paper/92 backdrop-blur-md">
         <Container className="flex h-[4.5rem] items-center gap-4">
           <HomeLink className="mr-2 shrink-0" label="MEK Parts — home">

@@ -6,11 +6,11 @@ import { useEffect, useState, type ReactNode } from 'react'
 /**
  * Fixed site header with three states (styles in globals.css, `.hdr`):
  *  - transparent: home page at the very top — sits over the hero video, light logo and text
- *  - solid:       after 24 px of scrolling — the info bar slides away, paper background
+ *  - solid:       after 24 px of scrolling — paper background
  *  - hidden:      while scrolling down past 480 px — slides out; any upward scroll or keyboard focus brings it back
  * Other pages get a spacer so content starts below the header.
  */
-export function HeaderChrome({ topBar, children }: { topBar: ReactNode; children: ReactNode }) {
+export function HeaderChrome({ children }: { children: ReactNode }) {
   const overlay = usePathname() === '/'
   const [scrolled, setScrolled] = useState(false)
   const [hidden, setHidden] = useState(false)
@@ -39,10 +39,9 @@ export function HeaderChrome({ topBar, children }: { topBar: ReactNode; children
         data-hidden={hidden}
         onFocusCapture={() => setHidden(false)}
       >
-        {topBar}
         {children}
       </div>
-      {!overlay && <div aria-hidden className="h-[6.75rem]" />}
+      {!overlay && <div aria-hidden className="h-[4.5rem]" />}
     </>
   )
 }

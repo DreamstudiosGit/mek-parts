@@ -471,13 +471,9 @@
 .hdr {
   transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
-.hdr[data-scrolled='true'] {
-  transform: translateY(-2.25rem); /* info bar slides away */
-}
 .hdr[data-hidden='true']:not(:focus-within):not(:hover) {
   transform: translateY(-100%);
 }
-.hdr .topbar,
 .hdr .header-bar,
 .hdr .nav-link,
 .hdr .hdr-btn {
@@ -495,10 +491,6 @@
 }
 .hdr[data-transparent='true'] .logo-on-light {
   display: none;
-}
-.hdr[data-transparent='true'] .topbar {
-  background-color: transparent;
-  color: rgb(255 255 255 / 0.72);
 }
 .hdr[data-transparent='true'] .header-bar {
   background-color: transparent;
