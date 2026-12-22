@@ -75,6 +75,9 @@ export function organizationLd() {
     email: site.contact.email,
     telephone: site.contact.phone ?? undefined,
     address,
+    // identifiers from the commercial register, as in the imprint
+    vatID: site.legal.vatId ?? undefined,
+    taxID: site.legal.nipc ?? undefined,
     parentOrganization: { '@type': 'Organization', name: site.parent.legalName, url: site.parent.url },
     employee: person
       ? {
@@ -84,7 +87,7 @@ export function organizationLd() {
           sameAs: personProfiles.length ? personProfiles : undefined,
         }
       : undefined,
-    sameAs: [site.social.linkedin].filter(Boolean),
+    sameAs: site.social.linkedin ? [site.social.linkedin] : undefined,
     areaServed: { '@type': 'Place', name: 'Worldwide' },
     knowsAbout: [
       'Genuine Caterpillar parts',

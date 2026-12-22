@@ -39,7 +39,7 @@ npm run check:site         # nach dem Build: H1, Title/Description, JSON-LD, Mar
    - `NEXT_PUBLIC_*` als **Build Variable** markieren (werden beim Build in die statischen Seiten geschrieben).
    - `INDEXNOW_KEY` ist eine Laufzeitvariable.
 6. **Health Check:** Pfad `/robots.txt` (ist zusätzlich im Dockerfile hinterlegt).
-7. Optional **Post-deployment command:** `node scripts/indexnow.mjs` – meldet alle URLs an IndexNow (Bing/ChatGPT-Suche, Copilot, Yandex).
+7. Optional **Post-deployment command:** `node scripts/indexnow.mjs` – meldet geänderte URLs an IndexNow (Bing/ChatGPT-Suche, Copilot, Yandex). Am Tag des Livegangs einmal `node scripts/indexnow.mjs --all` ausführen.
 8. Deploy. Der Build bricht ab, wenn eine Inhaltsdatei ungültig ist – so geht nie fehlerhafter Inhalt live.
 
 **Angebotsanfragen:** Das Formular erstellt den E-Mail-Entwurf im Browser. Kunden senden ihn aus ihrem eigenen Mailkonto und fügen dort Dateien hinzu. `NEXT_PUBLIC_RFQ_EMAIL` ist die optionale Empfängeradresse für Angebote und verwendet standardmäßig die allgemeine Kontaktadresse. Beim Umstieg kann der bisherige Empfänger aus `RFQ_TO` dort als Build-Variable eingetragen werden. Die Spam- und Anhangsfilter liegen im empfangenden Postfach.
@@ -141,7 +141,9 @@ Empfohlen: Unterverzeichnisse (`/es/`, `/fr/`, `/ar/`, `/pt/`) mit einem `[local
 - **Strukturierte Daten:** Organization (mit `parentOrganization` MEK Global), WebSite, BreadcrumbList, Service (mit `areaServed` je Land), FAQPage, Article.
 - **Antwort-zuerst-Absätze** und Fakten mit nummerierten Quellenangaben – zitierfähig für ChatGPT, Perplexity, Gemini, Claude, Copilot.
 - **`/llms.txt` und `/llms-full.txt`** – Kurzüberblick und Volltext aller Fakten mit Quellen für KI-Systeme.
-- **robots.txt** erlaubt Such- und KI-Crawler ausdrücklich.
+- **robots.txt** erlaubt Such- und KI-Such-Crawler (OAI-SearchBot, Claude-SearchBot, PerplexityBot …) ausdrücklich. Ob reine Trainings-Crawler (GPTBot, ClaudeBot, Google-Extended …) Inhalte sammeln dürfen, wird nur in Cloudflare entschieden (Abschnitt „AI Crawler and Agent access policies“). Steht „Training“ dort auf Block, stellt Cloudflare seine eigenen Regeln der robots.txt voran.
+- **Strukturierte Daten ohne Preise:** Teilenummern (`Product` mit `mpn`) und Modellgenerationen (`ProductModel`) haben kein `offers`, weil die Website keine Preise nennt. Die Search Console meldet diese Einträge im Bericht „Produkt-Snippets“ deshalb als nicht berechtigt. Das ist erwartet und wirkt sich nicht auf das Ranking aus. Ein Preis darf nur ergänzt werden, wenn er wirklich gilt.
+- **IndexNow:** `node scripts/indexnow.mjs` meldet nach jedem Deployment die Seiten, deren `lastmod` in den letzten 45 Tagen liegt; `--all` meldet einmalig alle Seiten (Livegang, Domainwechsel), `--dry-run` zeigt nur die Auswahl. Auf einer Umgebung mit `X-Robots-Tag: noindex` (Staging) meldet das Skript nichts.
 - **Interne Verlinkung als Matrix:** Land ↔ Branche ↔ Maschinentyp ↔ Motor ↔ Teilekategorie.
 - **Suche** (Strg+K) nach Teilenummer, Modell, Motor, Land – Teilenummern führen direkt in eine vorausgefüllte Anfrage.
 - **Maschinen-Referenz:** Modellgenerationen als `ProductModel` (mit Vorgänger/Nachfolger und Kenndaten als `PropertyValue`), Teilenummern als `Product` mit `mpn` und `isAccessoryOrSparePartFor`, dazu `TechArticle` mit Quellenliste. Schreibweisen wie „320DL“, Seriennummern-Präfixe und Teilenummern ohne Bindestrich sind in Suche und Text auffindbar. Eigene Sitemap `part-numbers.xml`.

@@ -16,7 +16,7 @@ export const COMPANY_FAQS: Faq[] = [
   },
   {
     q: 'What information does MEK Parts need for an accurate quote?',
-    a: 'The Cat part numbers and quantities are ideal. If part numbers are not at hand, send the machine or engine model with its serial number prefix (or full PIN), a description or photo of the part and the delivery country. Parts lists can be uploaded as Excel, CSV or PDF.',
+    a: 'The Cat part numbers and quantities are ideal. If part numbers are not at hand, send the machine or engine model with its serial number prefix (or full PIN), a description or photo of the part and the delivery country. Parts lists (Excel, CSV or PDF) can be attached to the e-mail.',
   },
   {
     q: 'Where is MEK Parts based?',

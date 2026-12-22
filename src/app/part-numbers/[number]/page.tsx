@@ -9,8 +9,9 @@ import { CatalogueMatches, FitmentNotes, FitmentTable, PartPlate, RelatedParts, 
 import { entryModels, lowerName, partDescription, partLead, partTitle } from '@/components/kb/part-text'
 import { PageHeader } from '@/components/ui'
 import { absoluteUrl } from '@/config/site'
-import { getPart, getParts, kbHref, relatedParts } from '@/lib/content/kb'
-import { categoryMeta } from '@/lib/content/load'
+import { getFamily, getPart, getParts, kbHref, relatedParts } from '@/lib/content/kb'
+import { categoryMeta, href } from '@/lib/content/load'
+import { isLiveHref } from '@/lib/routes'
 import { graph, pageMetadata, partLd, techArticleLd } from '@/lib/seo'
 
 export const dynamicParams = false
@@ -39,6 +40,12 @@ export default async function PartNumberPage({ params }: Props) {
   const cite = citations([...entry.fitments.map((f) => f.part.source), ...pairs.flatMap((p) => p.sources)])
   const ctx = { parts: entry.number, topic: `Cat ${entry.number}` }
   const sameModels = models.length === 1 ? `the Cat ${models[0].designation}` : 'the same machines'
+  // the way up: the part category and the model families this number is documented for
+  const families = [...new Set(models.map((m) => m.family))].map((slug) => getFamily(slug)).filter((f) => f !== undefined)
+  const browse = [
+    ...(isLiveHref(href.category(entry.category)) ? [{ label: `${categoryName} for Cat machines`, path: href.category(entry.category) }] : []),
+    ...families.map((f) => ({ label: `${f.name} model history`, path: kbHref.family(f) })),
+  ]
 
   return (
     <>
@@ -88,6 +95,17 @@ export default async function PartNumberPage({ params }: Props) {
           <Block id="related" eyebrow="Same machines" title={`Other documented parts for ${sameModels}`}>
             <RelatedParts items={related} />
           </Block>
+        )}
+
+        {browse.length > 0 && (
+          <nav aria-label="Related pages" className="mb-8 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            <span className="text-muted">See also:</span>
+            {browse.map((b) => (
+              <Link key={b.path} href={b.path} className="link hover:text-accent-2">
+                {b.label}
+              </Link>
+            ))}
+          </nav>
         )}
 
         <AnswerBox label="Before ordering">

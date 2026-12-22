@@ -1,8 +1,10 @@
+import Link from 'next/link'
 import type { ReactNode } from 'react'
 
 /**
  * Minimal, safe Markdown subset renderer for guide bodies:
- * paragraphs, "- " bullets, "1. " numbered lists, ### sub-headings, **bold**, *italic*, [text](https://url).
+ * paragraphs, "- " bullets, "1. " numbered lists, ### sub-headings, **bold**, *italic*, [text](https://url),
+ * and internal links [text](/path/) to pages of this site (same tab).
  * No raw HTML is ever rendered.
  */
 export function Prose({ markdown, className }: { markdown: string; className?: string }) {
@@ -53,7 +55,7 @@ export function Prose({ markdown, className }: { markdown: string; className?: s
   )
 }
 
-const TOKEN = /(\*\*[^*]+\*\*|\*[^*\s][^*]*\*|\[[^\]]+\]\(https?:\/\/[^)\s]+\))/g
+const TOKEN = /(\*\*[^*]+\*\*|\*[^*\s][^*]*\*|\[[^\]]+\]\((?:https?:\/\/[^)\s]+|\/(?!\/)[^)\s]*)\))/g
 
 function inline(text: string): ReactNode[] {
   const out: ReactNode[] = []
@@ -66,8 +68,15 @@ function inline(text: string): ReactNode[] {
     const t = m[0]
     if (t.startsWith('**')) out.push(<strong key={k++}>{t.slice(2, -2)}</strong>)
     else if (t.startsWith('[')) {
+      const internal = /^\[([^\]]+)\]\((\/(?!\/)[^)\s]*)\)$/.exec(t)
       const mm = /^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/.exec(t)
-      if (mm)
+      if (internal)
+        out.push(
+          <Link key={k++} href={internal[2]}>
+            {internal[1]}
+          </Link>,
+        )
+      else if (mm)
         out.push(
           <a key={k++} href={mm[2]} target="_blank" rel="noopener noreferrer">
             {mm[1]}

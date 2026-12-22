@@ -3,7 +3,8 @@
  *   node scripts/check-site.mjs
  * Checks every prerendered HTML page for: exactly one <h1>, <title> and meta description
  * length, canonical URL, valid JSON-LD, trademark notice, forbidden dealer claims,
- * that no third-party resource is loaded, and that every internal link points to an existing page.
+ * that no third-party resource is loaded, that every internal link points to an existing page, and that
+ * canonical, robots meta and sitemaps agree.
  * Checks src/ for cookie and browser-storage APIs.
  */
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs'
@@ -102,6 +103,28 @@ for (const f of readdirSync(SRC, { recursive: true })) {
   const hit = STORAGE_API.exec(readFileSync(join(SRC, f), 'utf8'))
   if (hit) warn(`src/${f.split(sep).join('/')}`, `uses cookies or browser storage ("${hit[0]}")`)
 }
+
+// index signals must agree: the canonical names the page itself, every indexable page is in a sitemap,
+// no noindex page is, and every sitemap URL is a page of this build
+const SITE = (process.env.NEXT_PUBLIC_SITE_URL || 'https://mek-parts.com').replace(/\/$/, '')
+const SITEMAPS = join(APP, 'sitemaps')
+const inSitemap = new Set()
+if (existsSync(SITEMAPS))
+  for (const f of readdirSync(SITEMAPS).filter((f) => f.endsWith('.xml.body')))
+    for (const m of readFileSync(join(SITEMAPS, f), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)) {
+      if (!m[1].startsWith(`${SITE}/`)) warn(`sitemaps/${f.slice(0, -'.body'.length)}`, `URL outside ${SITE}: ${m[1]}`)
+      inSitemap.add(m[1].slice(SITE.length))
+    }
+for (const { file, route } of pages) {
+  if (route.includes('not-found')) continue
+  const html = readFileSync(file, 'utf8')
+  const canonical = /<link rel="canonical" href="([^"]+)"/.exec(html)?.[1]
+  if (canonical && canonical !== SITE + route) warn(route, `canonical points elsewhere: ${canonical}`)
+  const noindex = /<meta name="robots" content="[^"]*noindex/.test(html)
+  if (noindex && inSitemap.has(route)) warn(route, 'noindex page listed in a sitemap')
+  if (!noindex && !inSitemap.has(route)) warn(route, 'indexable page missing from the sitemaps')
+}
+for (const r of inSitemap) if (!routes.has(r)) warn(r, 'listed in a sitemap but not a page of this build')
 
 // orphan check: every page should be linked from at least one other page
 const linked = new Set()

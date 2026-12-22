@@ -7,10 +7,12 @@ import { JsonLd } from '@/components/json-ld'
 import { SmartLink } from '@/components/smart-link'
 import { Container, PageHeader, Section } from '@/components/ui'
 import {
+  categoryMeta,
   continentMeta,
   countryMeta,
   engineMeta,
   getCombo,
+  getIndustry,
   getLiveCombos,
   href,
   industryMeta,
@@ -42,6 +44,8 @@ export default async function ComboPage({ params }: Props) {
   const path = href.combo(country, industry)
   const cite = citations([...combo.operations.map((o) => o.source), ...combo.facts.map((f) => f.source)])
   const ctx = { topic: `Cat ${iMeta.short.toLowerCase()} parts`, country: cMeta.iso2, countryName: cMeta.name, industry }
+  // part categories the industry page names for this industry
+  const partCategories = getIndustry(industry)?.partCategories ?? []
 
   return (
     <>
@@ -113,6 +117,12 @@ export default async function ComboPage({ params }: Props) {
         {combo.engines.length > 0 && (
           <Block id="engines" eyebrow="Engines" title="Engines">
             <LinkGrid cols={4} items={combo.engines.map((e) => ({ href: href.engine(e), label: engineMeta(e)?.name ?? e }))} />
+          </Block>
+        )}
+
+        {partCategories.length > 0 && (
+          <Block id="parts" eyebrow="Parts" title={`Part categories for ${iMeta.name.toLowerCase()}`}>
+            <LinkGrid cols={3} items={partCategories.map((c) => ({ href: href.category(c), label: categoryMeta(c)?.name ?? c }))} />
           </Block>
         )}
 

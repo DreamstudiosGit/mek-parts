@@ -56,7 +56,7 @@ export function faqCatalogue(): FaqGroup[] {
         },
         {
           q: 'What information is needed for a parts request?',
-          a: 'Ideally the Cat part numbers and quantities. Without part numbers: the machine or engine model, the serial number prefix or full PIN, a description or photo of the part, and the delivery country. Parts lists can be uploaded as Excel, CSV or PDF.',
+          a: 'Ideally the Cat part numbers and quantities. Without part numbers: the machine or engine model, the serial number prefix or full PIN, a description or photo of the part, and the delivery country. Parts lists (Excel, CSV or PDF) can be attached to the e-mail.',
           link: G.quote,
         },
         {

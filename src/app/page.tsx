@@ -162,8 +162,8 @@ export default function HomePage() {
               sourcing network and quotes them at a discount to dealer list prices.
             </p>
             <p style={{ ['--i' as string]: 3 }} className="ri mt-4 leading-relaxed text-muted">
-              Behind it: the {site.parent.name} team, with experience in heavy machinery
-              gained with a Caterpillar dealer.
+              Behind it: the {site.parent.name} team. According to {site.parent.name}, its team has experience in heavy
+              machinery gained with a Caterpillar dealer.
             </p>
             <div style={{ ['--i' as string]: 4 }} className="ri mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Link href="/request-a-quote/" className="btn btn-navy">

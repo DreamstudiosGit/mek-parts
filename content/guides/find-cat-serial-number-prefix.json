@@ -2,9 +2,9 @@
   "slug": "find-cat-serial-number-prefix",
   "title": "Finding your Cat serial number prefix and arrangement number",
   "description": "How to find the PIN and serial number on Cat machines and engines, read the three-character serial number prefix and use the arrangement number.",
-  "author": "MEK Parts Technical Team",
+  "author": "MEK Parts",
   "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
+  "dateModified": "2026-12-10",
   "readingMinutes": 7,
   "keyTakeaways": [
     "Caterpillar states that Cat machine models began using a 17-character Product Identification Number (PIN) in 2001. The last eight characters of that PIN are the machine serial number.",
@@ -36,7 +36,7 @@
     },
     {
       "heading": "How to read the serial number prefix",
-      "body": "Caterpillar defines the serial number prefix as the first three characters of a Cat serial number. The prefix can mix letters and numbers. The sequence ID is the last five characters of the serial number, contains digits only and runs from 00001 to 99999.\n\nTo find the prefix on a machine:\n\n1. Locate the machine plate and read the full PIN exactly as it is stamped.\n2. For a 17-character PIN, take the last eight characters: this is the serial number.\n3. For an 8-character PIN, the PIN already is the serial number.\n4. The first three characters of the serial number are the prefix; the five digits after them are the sequence ID.\n\nIn schematic form, a serial number reads XXX followed by five digits. On a 17-character PIN, the prefix therefore starts at the tenth character. Caterpillar's publication search accepts either the serial number prefix or the sales model. Sending the full serial number rather than the prefix alone gives a more complete basis for matching parts.",
+      "body": "Caterpillar defines the serial number prefix as the first three characters of a Cat serial number. The prefix can mix letters and numbers. The sequence ID is the last five characters of the serial number, contains digits only and runs from 00001 to 99999.\n\nTo find the prefix on a machine:\n\n1. Locate the machine plate and read the full PIN exactly as it is stamped.\n2. For a 17-character PIN, take the last eight characters: this is the serial number.\n3. For an 8-character PIN, the PIN already is the serial number.\n4. The first three characters of the serial number are the prefix; the five digits after them are the sequence ID.\n\nIn schematic form, a serial number reads XXX followed by five digits. On a 17-character PIN, the prefix therefore starts at the tenth character. Caterpillar's publication search accepts either the serial number prefix or the sales model. Sending the full serial number rather than the prefix alone gives a more complete basis for matching parts.\n\nThe [serial number prefix lookup](/serial-number-prefixes/) shows which Cat model generation a documented prefix belongs to and names the source for each entry.",
       "table": null
     },
     {

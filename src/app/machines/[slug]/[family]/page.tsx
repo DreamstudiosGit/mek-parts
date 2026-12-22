@@ -81,7 +81,7 @@ export default async function FamilyPage({ params }: Props) {
     ...prefixModels.flatMap((m) => m.serialPrefixes.map((p) => p.source)),
     ...familySources(f),
   ])
-  const ctx = { topic: `parts for the ${f.name}`, machine: f.machineType }
+  const ctx = { topic: `parts for the ${f.name}`, machine: f.machineType, model: f.name.replace(/^Cat\s+/, '') }
 
   const years = span ? (span.ongoing ? `${span.from}–today` : span.from === span.to ? String(span.from) : `${span.from}–${span.to}`) : null
   const eyebrow = ['Model history', `${plural(models.length, 'generation')} documented`, years].filter(Boolean).join(' · ')
